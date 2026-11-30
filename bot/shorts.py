@@ -84,17 +84,58 @@ def cut(mp4, start, end, png, out):
                     "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", out], check=True)
 
 
+def clip_text(words, start, end):
+    return " ".join(w for a, b, w in words if a >= start - 0.05 and b <= end + 0.3).strip()
+
+
+def hooks(p, texts):
+    """Curiosity hooks for the Shorts (30 Nov 2026): the plain chapter title gave most Shorts 0-2 views,
+    the one that worked ("एक मिनट लक्ष्य") promised something specific. Returns [{"hook", "title"}] or [] on any error."""
+    if not texts or not os.environ.get("GROQ_KEY"):
+        return []
+    try:
+        import llm
+        clips = "\n\n".join(f"CLIP {i + 1}: {t[:900]}" for i, t in enumerate(texts))
+        j = llm.chat(
+            "You write hooks for Hindi YouTube Shorts of a book-summary channel. Simple everyday Hindi in Devanagari "
+            "(common English words like 'goal' or 'habit' may stay in Devanagari). Honest: promise only what the clip "
+            "really says. No clickbait lies, no emojis, no hashtags.",
+            f"""Book: {p['book']} by {p['author']} ({p.get('book_hi') or ''}).
+For each clip below write:
+- "hook": 3 to 6 Hindi words shown big on screen in the first second. A curiosity gap, a bold claim or a
+  direct question that the clip answers, e.g. "अमीर लोग ये गलती नहीं करते", "1 मिनट में goal कैसे सेट करें?".
+- "title": the YouTube title, at most 60 characters, hook-first Hindi, may end with the English book name.
+Return JSON: {{"items": [{{"hook": "...", "title": "..."}}]}} with exactly {len(texts)} items in clip order.
+
+{clips}""", as_json=True, max_tokens=800, temperature=0.9)
+        items = [x for x in (j.get("items") or []) if isinstance(x, dict)]
+        out = []
+        for x in items[:len(texts)]:
+            h = re.sub(r"\s+", " ", str(x.get("hook") or "")).strip()
+            t = re.sub(r"\s+", " ", str(x.get("title") or "")).strip()
+            out.append({"hook": h if 2 <= len(h.split()) <= 8 and len(h) <= 48 else "",
+                        "title": t if 8 <= len(t) <= 70 else ""})
+        return out
+    except Exception as ex:
+        print("hooks failed", repr(ex)[:300])
+        return []
+
+
 def make(p, mp4, words, chapters, total, work, n):
-    """Returns [(short_mp4, chapter_title)]."""
+    """Returns [(short_mp4, title)] — title is the AI hook title when available, else the chapter title."""
     os.makedirs(work, exist_ok=True)
+    segs = segments(words, chapters, total, n)
+    hk = hooks(p, [clip_text(words, s, e) for s, e, _ in segs])
     made = []
-    for i, (s, e, title) in enumerate(segments(words, chapters, total, n)):
+    for i, (s, e, title) in enumerate(segs):
         png = os.path.join(work, f"short{i}.png")
         out = os.path.join(work, f"short{i}.mp4")
+        h = hk[i] if i < len(hk) else {}
         try:
-            overlay(p, hook_html(title), work, png)
+            overlay(p, hook_html(h.get("hook") or title), work, png)
             cut(mp4, s, e, png, out)
-            made.append((out, title))
+            made.append((out, h.get("title") or title))
+            print("SHORT HOOK", i, h.get("hook") or "(chapter title)", "|", h.get("title") or title)
         except Exception as ex:
             print("short failed", i, ex)
     return made
