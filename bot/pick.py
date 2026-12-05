@@ -79,7 +79,18 @@ Return JSON with exactly these keys:
  "person_query": "English Pexels search for a real person photo with a strong emotion that fits the hook, e.g. 'shocked indian man'",
  "why": "one Hindi line: why this book will do well today"
 }}"""
-    return fix(chat(SYSTEM, user, as_json=True, max_tokens=2500, temperature=0.9))
+    # The AI sometimes repeats a book from the list anyway (The Slight Edge was made twice), so check it in code.
+    def key(s):
+        return re.sub(r"[^a-z0-9]", "", re.sub(r"^(the|a|an)\s+", "", str(s or "").lower().split(":")[0].split("(")[0].strip()))
+    made = {key(b) for b in done}
+    p = None
+    for _ in range(4):
+        p = fix(chat(SYSTEM, user, as_json=True, max_tokens=2500, temperature=0.9))
+        if forced or key(p.get("book")) not in made:
+            return p
+        print("picked a book already made, asking again:", p.get("book"))
+        user += f"\n\nIMPORTANT: \"{p.get('book')}\" is ALREADY on the channel. Pick a different book."
+    return p
 
 
 DEFAULT_THEME = {"bg1": "#121A24", "bg2": "#2B4A63", "cover1": "#F7F2E8", "cover2": "#E9DFCC", "ink": "#1E2B38",
