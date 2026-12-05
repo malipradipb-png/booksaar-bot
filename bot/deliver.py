@@ -9,11 +9,22 @@ def tg(method, data=None, files=None):
     if not tok or not chat:
         print("telegram not configured:", method, (data or {}).get("text", "")[:200])
         return None
+    import time
     d = {"chat_id": chat, **(data or {})}
-    r = requests.post(TG.format(tok, method), data=d, files=files, timeout=120)
-    if not r.ok:
-        print("telegram error", r.status_code, r.text[:300])
-    return r
+    # A Telegram notice must never stop the video: retry a few times, then carry on.
+    for attempt in range(4):
+        try:
+            if files:
+                for f in files.values():
+                    f.seek(0)
+            r = requests.post(TG.format(tok, method), data=d, files=files, timeout=120)
+            if not r.ok:
+                print("telegram error", r.status_code, r.text[:300])
+            return r
+        except Exception as e:
+            print("telegram connection error", method, "attempt", attempt + 1, e)
+            time.sleep(10 * (attempt + 1))
+    return None
 
 
 def say(text):
