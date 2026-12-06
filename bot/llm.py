@@ -1,7 +1,8 @@
 """Groq chat helper with model fallback (each Groq model has its own free daily limit)."""
 import json, os, re, time, requests
 
-MODELS = ["openai/gpt-oss-120b", "llama-3.3-70b-versatile", "moonshotai/kimi-k2-instruct", "openai/gpt-oss-20b"]
+MODELS = ["openai/gpt-oss-120b", "llama-3.3-70b-versatile", "moonshotai/kimi-k2-instruct", "openai/gpt-oss-20b",
+          "qwen/qwen3-32b", "meta-llama/llama-4-scout-17b-16e-instruct", "llama-3.1-8b-instant"]  # unknown ones are skipped
 URL = "https://api.groq.com/openai/v1/chat/completions"
 
 
@@ -9,10 +10,11 @@ def chat(system, user, as_json=False, max_tokens=4000, temperature=0.8):
     key = os.environ["GROQ_KEY"]
     last = None
     for model in MODELS:
+        strict = as_json
         for attempt in range(3):
             body = {"model": model, "temperature": temperature, "max_tokens": max_tokens,
                     "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
-            if as_json:
+            if strict:
                 body["response_format"] = {"type": "json_object"}
             r = requests.post(URL, json=body, headers={"Authorization": f"Bearer {key}"}, timeout=180)
             if r.status_code == 429:
@@ -25,6 +27,11 @@ def chat(system, user, as_json=False, max_tokens=4000, temperature=0.8):
             if r.status_code >= 500:
                 last = f"{model}: {r.status_code}"
                 time.sleep(5)
+                continue
+            if r.status_code == 400 and "json_validate_failed" in r.text and strict:
+                # Groq's strict JSON mode rejected the answer: ask again without it and read the JSON from the text.
+                last = f"{model}: json_validate_failed"
+                strict = False
                 continue
             if r.status_code != 200:
                 last = f"{model}: {r.status_code} {r.text[:300]}"
