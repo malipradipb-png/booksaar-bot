@@ -1,0 +1,17 @@
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  warnings.warn(
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+STORY (written by hand) haveli-01.txt आठवीं थाली किसके लिए थी?
+voice: 62/62 lines
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]Loading pipeline components...:  14%|█▍        | 1/7 [00:00<00:01,  3.65it/s]Loading pipeline components...:  29%|██▊       | 2/7 [00:00<00:01,  4.24it/s]Loading pipeline components...:  71%|███████▏  | 5/7 [00:00<00:00,  8.41it/s]Loading pipeline components...: 100%|██████████| 7/7 [00:00<00:00,  9.97it/s]
+picture 1/32 65s
+picture 9/32 587s
+picture 17/32 1108s
+picture 25/32 1631s
+film 0/442s
+film 100/442s
+film 200/442s
+film 300/442s
+film 400/442s
+DONE 7.4 min, 341 MB
