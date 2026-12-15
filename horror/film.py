@@ -26,7 +26,7 @@ def timing(scenes):
             spoken = (s.get("voice") or [0, 0])[k]
             d = max(2.0, spoken + .75) if spoken else max(3.0, 1.5 + .40 * len(ln.split()))
             s["when"].append((q, q + d))
-            q += d + .25
+            q += d + (.25 if not spoken else dict(quiet=.2, uneasy=.35, dread=.7, shock=1.1, silence=.8)[s["mood"]])
         s["end"] = at = q + .55
     return at + 9.0  # end card
 

@@ -17,20 +17,20 @@ quiet static P | I rewound it and counted again. / Four people in the picture. S
 ## Lake, 1993
 quiet none | The second tape is our summer at the lake. / All four of us are on the dock, waving. | family of four standing on a wooden lake dock, grey sky
 uneasy wind | The picture is steady. It is not a tripod. / You can see it rise and fall a little, like breathing. | grey lake with a wooden dock, trees, overcast, 1990s video
-uneasy none | Danny asks, 'Can it come in the water too?' / Mom says, 'Don't talk to it, honey. Just wave.' | woman on a lake dock with a forced smile, grey light
+uneasy none | Danny asks, '{child}Can it come in the water too?' / Mom says, '{woman}Don't talk to it, honey. Just wave.' | woman on a lake dock with a forced smile, grey light
 dread none | So we wave. / We wave for eleven minutes. | four people waving on a lake dock, far away, grey fog
 uneasy hum P | I called my mother. It was almost midnight, but she picked up at once. / I asked her who used to film us. | woman on a telephone in a dark living room, tv light
-uneasy static | She was quiet for a long time. / Then she asked, 'How many have you watched?' | old telephone on a small table in the dark, tv glow
-dread none | I said two. / She said, 'Then it still thinks you're little.' | old television glowing in a dark empty living room
+uneasy static | She was quiet for a long time. / Then she asked, '{old_woman}How many have you watched?' | old telephone on a small table in the dark, tv glow
+dread none | I said two. / She said, '{old_woman~}Then it still thinks you're little.' | old television glowing in a dark empty living room
 uneasy hum | She told me to put the tapes back in the box and leave the house. / I asked her why. | dark hallway of a house seen from a living room, one lamp
 ## House rules
-dread none | She said, 'Sweetheart, we never owned a camera.' | empty shelf in a dark room, dust, old house
+dread none | She said, '{old_woman~}Sweetheart, we never owned a camera.' | empty shelf in a dark room, dust, old house
 uneasy footsteps P | I should have left. I put in tape three instead. / HOUSE, 1994. It starts in our old hallway, at night. | dark hallway of an old house at night, video camera view
 uneasy creak | The camera goes from door to door. It stops and looks at each of us sleeping. / It stays at my door the longest. | bedroom door slightly open at night, dark hallway
 uneasy none | On the kitchen wall there is a sheet of paper in Dad's handwriting. / The camera holds on it, as if it is reading. | sheet of paper taped on a kitchen wall, torch light
-dread whisper | 'Set five plates. Wave when it looks at you.' / 'Never ask it to be in the picture.' | dark kitchen with five plates on the table, moonlight
+dread whisper | '{man~}Set five plates. Wave when it looks at you.' / '{man~}Never ask it to be in the picture.' | dark kitchen with five plates on the table, moonlight
 uneasy static | Tape four is only forty seconds long. / CHRISTMAS, 1995. Danny is holding a mirror he got as a present. | christmas tree in a dark 1990s living room, colored lights
-silence none | He laughs, and turns the mirror toward the camera. / 'Look,' he says. 'Now you're in it too.' | old round mirror reflecting a dark room with christmas lights
+silence none | He laughs, and turns the mirror toward the camera. / '{child}Look,' he says. '{child}Now you're in it too.' | old round mirror reflecting a dark room with christmas lights
 shock static | The tape cuts to black. | tall thin dark shape standing in a dark living room
 ## The fifth tape
 quiet hum P | We moved out that week. I was seven. Nobody ever told me why. / I went back to the box for the fifth tape. | open cardboard box with a single vhs tape, lamp light
@@ -39,5 +39,5 @@ dread heartbeat | It is in mine. / It has today's date. | old vhs tape with a wh
 uneasy static P | I pressed play. A dark living room. A television. / A woman in a grey sweater, sitting on the floor, seen from behind. | woman sitting on the floor before a glowing tv, seen from behind
 dread none | On her television there is a smaller living room. / In it, a smaller woman in a grey sweater. | television showing a room with a woman watching television, dark
 silence none P | The picture rises and falls a little. / Like breathing. | dark living room from behind a sofa, woman before a tv
-dread whisper | My phone lights up. It is a message from my mother. / 'Don't turn around. Just wave.' | phone glowing on a dark floor, tv light
+dread whisper | My phone lights up. It is a message from my mother. / '{old_woman~}Don't turn around. Just wave.' | phone glowing on a dark floor, tv light
 dread none P | So I raised my hand. / On the screen, so did she. And behind the camera, something put down a plate. | woman raising one hand before a glowing tv, seen from behind

@@ -117,6 +117,7 @@ Return JSON {{"scenes": [...]}} with exactly {HALF} scenes. Each scene:
 "pic": "English, max 18 words: the one thing the camera SEES: a clear object, place or person, with setting. Start with the subject. No names, no text, no close-ups of hands, no abstract things",
 "person": true or false,   true only when the main person is in the picture
 "mood": one of {MOODS},   at most 1 shock scene here, only for a real scare
+"who": ["", ""],   for each line: who speaks the words inside its quotation marks: man, woman, old_man, old_woman, child, or "" when the narrator speaks or there is no quote; add ~ for a whisper, e.g. "old_man~"
 "sound": one of {c['sounds']} or "none"   only a sound that the scene really has}}""",
              max_tokens=3800, temperature=0.75)
     out = []
@@ -130,7 +131,9 @@ Return JSON {{"scenes": [...]}} with exactly {HALF} scenes. Each scene:
             continue
         if s.get("mood") == "shock" and sum(len(x.split()) for x in ln) > 9:
             s["mood"] = "dread"
-        out.append(dict(lines=ln, pic=str(s["pic"])[:220], person=bool(s.get("person")),
+        w = s.get("who") if isinstance(s.get("who"), list) else []
+        w = [[str(x)] if re.fullmatch(r"(man|woman|old_man|old_woman|child)~?", str(x)) else [] for x in (w + ["", ""])[:len(ln)]]
+        out.append(dict(who=w, lines=ln, pic=str(s["pic"])[:220], person=bool(s.get("person")),
                         mood=s.get("mood") if s.get("mood") in MOODS else "uneasy",
                         sound=s.get("sound") if s.get("sound") in c["sounds"] else "none", part=i))
     if len(out) < HALF * 0.7:
@@ -189,7 +192,8 @@ def ready(c, key, past):
                 a, b, pic = [x.strip() for x in ln.split("|")]
                 a = a.split()
                 assert a[0] in MOODS and (a[1] in SOUNDS), ln
-                p["scenes"].append(dict(lines=[tidy(x) for x in b.split(" / ")], pic=pic, person="P" in a[2:], mood=a[0], sound=a[1], part=len(p["parts"]) - 1))
+                cast = [re.findall(r"\{(\w+~?)\}", x) for x in b.split(" / ")]  # {old_man~} = who speaks the quote, ~ = whispered
+                p["scenes"].append(dict(who=cast, lines=[tidy(re.sub(r"\{\w+~?\}", "", x)) for x in b.split(" / ")], pic=pic, person="P" in a[2:], mood=a[0], sound=a[1], part=len(p["parts"]) - 1))
             else:
                 k, v = ln.split(":", 1)
                 p[k] = v.strip()

@@ -8,36 +8,36 @@ hook: रात 12:10 की ट्रेन। ख़ाली डिब्ब�
 ## नीमसर
 uneasy train P | रात के 12:10। आप जिस ट्रेन में चढ़े हैं, वह बोर्ड पर नहीं थी। / पर आपके टिकट पर उसी का नंबर लिखा है। | old train standing at an empty platform at night, open door, steam
 quiet hum P | डिब्बा लगभग ख़ाली है। सीट नंबर 19, खिड़की के पास। / सामने हरी साड़ी में एक औरत बैठी है। उसके पास कोई सामान नहीं है। | empty train compartment at night, woman in green saree by the window
-uneasy none | वह बिना पूछे बोलती है, 'पहली बार?' / फिर कहती है, 'चाहे कोई भी माँगे, अपनी सीट मत देना।' | woman in a green saree looking straight, green train light
+uneasy none | वह बिना पूछे बोलती है, '{woman}पहली बार?' / फिर कहती है, '{woman~}चाहे कोई भी माँगे, अपनी सीट मत देना।' | woman in a green saree looking straight, green train light
 quiet footsteps | टिकट चेकर आता है। काला कोट, सफ़ेद दस्ताने। / वह आपका टिकट नहीं, आपका चेहरा देखकर सूची में निशान लगाता है। | ticket checker in a black coat in a dim train corridor
 quiet horn | पहला स्टेशन आता है। बोर्ड पर लिखा है 'नीमसर'। / यह नाम आपने बीस साल से नहीं सुना। आपका स्कूल यहीं था। | old yellow railway station board in fog, night
 uneasy whisper | प्लेटफ़ॉर्म पर दस साल का एक लड़का खड़ा है। हाथ में आधी टूटी पतंग। / वह आपको नाम से बुलाता है। वह नाम, जो सिर्फ़ स्कूल में था। | boy holding a paper kite on an empty platform at night, far away
-uneasy none P | आपका दोस्त बंटी। बीस साल में वह एक दिन भी बड़ा नहीं हुआ। / वह पूछता है, 'अंदर आ जाऊँ? तेरी सीट पर बैठ लूँ?' | train window view of a foggy platform, small figure standing
-dread train | आप कुछ कहते, उससे पहले ट्रेन चल पड़ती है। / औरत खिड़की बंद करती है। 'बंटी अभी ज़िंदा है। दिल्ली में रहता है। वह बंटी नहीं था।' | woman closing a train window, reflection in the dark glass
+uneasy none P | आपका दोस्त बंटी। बीस साल में वह एक दिन भी बड़ा नहीं हुआ। / वह पूछता है, '{child~}अंदर आ जाऊँ? तेरी सीट पर बैठ लूँ?' | train window view of a foggy platform, small figure standing
+dread train | आप कुछ कहते, उससे पहले ट्रेन चल पड़ती है। / औरत खिड़की बंद करती है। '{woman}बंटी अभी ज़िंदा है। दिल्ली में रहता है। वह बंटी नहीं था।' | woman closing a train window, reflection in the dark glass
 ## कमलपुर
 uneasy hum P | आप फ़ोन निकालते हैं। सिग्नल नहीं है। / घड़ी में 12:10 ही बजे हैं। | dark phone in a train seat, green light, night
-quiet none | आप औरत से पूछते हैं, 'तो वह कौन था?' / 'जिनके पास टिकट नहीं है। उन्हें घर जाने के लिए एक सीट चाहिए।' | shadows of people standing on a dark platform, steam
+quiet none | आप औरत से पूछते हैं, '{male}तो वह कौन था?' / '{woman}जिनके पास टिकट नहीं है। उन्हें घर जाने के लिए एक सीट चाहिए।' | shadows of people standing on a dark platform, steam
 uneasy horn | दूसरा स्टेशन। 'कमलपुर'। यहाँ आपकी पहली नौकरी लगी थी। / प्लेटफ़ॉर्म पर चाय वाला है। केतली से भाप नहीं उठ रही। | tea seller standing on an empty platform at night, kettle, green light
 uneasy footsteps | डिब्बे में एक नौजवान चढ़ता है। सीधे सीट नंबर 23 पर जाता है। / वहाँ एक बूढ़ा सो रहा था। नौजवान उसके कान में कुछ कहता है। | young man bending over a sleeping old man in a train compartment
-dread whisper | बूढ़ा मुस्कुराता है, और उठकर खड़ा हो जाता है। / 'हाँ बेटा, तू बैठ जा।' | old man standing up from a train seat, smiling, dim light
+dread whisper | बूढ़ा मुस्कुराता है, और उठकर खड़ा हो जाता है। / '{old_man}हाँ बेटा, तू बैठ जा।' | old man standing up from a train seat, smiling, dim light
 dread train | नौजवान बैठ जाता है। ट्रेन चलती है। / बूढ़ा प्लेटफ़ॉर्म पर है। उसे याद नहीं कि वह कब उतरा। | old man left alone on a dark platform, train leaving, steam
 shock none | नौजवान अब बूढ़ा दिखता है। | old man sitting in a train seat smiling, green light
-dread heartbeat P | वही झुर्रियाँ। वही स्वेटर। वही आवाज़। / वह फ़ोन निकालकर कहता है, 'बहू, दरवाज़ा खुला रखना। मैं आ रहा हूँ।' | old man in a sweater talking on a phone in a night train
+dread heartbeat P | वही झुर्रियाँ। वही स्वेटर। वही आवाज़। / वह फ़ोन निकालकर कहता है, '{old_man~}बहू, दरवाज़ा खुला रखना। मैं आ रहा हूँ।' | old man in a sweater talking on a phone in a night train
 ## तारागंज
-uneasy hum P | आप टिकट चेकर के पास भागते हैं। 'मुझे उतरना है।' / वह दस्ताने ठीक करता है। 'उतर जाइए। पर सीट साथ नहीं उतरती।' | ticket checker with white gloves in a dark train corridor
-quiet none | 'सीट पर कोई बैठा रहे, तभी तक वह आपकी है।' / आप पलटकर देखते हैं। सीट 19 ख़ाली है। | empty train seat by a dark window, green light
-dread footsteps P | आप दौड़कर बैठ जाते हैं। सीट गर्म है। / औरत कहती है, 'तीन सेकंड और लगते तो देर हो जाती।' | man sitting tensely in a train seat at night, seen from side
+uneasy hum P | आप टिकट चेकर के पास भागते हैं। '{male}मुझे उतरना है।' / वह दस्ताने ठीक करता है। '{man}उतर जाइए। पर सीट साथ नहीं उतरती।' | ticket checker with white gloves in a dark train corridor
+quiet none | '{man}सीट पर कोई बैठा रहे, तभी तक वह आपकी है।' / आप पलटकर देखते हैं। सीट 19 ख़ाली है। | empty train seat by a dark window, green light
+dread footsteps P | आप दौड़कर बैठ जाते हैं। सीट गर्म है। / औरत कहती है, '{woman}तीन सेकंड और लगते तो देर हो जाती।' | man sitting tensely in a train seat at night, seen from side
 uneasy horn | तीसरा स्टेशन, 'तारागंज'। आपका पुराना मोहल्ला। / प्लेटफ़ॉर्म पर पचास लोग खड़े हैं। सब आपकी खिड़की देख रहे हैं। | crowd of silent people standing on a foggy platform at night
 dread whisper | हर चेहरा पहचाना हुआ है। पड़ोसी, टीचर, दुकान वाला। / सब एक साथ मुस्कुराते हैं और एक ही बात कहते हैं। | many faces in fog looking at a train window, night
-dread knock | 'थोड़ा खिसक जाओ।' | many hands shadows on a dark train window, green light
-uneasy train P | ट्रेन चलती है। आप पसीने में भीगे हैं। आप औरत से पूछते हैं, / 'आप कब से सफ़र कर रही हैं?' | woman in green saree sitting by a window, reflection, night train
-uneasy none | वह पहली बार आपकी तरफ़ नहीं, अपनी सीट की तरफ़ देखती है। / 'मैंने 1998 में अपनी बहन को सीट दी थी। तब से मैं सिर्फ़ चेतावनी देती हूँ।' | empty train seat with a faint shadow, green light, night
+dread knock | '{old_woman~}थोड़ा खिसक जाओ।' | many hands shadows on a dark train window, green light
+uneasy train P | ट्रेन चलती है। आप पसीने में भीगे हैं। आप औरत से पूछते हैं, / '{male}आप कब से सफ़र कर रही हैं?' | woman in green saree sitting by a window, reflection, night train
+uneasy none | वह पहली बार आपकी तरफ़ नहीं, अपनी सीट की तरफ़ देखती है। / '{woman~}मैंने 1998 में अपनी बहन को सीट दी थी। तब से मैं सिर्फ़ चेतावनी देती हूँ।' | empty train seat with a faint shadow, green light, night
 ## आख़िरी स्टेशन
 quiet horn | आख़िरी स्टेशन पर कोई बोर्ड नहीं है। / सिर्फ़ एक बेंच, एक बल्ब, और सफ़ेद कुर्ते में एक आदमी। | old man in white kurta sitting on a platform bench, one bulb
-silence none | आपके पापा। / जिनके आख़िरी फ़ोन पर आपने कहा था, 'अभी मीटिंग में हूँ, बाद में करता हूँ।' | old man in a white kurta smiling sadly, railway platform, night
-uneasy footsteps | वह खिड़की के पास आते हैं। हाथ में वही पुराना टिफ़िन है। / 'बहुत थक गया हूँ बेटा। दो मिनट बैठ जाऊँ?' | old man holding a steel lunch box beside a train window, night
+silence none | आपके पापा। / जिनके आख़िरी फ़ोन पर आपने कहा था, '{male}अभी मीटिंग में हूँ, बाद में करता हूँ।' | old man in a white kurta smiling sadly, railway platform, night
+uneasy footsteps | वह खिड़की के पास आते हैं। हाथ में वही पुराना टिफ़िन है। / '{old_man}बहुत थक गया हूँ बेटा। दो मिनट बैठ जाऊँ?' | old man holding a steel lunch box beside a train window, night
 dread heartbeat P | आप जानते हैं कि यह पापा नहीं हैं। / औरत सिर हिलाकर मना कर रही है। टिकट चेकर पेन खोल चुका है। | man looking out of a train window with tears, green light
 quiet none P | पर उस दिन भी आपके पास दो मिनट नहीं थे। / आप उठते हैं, और उन्हें गले लगा लेते हैं। | two men hugging on a foggy railway platform at night, train behind
-silence none | वह आपके कान में कहते हैं, 'शुक्रिया।' / उनके कुर्ते से पापा की ख़ुशबू नहीं आती। किसी की भी नहीं आती। | empty foggy platform, one bulb, train door open
+silence none | वह आपके कान में कहते हैं, '{old_man~}शुक्रिया।' / उनके कुर्ते से पापा की ख़ुशबू नहीं आती। किसी की भी नहीं आती। | empty foggy platform, one bulb, train door open
 dread train | ट्रेन चल पड़ती है। आप प्लेटफ़ॉर्म पर हैं। / सीट 19 पर नीली शर्ट में एक आदमी बैठा है। आपका बैग उसकी गोद में है। | man in a blue shirt sitting at a lit train window, train leaving
-dread none | खिड़की से जाते हुए आप उसकी आवाज़ सुनते हैं। आपकी आवाज़। / 'हाँ माँ, बस पहुँच रहा हूँ।' | last lit window of a train vanishing into a dark foggy night
+dread none | खिड़की से जाते हुए आप उसकी आवाज़ सुनते हैं। आपकी आवाज़। / '{male~}हाँ माँ, बस पहुँच रहा हूँ।' | last lit window of a train vanishing into a dark foggy night

@@ -1,5 +1,5 @@
 """The storyteller. Every on-screen line is also spoken; the spoken length decides how long the line stays."""
-import asyncio, os, re, subprocess, time
+import re, subprocess
 import numpy as np
 from scipy.io import wavfile
 
@@ -10,52 +10,103 @@ POLISH = ("highpass=f=70,equalizer=f=150:t=q:w=1:g=2.5,equalizer=f=330:t=q:w=1.2
 
 
 def speakable(text, lang):
-    """Only for the voice: times and quotes are written the way they are said."""
-    t = re.sub(r"[\"']", "", text) if lang == "hi" else text.replace('"', "")
+    """Only for the voice: times, years and quotes are written the way they are said."""
+    t = text.replace('"', "").strip(" '")
     if lang == "hi":
+        t = t.replace("'", "")
         t = re.sub(r"(\d{1,2}):00", r"\1 बजे", t)
         t = re.sub(r"(\d{1,2}):0?(\d{1,2})", r"\1 बजकर \2 मिनट", t)
-    return t.strip()
+        t = re.sub(r"\b19(\d\d)\b", lambda m: "उन्नीस सौ " + str(int(m.group(1))), t)
+    return t.strip(" ,")
 
 
-async def _tts(text, v, path):
-    import edge_tts
-    await edge_tts.Communicate(text, v[0], rate=v[1], pitch=v[2]).save(path)
+# The cast. (engine, voice, pitch, pace). Pitch 0.9 = deeper, 1.1 = younger.
+CAST = dict(
+    hi=dict(male=("k", "hm_psi", .93, .95), deep=("k", "hm_omega", .86, .90), female=("k", "hf_alpha", .95, .95), old_man=("k", "hm_omega", .90, .82),
+            old_woman=("k", "hf_beta", .86, .80), woman=("k", "hf_beta", .97, .92), child=("k", "hf_alpha", 1.17, .95), man=("k", "hm_omega", 1.0, .95)),
+    en=dict(male=("k", "am_onyx", .96, .92), deep=("k", "am_onyx", .90, .88), female=("k", "af_nicole", .98, 1.0), old_man=("k", "am_fenrir", .88, .85),
+            old_woman=("k", "af_bella", .88, .85), woman=("k", "af_bella", .97, .92), child=("k", "af_sky", 1.15, .95), man=("k", "am_michael", .97, .95)))
+PACE = dict(quiet=1.0, uneasy=.96, dread=.87, shock=.84, silence=.88)
+REST = dict(quiet=.30, uneasy=.40, dread=.62, shock=.8, silence=.75)  # pause between two sentences
+_pipes = {}
 
 
-def line(text, c, v, path):
-    """One spoken line as mono float samples at 44.1 kHz, silence trimmed; None if the voice service fails."""
-    say = speakable(text, c["lang"])
-    if not re.search(r"[\wऀ-ॿ]", say):
+def synth(text, lang, who, pace):
+    """One sentence by one member of the cast -> samples at 44.1 kHz."""
+    eng, v, pitch, rate = CAST[lang][who]
+    from kokoro import KPipeline
+    code = "h" if lang == "hi" else "a"
+    if code not in _pipes:
+        _pipes[code] = KPipeline(lang_code=code, repo_id="hexgrad/Kokoro-82M")
+    y = np.concatenate([np.asarray(r.audio) for r in _pipes[code](text, voice=v, speed=max(.6, rate * pace / pitch))])
+    wavfile.write("/tmp/_v.wav", 24000, (np.clip(y, -1, 1) * 32000).astype(np.int16))
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", "/tmp/_v.wav", "-af", f"aresample={SR},asetrate={int(SR * pitch)},aresample={SR}," + POLISH,
+                    "-ac", "1", "/tmp/_w.wav"], check=True)
+    y = wavfile.read("/tmp/_w.wav")[1].astype(np.float32) / 32768
+    on = np.flatnonzero(np.convolve(np.abs(y), np.ones(900) / 900, "same") > .005)
+    if not len(on):
         return None
-    for k in range(5):
-        try:
-            asyncio.run(_tts(say, v, path + ".mp3"))
-            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", path + ".mp3", "-af", POLISH, "-ac", "1", "-ar", str(SR), path + ".wav"], check=True)
-            y = wavfile.read(path + ".wav")[1].astype(np.float32) / 32768
-            loud = np.flatnonzero(np.abs(y) > .012)
-            if len(loud) > SR * .15:
-                y = y[max(0, loud[0] - 900):loud[-1] + 4000]
-                talk = y[np.abs(y) > .02]
-                return y * (.11 / (np.sqrt((talk ** 2).mean()) + 1e-6))
-        except Exception as e:
-            print("voice retry:", str(e)[:120])
-        time.sleep(3 + 4 * k)
-    return None
+    y = y[max(0, on[0] - 1200):on[-1] + 4500]
+    y[-2000:] *= np.linspace(1, 0, 2000)
+    talk = y[np.abs(y) > .02]
+    return y * (.11 / (np.sqrt((talk ** 2).mean()) + 1e-6))
+
+
+def whisper(y, rng):
+    """Keeps the mouth, removes the vocal cords: the same words, breathed."""
+    from scipy.ndimage import uniform_filter1d
+    from scipy.signal import istft, stft
+    f, _, Z = stft(y, SR, nperseg=1024, noverlap=768)
+    m = uniform_filter1d(np.abs(Z), 9, axis=0) * np.clip(f / 1400, .05, 1.5)[:, None]
+    w = istft(m * np.exp(2j * np.pi * rng.random(Z.shape)), SR, nperseg=1024, noverlap=768)[1][:len(y)].astype(np.float32)
+    return w * (.085 / (np.sqrt((w[np.abs(w) > np.abs(w).max() * .08] ** 2).mean()) + 1e-6))
+
+
+def perform(text, c, narrator, mood, rng, cast=()):
+    """Acts one on-screen line: narrator and characters in their own voices, pauses between sentences, whispers where the text whispers."""
+    out, n = [], 0
+    cast, last = list(cast), narrator
+    for k, seg in enumerate(re.split(r"(?:(?<=\s)|^)('.+?[।.?!,]?')(?=\s|$|[।,.])", text)):
+        if not re.search(r"[\w\u0900-\u097F]", seg or ""):
+            continue
+        who, soft = narrator, False
+        if k % 2 == 1:  # words inside quotation marks
+            last = cast.pop(0) if cast else last
+            who, soft = last.rstrip("~"), last.endswith("~")
+        for sent in re.split(r"(?<=[।?!.])\s+", seg.strip()):
+            t = speakable(sent, c["lang"])
+            if not re.search(r"[\w\u0900-\u097F]", t):
+                continue
+            y = synth(t, c["lang"], who, PACE[mood] * (.93 if soft else 1))
+            if y is None:
+                continue
+            if soft:
+                y = y * .75 + whisper(y, rng) * .65
+            if n:
+                out.append(np.zeros(int(SR * REST[mood] * rng.uniform(.85, 1.2)), np.float32))
+            out.append(y); n += 1
+    return np.concatenate(out) if out else None
 
 
 def record(c, scenes, work, who=None):
     """Adds s['say'] (samples) and s['voice'] (seconds) for every line."""
-    os.makedirs(work, exist_ok=True)
-    v = c["voice"].get(str(who).lower()) or c["voice"][c["narrator"]]
+    narrator = str(who).lower() if str(who).lower() in ("male", "female") else c["narrator"]
+    if narrator == "male" and c.get("deep"):
+        narrator = "deep"
+    rng = np.random.default_rng(4)
     bad = n = 0
-    for i, s in enumerate(scenes):
-        s["say"] = [line(x, c, v, os.path.join(work, f"v{i:03d}_{k}")) for k, x in enumerate(s["lines"])]
+    for s in scenes:
+        s["say"] = []
+        for k, x in enumerate(s["lines"]):
+            try:
+                s["say"].append(perform(x, c, narrator, s["mood"], rng, (s.get("who") or [[], []])[k]))
+            except Exception as e:
+                print("voice failed:", x[:50], str(e)[:150]); s["say"].append(None)
         s["voice"] = [len(y) / SR if y is not None else 0 for y in s["say"]]
         n += len(s["say"]); bad += sum(y is None for y in s["say"])
     print(f"voice: {n - bad}/{n} lines")
     if bad > n * .1:
-        raise RuntimeError("the voice service did not answer for too many lines")
+        raise RuntimeError("the voice did not work for too many lines")
 
 
 def track(scenes, total):
