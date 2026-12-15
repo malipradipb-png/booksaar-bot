@@ -216,11 +216,7 @@ class Film:
             self.layers.pop(f"vt{sec - 1}", None)
         elif L == "highway":
             sec = int(tt)
-            km = 62 + int(14 * math.sin(tt * .13))
-            clock = 1 * 3600 + 40 * 60 + sec
-            key = f"hud{sec}"
-            put(fr, self.layer(key, f"CAM 1   {clock // 3600:02d}:{clock // 60 % 60:02d}:{clock % 60:02d}   {km} km/h", self.ui, (200, 225, 255), 1200, "left"), 40, 20, .7)
-            self.layers.pop(f"hud{sec - 1}", None)
+            put(fr, self.layer("hud", "CAM 1   REC", self.ui, (200, 225, 255), 1200, "left"), 40, 20, .7)
             if sec % 2 == 0:
                 cv2.circle(fr, (W - 80, 84), 11, (40, 40, 220), -1, cv2.LINE_AA)
 
