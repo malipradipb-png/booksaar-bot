@@ -7,6 +7,7 @@ on:
         required: true
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: horror-connect
 jobs:
@@ -18,7 +19,8 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -q requests cryptography
-      - env:
+      - id: k
+        env:
           CODE: ${{ github.event.inputs.code }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -26,5 +28,9 @@ jobs:
       - run: |
           git config user.name "horror-bot"
           git config user.email "booksaar-bot@users.noreply.github.com"
-          git add horror/data/connect.json && git commit -qm "Horror: channel connected" || exit 0
-          for i in 1 2 3 4; do git pull --rebase -q && git push -q && exit 0; sleep 5; done; exit 1
+          git add horror/data/connect.json && git commit -qm "Horror: channel connected" || true
+          for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep 5; done
+      - name: Start the first film
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run horror.yml --ref main -f channel=${{ steps.k.outputs.key }}

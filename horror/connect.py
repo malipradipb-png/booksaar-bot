@@ -49,6 +49,8 @@ def main():
     data = json.load(open(FILE)) if os.path.exists(FILE) else {}
     data[key] = box().encrypt(d["refresh_token"].encode()).decode()
     json.dump(data, open(FILE, "w"), indent=1, sort_keys=True)
+    if os.environ.get("GITHUB_OUTPUT"):
+        open(os.environ["GITHUB_OUTPUT"], "a").write(f"key={key}\n")
     left = [CHANNELS[k]["name"] for k in CHANNELS if k not in data]
     print(f"::notice::CONNECTED: {CHANNELS[key]['name']}. Still to connect: {', '.join(left) or 'none, all five are ready'}")
 
