@@ -8,7 +8,7 @@ jobs:
   film:
     runs-on: ubuntu-latest
     timeout-minutes: 200
-    strategy: {fail-fast: false, matrix: {k: [haveli, gaon, highway, train, blackfen]}}
+    strategy: {fail-fast: false, matrix: {k: [gaon, blackfen]}}
     env: {HORROR_TEST: "1"}
     steps:
       - uses: actions/checkout@v4
@@ -20,6 +20,6 @@ jobs:
       - run: mkdir -p o; python horror/main.py ${{ matrix.k }} > o/log.txt 2>&1 || true
       - run: |
           w=work/${{ matrix.k }}
-          ffmpeg -v error -y -i $w/${{ matrix.k }}.mp4 -vf scale=1280:-2 -c:v libx264 -preset medium -crf 29 -c:a aac -b:a 128k -movflags +faststart o/preview.mp4 || true
-          cp $w/text.txt $w/thumb.jpg o/; cp -r o /tmp/o; git config user.name t; git config user.email t@users.noreply.github.com
+          ffmpeg -v error -y -i $w/${{ matrix.k }}.mp4 -vf scale=1280:-2,hqdn3d=3:2:4:3 -c:v libx264 -preset medium -crf 30 -maxrate 1300k -bufsize 2600k -c:a aac -b:a 128k -movflags +faststart o/preview.mp4 || true
+          cp $w/text.txt $w/thumb.jpg o/; ls -la o; rm -f $(find o -size +95M); cp -r o /tmp/o; git config user.name t; git config user.email t@users.noreply.github.com
           git checkout -q --orphan out; git rm -rfq .; git clean -fdxq; cp -r /tmp/o/. .; git add -A .; git commit -qm o; git push -qf origin HEAD:horror-out-${{ matrix.k }}
