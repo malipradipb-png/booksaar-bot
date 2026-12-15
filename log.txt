@@ -1,0 +1,18 @@
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  warnings.warn(
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+STORY (written by hand) highway-01.txt डैशकैम ने दस मिनट आगे का रास्ता दिखाया
+voice: 64/64 lines
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]Loading pipeline components...:  29%|██▊       | 2/7 [00:00<00:00,  8.63it/s]Loading pipeline components...:  71%|███████▏  | 5/7 [00:00<00:00, 10.66it/s]Loading pipeline components...: 100%|██████████| 7/7 [00:00<00:00, 10.98it/s]Loading pipeline components...: 100%|██████████| 7/7 [00:00<00:00, 10.67it/s]
+picture 1/33 65s
+picture 9/33 585s
+picture 17/33 1105s
+picture 25/33 1625s
+picture 33/33 2144s
+film 0/431s
+film 100/431s
+film 200/431s
+film 300/431s
+film 400/431s
+DONE 7.2 min, 333 MB
