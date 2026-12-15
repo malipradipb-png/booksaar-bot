@@ -7,7 +7,7 @@ SOUNDS = "none wind rain static whisper crickets heartbeat knock footsteps creak
 PARTS = 4
 PER_PART = int(os.environ.get("SCENES_PER_PART", "12"))
 
-RULES = """You are an award-winning horror short-film writer. The film has NO narrator: the story is read as short on-screen lines over pictures.
+RULES = """You are an award-winning horror short-film writer. A narrator speaks the story; the same short lines are shown on screen.
 - Everything is invented: no real people, real towns, real crimes, real accidents or real tragedies.
 - Fear comes from mystery and one strong, simple idea. No gore, no torture, no sexual content, no suicide or self-harm, no child being hurt,
   no caste, religion or community as the evil, no instructions for anything dangerous.
@@ -56,6 +56,7 @@ First think of three very different ideas, then keep only the most original and 
 {{"core": "the idea and the twist in 2 English sentences",
 "lead": "the main person: name, age, job, what they want",
 "place": "where it happens",
+"narrator": "male or female: the gender of the person who tells the story (first person: the main person)",
 "look": "8-12 English words describing how the main person looks in pictures, e.g. 'thin man, 40, grey shawl, seen from behind'",
 "parts": [{{"name": "2-4 word part name in the story language", "beats": "3-4 English sentences: what happens in this part"}}] exactly {PARTS} parts: calm with one wrong detail / the wrongness grows / trapped, the worst moment / the reveal and last image,
 "title": "YouTube title in the story language, under 60 characters, curiosity without lying, no emoji",

@@ -22,8 +22,9 @@ def timing(scenes):
         s["black"] = 1.3 if s["mood"] == "shock" else 0
         q = at + .7 + s["black"]
         s["when"] = []
-        for ln in s["lines"]:
-            d = max(3.0, 1.5 + .40 * len(ln.split()))
+        for k, ln in enumerate(s["lines"]):
+            spoken = (s.get("voice") or [0, 0])[k]
+            d = max(2.0, spoken + .75) if spoken else max(3.0, 1.5 + .40 * len(ln.split()))
             s["when"].append((q, q + d))
             q += d + .25
         s["end"] = at = q + .55
@@ -263,7 +264,7 @@ def render(c, p, total, wav, out, seed, only=None):
     if only is None:
         proc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                                  "-i", wav, "-c:v", "libx264", "-preset", "veryfast", "-crf", "25", "-maxrate", "6M", "-bufsize", "12M",
-                                 "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-18:TP=-2:LRA=14", "-ar", "44100", "-c:a", "aac", "-b:a", "160k",
+                                 "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-17:TP=-2:LRA=14", "-ar", "44100", "-c:a", "aac", "-b:a", "160k",
                                  "-movflags", "+faststart", "-shortest", out], stdin=subprocess.PIPE)
     frames, idx, cur, img = [], 0, None, None
     last_end = sc[-1]["end"]

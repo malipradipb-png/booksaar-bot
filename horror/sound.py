@@ -167,7 +167,13 @@ def build(key, scenes, total, out, seed):
         ir /= np.sqrt((ir ** 2).sum())
         r = wet[ch] * .8 + fftconvolve(wet[ch], ir)[: wet.shape[1]].astype(np.float32) * .28
         res.append(mix[ch] + r[:n])
-    y = np.tanh(np.stack(res, 1) * 1.15)
+    bed = np.stack(res, 1)
+    if any(v is not None for s in scenes for v in s.get("say", [])):
+        import voice
+        talk, duck = voice.track(scenes, total)
+        room = fftconvolve(talk, ir[: int(SR * 1.1)])[:n].astype(np.float32) * .10  # the storyteller sits in the same dark room
+        bed = bed * (1 - .62 * duck)[:, None] + (talk * 1.75 + room)[:, None]
+    y = np.tanh(bed * 1.15)
     y[-SR * 2:] *= np.linspace(1, 0, SR * 2)[:, None]
     wavfile.write(out, SR, (y * 30000).astype(np.int16))
     return out

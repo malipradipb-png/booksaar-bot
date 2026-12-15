@@ -2,7 +2,7 @@
 import datetime, hashlib, json, os, sys, traceback
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.join(HERE, "..", "bot")]
-import film, pics, sound, story
+import film, pics, sound, story, voice
 from channels import CHANNELS
 
 
@@ -14,10 +14,10 @@ def describe(c, p):
             seen.add(s["part"])
             if s["start"] > 10:
                 marks.append(f"{int(s['start']) // 60}:{int(s['start']) % 60:02d} {p['parts'][s['part']]['name']}")
-    tail = ("🎧 हेडफ़ोन के साथ देखें। इस वीडियो में आवाज़ में कहानी नहीं है, कहानी स्क्रीन पर लिखी आती है।\n\n"
-            "यह कहानी, पात्र और जगहें पूरी तरह काल्पनिक हैं। तस्वीरें AI से बनी हैं।" if c["lang"] == "hi" else
-            "🎧 Best with headphones. There is no narrator: the story is told on screen.\n\n"
-            "This story, its people and places are entirely fictional. Pictures are made with AI.")
+    tail = ("🎧 हेडफ़ोन के साथ सुनें और देखें।\n\n"
+            "यह कहानी, पात्र और जगहें पूरी तरह काल्पनिक हैं। तस्वीरें और आवाज़ AI से बनी हैं।" if c["lang"] == "hi" else
+            "🎧 Best with headphones.\n\n"
+            "This story, its people and places are entirely fictional. Pictures and voice are made with AI.")
     return "\n\n".join([p["hook"], "\n".join(marks), tail, " ".join("#" + t.replace(" ", "") for t in c["tags"][:3])]).replace("<", "").replace(">", "")
 
 
@@ -42,11 +42,12 @@ def run(key):
     seed = int(hashlib.sha1(f"{key}{datetime.datetime.now():%Y%m%d%H}".encode()).hexdigest()[:7], 16)
 
     p = story.write(c, past, key)
+    voice.record(c, p["scenes"], os.path.join(work, "voice"), p.get("narrator"))
     total = film.timing(p["scenes"])
     extra = f" | {p['title_en']}" if c["lang"] == "hi" and p.get("title_en") else ""
     end = " | Horror Story in Hindi" if c["lang"] == "hi" else " | Analog Horror Story"
     p["yt_title"] = next((x for x in (p["title"] + extra + end, p["title"] + end, p["title"] + extra, p["title"]) if len(x) <= 98), p["title"][:98])
-    json.dump(p, open(os.path.join(work, "story.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump({**p, "scenes": [{k: v for k, v in s.items() if k != "say"} for s in p["scenes"]]}, open(os.path.join(work, "story.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if os.environ.get("HORROR_QUICK"):  # test: story and a few pictures only
         p["scenes"] = p["scenes"][::6]
         pics.all_scenes(c, p, work, seed)
