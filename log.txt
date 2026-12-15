@@ -1,0 +1,143 @@
+The cache for model files in Transformers v4.22.0 has been updated. Migrating your old cache. This is a one-time only operation. You can interrupt this and resume the migration later on by calling `transformers.utils.move_cache()`.
+STORY (written by hand) blackfen-01.txt Who Was Holding the Camera?
+0it [00:00, ?it/s]0it [00:00, ?it/s]
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  warnings.warn(
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Collecting en-core-web-sm==3.8.0
+  Downloading en_core_web_sm-3.8.0-py3-none-any.whl (12.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.8/12.8 MB 25.9 MB/s  0:00:00
+Installing collected packages: en-core-web-sm
+Successfully installed en-core-web-sm-3.8.0
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: pip install --upgrade pip
+[38;5;2m✔ Download and installation successful[0m
+You can now load the package via spacy.load('en_core_web_sm')
+voice: 20/20 lines
+== blackfen 123 s, voice made in 51
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  warnings.warn(
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+0  She said,
+3  Sweetheart, we never owned a camera.
+9  I should have left.
+11  I put in tape three instead.
+14  House 1994.
+17  It starts in our old hallway at night.
+22  The camera goes from door to door.
+25  It stops and looks at each of us sleeping.
+29  It stays at my door the longest.
+34  On the kitchen wall, there is a sheet of paper in Dad's handwriting.
+40  The camera holds on it as if it is reading.
+46  Set five plates.
+48  Wave when it looks at you.
+52  Never ask it to be in the picture.
+57  Four is only 40 seconds long.
+61  Christmas 1995.
+64  Danny is holding a mirror he got as a present.
+70  He laughs and turns the mirror toward the camera.
+75  Hey, look.
+77  He says,
+79  Now you're in it too.
+85  The tape cuts to black.
+90  We moved out that week.
+92  I was seven.
+93  Nobody ever told me why.
+96  I went back to the box for the fifth tape.
+101  This one has no dust on it.
+104  And the label is not in my mother's handwriting.
+110  It is in mine.
+113  It has today's date.
+STORY (written by hand) haveli-01.txt आठवीं थाली किसके लिए थी?
+voice: 24/24 lines
+== haveli 165 s, voice made in 58
+0  हवेली में साथ लोग थे, पर रसूई में रोज आट थालियां लगती थी.
+8  यह बात मुझे पहले ही दिन हिसाब की बही में मिली.
+14  मैं रागव पेतमगर्ड की हवेली का नया मोषी.
+20  काम आसान था, पुराने खाते उतारो और शाम से पहले दिये जल्वा दो.
+28  मुझे हवेली में सिर्फ एक आदमी मिला जो बात करता था.
+33  बूरहा नौकर बध्री.
+36  बाकी लोग मेरे सामने से निकल जाते, जैसे मुषी से बोलना उनकी शान के हिलाफ हो.
+45  मैंने बध्री से पूछा, आट वीन थालि किसकी है?
+51  उसने थालि पूछी और बोला.
+54  उपर वाले कम्रे की.
+58  उपर कों रहता है?
+61  जो रहता है, उसे पता नहीं कि वहें वहां रहता है, बाबू.
+69  रात आथ बजे बध्री थालि लेकर सीडियां चढ़ा.
+74  दो रोटी, डाल और एक कटोरी खीर.
+80  आधी घंटे बाद वहि लोटा.
+83  थालि खाली थी.
+85  कटोरी ऐसे साफ थी, जैसे किसी ने उंगली से चाटी हो.
+92  अजीब बात यह थी कि उस रात मुझे भूख नहीं लगी.
+98  और मेरे मून में खीर का स्वाद था.
+103  अगले दिन मैंने पूरानी भहिया निकाली.
+107  आट्वी थाली का खर्च हर साल लिखा था.
+111  उन्नीस सो चौरासी, उन्नीस सो सत्तर, उन्नीस सो पचास.
+117  मैं पीछे जाता गया.
+119  सबसे पहली तारीह मिली बारह, नवमबर उन्नीस सो एकतीस.
+126  उस से एक दिन पहले तक थालिया साथ ही थी.
+131  तब ही हवेली के बच्छे कम्रे में भागते हुए आए.
+136  मुझे देखकर नहीं रुके.
+139  मेरी हिलती हुई कलम देखकर रुक गए.
+145  चुटी लड़की ने अपने भाई का हाथ पकडा और धीरे से कहा.
+152  देख कलम फिर अपने आप चल रही है.
+STORY (written by hand) gaon-01.txt रात को कोई नाम ले तो रुकना मत
+voice: 18/18 lines
+== gaon 98 s, voice made in 32
+0  हमारे गाम्व में रात को किसी का नाम दो बार नहीं पुकारते
+6  यातो एक बार पुकारो या तीन बार
+10  दादिय कहती थी
+14  जो मर गया वे नाम सिर्फ दो बार ले सकता है
+18  इसलिये तीसरी आवाज आए तब ही मुड़ना
+23  मैं किशन उस रात मैं और मेरा भाई मोहन मेले गय थे
+29  भीर में हम बिच्छर गय तो मैं अकेला ही लोट चला
+34  रास्ता दो कोस का था
+37  बीच में बर्गद फिर सुखा कौन फिर गान
+41  चान था इसलिये लाल टेन नहीं लिए
+47  बर्गद के पास मुझे अपने पीचे कडमो की आवाज आए
+51  मैं रुका तो वहे भी रुक गई
+56  फिर पीचे से मोहन की आवाज आए
+63  मेरा मून खुल चुका था तब ही डादी याद आएं
+70  मैं चुपचाप गिनने लगा
+72  नेग
+76  अगेशे अन्ना
+79  दोवे
+83  मैं तीसरी आवाज का इंजार करता रहा
+88  जिंगुर भी चुप हो गय थे
+STORY (written by hand) highway-01.txt डैशकैम ने दस मिनट आगे का रास्ता दिखाया
+voice: 16/16 lines
+== highway 111 s, voice made in 39
+0  रात के एक बजकर चालिस मिनाए, कैम्रे की स्क्रीन पर सडक के बीच एक आदमी खड़ा है, पर शीषे के बाहर सडक बिल्कुल हाली है.
+15  मैं विक्रम, बारहे साल से ट्रक चला रहा हूं, आज माल जल्दी पहुचाना है, और यह कैम्रा मालिक ने कल ही लगवाया है.
+27  मैं स्क्रीन पर थब्की देता हूं, आदमी गायब, सोचता हूं, सस्ता कैम्रा है, पूरानी रिकोर्डिंग चला रहा होगा.
+38  एक बजकर चौवालीस मिना, स्क्रीन पर बाईन तरफ एक बंद धाबा दिखता है, नाम है अपना धाबा पूर्नविराम्द, उसकी एक टूब लाइट जल बूझ रही है.
+54  बाहर कोई धाबा नही है, जिर्व कहेत, मैं चलता रहता हूं.
+62  एक बजकर चौवालीस मिना, स्क्रीन पर बाईन तरफ एक बंद धाबा आता है, अपना धाबा पूर्नविराम्द, उसकी एक टूब लाइट जल बूझ रही है.
+77  मैं घारी देखता हूं, पूरे दस मिना, यह कैम्रा वहल सरक दिखा रहा है, जो अभी आई नहीं है.
+88  अब मैं स्क्रीन से नजर नहीं हटा पा रहा, एक बजकर 56 मिनर, स्क्रीन पर नीला बोर, पूराना पूल 8 किलोमेटर, पूर्नविराम्द.
+STORY (written by hand) train-01.txt इस ट्रेन में अपनी सीट किसी को मत देना
+voice: 16/16 lines
+== train 122 s, voice made in 45
+0  रात के बारह बजकर दस्मिने आप जिस ट्रेन में चढ़े हैं वह बॉर्ड पर नहीं थी पर आपकी टिकट पर उसी का नम्बर लिखा है
+14  दिबबा लगभग हाली है सीट नम्बर उन्निस खिर्की के पास
+21  सामने हरी साडि में एक औरत बैठी है उसके पास कोई सामान नहीं है
+29  वह बिना पुछे बोलती है बहली बार बिर कहती है
+35  जाहे कोई भी मांगे अपनी सीट मत देना
+41  टिकट चेकर आता है काला कोड सफे दिस्ताने
+46  वह आपका टिकट नहीं आपका चेहरा देखकर सुची में निशान लगाता है
+54  पहला स्टेशन आता है बोल्ट पर लिखा है नीमसार पूर्ण्वेराम्य
+61  यह नाम आपने बीस साल से नहीं सुना आपका स्कूल यही था
+68  प्लेट्फॉम पर दस साल का एक लड़का खड़ा है
+72  हाथ में आधी तूटी पतंग
+76  वह आपको नाम से बुलाता है वह नाम जो सिर्व स्कूल में था
+83  आपका दोस्त बन्टी बीस साल में वह एक दिन भी बड़ा नहीं हुआ
+90  वह पूछता है
+92  इगंदर आजाउ वो तेरी सीथ पर बैठ लो
+98  आप कुछ कहते उस से पहले ट्रेन चल परती है
+103  औरत खिर्की बंद करती है
+107  बन्टी अभी जिन्दा है
+109  दिल्ली में रहता है
+111  वह बन्टी नहीं था
