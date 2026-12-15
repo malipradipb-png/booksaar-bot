@@ -1,0 +1,43 @@
+title: रात को कोई नाम ले तो रुकना मत
+title_en: Raat Ko Koi Naam Le To Rukna Mat
+thumb: तीसरी आवाज़
+look: young indian village man, 22, white dhoti kurta, towel on shoulder
+thumb_pic: a lone dark figure standing on a village path at night under a huge banyan tree, moon behind
+core: In the village the dead can only call twice. Two brothers are called by each other's voices, and two Mohans come home.
+hook: दादी का नियम सीधा था: रात को कोई नाम ले, तो तीसरी आवाज़ का इंतज़ार करो। मुर्दे सिर्फ़ दो बार बुला सकते हैं।
+## दादी का नियम
+uneasy crickets | हमारे गाँव में रात को किसी का नाम दो बार नहीं पुकारते। / या तो एक बार पुकारो, या तीन बार। | dark indian village lane at night, mud houses, moon
+quiet none | दादी कहती थीं, 'जो मर गया, वह नाम सिर्फ़ दो बार ले सकता है।' / 'इसलिए तीसरी आवाज़ आए, तभी मुड़ना।' | old indian grandmother sitting beside a clay stove, fire light
+quiet crickets P | मैं किशन। उस रात मैं और मेरा भाई मोहन मेले गए थे। / भीड़ में हम बिछड़ गए, तो मैं अकेला ही लौट चला। | village fair at night with small lamps and crowd, far view
+uneasy wind P | रास्ता दो कोस का था। बीच में बरगद, फिर सूखा कुआँ, फिर गाँव। / चाँद था, इसलिए लालटेन नहीं ली। | man walking alone on a path through fields in moonlight
+quiet footsteps | बरगद के पास मुझे अपने पीछे क़दमों की आवाज़ आई। / मैं रुका, तो वह भी रुक गई। | huge banyan tree with hanging roots beside a village path at night
+uneasy whisper | फिर पीछे से मोहन की आवाज़ आई। / 'किशन!' | empty moonlit path behind, banyan roots, mist
+dread heartbeat P | मेरा मुँह खुल चुका था। तभी दादी याद आईं। / मैं चुपचाप गिनने लगा। एक। | young man standing still on a dark path, seen from front
+dread whisper | 'किशन!' / दो। | dark path between trees, something standing far away
+## दूसरी आवाज़
+silence none P | मैं तीसरी आवाज़ का इंतज़ार करता रहा। / झींगुर भी चुप हो गए थे। | man frozen under a banyan tree at night, moonlight
+dread none | तीसरी आवाज़ नहीं आई। | empty village path at night, pale moon, bare trees
+uneasy footsteps P | मैं भागा नहीं। दादी कहती थीं, भागने वाला ठोकर खाता है। / बस चलता रहा, और पीछे वाले क़दम भी चलते रहे। | man walking fast past fields at night, long shadow
+uneasy none | सूखे कुएँ के पास पहुँचते ही वे क़दम रुक गए। / कुएँ की मुंडेर पर मोहन का गमछा पड़ा था। | old stone well in a field at night, cloth lying on the rim
+dread whisper P | मैंने गमछा उठाया। वह गीला था। / जबकि उस कुएँ में बीस साल से पानी नहीं था। | man holding a wet cloth beside an old stone well, moon
+quiet footsteps | घर पहुँचा तो दादी चौखट पर ही बैठी थीं। / 'मोहन तो कब का आ गया। अंदर सो रहा है।' | old woman sitting at the door of a mud house, oil lamp
+quiet none | मेरी जान में जान आई। अंदर झाँका, मोहन दीवार की तरफ़ मुँह करके सो रहा था। / मैं भी उसके बग़ल में लेट गया। | person sleeping on a cot under a blanket, back turned, dark hut
+uneasy none P | नींद आने से पहले मैंने उससे पूछा, 'तूने रास्ते में मुझे बुलाया था क्या?' / उसने बिना मुड़े कहा, 'हाँ। तू रुका क्यों नहीं?' | two cots in a dark mud hut, moonlight from small window
+## कुएँ के अंदर
+uneasy crickets | सुबह शोर से आँख खुली। / गाँव वाले सूखे कुएँ की तरफ़ भाग रहे थे। | villagers running on a path at dawn, mist, fields
+dread none | कुएँ के अंदर से कोई चिल्ला रहा था। / 'किशन! किशन! किशन!' तीन बार। फिर तीन बार। | villagers gathered around an old stone well in morning mist
+uneasy creak | रस्सी डाली गई। दो आदमियों ने उसे ऊपर खींचा। / टूटा हुआ पैर, छिले हुए हाथ, सूखे होंठ। | men pulling a rope out of a stone well, dawn light
+shock none | वह मोहन था। | exhausted young man sitting beside a stone well, pale face
+dread heartbeat P | मैंने कहा, 'तू तो घर पर सो रहा है।' / मोहन मुझे ऐसे देखने लगा जैसे मैं पागल हूँ। | two young men facing each other beside a well, mist
+uneasy none | वह बोला, 'मैं रात भर यहीं था। कुएँ से तेरी आवाज़ आई थी।' / 'तूने मुझे दो बार बुलाया। मैं तीसरी के लिए नहीं रुका।' | deep stone well seen from above, darkness inside
+dread wind | मैंने तो उसे बुलाया ही नहीं था। / और मेरे पीछे बरगद से आवाज़ इस मोहन ने भी नहीं दी थी। | banyan tree in morning fog, hanging roots, nobody there
+dread bell | तभी मुझे याद आया। / दादी घर पर अकेली थीं। उसके साथ। | lonely mud house at the edge of a village, fog
+## तीसरी आवाज़
+uneasy footsteps P | हम मोहन को उठाकर घर भागे। दरवाज़ा खुला था। / दादी चूल्हे के पास बैठी थीं, बिल्कुल ठीक। | open door of a mud house, smoke from the stove inside
+quiet none | खाट ख़ाली थी। उस पर सूखी मिट्टी की एक पूरी आकृति बनी थी, / जैसे कोई मिट्टी का आदमी रात भर वहाँ लेटा हो। | empty cot with dry mud in the shape of a body, dark hut
+uneasy whisper | दादी ने कहा, 'वह मुझसे एक ही बात पूछता रहा।' / 'दादी, तीसरी बार कैसे बुलाते हैं?' | old woman near a clay stove, worried eyes, smoke
+dread heartbeat P | मैंने पूछा, 'तो आपने क्या कहा?' / दादी बहुत देर तक आग को देखती रहीं। | clay stove fire in a dark hut, two people sitting
+dread none | 'मुझे लगा वह मोहन है, बेटा।' / 'मैंने उसे सिखा दिया।' | old woman's face half lit by fire, dark background
+silence crickets | उस रात हमने दरवाज़ा बंद किया, और तीनों एक ही खाट पर बैठे रहे। / आधी रात को बाहर से मेरी ही आवाज़ आई। | closed wooden door of a mud house from inside, moonlight in cracks
+dread knock | 'दादी!' / 'दादी!' | shadow standing outside a wooden door, moonlight under the door
+dread none | 'दादी!' | dark figure standing outside a mud house door at night, full moon

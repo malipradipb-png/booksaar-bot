@@ -1,0 +1,10 @@
+requests>=2.31
+numpy
+scipy
+pillow>=10.0
+opencv-python-headless
+diffusers==0.32.2
+transformers==4.48.3
+accelerate==1.3.0
+huggingface_hub==0.28.1
+cryptography

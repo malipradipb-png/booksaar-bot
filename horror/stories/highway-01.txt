@@ -1,0 +1,44 @@
+title: डैशकैम ने दस मिनट आगे का रास्ता दिखाया
+title_en: Dashcam Mein 10 Minute Aage
+thumb: 10 मिनट आगे
+look: indian truck driver, 35, beard, checked shirt, grey shawl
+thumb_pic: man standing in the middle of an empty highway at night waving his arms in truck headlights, rain
+core: A truck driver's dashcam shows the road ten minutes ahead. Trying to stop the crash he sees, he becomes the man who causes it.
+hook: विक्रम के ट्रक का नया कैमरा सड़क दिखाता है। बस एक दिक़्क़त है: वह सड़क दस मिनट बाद की है।
+## रात 1:40
+uneasy rain | रात के 1:40। कैमरे की स्क्रीन पर सड़क के बीच एक आदमी खड़ा है। / पर शीशे के बाहर सड़क बिल्कुल ख़ाली है। | view through a truck windshield at night, rain, empty highway
+quiet hum P | मैं विक्रम। बारह साल से ट्रक चला रहा हूँ। / आज माल जल्दी पहुँचाना है, और यह कैमरा मालिक ने कल ही लगवाया है। | truck driver at the steering wheel at night, dashboard light
+quiet none | मैं स्क्रीन पर थपकी देता हूँ। आदमी ग़ायब। / सोचता हूँ, सस्ता कैमरा है, पुरानी रिकॉर्डिंग चला रहा होगा। | small glowing dashboard camera screen inside a dark truck cabin
+quiet rain | 1:44। स्क्रीन पर बाईं तरफ़ एक बंद ढाबा दिखता है। नाम है 'अपना ढाबा'। / उसकी एक ट्यूबलाइट जल-बुझ रही है। | closed roadside dhaba at night, one tube light, rain
+uneasy none | बाहर कोई ढाबा नहीं है। सिर्फ़ खेत। / मैं चलता रहता हूँ। | dark fields beside a wet highway at night, headlights
+uneasy hum P | 1:54। बाईं तरफ़ एक बंद ढाबा आता है। 'अपना ढाबा'। / उसकी एक ट्यूबलाइट जल-बुझ रही है। | roadside dhaba seen from a passing truck window, night rain
+dread heartbeat | मैं घड़ी देखता हूँ। पूरे दस मिनट। / यह कैमरा वह सड़क दिखा रहा है, जो अभी आई नहीं है। | truck dashboard clock glowing in the dark, rain on the windshield
+uneasy static | अब मैं स्क्रीन से नज़र नहीं हटा पा रहा। / 1:56। स्क्रीन पर नीला बोर्ड: 'पुराना पुल, 8 किलोमीटर'। | blue road sign on a dark highway in heavy rain, headlights
+## दस मिनट आगे
+quiet none P | मैं जाँचता हूँ। रफ़्तार कम करता हूँ, 40 पर। / स्क्रीन की सड़क भी धीमी हो जाती है। | truck driver looking closely at a small screen, blue light on face
+uneasy rain | मतलब जो मैं अभी करता हूँ, वही आगे दिखता है। / मैं हँस देता हूँ। ऐसा कैमरा तो सोने का है। | wet highway curving into darkness, red reflectors
+uneasy horn | 2:03। स्क्रीन पर मोड़ के बाद एक ट्रक उलटा पड़ा है। / उसकी बत्तियाँ अब भी जल रही हैं। | overturned truck lying on a highway at night, headlights on, rain
+dread heartbeat | ट्रक का रंग नारंगी है। दरवाज़े पर पीले अक्षरों में लिखा है, / 'माँ का आशीर्वाद'। | orange indian truck door with painted decoration, rain drops
+shock none | वह ट्रक मेरा है। | overturned orange truck on a dark road, one headlight, rain
+dread heartbeat P | 2:05। आठ मिनट बचे हैं। / मैं ब्रेक मारता हूँ। ट्रक को किनारे लगाता हूँ और इंजन बंद करता हूँ। | truck parked on the roadside at night, hazard lights, rain
+uneasy static | खड़ा ट्रक उलट नहीं सकता। मैं स्क्रीन देखता हूँ। / तस्वीर नहीं बदली। ट्रक अब भी उलटा पड़ा है। | dashboard screen glowing with a blurry picture in a dark cabin
+dread none | और अब उसके पास, सड़क के बीच, एक आदमी खड़ा है। / वही, जो 1:40 पर दिखा था। | silhouette of a man standing on a wet highway in fog
+## मोड़ के उस पार
+uneasy rain P | शायद उलटा हुआ ट्रक किसी और का है। शायद उस आदमी को मदद चाहिए। / मैं टॉर्च उठाता हूँ और पैदल मोड़ की तरफ़ चल देता हूँ। | man walking on a highway at night with a torch, rain
+uneasy footsteps P | 2:09। मोड़ के पार पहुँचता हूँ। / सड़क ख़ाली है। न ट्रक, न आदमी। सिर्फ़ मैं। | man alone in the middle of an empty curved highway, fog
+quiet none | मैं ठीक वहीं खड़ा हूँ जहाँ स्क्रीन पर वह आदमी खड़ा था। / पैरों के नीचे वही टूटी हुई सफ़ेद पट्टी है। | broken white line on wet asphalt, torch light, night
+dread hum | तभी पीछे से इंजन की आवाज़ आती है। / मोड़ के उस तरफ़ दो बत्तियाँ जलती हैं। | two bright headlights coming through fog around a bend
+uneasy horn P | कोई ट्रक तेज़ी से आ रहा है। आगे सड़क टूटी है, उसे रोकना होगा। / मैं दोनों हाथ हिलाता हूँ और टॉर्च घुमाता हूँ। | man waving both arms in the glare of truck headlights, rain
+dread horn | ट्रक मोड़ काटता है। नारंगी रंग। / दरवाज़े पर पीले अक्षर। | orange truck rushing on a wet highway at night, glaring headlights
+silence none P | ड्राइवर मुझे देखता है। / मैं उसका चेहरा देखता हूँ। | truck driver behind a wet windshield, shocked face, light
+shock thunder | वह मैं हूँ। | face of a bearded man behind a wet windshield, harsh light
+## पूरी रिकॉर्डिंग
+dread thunder | वह मुझे बचाने के लिए स्टीयरिंग मोड़ता है। / ट्रक फिसलता है, और धीरे से, बहुत धीरे से, पलट जाता है। | truck tilting over on a wet highway, sparks, night, far view
+uneasy rain | 2:13। सब वैसा ही है, जैसा स्क्रीन पर था। / उलटा ट्रक। जलती बत्तियाँ। और सड़क के बीच एक आदमी। | overturned truck with lights on, lone man standing in the rain
+uneasy footsteps P | मैं दौड़कर केबिन तक जाता हूँ। दरवाज़ा खुला है। / अंदर कोई नहीं है। सीट अब भी गर्म है। | empty driver seat of a truck at night, door open, rain
+quiet static | सिर्फ़ कैमरा चल रहा है। मैं उसे पीछे घुमाता हूँ। / 2:13, 2:05, 1:54, 1:40। | glowing camera screen hanging in a broken truck cabin
+dread static | पर रिकॉर्डिंग 1:40 पर शुरू नहीं होती। उससे पहले एक और 2:13 है। / और उससे पहले एक और। | dark screen with static lines glowing in a truck cabin
+dread heartbeat | मैं गिनता हूँ। सत्रह बार उलटा हुआ ट्रक। / सत्रह बार सड़क पर खड़ा आदमी। सत्रह बार मैं। | long empty highway at night, many faint headlights in fog
+uneasy rain P | अब मुझे पता है कि हाथ नहीं हिलाना है। अगली बार बस किनारे हट जाना है। / मैं यह बात अपनी हथेली पर लिख लेता हूँ। | man sitting beside a road in the rain, torch light, night
+silence none | आँख झपकती है। बारिश की आवाज़ बदल जाती है। / मैं स्टीयरिंग पर बैठा हूँ। | hands free steering wheel of a truck at night, rain outside
+dread rain | रात के 1:40। कैमरे की स्क्रीन पर सड़क के बीच एक आदमी खड़ा है। / और मेरी हथेली पर बारिश से धुली हुई स्याही है। | view through a truck windshield, lone man far away on the road

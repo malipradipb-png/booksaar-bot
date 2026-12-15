@@ -1,0 +1,43 @@
+title: आठवीं थाली किसके लिए थी?
+title_en: Aathvi Thali Kiske Liye Thi
+thumb: आठवीं थाली
+look: thin indian man, 30, round glasses, white kurta, brown coat
+thumb_pic: one brass dinner plate and a burning candle on a long empty dining table in a dark haveli hall
+core: A new accountant finds that the haveli cooks for eight though seven people live there; the eighth plate is his own, he died there in 1931.
+hook: हवेली में सात लोग रहते हैं, पर रसोई में रोज़ आठ थालियाँ लगती हैं। नए मुंशी ने बस इतना पूछा था: आठवीं थाली किसकी है?
+## नया मुंशी
+uneasy none | हवेली में सात लोग थे। पर रसोई में रोज़ आठ थालियाँ लगती थीं। / यह बात मुझे पहले ही दिन हिसाब की बही में मिली। | long dining table with eight brass plates, candles, empty chairs
+quiet none P | मैं राघव। पीतमगढ़ की हवेली का नया मुंशी। / काम आसान था: पुराने खाते उतारो, और शाम से पहले दीये जलवा दो। | man with a suitcase standing before a huge haveli gate at dusk
+quiet creak | मुझे हवेली में सिर्फ़ एक आदमी मिला जो बात करता था। बूढ़ा नौकर, बद्री। / बाक़ी लोग मेरे सामने से निकल जाते, जैसे मुंशी से बोलना उनकी शान के ख़िलाफ़ हो। | old servant with white moustache holding a lantern in a corridor
+uneasy none P | मैंने बद्री से पूछा, 'आठवीं थाली किसकी है?' / उसने थाली पोंछी और बोला, 'ऊपर वाले कमरे की।' | two men talking in an old kitchen, brass pots, fire light
+uneasy bell | 'ऊपर कौन रहता है?' / 'जो रहता है, उसे पता नहीं कि वह वहाँ रहता है, बाबू।' | dark wooden staircase going up, one lamp on the wall
+quiet footsteps | रात आठ बजे बद्री थाली लेकर सीढ़ियाँ चढ़ा। / दो रोटी, दाल, और एक कटोरी खीर। | old servant carrying a brass plate up a dark staircase
+uneasy creak | आधे घंटे बाद वह लौटा। थाली ख़ाली थी। / कटोरी ऐसे साफ़ थी, जैसे किसी ने उँगली से चाटी हो। | empty brass plate and bowl on a stone floor, candle light
+uneasy none P | अजीब बात यह थी कि उस रात मुझे भूख नहीं लगी। / और मेरे मुँह में खीर का स्वाद था। | man lying awake on a wooden bed, moonlight from window
+## पुरानी बही
+quiet none P | अगले दिन मैंने पुरानी बहियाँ निकालीं। / आठवीं थाली का ख़र्च हर साल लिखा था। 1984, 1970, 1950। | man reading old ledger books at a desk, piles of dusty books
+uneasy creak | मैं पीछे जाता गया। सबसे पहली तारीख़ मिली 12 नवंबर 1931। / उससे एक दिन पहले तक थालियाँ सात ही थीं। | old handwritten ledger page with brown stains, candle beside it
+uneasy whisper | तभी हवेली के बच्चे कमरे में भागते हुए आए। / मुझे देखकर नहीं रुके। मेरी हिलती हुई क़लम देखकर रुक गए। | two children standing frozen at a doorway, backlit, old room
+dread none | छोटी लड़की ने अपने भाई का हाथ पकड़ा और धीरे से कहा, / 'देख, क़लम फिर अपने आप चल रही है।' | ink pen standing on an open ledger, dark desk, candle smoke
+uneasy footsteps P | मैं उनके पीछे भागा। आँगन में मालकिन बैठी थीं। / मैंने तीन बार नमस्ते कहा। उन्होंने बस शॉल कस ली और बोलीं, 'ठंड बढ़ गई।' | old woman in a shawl sitting alone in a haveli courtyard
+uneasy none P | मैंने बद्री को पकड़ा। 'ये लोग मुझसे बात क्यों नहीं करते?' / उसने नज़र झुका ली। 'बाबू, आप ऊपर मत जाइएगा। बस इतना मान लीजिए।' | old servant looking down, worried face, lantern light
+dread bell | उस शाम मैंने थाली ले जाते बद्री का पीछा किया। / सीढ़ियाँ गिनीं। इक्कीस। हर सीढ़ी पर मेरे पैर अपने आप रुकते थे। | steep dark staircase seen from below, lamp light at the top
+dread knock | ऊपर एक ही दरवाज़ा था। बद्री ने थाली रखी, तीन बार खटखटाया, / और कहा, 'मुंशी जी, खाना।' | closed carved wooden door, brass plate on the floor before it
+## ऊपर वाला कमरा
+silence none P | मैं उसके ठीक पीछे खड़ा था। / और वह बंद दरवाज़े को मुंशी जी कह रहा था। | man standing in a dark corridor seen from behind, closed door ahead
+uneasy creak | बद्री नीचे चला गया। दरवाज़े पर ताला नहीं था। / कुंडी बाहर से नहीं, अंदर से घिसी हुई थी। | old iron latch on a wooden door, worn scratches, close view
+dread creak | मैंने दरवाज़ा खोला। कमरा साफ़ था। / एक खाट, एक मेज़, एक गोल चश्मा, और खूँटी पर भूरा कोट। | small old room with a cot, desk, round glasses, brown coat hanging
+shock none | वह कोट मेरा था। | brown coat hanging on a wall in a dark room, candle light
+dread heartbeat P | मैंने अपनी बाँह देखी। वही कोट मैंने पहन रखा था। / जेब में हाथ डाला। रेल का टिकट निकला। पीतमगढ़, 11 नवंबर 1931। | old railway ticket in a dusty room, lantern light
+uneasy none | मेज़ पर अख़बार का एक टुकड़ा फ्रेम में रखा था। / 'हवेली में आग। परिवार बचा। सातों को बाहर निकालने वाला नया मुंशी अंदर रह गया।' | framed yellow newspaper clipping on an old desk, candle
+dread thunder P | मुझे आग याद नहीं थी। बस इतना याद था कि मैं दीये जलवाना भूल गया था, / और फिर ख़ुद जलाने ऊपर आया था। | man holding an oil lamp in a room, orange glow, smoke
+uneasy whisper | अब समझ आया कि बद्री हर शाम क्यों कहता था, / 'बाबू, दीयों को हाथ मत लगाइएगा।' | row of small oil lamps burning on a haveli wall at night
+## हिसाब बराबर
+quiet footsteps | दरवाज़े पर बद्री खड़ा था। उसकी आँखें भीगी थीं। / 'मैं तब छह साल का था। आपने मुझे सबसे पहले बाहर फेंका था।' | old servant at a doorway holding a lantern, tears, warm light
+uneasy none | 'इसीलिए सिर्फ़ मैं आपको देख पाता हूँ।' / 'हर कुछ साल में आप भूल जाते हैं, और फिर पहले दिन से काम शुरू कर देते हैं।' | open haveli gate at dusk seen from inside, mist
+uneasy none P | मैंने पूछा, 'तो मैं कितनी बार नया मुंशी बना हूँ?' / बद्री ने बहियों की अलमारी खोली। | tall wooden cupboard full of old ledgers, lantern light
+dread creak | उसमें एक ही खाता था, ग्यारह बार उतारा हुआ। / हर बार मेरी ही लिखाई में। | eleven identical old ledger books in a row on a shelf
+quiet bell | 'बाबू, मैं अब साठ पार कर गया हूँ। मेरे बाद थाली कौन लाएगा?' / पहली बार मुझे उस बूढ़े आदमी में छह साल का बच्चा दिखा। | old man sitting on stairs beside a lantern, long shadow
+silence none | अगली सुबह बद्री नहीं उठा। / हवेली वालों ने उसकी खाट पर सफ़ेद चादर डाल दी। | empty cot with a white sheet in an old room, morning light
+uneasy bell | उस रात आठ बजे मैं रसोई में गया। / थालियाँ लगी थीं। मैंने गिनीं। | brass plates in a dark kitchen, one candle burning
+dread none | नौ। | nine brass plates on a long dark table, a single candle
