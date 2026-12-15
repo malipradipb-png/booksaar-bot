@@ -1,0 +1,16 @@
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/modules/rnn.py:123: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.2 and num_layers=1
+  warnings.warn(
+/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/torch/nn/utils/weight_norm.py:143: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+STORY (written by hand) gaon-01.txt रात को कोई नाम ले तो रुकना मत
+voice: 61/61 lines
+Loading pipeline components...:   0%|          | 0/7 [00:00<?, ?it/s]Loading pipeline components...:  29%|██▊       | 2/7 [00:00<00:00,  7.76it/s]Loading pipeline components...:  71%|███████▏  | 5/7 [00:00<00:00, 11.01it/s]Loading pipeline components...: 100%|██████████| 7/7 [00:00<00:00, 12.84it/s]Loading pipeline components...: 100%|██████████| 7/7 [00:00<00:00, 11.80it/s]
+picture 1/32 52s
+picture 9/32 467s
+picture 17/32 882s
+picture 25/32 1298s
+film 0/365s
+film 100/365s
+film 200/365s
+film 300/365s
+DONE 6.1 min, 282 MB
