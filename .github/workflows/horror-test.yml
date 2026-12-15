@@ -1,0 +1,25 @@
+name: Horror test
+on:
+  push:
+    branches: [horror-test]
+permissions:
+  contents: write
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy: {fail-fast: false, matrix: {k: [haveli, gaon, highway, train, blackfen]}}
+    env: {HORROR_TEST: "1"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/huggingface, key: lcm-dreamshaper-1}
+      - run: bash horror/setup.sh
+      - run: mkdir -p o; python horror/main.py ${{ matrix.k }} > o/log.txt 2>&1 || true
+      - run: |
+          w=work/${{ matrix.k }}
+          ffmpeg -v error -y -i $w/${{ matrix.k }}.mp4 -vf scale=1280:-2 -c:v libx264 -preset medium -crf 29 -c:a aac -b:a 128k -movflags +faststart o/preview.mp4 || true
+          cp $w/text.txt $w/thumb.jpg o/; cp -r o /tmp/o; git config user.name t; git config user.email t@users.noreply.github.com
+          git checkout -q --orphan out; git rm -rfq .; git clean -fdxq; cp -r /tmp/o/. .; git add -A .; git commit -qm o; git push -qf origin HEAD:horror-out-${{ matrix.k }}
