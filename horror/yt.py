@@ -4,6 +4,7 @@ from zoneinfo import ZoneInfo
 import requests
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "bot"))
 import youtube
+from channels import PRIVATE_ONLY
 
 API = "https://www.googleapis.com/youtube/v3/"
 
@@ -43,8 +44,9 @@ def upload(c, p, mp4, desc, when, thumb):
     h = {"Authorization": "Bearer " + youtube.access_token()}
     body = {"snippet": {"title": p["yt_title"], "description": desc[:4900], "tags": youtube.clean_tags(c["tags"] + p.get("tags", [])),
                         "categoryId": "24", "defaultLanguage": c["lang"], "defaultAudioLanguage": "zxx"},
-            "status": {"privacyStatus": "private", "publishAt": when.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-                       "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
+            "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
+    if not PRIVATE_ONLY:
+        body["status"]["publishAt"] = when.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     size = os.path.getsize(mp4)
     for k in range(2):
         r = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", timeout=60,

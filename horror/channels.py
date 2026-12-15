@@ -1,4 +1,8 @@
 """The five horror channels. Each one has its own world, picture style, film look, sounds and story shape."""
+# True: every film is uploaded as PRIVATE and stays private until the owner makes it public himself.
+# False: films go public by themselves at the channel's evening slot.
+PRIVATE_ONLY = True
+
 CHANNELS = {
     "blackfen": dict(
         voice=dict(male=("en-US-ChristopherNeural", "-10%", "-6Hz"), female=("en-US-AvaNeural", "-9%", "-5Hz")), narrator="female",

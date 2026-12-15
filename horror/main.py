@@ -3,7 +3,7 @@ import datetime, hashlib, json, os, sys, traceback
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.join(HERE, "..", "bot")]
 import film, pics, sound, story, voice
-from channels import CHANNELS
+from channels import CHANNELS, PRIVATE_ONLY
 
 
 def describe(c, p):
@@ -25,18 +25,18 @@ def run(key):
     import yt
     c = CHANNELS[key]
     test = os.environ.get("HORROR_TEST") == "1"
+    book = os.path.join(HERE, "data", key + ".json")
+    past = json.load(open(book, encoding="utf-8")) if os.path.exists(book) else []
     when = None
     if not test:
         if not yt.connected(key):
             print(f"::warning::{c['name']}: not connected to YouTube yet, nothing made")
             return
         yt.check(c)
-        when = yt.slot(c, yt.youtube.scheduled_times())
+        when = yt.slot(c, yt.youtube.scheduled_times() + [datetime.datetime.fromisoformat(x["at"]) for x in past])
         if not when:
             print("the next slot already has a film")
             return
-    book = os.path.join(HERE, "data", key + ".json")
-    past = json.load(open(book, encoding="utf-8")) if os.path.exists(book) else []
     work = os.path.join(HERE, "..", "work", key)
     os.makedirs(work, exist_ok=True)
     seed = int(hashlib.sha1(f"{key}{datetime.datetime.now():%Y%m%d%H}".encode()).hexdigest()[:7], 16)
@@ -69,12 +69,13 @@ def run(key):
     if test:
         return
     vid = yt.upload(c, p, mp4, desc, when, thumb)
-    print(f"UPLOADED https://youtu.be/{vid} public at {when}")
+    state = "PRIVATE hai, public aap karenge" if PRIVATE_ONLY else f"{when:%d %b, %H:%M} ({c['tz']}) par public hoga"
+    print(f"UPLOADED https://youtu.be/{vid} {state}")
     past.append(dict(title=p["title"], core=p["core"], id=vid, at=when.isoformat(), file=p.get("file")))
     json.dump(past, open(book, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     try:
         import deliver
-        deliver.say(f"👻 {c['name']}: {p['title']}\n{when:%d %b, %H:%M} ({c['tz']}) par public hoga\nhttps://youtu.be/{vid}")
+        deliver.say(f"👻 {c['name']}: {p['title']}\n{state}\nhttps://youtu.be/{vid}")
     except Exception as e:
         print("telegram skipped", e)
 
