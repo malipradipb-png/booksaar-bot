@@ -40,6 +40,16 @@ def slot(c, taken, now=None):
     return None
 
 
+def waiting():
+    """Films already waiting to go public. A brand-new channel has no upload list yet: YouTube answers 404, which means none."""
+    try:
+        return youtube.scheduled_times()
+    except requests.HTTPError as e:
+        if e.response is not None and e.response.status_code == 404:
+            return []
+        raise
+
+
 def upload(c, p, mp4, desc, when, thumb):
     h = {"Authorization": "Bearer " + youtube.access_token()}
     body = {"snippet": {"title": p["yt_title"], "description": desc[:4900], "tags": youtube.clean_tags(c["tags"] + p.get("tags", [])),

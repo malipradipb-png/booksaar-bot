@@ -33,7 +33,7 @@ def run(key):
             print(f"::warning::{c['name']}: not connected to YouTube yet, nothing made")
             return
         yt.check(c)
-        when = yt.slot(c, yt.youtube.scheduled_times() + [datetime.datetime.fromisoformat(x["at"]) for x in past])
+        when = yt.slot(c, yt.waiting() + [datetime.datetime.fromisoformat(x["at"]) for x in past])
         if not when:
             print("the next slot already has a film")
             return
