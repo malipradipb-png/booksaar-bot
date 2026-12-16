@@ -334,7 +334,20 @@ def thumbnail(c, p, pic, out):
                 break
     size, room = best or (160, 1240)
     f = font(c["font"], size)
-    ly = text_layer(p["thumb"], f, c["accent"], room, align="left", spacing=1.01)
-    put(im, ly, 30, max(0, (H * .9 - ly[0].shape[0]) / 2), 1)
+    ls = wrap(p["thumb"], f, room)
+    a, d = f.getmetrics()
+    lh = int((a + d) * .76)
+    pop = tuple(int(255 * (v / max(c["accent"])) ** 1.5) for v in c["accent"])  # the channel colour, stronger
+    m = [Image.new("L", (W, H), 0) for _ in ls]
+    y = max(10, (H * .92 - lh * len(ls) - a * .2) / 2)
+    for k, t in enumerate(ls):
+        ImageDraw.Draw(m[k]).text((62, y + k * lh), t, font=f, fill=255)
+    m = [np.array(x) for x in m]
+    whole = np.maximum.reduce(m)
+    edge = cv2.GaussianBlur(cv2.dilate(whole, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (25, 25))), (0, 0), 1.5)  # thick black outline
+    soft = cv2.convertScaleAbs(cv2.GaussianBlur(edge, (0, 0), 28), alpha=.9)
+    for mask, col in [(soft, (0, 0, 0)), (edge, (0, 0, 0))] + [(x, (255, 255, 255) if k < len(ls) - 1 else pop[::-1]) for k, x in enumerate(m)]:
+        al = cv2.cvtColor(mask, cv2.COLOR_GRAY2BGR)
+        im = cv2.add(cv2.multiply(im, 255 - al, scale=1 / 255), cv2.multiply(np.full_like(im, col), al, scale=1 / 255))
     cv2.imwrite(out, cv2.resize(im, (1280, 720), interpolation=cv2.INTER_AREA), [cv2.IMWRITE_JPEG_QUALITY, 90])
     return out

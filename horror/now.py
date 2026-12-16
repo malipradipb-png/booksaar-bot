@@ -1,0 +1,20 @@
+"""Set new public times from horror/now.txt:  python horror/now.py <channel>. The history file follows at the next arrange()."""
+import datetime, os, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path[:0] = [HERE, os.path.join(HERE, "..", "bot")]
+import yt
+from channels import CHANNELS
+
+key = sys.argv[1]
+todo = [l.split() for l in open(os.path.join(HERE, "now.txt"), encoding="utf-8") if l.split()[:1] == [key]]
+if todo:
+    if not yt.connected(key):
+        sys.exit("not connected")
+    yt.check(CHANNELS[key])
+    for _, vid, when in todo:
+        st = yt.status(vid)
+        if st["privacyStatus"] != "private":
+            print(f"::warning::{vid} is already {st['privacyStatus']}, left alone")
+            continue
+        st = yt.set_time(vid, st, None if when == "hold" else datetime.datetime.fromisoformat(when))
+        print(f"::notice::{key} {vid} {st['privacyStatus']} until {st.get('publishAt')}")

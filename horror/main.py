@@ -5,7 +5,7 @@ sys.path[:0] = [HERE, os.path.join(HERE, "..", "bot")]
 import film, pics, sound, story, voice
 from channels import CHANNELS, PRIVATE_ONLY, WAITING
 
-LOOK = 2  # thumbnail design; one higher = the older thumbnails are drawn again
+LOOK = 3  # thumbnail design; one higher = the older thumbnails are drawn again
 
 
 def describe(c, p):
@@ -29,6 +29,14 @@ def save(book, past, note):
         subprocess.run(["bash", os.path.join(HERE, "save.sh"), note], check=True)
 
 
+def thumb_picture(p, c, seed, out):
+    """The picture chosen by eye (horror/thumbs/<story>.jpg) if there is one, else a new one."""
+    best = os.path.join(HERE, "thumbs", os.path.splitext(p.get("file") or "-")[0] + ".jpg")
+    if os.path.exists(best):
+        return best
+    return pics.make(f"{p['thumb_pic'].rstrip('.')}, {c['art']}, high contrast", seed, out, steps=8)
+
+
 def missing_thumbs(key, c, past):
     """Draw again the thumbnails that were refused and not kept, and those in an older design."""
     import yt
@@ -41,7 +49,7 @@ def missing_thumbs(key, c, past):
                 work = os.path.join(HERE, "..", "work", key + "-thumb")
                 os.makedirs(work, exist_ok=True)
                 os.makedirs(yt.THUMBS, exist_ok=True)
-                tp = pics.make(f"{p['thumb_pic'].rstrip('.')}, {c['art']}, high contrast", 4242, os.path.join(work, "t.jpg"), steps=8)
+                tp = thumb_picture(p, c, 4242, os.path.join(work, "t.jpg"))
                 film.thumbnail(c, p, tp, out)  # yt.arrange() puts it on YouTube
                 x["look"] = LOOK
 
@@ -103,7 +111,7 @@ def one(key, c, past, taken, book, test):
         film.thumbnail(c, p, tp, os.path.join(work, "thumb.jpg"))
         return
     pics.all_scenes(c, p, work, seed)
-    tp = pics.make(f"{p['thumb_pic'].rstrip('.')}, {c['art']}, high contrast", seed + 500, os.path.join(work, "t.jpg"), steps=8) or p["scenes"][-1]["file"]
+    tp = thumb_picture(p, c, seed + 500, os.path.join(work, "t.jpg")) or p["scenes"][-1]["file"]
     thumb = film.thumbnail(c, p, tp, os.path.join(work, "thumb.jpg"))
     wav = sound.build(key, p["scenes"], total, os.path.join(work, "sound.wav"), seed)
     mp4 = film.render(c, p, total, wav, os.path.join(work, key + ".mp4"), seed)

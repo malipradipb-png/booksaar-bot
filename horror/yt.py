@@ -50,6 +50,43 @@ def set_thumb(vid, path):
                       headers={"Authorization": "Bearer " + youtube.access_token(), "Content-Type": "image/jpeg"}, data=f).raise_for_status()
 
 
+def close_gaps(c, films, found):
+    """If an earlier evening has no film, the waiting films move up, oldest first. Times the owner chose himself stay."""
+    now = datetime.datetime.now(datetime.timezone.utc)
+    usual = lambda t: f"{t.astimezone(ZoneInfo(c['tz'])):%H:%M}" == c["slot"]
+    at = lambda x: datetime.datetime.fromisoformat(x["at"])
+    wait = sorted((x for x in films if found.get(x["id"], {}).get("publishAt") and at(x) > now and usual(at(x))), key=at)
+    fixed = [at(x) for x in films if x.get("auto") and x not in wait]
+    for x in wait:
+        when = slot(c, fixed, lead=60)
+        if when and when < at(x) - datetime.timedelta(hours=6):
+            try:
+                st = set_time(x["id"], found[x["id"]], when)
+                x["at"], x["state"] = when.isoformat(), "private until " + st["publishAt"]
+            except Exception as e:
+                print("::warning::could not move", x["id"], e)
+        fixed.append(at(x))
+
+
+def status(vid):
+    r = requests.get(API + "videos", params={"part": "status", "id": vid}, timeout=60, headers={"Authorization": "Bearer " + youtube.access_token()})
+    r.raise_for_status()
+    return r.json()["items"][0]["status"]
+
+
+def set_time(vid, st, when):
+    """Private film: public at `when`, or (None) private for good. Returns the new status."""
+    body = {k: st[k] for k in ("embeddable", "license", "publicStatsViewable") if k in st}
+    body.update(privacyStatus="private", containsSyntheticMedia=True, selfDeclaredMadeForKids=False)
+    if when:
+        body["publishAt"] = when.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    r = requests.put(API + "videos", params={"part": "status"}, json={"id": vid, "status": body}, timeout=60,
+                     headers={"Authorization": "Bearer " + youtube.access_token()})
+    if not r.ok:
+        raise RuntimeError(f"{r.status_code} {r.text[:300]}".replace("\n", " "))
+    return r.json()["status"]
+
+
 def arrange(c, past):
     """Look at every film on YouTube, note its real state, give a public time to films that have none, put missing thumbnails."""
     h = {"Authorization": "Bearer " + youtube.access_token()}
@@ -64,16 +101,14 @@ def arrange(c, past):
         if st and not x.get("auto") and not PRIVATE_ONLY:
             if st["privacyStatus"] == "private" and not st.get("publishAt"):
                 when = slot(c, waiting() + times(past), lead=60)
-                body = {k: st[k] for k in ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids", "containsSyntheticMedia") if k in st}
-                body.update(privacyStatus="private", containsSyntheticMedia=True, selfDeclaredMadeForKids=False,
-                            publishAt=when.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
-                r = requests.put(API + "videos", params={"part": "status"}, headers=h, json={"id": x["id"], "status": body}, timeout=60)
-                if not r.ok:
-                    print("::warning::could not schedule", x["id"], r.status_code, r.text[:300].replace("\n", " "))
+                try:
+                    st = found[x["id"]] = set_time(x["id"], st, when)
+                except Exception as e:
+                    print("::warning::could not schedule", x["id"], e)
                     continue
-                st = r.json()["status"]
-                x["at"] = when.isoformat()
             x["auto"] = True  # from here on the owner's own changes are never touched
+        if st and st.get("publishAt"):  # YouTube's time is the true one
+            x["at"] = datetime.datetime.fromisoformat(st["publishAt"].replace("Z", "+00:00")).astimezone(ZoneInfo(c["tz"])).isoformat()
         x["state"] = "deleted" if not st else st["privacyStatus"] + (" until " + st["publishAt"] if st.get("publishAt") else "")
         pic = os.path.join(THUMBS, x["id"] + ".jpg")
         if st and os.path.exists(pic):
@@ -84,6 +119,7 @@ def arrange(c, past):
             except Exception as e:
                 x["thumb"] = False
                 print("::warning::thumbnail still not accepted (phone verification):", x["id"], e)
+    close_gaps(c, recent, found)
     for x in past[-4:]:
         print(f"::notice::{c['handle']} {x['id']} {x.get('state')} thumb={x.get('thumb', True)}")
 

@@ -5,7 +5,7 @@ PRIVATE_ONLY = False
 # How many finished films should be waiting on YouTube: the next one plus two spare days.
 WAITING = 3
 # No film goes public before this moment.
-START = "2026-12-17T12:00:00+05:30"
+START = "2026-12-16T12:00:00+05:30"
 
 CHANNELS = {
     "blackfen": dict(
