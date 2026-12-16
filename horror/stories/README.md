@@ -1,0 +1,33 @@
+# Horror stories: how to write one
+
+One file per film: `<channel>-NN.txt` (channels: haveli, gaon, highway, train, blackfen). The bot uses them in number order and records used ones in
+`horror/data/<channel>.json` ("file"). If no unused file is left, a weaker free AI writes the film, so keep at least 4 unused files per channel.
+World, narrator and tone of each channel: `horror/channels.py`. Read the newest two files of a channel before writing, and copy their level.
+
+## Format
+```
+title: YouTube title, under 60 characters, in the story language
+title_en: the same in Roman Hindi (empty for blackfen)
+narrator: male or female (who says "I"; must match the Hindi grammar)
+thumb: 2-3 words for the thumbnail
+look: 8-10 English words: how the main person looks
+thumb_pic: one English sentence, the scariest single picture
+core: idea and twist in 1-2 English sentences
+hook: 2 sentences for the description, no spoiler
+## Part name          (exactly 4 parts, 5-7 scenes each, 23-30 scenes in all)
+mood sound [P] | line 1 / line 2 | English picture description, max 18 words
+```
+- mood: quiet, uneasy, dread, shock, silence. At most one shock per part; a shock scene has ONE line of 2-7 words.
+- sound: none wind rain static whisper crickets heartbeat knock footsteps creak bell hum train horn thunder
+- P = the main person is in the picture. Pictures: places, objects, people from afar. No text, no hands in close-up, no names.
+- Dialogue in single quotes with the speaker: '{old_man}...' ; add ~ for a whisper: '{woman~}...'. Speakers: man, woman, old_man, old_woman, child, male, female.
+  An untagged quote is spoken by the narrator. No Roman letters in Hindi lines (GPS is fine).
+
+## What makes it good
+- One simple, original idea with a clear rule, strange details planted early, and an ending that explains them and makes the viewer look back.
+- Something new happens in every scene: an action, a spoken sentence, a discovery. Plain natural spoken Hindi with correct gender. No mood-only lines.
+- Different fear and twist every time. Already used twists: see the `core:` lines of all files in this folder. "The narrator was dead all along" is used up.
+- Everything invented. No real people, places, accidents or crimes. No gore, sexual content, suicide or self-harm, no child being hurt,
+  no caste or religion as the evil, no calling women witches.
+
+Check before committing: `python horror/check_stories.py`

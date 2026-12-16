@@ -1,0 +1,43 @@
+"""Checks every hand-written story and says how many each channel still has waiting. Needs no extra packages."""
+import glob, json, os, re, sys
+HERE = os.path.dirname(os.path.abspath(__file__))
+MOODS = "quiet uneasy dread shock silence".split()
+SOUNDS = "none wind rain static whisper crickets heartbeat knock footsteps creak bell hum train horn thunder".split()
+WHO = "man woman old_man old_woman child male female".split()
+bad = 0
+for ch in ("haveli", "gaon", "highway", "train", "blackfen"):
+    data = os.path.join(HERE, "data", ch + ".json")
+    used = {x.get("file") for x in json.load(open(data, encoding="utf-8"))} if os.path.exists(data) else set()
+    files = sorted(glob.glob(os.path.join(HERE, "stories", ch + "-*.txt")))
+    for f in files:
+        err, head, parts = [], {}, []
+        for n, ln in enumerate(open(f, encoding="utf-8"), 1):
+            ln = ln.strip()
+            if not ln:
+                continue
+            if ln.startswith("## "):
+                parts.append([])
+            elif ln.count("|") == 2:
+                a, b, pic = [x.strip() for x in ln.split("|")]
+                a, lines = a.split(), b.split(" / ")
+                if not parts: err.append(f"line {n}: scene before the first part"); continue
+                parts[-1].append(a[0])
+                if a[0] not in MOODS or len(a) < 2 or a[1] not in SOUNDS: err.append(f"line {n}: bad mood or sound: {a}")
+                if len(lines) > 2: err.append(f"line {n}: more than two lines")
+                if a[0] == "shock" and (len(lines) != 1 or len(b.split()) > 9): err.append(f"line {n}: a shock needs one short line")
+                if any(len(x) > 170 for x in lines): err.append(f"line {n}: line too long")
+                if not pic or len(pic.split()) > 22: err.append(f"line {n}: picture text missing or too long")
+                err += [f"line {n}: unknown speaker {w}" for w in re.findall(r"\{(\w+)~?\}", b) if w not in WHO]
+                if ch != "blackfen" and len(re.findall(r"[A-Za-z]", re.sub(r"\{\w+~?\}|GPS", "", b))) > 2: err.append(f"line {n}: Roman letters")
+            elif ":" in ln:
+                k, v = ln.split(":", 1); head[k] = v.strip()
+            else:
+                err.append(f"line {n}: not understood")
+        err += [f"missing {k}" for k in ("title", "thumb", "look", "thumb_pic", "core", "hook") if not head.get(k)]
+        if len(head.get("title", "")) > 62: err.append("title too long")
+        if len(parts) != 4: err.append(f"{len(parts)} parts instead of 4")
+        if not 22 <= sum(map(len, parts)) <= 36: err.append(f"{sum(map(len, parts))} scenes")
+        if err:
+            bad += 1; print("PROBLEM", os.path.basename(f), *err, sep="\n   ")
+    print(f"{ch}: {sum(os.path.basename(f) not in used for f in files)} stories waiting, {len(files)} in all")
+sys.exit(bool(bad))
