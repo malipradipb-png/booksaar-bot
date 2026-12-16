@@ -7,7 +7,7 @@
   "file": "gaon-01.txt",
   "auto": true,
   "state": "public",
-  "look": 3,
+  "look": 4,
   "thumb": true
  },
  {
@@ -20,7 +20,7 @@
   "thumb": true,
   "state": "private until 2026-12-17T15:30:00Z",
   "up": "2026-12-16T14:35:51+00:00",
-  "look": 3
+  "look": 4
  },
  {
   "title": "मेले में फ़ोटो खिंचवाई, एक आदमी ज़्यादा निकला",
@@ -29,8 +29,8 @@
   "at": "2026-12-18T21:00:00+05:30",
   "file": "gaon-03.txt",
   "auto": true,
-  "thumb": true,
-  "look": 3,
+  "thumb": false,
+  "look": 4,
   "state": "private until 2026-12-18T15:30:00Z",
   "up": "2026-12-16T15:12:05+00:00"
  }
