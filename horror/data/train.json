@@ -21,5 +21,17 @@
   "look": 4,
   "state": "scheduled",
   "up": "2026-12-16T15:42:42+00:00"
+ },
+ {
+  "title": "स्टेशन मास्टर ने कहा, वह ट्रेन 1974 में जा चुकी है",
+  "core": "A new station master must never wave the green lamp at 2:10. A missing train keeps asking to enter; he learns the passengers will live if he signals red, and it costs him his own journey.",
+  "id": "XSeJ8AHYwd8",
+  "at": "2026-12-18T22:30:00+05:30",
+  "file": "train-03.txt",
+  "auto": true,
+  "thumb": false,
+  "look": 4,
+  "state": "scheduled",
+  "up": "2026-12-16T16:20:59+00:00"
  }
 ]
