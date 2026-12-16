@@ -5,6 +5,8 @@ sys.path[:0] = [HERE, os.path.join(HERE, "..", "bot")]
 import film, pics, sound, story, voice
 from channels import CHANNELS, PRIVATE_ONLY, WAITING
 
+LOOK = 2  # thumbnail design; one higher = the older thumbnails are drawn again
+
 
 def describe(c, p):
     marks = ["0:00 " + ("शुरुआत" if c["lang"] == "hi" else "Start")]
@@ -28,11 +30,11 @@ def save(book, past, note):
 
 
 def missing_thumbs(key, c, past):
-    """Draw again the thumbnails that YouTube refused and that were not kept."""
+    """Draw again the thumbnails that were refused and not kept, and those in an older design."""
     import yt
     for x in past:
         out = os.path.join(yt.THUMBS, x["id"] + ".jpg")
-        if x.get("thumb") is False and x.get("file") and not os.path.exists(out):
+        if x.get("file") and (x.get("look", 1) < LOOK or (x.get("thumb") is False and not os.path.exists(out))):
             p = story.ready(c, key, [y for y in past if y is not x and y.get("file") != x["file"]] + [
                 dict(file=f) for f in os.listdir(os.path.join(HERE, "stories")) if f != x["file"]])
             if p:
@@ -40,7 +42,8 @@ def missing_thumbs(key, c, past):
                 os.makedirs(work, exist_ok=True)
                 os.makedirs(yt.THUMBS, exist_ok=True)
                 tp = pics.make(f"{p['thumb_pic'].rstrip('.')}, {c['art']}, high contrast", 4242, os.path.join(work, "t.jpg"), steps=8)
-                film.thumbnail(c, p, tp, out)
+                film.thumbnail(c, p, tp, out)  # yt.arrange() puts it on YouTube
+                x["look"] = LOOK
 
 
 def run(key):
@@ -113,7 +116,7 @@ def one(key, c, past, taken, book, test):
     vid, thumb_ok = yt.upload(c, p, mp4, desc, when, thumb)
     state = "PRIVATE hai" if PRIVATE_ONLY else f"{when:%d %b, %H:%M} ({c['tz']}) par public hoga"
     print(f"UPLOADED https://youtu.be/{vid} {state}")
-    past.append(dict(title=p["title"], core=p["core"], id=vid, at=when.isoformat(), file=p.get("file"), auto=not PRIVATE_ONLY, thumb=thumb_ok,
+    past.append(dict(title=p["title"], core=p["core"], id=vid, at=when.isoformat(), file=p.get("file"), auto=not PRIVATE_ONLY, thumb=thumb_ok, look=LOOK,
                      state="private" if PRIVATE_ONLY else "scheduled", up=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")))
     save(book, past, f"Horror story: {key}")
     try:

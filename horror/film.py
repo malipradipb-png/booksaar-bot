@@ -312,17 +312,29 @@ def render(c, p, total, wav, out, seed, only=None):
 
 
 def thumbnail(c, p, pic, out):
+    """Big words in the upper left, the picture's subject moved to the right. The lower right corner stays free for YouTube's clock."""
     F = Film(c, p, 60, 5)
-    im = F.base(pic)
-    im = cv2.convertScaleAbs(im, alpha=1.35, beta=6)
+    im = cv2.convertScaleAbs(F.base(pic), alpha=1.4, beta=8)
     h, w = im.shape[:2]
-    im = im[(h - H) // 2:(h - H) // 2 + H, (w - W) // 2:(w - W) // 2 + W]
-    im = cv2.multiply(im, cv2.max(F.vig, 70), scale=1 / 255)
-    for size in (250, 215, 185, 155, 130):
-        f = font(c["font"], size)
-        if len(wrap(p["thumb"], f, 1650)) <= 2:
-            break
-    ly = text_layer(p["thumb"], f, c["accent"], 1650, spacing=1.2)
-    put(im, ly, (W - ly[0].shape[1]) / 2, H - ly[0].shape[0] - 20, 1)
+    M = np.float32([[1, 0, (W - w) / 2 + W * .15], [0, 1, (H - h) / 2]])
+    im = cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    im = cv2.multiply(im, cv2.max(F.vig, 90), scale=1 / 255)
+    x = np.linspace(0, 1, W, dtype=np.float32)
+    dark = (255 * (1 - .78 * np.clip(1.25 - x * 2.1, 0, 1))).astype(np.uint8)  # left side darker, so the words stand out
+    im = cv2.multiply(im, np.repeat(np.repeat(dark[None, :, None], H, 0), 3, 2), scale=1 / 255)
+    best = None
+    for room in (920, 1080, 1240):
+        for size in range(380, 150, -10):
+            f = font(c["font"], size)
+            ls = wrap(p["thumb"], f, room)
+            a, d = f.getmetrics()
+            if len(ls) <= 3 and max(f.getlength(t) for t in ls) <= room and int((a + d) * .76) * len(ls) + 60 <= H * .86:
+                if best is None or size > best[0] * 1.25:
+                    best = (size, room)
+                break
+    size, room = best or (160, 1240)
+    f = font(c["font"], size)
+    ly = text_layer(p["thumb"], f, c["accent"], room, align="left", spacing=1.01)
+    put(im, ly, 30, max(0, (H * .9 - ly[0].shape[0]) / 2), 1)
     cv2.imwrite(out, cv2.resize(im, (1280, 720), interpolation=cv2.INTER_AREA), [cv2.IMWRITE_JPEG_QUALITY, 90])
     return out

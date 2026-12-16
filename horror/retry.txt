@@ -1,7 +1,5 @@
 # Start at once. Put channel keys below, one per line, and push to main: haveli, gaon, highway, train, blackfen.
 # Each one makes films until enough are waiting (see WAITING in channels.py). Change the date when the names stay the same: 2026-12-16
-haveli
+# 2026-12-16 evening: new thumbnail design for the two channels that started before it
 gaon
-highway
-train
 blackfen

@@ -76,12 +76,13 @@ def arrange(c, past):
             x["auto"] = True  # from here on the owner's own changes are never touched
         x["state"] = "deleted" if not st else st["privacyStatus"] + (" until " + st["publishAt"] if st.get("publishAt") else "")
         pic = os.path.join(THUMBS, x["id"] + ".jpg")
-        if st and x.get("thumb") is False and os.path.exists(pic):
+        if st and os.path.exists(pic):
             try:
                 set_thumb(x["id"], pic)
                 x["thumb"] = True
                 os.remove(pic)
             except Exception as e:
+                x["thumb"] = False
                 print("::warning::thumbnail still not accepted (phone verification):", x["id"], e)
     for x in past[-4:]:
         print(f"::notice::{c['handle']} {x['id']} {x.get('state')} thumb={x.get('thumb', True)}")
