@@ -3,20 +3,23 @@
   "title": "रात को कोई नाम ले तो रुकना मत",
   "core": "In the village the dead can only call twice. Two brothers are called by each other's voices, and two Mohans come home.",
   "id": "TrfP-yHWBN0",
-  "at": "2026-12-17T21:00:00+05:30",
+  "at": "2026-12-16T21:00:00+05:30",
   "file": "gaon-01.txt",
   "auto": true,
-  "state": "private until 2026-12-17T15:30:00Z"
+  "state": "private until 2026-12-16T15:30:00Z",
+  "look": 3,
+  "thumb": true
  },
  {
   "title": "बिजूका रोज़ रात घर के पास आ रहा था",
   "core": "A farmer thinks the scarecrow is creeping toward his house each night and burns it, then learns it was standing guard against what lives in the field.",
   "id": "JfTckYABBB4",
-  "at": "2026-12-18T21:00:00+05:30",
+  "at": "2026-12-17T21:00:00+05:30",
   "file": "gaon-02.txt",
   "auto": true,
   "thumb": true,
-  "state": "scheduled",
-  "up": "2026-12-16T14:35:51+00:00"
+  "state": "private until 2026-12-17T15:30:00Z",
+  "up": "2026-12-16T14:35:51+00:00",
+  "look": 3
  }
 ]
