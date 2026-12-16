@@ -3,21 +3,23 @@
   "title": "Who Was Holding the Camera?",
   "core": "All four family members are in every home video. Someone else was always filming, and the family never owned a camera.",
   "id": "_RQF3TbOdms",
-  "at": "2026-12-17T20:00:00-05:00",
+  "at": "2026-12-16T20:00:00-05:00",
   "file": "blackfen-01.txt",
   "thumb": false,
   "auto": true,
-  "state": "private until 2026-12-18T01:00:00Z"
+  "state": "private until 2026-12-17T01:00:00Z",
+  "look": 3
  },
  {
   "title": "The 3 AM Weather Report Knew Our Names",
   "core": "A local TV station's 3 AM forecast predicts what happens to named townspeople. The studio is empty. The last forecast explains why Blackfen is on no map.",
   "id": "eBxtJ9BMWZE",
-  "at": "2026-12-18T20:00:00-05:00",
+  "at": "2026-12-17T20:00:00-05:00",
   "file": "blackfen-02.txt",
   "auto": true,
   "thumb": false,
-  "state": "scheduled",
-  "up": "2026-12-16T14:26:11+00:00"
+  "state": "private until 2026-12-18T01:00:00Z",
+  "up": "2026-12-16T14:26:11+00:00",
+  "look": 3
  }
 ]
