@@ -34,6 +34,8 @@ def run(key):
             return
         yt.check(c)
         when = yt.slot(c, yt.waiting() + [datetime.datetime.fromisoformat(x["at"]) for x in past])
+        if not when and os.environ.get("HORROR_EXTRA") == "1":  # make-up film for a day that was missed
+            when = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
         if not when:
             print("the next slot already has a film")
             return
@@ -71,7 +73,8 @@ def run(key):
     vid = yt.upload(c, p, mp4, desc, when, thumb)
     state = "PRIVATE hai, public aap karenge" if PRIVATE_ONLY else f"{when:%d %b, %H:%M} ({c['tz']}) par public hoga"
     print(f"UPLOADED https://youtu.be/{vid} {state}")
-    past.append(dict(title=p["title"], core=p["core"], id=vid, at=when.isoformat(), file=p.get("file")))
+    past.append(dict(title=p["title"], core=p["core"], id=vid, at=when.isoformat(), file=p.get("file"),
+                     up=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")))
     json.dump(past, open(book, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     try:
         import deliver

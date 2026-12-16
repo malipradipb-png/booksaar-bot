@@ -4,6 +4,14 @@ on:
   schedule:
     - cron: "23 7 * * *"    # 12:53 IST -> the four Hindi films, public the same evening (20:30, 21:00, 21:45, 22:30 IST)
     - cron: "41 16 * * *"   # 11:41 New York (winter) -> Blackfen Tapes, public at 20:00 New York
+    # Second and third tries. A channel that already has its film for the day makes nothing.
+    - cron: "47 10 * * *"   # 16:17 IST, Hindi
+    - cron: "53 12 * * *"   # 18:23 IST, Hindi
+    - cron: "41 19 * * *"   # 01:11 IST, Blackfen
+    - cron: "37 22 * * *"   # 04:07 IST, Blackfen
+  push:                     # make-up films: channel names, one per line, in horror/retry.txt
+    branches: [main]
+    paths: ["horror/retry.txt"]
   workflow_dispatch:
     inputs:
       channel:
@@ -19,24 +27,30 @@ jobs:
     outputs:
       list: ${{ steps.p.outputs.list }}
     steps:
+      - uses: actions/checkout@v4
       - id: p
         env:
           WHICH: ${{ github.event.inputs.channel }}
           CRON: ${{ github.event.schedule }}
         run: |
           all='["haveli","gaon","highway","train","blackfen"]'
-          if [ "$CRON" = "23 7 * * *" ]; then l='["haveli","gaon","highway","train"]'
-          elif [ -n "$CRON" ]; then l='["blackfen"]'
-          else
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            l=$(grep -oxE 'haveli|gaon|highway|train|blackfen' horror/retry.txt | sort -u | jq -Rnc '[inputs]' || true)
+            [ -n "$l" ] || l='[]'
+          else case "$CRON" in
+          "23 7 * * *"|"47 10 * * *"|"53 12 * * *") l='["haveli","gaon","highway","train"]' ;;
+          ?*) l='["blackfen"]' ;;
+          *)
             case "$WHICH" in
               blackfen|haveli|gaon|highway|train) l="[\"$WHICH\"]" ;;
               *) l="$all" ;;
-            esac
-          fi
+            esac ;;
+          esac; fi
           echo "list=$l" >> "$GITHUB_OUTPUT"
 
   film:
     needs: pick
+    if: needs.pick.outputs.list != '[]'
     runs-on: ubuntu-latest
     timeout-minutes: 240
     strategy:
@@ -48,6 +62,7 @@ jobs:
       group: horror-${{ matrix.channel }}
       cancel-in-progress: false
     env:
+      HORROR_EXTRA: ${{ github.event_name == 'push' && '1' || '' }}
       GROQ_KEY: ${{ secrets.GROQ_KEY }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -55,6 +70,8 @@ jobs:
       TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # the newest history, so a second try never repeats a film that just went up
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
