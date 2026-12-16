@@ -21,5 +21,17 @@
   "look": 3,
   "state": "scheduled",
   "up": "2026-12-16T15:17:11+00:00"
+ },
+ {
+  "title": "GPS बोला: 500 मीटर बाद पीछे मत देखना",
+  "core": "A GPS voice leads a lost driver with strange warnings. He thinks it is the danger; it is the last driver who died there, and the danger is using his friend's voice.",
+  "id": "0I-Tw4fj39o",
+  "at": "2026-12-18T21:45:00+05:30",
+  "file": "highway-03.txt",
+  "auto": true,
+  "thumb": true,
+  "look": 3,
+  "state": "scheduled",
+  "up": "2026-12-16T15:49:30+00:00"
  }
 ]
