@@ -12,6 +12,10 @@ if todo:
         sys.exit("not connected")
     yt.check(CHANNELS[key])
     for _, vid, when in todo:
+        if when == "thumb":
+            yt.set_thumb(vid, os.path.join(HERE, "thumbs", "now", vid + ".jpg"))
+            print(f"::notice::{key} {vid} thumbnail set")
+            continue
         st = yt.status(vid)
         if st["privacyStatus"] != "private":
             print(f"::warning::{vid} is already {st['privacyStatus']}, left alone")
