@@ -1,0 +1,47 @@
+name: Horror thumbnail pictures
+
+on:
+  push:
+    branches: [main]
+    paths: ["horror/thumbs/ask.txt"]
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        channel: [haveli, gaon, highway, train, blackfen]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Anything to draw?
+        id: n
+        run: if grep -q '^${{ matrix.channel }}-' horror/thumbs/ask.txt; then echo "ok=1" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/setup-python@v5
+        if: steps.n.outputs.ok
+        with:
+          python-version: "3.11"
+      - uses: actions/cache@v4
+        if: steps.n.outputs.ok
+        with:
+          path: ~/.cache/huggingface
+          key: lcm-dreamshaper-1
+      - name: Draw
+        if: steps.n.outputs.ok
+        run: |
+          pip install -q torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q numpy opencv-python-headless diffusers==0.32.2 transformers==4.48.3 accelerate==1.3.0 huggingface_hub==0.28.1
+          python horror/try_thumbs.py ${{ matrix.channel }} /tmp/pics
+      - name: Put them on their own branch
+        if: steps.n.outputs.ok
+        run: |
+          git config user.name "horror-bot"
+          git config user.email "booksaar-bot@users.noreply.github.com"
+          git checkout -q --orphan "horror-thumbs-${{ matrix.channel }}"
+          git rm -rqf . && cp /tmp/pics/* .
+          git add -- *.jpg && git commit -qm "Candidates ${{ github.sha }}"
+          git push -qf origin "horror-thumbs-${{ matrix.channel }}"

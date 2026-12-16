@@ -1,0 +1,17 @@
+# Thumbnail pictures to try. One line per story: <story file without .txt> | picture. Push to main: the workflow
+# "Horror thumbnail pictures" draws 8 pictures for each line on the branch horror-thumbs. Save the best one as horror/thumbs/<story>.jpg
+haveli-01 | close up of a pale ghost man in an old turban sitting behind a brass dinner plate, staring at viewer, glowing eyes, candle light from below
+haveli-02 | terrified indian woman trapped behind cracked mirror glass, hands pressed on the glass, pale face, close up, candle light
+haveli-03 | giant old grandfather clock face glowing in the dark, skeletal hand coming out of the clock, close up, amber light
+gaon-01 | close up of a dark hooded ghost with white eyes standing behind a frightened indian village man at night, huge banyan tree
+gaon-02 | close up of an evil scarecrow with a cracked clay pot head, painted eyes and wide stitched grin, moonlit field, fog
+gaon-03 | old black and white group photo of an indian family, tall faceless man with long fingers standing behind them
+highway-01 | terrified man screaming in truck headlights on an empty wet road at night, hands raised, ghost woman behind him, close up
+highway-02 | pale ghost faces pressed against the wet back window of a white taxi at night, close up, red tail lights
+highway-03 | ghost woman with long black hair sitting in the back seat of a car seen in the rear view mirror, close up, blue light
+train-01 | close up of an old indian man ghost with hollow black eyes and white beard sitting in a train seat, staring at viewer
+train-02 | pale hand reaching out from under a train berth toward an open old diary, darkness, close up
+train-03 | ghost station master in an old uniform with no face holding a glowing green lantern, fog, steam engine behind, close up
+blackfen-01 | frightened mother and father at a birthday table with candles staring at the camera, tall dark figure behind them, flash photo
+blackfen-02 | tv weatherman with a distorted melting face and black eyes on an old television screen, static, close up
+blackfen-03 | figure in a creepy paper owl mask with black eye holes on a dark school stage, close up, camcorder flash
