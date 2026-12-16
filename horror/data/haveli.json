@@ -7,7 +7,7 @@
   "file": "haveli-01.txt",
   "auto": true,
   "state": "public",
-  "look": 3,
+  "look": 4,
   "thumb": true
  },
  {
@@ -18,7 +18,7 @@
   "file": "haveli-02.txt",
   "auto": true,
   "thumb": true,
-  "look": 3,
+  "look": 4,
   "state": "private until 2026-12-17T15:00:00Z",
   "up": "2026-12-16T14:48:03+00:00"
  },
@@ -30,7 +30,7 @@
   "file": "haveli-03.txt",
   "auto": true,
   "thumb": true,
-  "look": 3,
+  "look": 4,
   "state": "private until 2026-12-18T15:00:00Z",
   "up": "2026-12-16T15:05:56+00:00"
  }
