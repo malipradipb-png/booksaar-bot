@@ -21,5 +21,17 @@
   "state": "private until 2026-12-18T01:00:00Z",
   "up": "2026-12-16T14:26:11+00:00",
   "look": 3
+ },
+ {
+  "title": "The School Play Had One Extra Child",
+  "core": "A 1994 school play tape shows a child in an owl mask nobody cast. The janitor finds that she was never on stage; she was in the audience, saving seats for the ones who left town.",
+  "id": "SSIkmLWA-i4",
+  "at": "2026-12-18T20:00:00-05:00",
+  "file": "blackfen-03.txt",
+  "auto": true,
+  "thumb": false,
+  "look": 3,
+  "state": "scheduled",
+  "up": "2026-12-16T15:06:04+00:00"
  }
 ]
