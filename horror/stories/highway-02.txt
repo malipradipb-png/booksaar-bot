@@ -1,0 +1,36 @@
+title: टोल की रसीद में एक सवारी ज़्यादा थी
+title_en: Toll Ki Raseed Mein Ek Sawari Zyada
+thumb: सवारी: 8
+look: indian taxi driver, 38, moustache, khaki shirt
+thumb_pic: white taxi alone at a toll booth at night, dark silhouettes of many people sitting inside, rain
+core: Toll receipts count passengers the cab driver cannot see. He takes them home one by one, until the last receipt counts zero, not even him.
+hook: अर्जुन टैक्सी में अकेला है। पर हर टोल की रसीद में सवारियाँ बढ़ती जा रही हैं।
+## सवारी: 1
+uneasy rain P | रात के 2 बजे। टैक्सी में मैं अकेला हूँ। / टोल की रसीद पर लिखा है, 'सवारी: 1'। | taxi driver reading a paper slip at a toll booth, night rain
+quiet hum P | मैं अर्जुन। दूल्हे वालों को छोड़कर ख़ाली गाड़ी लेकर लौट रहा हूँ। / सोचता हूँ, मशीन ने ड्राइवर को ही गिन लिया होगा। | empty back seat of a taxi at night, street lights passing
+quiet rain P | थोड़ी देर पहले सोन नदी के पुल पर रुका था। दो मिनट, बस हाथ-मुँह धोने। / तब से जूते गीले हैं। सूख ही नहीं रहे। | old river bridge at night in rain, broken railing
+uneasy none | अगला टोल। लड़का झुककर पिछली सीट को नमस्ते करता है। / रसीद पर लिखा है, 'सवारी: 4'। | toll booth worker bending to look inside a taxi, night
+uneasy static P | मैं शीशे में देखता हूँ। सीट ख़ाली है। / पर तीनों सीट बेल्ट लगी हुई हैं। | empty taxi back seat with fastened seat belts, dim blue light
+dread hum | गाड़ी भारी चल रही है। / जैसे पूरी भरी हो। | taxi driving slowly on a wet highway at night, low on its wheels
+## सवारी: 8
+uneasy rain | तीसरा टोल। बूथ में एक बूढ़ा आदमी बैठा है। / वह गिनता है। होंठ हिलते हैं। फिर रसीद देता है। 'सवारी: 8'। | old man inside a lit toll booth at night, rain on glass
+dread none P | मैं पूछ ही लेता हूँ, 'बाबा, गाड़ी में कितने लोग हैं?' / वह बोला, '{old_man}आठ। पुल पर रुके थे ना तुम?' | old toll collector leaning out of a booth window, serious face
+uneasy thunder | '{old_man}पिछले साल एक बस उस पुल से गिरी थी। आठ लोग घर नहीं पहुँचे।' / '{old_man}अब जो गाड़ी रुकती है, वे उसी में बैठ जाते हैं।' | broken bridge railing above a dark river, heavy rain
+quiet none | '{old_man}डरो मत। वे बस घर जाना चाहते हैं।' / '{old_man}जहाँ गाड़ी अपने आप धीमी हो, वहाँ दरवाज़ा खोल देना।' | old man's kind face in yellow booth light, rain
+shock static | रेडियो अपने आप चालू हो गया। | glowing car radio in a dark taxi dashboard
+dread whisper | उसमें गाना नहीं था। आठ लोगों के साँस लेने की आवाज़ थी। / फिर एक औरत बोली, '{woman~}भैया, सोनखेड़ा से होकर चलोगे?' | dark taxi interior, radio light, shadows on the back seat
+## एक-एक करके
+uneasy footsteps | सोनखेड़ा के मोड़ पर गाड़ी धीमी हुई। मैंने दरवाज़ा खोला। / बारिश में एक पगडंडी पर पैरों के निशान बनते चले गए। | footprints appearing on a muddy path in rain, taxi light
+quiet knock | दूर एक घर में बत्ती जली। किसी माँ ने दरवाज़ा खोला। / और बिना किसी को देखे, रो पड़ी। | small village house with a lit open door at night, rain
+quiet rain | अगला टोल। 'सवारी: 7'। / फिर भीमपुर। फिर लालगंज। 'सवारी: 5'। 'सवारी: 3'। | row of small paper toll slips on a car dashboard, night
+quiet hum P | मेरा डर जाता रहा। मैं उनसे बातें करने लगा। / हर दरवाज़े पर कहता, 'सँभलकर जाना।' | taxi driver smiling faintly at his mirror, night road
+uneasy none P | आख़िरी सवारी एक बच्चा था। उसने उतरकर शीशा खटखटाया। / '{child}अंकल, आपको घर कौन छोड़ेगा?' | small fogged handprint on a taxi window, night
+## सवारी: 0
+uneasy rain P | मैं हँसा, 'मेरा घर पास ही है।' / वह बच्चा मेरे जूते देख रहा था। गीले जूते। | wet old shoes on the floor of a taxi, water dripping
+uneasy horn P | सुबह होने वाली थी। आख़िरी टोल आया। / मैंने पैसे बढ़ाए। लड़के ने हाथ नहीं बढ़ाया। | toll booth at dawn in fog, worker looking away
+dread none | वह मेरे आर-पार देख रहा था, ख़ाली सड़क की तरफ़। / मशीन से अपने आप एक रसीद निकली। | toll machine printing a paper slip by itself, dawn fog
+shock heartbeat | 'सवारी: 0।' | blank paper slip lying on a wet road, cold light
+dread none P | ड्राइवर भी नहीं। / और मुझे याद आया कि पुल पर रेलिंग टूटी हुई थी। ताज़ा टूटी हुई। | freshly broken bridge railing at night, tyre marks, rain
+dread thunder P | मैं हाथ-मुँह धोने नहीं उतरा था। / मुझे पुल से वापस गाड़ी में बैठना याद ही नहीं। | taxi headlights glowing under dark river water
+quiet hum | आज रात 2 बजे पुल पर एक गाड़ी रुकी है। सफ़ेद टैक्सी। / मैं पीछे बैठ गया हूँ। मुझे भी घर जाना है। | white taxi stopped on a foggy bridge at night, rain
+dread static | उसकी रसीद पर लिखा आएगा, / 'सवारी: 1'। | small paper slip on a toll booth counter, night rain

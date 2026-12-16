@@ -1,0 +1,34 @@
+title: बर्थ के नीचे वाली डायरी में मेरा नाम था
+title_en: Berth Ke Neeche Wali Diary
+thumb: मत पढ़ना
+look: indian woman, 28, grey jacket, backpack
+thumb_pic: old leather diary lying open on a train berth, green fluorescent light, dark shadow of a person above it
+core: A diary under the berth has already written everything the passenger does tonight. To get off she must write the next person's night, and the next person is whoever is listening.
+hook: डायरी में वह सब लिखा था जो आप आज रात करने वाली हैं। आख़िरी पन्ने पर बस एक लाइन थी।
+## धूलपुर
+uneasy train P | आपको बर्थ के नीचे एक डायरी मिलती है। / पहली लाइन है, 'उसे बर्थ के नीचे एक डायरी मिलती है।' | woman picking up an old diary from under a train berth
+quiet hum P | आप हँसती हैं। रात के साढ़े बारह बजे हैं। डिब्बे में आप अकेली हैं। / आप पन्ना पलटती हैं। | woman sitting alone on a train berth at night, reading
+uneasy none | 'वह हँसती है। फिर पन्ना पलटती है।' / स्याही अब भी गीली है। | close view of old handwriting in a diary, wet ink, green light
+uneasy horn | 'अब धूलपुर आएगा। कोई नहीं उतरेगा।' / खिड़की के बाहर पीला बोर्ड निकलता है। धूलपुर। कोई नहीं उतरता। | yellow station board in fog through a train window, night
+uneasy none P | आप डायरी बंद करके दूर फेंक देती हैं। / वह खुली हुई गिरती है। 'वह इसे फेंकती है।' | diary lying open on the floor of a dark train compartment
+dread heartbeat | उसके नीचे एक और लाइन है। / 'ठीक दस सेकंड बाद वह पीछे मुड़ेगी।' | dark empty train corridor seen from a berth, green light
+## मोतीबाग़
+silence none P | आप ठान लेती हैं कि नहीं मुड़ेंगी। / आठ। नौ। | woman sitting stiffly on a train berth, eyes wide, dim light
+shock knock | पीछे किसी ने दस्तक दी। | train compartment door with a dark shape behind frosted glass
+dread none P | आप मुड़ गईं। वहाँ कोई नहीं था। / डायरी में लिखा था, 'दस्तक मैंने दी थी। माफ़ करना।' | empty train doorway, flickering green tube light
+uneasy whisper | आप पहली बार लिखाई को ध्यान से देखती हैं। हर कुछ पन्नों बाद लिखाई बदल जाती है। / कोई गोल लिखता था, कोई तिरछा, कोई काँपते हाथ से। | old diary pages with many different handwritings, dim light
+uneasy none | हर हिस्से के ऊपर एक सीट नंबर था। एक तारीख़। और एक नाम। / सबसे नए हिस्से पर आपका। | diary page with a date and seat number, green light
+uneasy footsteps P | आप टिकट चेकर को ढूँढने निकलती हैं। डिब्बे के बाद डिब्बा ख़ाली है। / सातवें डिब्बे में वह बैठा है। सामने बहुत सारी क़लमें रखी हैं। | ticket checker sitting alone at a small table full of pens
+## नीलघाटी
+uneasy none P | आप डायरी आगे करती हैं। 'यह किसने लिखी?' / '{old_man}आपसे पहले वाले यात्री ने। अब आपकी बारी है।' | old ticket checker in a black coat, pen in hand, dim light
+dread none | '{old_man}हर यात्री अगले यात्री की रात लिखता है।' / '{old_man}लिख दीजिए, तो अगले स्टेशन पर उतर जाएँगी।' | fountain pen lying on an empty diary page, green light
+uneasy none P | आप पूछती हैं, 'और न लिखूँ तो?' / वह खिड़की की तरफ़ इशारा करता है। | ticket checker pointing at a dark train window
+dread whisper | काँच पर बहुत सारे चेहरे हैं। डिब्बे के अंदर की तरफ़। / '{old_man~}इन्होंने मना किया था।' | many pale faces reflected in a dark train window
+uneasy hum P | आप क़लम उठाती हैं। आप किसी को डराना नहीं चाहतीं। / आप लिखती हैं, 'वह आराम से सोएगा, और घर पहुँच जाएगा।' | woman writing in a diary in a train, tears, dim light
+dread none | स्याही काग़ज़ पर ठहरती नहीं। शब्द मिट जाते हैं। / '{old_man}सच लिखिए। यह ट्रेन घर नहीं जाती।' | ink fading away from a diary page, green light
+## आख़िरी पन्ना
+quiet horn P | तो आपने वही लिखा जो आपके साथ हुआ था। शुरू से। / बर्थ। डायरी। दस्तक। चेहरे। | woman writing quickly by a train window at night
+quiet train P | आख़िरी लाइन पूरी होते ही ट्रेन धीमी हो गई। दरवाज़ा खुला। / बाहर आपका अपना शहर था। | open train door, city lights in fog, night
+uneasy footsteps | उतरते हुए आपने चेकर से पूछा, 'अगला यात्री कौन है?' / उसने डायरी बंद नहीं की। उसे उलटा करके रख दिया, पन्ने बाहर की तरफ़। | open diary placed face outward on a table, dark background
+dread none | '{old_man}जो इस वक़्त यह सुन रहा है।' / और उसने सीधे आपकी तरफ़ देखा। | ticket checker staring straight at the viewer, green light
+dread whisper | आपकी वाली लाइन अभी लिखी जा रही है। 'उसने कहानी आख़िर तक सुनी।' / '{female~}ठीक दस सेकंड बाद वह पीछे मुड़ेगा।' | diary page in darkness with one fresh line of ink

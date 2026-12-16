@@ -1,0 +1,35 @@
+title: बिजूका रोज़ रात घर के पास आ रहा था
+title_en: Bijuka Roz Paas Aa Raha Tha
+thumb: बिजूका चलता है
+look: young indian farmer, 24, white vest, checked cloth on shoulder
+thumb_pic: scarecrow with a clay pot head and a drawn face standing in a moonlit field, fog, close
+core: A farmer thinks the scarecrow is creeping toward his house each night and burns it, then learns it was standing guard against what lives in the field.
+hook: बिजूका रोज़ रात एक क़दम आगे आ जाता था। रमेश ने उसे जला दिया। दादाजी ने राख देखकर बस इतना पूछा: अब वहाँ कौन खड़ा होगा?
+## बिना चेहरे वाला
+uneasy wind | हमारे खेत के बिजूके का चेहरा नहीं था। / दादाजी का हुक्म था कि कभी बनाना भी मत। | scarecrow with a blank clay pot head in a dark field
+quiet crickets P | मैं रमेश। शहर से पढ़कर लौटा था, ऐसी बातों पर हँसता था। / एक शाम मैंने कोयला लिया और मटके पर दो आँखें बना दीं। | young man drawing eyes on a clay pot scarecrow at dusk
+quiet none | एक मुँह भी बनाया। थोड़ा टेढ़ा, हँसता हुआ। / वह खेत के बिल्कुल आख़िर में खड़ा था, गन्ने की तरफ़ पीठ करके। | scarecrow at the far end of a field, tall sugarcane behind
+uneasy none P | सुबह वह बीस क़दम आगे खड़ा था। / मैंने सोचा, भाई ने मज़ाक़ किया है। | scarecrow standing in the middle of a misty field, morning
+uneasy wind | दूसरी सुबह वह खेत के बीच में था। तीसरी सुबह, मेड़ पर। / उसके पीछे मिट्टी में घिसटने का निशान था। | long drag mark in the mud of a field, dawn fog
+## घिसटने का निशान
+uneasy none P | मैंने भाई से पूछा। वह डर गया। / '{man}मैं तो सूरज डूबने के बाद खेत में जाता ही नहीं।' | two young men talking beside a field, evening, fog
+uneasy crickets P | उस रात मैं छत पर जागता रहा। टॉर्च खेत पर टिकाए रखी। / बारह बजे तक वह हिला भी नहीं। | man on a mud house roof with a torch looking at a dark field
+dread none | मैंने पलक झपकी। / वह दस क़दम पास था, और उसका मुँह हमारे घर की तरफ़ नहीं था। | scarecrow seen from behind in moonlight, facing the sugarcane
+dread footsteps | तब मैंने इस बात पर ध्यान नहीं दिया। / काश दिया होता। | dark sugarcane field at night, stalks bending
+uneasy none P | चौथी सुबह वह हमारे आँगन में था। / दरवाज़े से तीन हाथ दूर। दोनों हाथ फैलाए हुए। | scarecrow with arms spread standing in the courtyard of a mud house
+dread heartbeat | माँ ने रोना शुरू कर दिया। '{woman}यह हमें लेने आया है।' / मैं मिट्टी का तेल ले आया। | frightened woman at the door of a mud house, scarecrow outside
+## आग
+dread wind P | मैंने उसे वहीं जला दिया। / मटका आग में चटका, पर वह हँसता हुआ मुँह आख़िर तक बना रहा। | burning scarecrow in a village courtyard at night, flames
+quiet footsteps | दादाजी दो दिन से बाहर थे। वह उसी शाम लौटे। / उन्होंने राख देखी, और लाठी उनके हाथ से छूट गई। | old man staring at ashes in a courtyard, dusk
+uneasy none | '{old_man}किसने जलाया?' मैंने कहा, 'मैंने। वह घर में घुसने वाला था।' / दादाजी ने राख को छुआ। '{old_man}घुसने नहीं। रोकने।' | old man kneeling beside ashes, smoke, evening light
+dread none | '{old_man}उसकी पीठ किधर थी, रमेश?' / मुझे याद आया। पीठ हमेशा हमारी तरफ़ थी। | memory of a scarecrow from behind with arms spread, fog
+dread whisper | '{old_man}वह गन्ने वाले को देखता था। वह एक क़दम आगे आता, तो यह एक क़दम पीछे हटता।' / '{old_man~}हमारे सामने, हाथ फैलाकर।' | tall thin dark figure standing between sugarcane stalks at night
+uneasy none P | मैंने पूछा, 'तो चेहरा बनाने से मना क्यों किया था?' / '{old_man}बिना चेहरे के वह डरता नहीं था। तूने उसे आँखें दे दीं।' | clay pot face with charcoal eyes lying broken in ashes
+## पाँचवीं रात
+silence crickets | सूरज डूब गया। खेत में एक भी झींगुर नहीं बोला। / गन्ने के बीच एक रास्ता बना हुआ था। | path flattened through tall sugarcane, dusk, fog
+uneasy footsteps | रास्ता खेत पार करके हमारे आँगन तक आता था। / मिट्टी पर पैरों के निशान थे। उँगलियाँ पीछे की तरफ़। | strange footprints in mud leading to a mud house, moonlight
+dread heartbeat | दादाजी ने अपनी सफ़ेद पगड़ी उतारी, और राख से माथा पोंछा। / '{old_man}अंदर जाओ। दरवाज़ा मत खोलना।' | old man standing in a courtyard at night holding a stick
+dread creak P | हम रात भर अंदर बैठे रहे। बाहर कोई आवाज़ नहीं हुई। / सुबह मैंने दरवाज़ा खोला। | wooden door of a mud house opening, morning fog outside
+silence none | दादाजी दरवाज़े से तीन हाथ दूर खड़े थे। हमारी तरफ़ पीठ करके। / दोनों हाथ फैलाए हुए। | old man seen from behind with arms spread in foggy courtyard
+dread wind | मैंने उनका कंधा छुआ। / अंदर सिर्फ़ सूखी घास थी। | scarecrow in an old man's clothes, dry straw, morning fog
+dread whisper P | अब वह हमारे खेत के आख़िर में खड़े रहते हैं। / और मैं किसी को उनका चेहरा नहीं बनाने देता। | scarecrow with a turban at the far end of a field at dusk

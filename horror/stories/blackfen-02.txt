@@ -1,0 +1,36 @@
+title: The 3 AM Weather Report Knew Our Names
+title_en:
+narrator: female
+thumb: CHANNEL 6, 3 AM
+look: woman, 29, short dark hair, headset, denim jacket
+thumb_pic: 1980s weatherman with a blurred face standing before a weather map on an old television, green static
+core: A local TV station's 3 AM forecast predicts what happens to named townspeople. The studio is empty. The last forecast explains why Blackfen is on no map.
+hook: At 3 AM, Channel 6 in Blackfen aired a weather report. We did not have a weatherman.
+## Sign-off
+uneasy static | In 1989, Channel 6 in Blackfen aired a weather report every night at 3 AM. / We did not have a weatherman. | old tv studio control room at night, small monitors glowing
+quiet hum P | I was the night engineer. Carol, headset, bad coffee. / My job was to play the sign-off tape at two and go home at six. | woman with headset at a tv control desk, 1980s, night
+quiet static | One night the sign-off ended, and the picture came back by itself. / A man in a brown suit. A map of our county. | weatherman in a brown suit before a county map, blurry tv
+uneasy none | '{man}Light fog on the marsh road,' he said. / '{man}Mr. Pruitt will leave his gate open.' | television screen with a weatherman and map, static lines
+quiet none P | I laughed. I thought somebody was pulling my leg. / In the morning, Pruitt's cows were all over the highway. | cows standing on a foggy country road at dawn
+## Forecasts
+uneasy hum | The next night he was back. Same suit. / '{man}Rain by four. The Hendersons will stop speaking to each other.' | blurry weatherman pointing at a map on old tv, green tint
+uneasy wind | '{man}Wind from the east. Mrs. Alder will hear her husband on the stairs.' / Mrs. Alder had been a widow for nine years. | dark wooden staircase in an old house at night
+uneasy none P | I taped every one of them. I wrote down every line. / He was never wrong. Not about the rain, and not about the people. | woman writing in a notebook beside a vhs recorder, night
+uneasy footsteps P | Our only studio was at the end of the hall. / On the sixth night, while he was on the air, I walked down to it. | long dark hallway in a tv station, one door at the end
+dread heartbeat P | The red light over the door was on. / I could hear him through the wall. '{man~}Clearing by morning.' | red on-air light above a studio door in the dark
+shock none | I opened the door. | open studio door, black empty room beyond
+dread none P | No lights. No map. Two inches of black water on the floor. / And one clean, dry spot, the size of a man's shoes. | flooded dark tv studio, still black water, empty
+## Local conditions
+uneasy static P | When I got back to my desk, he had stopped talking. / He was waiting for me to sit down. | weatherman on a monitor staring silently, dark control room
+dread none | '{man}And now, local conditions,' he said. / '{man}Temperature in the control room, sixty-one and falling.' | old thermometer on a dark wall, green monitor light
+dread whisper | '{man~}Carol will try the power switch.' / My hand was already on it. | dark power panel with big switches in a tv station
+uneasy hum P | I pulled it anyway. Every machine in the building died. / He didn't. | one glowing tv monitor in a completely dark room
+uneasy knock | Then the phones started. Every line at once. / People all over town, with their sets unplugged, asking why he was in their living rooms. | old telephones with blinking lights on a desk at night
+dread none | I asked one of them what he was saying. / She said, '{old_woman}He's just reading our names, dear. He's almost at the end.' | old woman sitting before a glowing unplugged television
+## Extended outlook
+quiet static | At 3:40 he turned to the map. / He took a cloth from his pocket. | weatherman with a cloth before a county map, blurry tv
+dread none | He wiped off the marsh road. Then the school. Then Main Street. / He was careful about it, like a man cleaning a window. | weather map with large empty white areas, tv static
+silence none P | Through the window behind me, the streetlights went out. / In the same order. | dark small town street seen from a window, lights going out
+uneasy wind P | I took my tapes and drove. I did not look in the mirror. / At the county line there is a sign. It used to say, 'Blackfen, 4 miles.' | car on a foggy road at night passing a road sign
+dread none P | It was blank. / I have asked three libraries and the state. Nobody remembers a town. | blank road sign in fog on an empty country road
+dread static | All I have left is the last tape. He looks straight into the camera, and he smiles. / '{man~}Tomorrow, clear skies. And Carol will tell someone about us.' | smiling weatherman with blurred eyes on old tv, static

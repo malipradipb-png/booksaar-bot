@@ -1,0 +1,35 @@
+title: यह आईना एक दिन पीछे चलता है
+title_en: Aaina Jo Ek Din Peeche Hai
+narrator: female
+thumb: आईने में कौन?
+look: indian woman, 34, plain blue saree, hair tied, notebook
+thumb_pic: tall old carved mirror in a dark haveli room, a frightened woman looking out from inside the glass, candle light
+core: A haveli mirror shows the room one day late. A valuer leaves, but the next day the mirror shows she never came home yesterday, so something else did.
+hook: उस आईने में सब कुछ दिखता है, बस एक दिन देर से। तीसरे दिन उसमें मेरे पीछे कोई खड़ा था।
+## पुराना सामान
+uneasy none P | मैंने आईने के सामने हाथ उठाया। / आईने वाली मैं चुपचाप खड़ी रही। | woman raising a hand before a tall old mirror, candle light
+quiet none P | मेरा नाम मीरा है। मैं पुराने सामान की क़ीमत लगाती हूँ। / चंदनगढ़ की हवेली बिकने वाली थी, और मुझे तीन दिन का काम मिला था। | woman with a notebook walking into an old haveli hall
+quiet footsteps | चाबियाँ एक बूढ़े चौकीदार के पास थीं। उसने हर कमरा खोला। / आख़िरी कमरे पर रुककर बोला, '{old_man}यहाँ का आईना रात को ढक देना।' | old watchman with a big ring of keys in a dark corridor
+uneasy creak | कमरे में एक ही चीज़ थी। दीवार जितना ऊँचा आईना। / उसमें खिड़की पर धूप थी। जबकि बाहर बारिश हो रही थी। | huge carved mirror in an empty old room, rainy window
+uneasy none P | मैंने अपनी कॉपी मेज़ पर रखी। आईने की मेज़ ख़ाली रही। / मैं दस मिनट खड़ी रही। आईने में मैं आई ही नहीं। | empty old room reflected in a tall mirror, nobody there
+quiet wind P | मैंने सोचा, काँच पर कोई पुरानी तस्वीर चढ़ी होगी। / उस रात मैं उसे ढकना भूल गई। | woman leaving a dark room with a lantern, mirror behind her
+## एक दिन देर से
+uneasy none P | दूसरे दिन मैं फिर उसी कमरे में गई। / आईने में मैं थी। कॉपी मेज़ पर रखती हुई। कल की तरह। | woman seen inside a mirror putting a notebook on a table
+uneasy none P | आज मेरी साड़ी नीली थी। आईने में हरी थी। / कल मैंने हरी पहनी थी। | woman in green saree inside an old mirror, candle light
+quiet none | अब बात समझ में आई। आईना ख़राब नहीं था। / वह बस एक दिन पीछे चल रहा था। | tall mirror with sunlight inside it, dark room around
+uneasy none P | मैं हँस पड़ी। ऐसी चीज़ की कोई क़ीमत नहीं लगा सकता। / मैं शाम तक वहीं बैठी कल की मीरा को देखती रही। | woman sitting on the floor before a huge mirror, evening light
+dread heartbeat | कल शाम सात बजे मैं कमरे से निकली थी। आईने वाली मैं भी निकली। / पर कमरा ख़ाली नहीं हुआ। | empty dark room in a mirror, shadow in the corner
+dread whisper | पर्दे के पीछे से एक औरत निकली। / उसने मेरी कॉपी उठाई, और मेरी तरह चलकर देखने लगी। | woman with hidden face stepping out from behind a curtain
+## तीसरा दिन
+uneasy footsteps P | मैंने चौकीदार को पकड़ा। 'आईने में कौन रहता है?' / वह बोला, '{old_man}वही, जिसके लिए चादर डालते हैं, बेटी।' | old watchman with a lantern, worried face, dark corridor
+dread none | '{old_man~}एक रात खुला छोड़ो, तो वह तुम्हारी चाल सीखती है।' / '{old_man~}दूसरी रात खुला छोड़ो, तो तुम्हारी आवाज़।' | old man whispering beside a burning lamp, deep shadows
+dread thunder P | मैंने दो रातें छोड़ी थीं। / मैं भागकर ऊपर गई और आईने पर चादर डाल दी। | woman throwing a white sheet over a tall mirror, lightning
+shock none | चादर के नीचे से किसी ने दस्तक दी। | white sheet over a mirror with the shape of a hand pressing from inside
+dread knock P | अंदर से मेरी ही आवाज़ आई। '{female~}चादर हटाओ। बाहर वाली मैं नहीं हूँ।' / मैंने बैग उठाया और उसी रात घर लौट आई। | haveli gate at night in heavy rain, woman running away
+## घर
+quiet none P | घर पहुँचकर मैंने सबसे पहले अपने आईने में हाथ हिलाया। / आईने ने हाथ हिलाया। मैं रो पड़ी। | woman touching a small bathroom mirror, relieved, soft light
+quiet none P | मेरे पति रसोई से बाहर आए। वह हैरान थे। / '{man}तुम फिर से बैग लेकर कहाँ जा रही हो?' | man standing at a kitchen door of a small home, warm lamp
+uneasy none | मैंने कहा, 'जा नहीं रही, अभी तो लौटी हूँ।' / उन्होंने कहा, '{man}मीरा, तुम कल शाम ही लौट आई थीं।' | husband and wife facing each other in a dim living room
+dread heartbeat | '{man}तुमने खाना बनाया। हमने साथ खाया।' / '{man}बस तुमने घर के सारे आईने ढक दिए।' | hallway of a small house, mirrors covered with white sheets
+silence none P | रसोई में बर्तन रखने की आवाज़ आई। / हम दोनों तो यहीं खड़े थे। | dark kitchen doorway at the end of a hallway
+dread whisper | फिर किसी ने मेरी आवाज़ में पुकारा, / '{female~}सुनो, खाना लग गया है। बाहर कौन आया है?' | woman in blue saree standing in a dark kitchen, face hidden
