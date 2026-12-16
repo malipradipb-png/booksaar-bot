@@ -1,0 +1,36 @@
+title: मेले में फ़ोटो खिंचवाई, एक आदमी ज़्यादा निकला
+title_en: Mele Ki Photo Mein Ek Aur Aadmi
+thumb: यह कौन है?
+look: indian village woman, 26, red saree, nose ring
+narrator: female
+thumb_pic: old torn group photograph of an indian village family, one tall dark figure standing behind them, charcoal
+core: A man appears in a family fair photo. Each print he stands nearer, with his hand on whoever will vanish. Cutting him out only moves him to the place behind the photographer.
+hook: फ़ोटो में हम पाँच थे। धुलकर आई तो छह निकले। और छठे का हाथ मेरी सास के कंधे पर था।
+## पाँच लोग
+uneasy none | हमने पाँच लोगों की फ़ोटो खिंचवाई थी। / धुलकर आई, तो उसमें छह थे। | old black and white group photo of a village family
+quiet crickets P | मैं गौरी। यह माघ के मेले की बात है। / सास, ससुर, मेरे पति, देवर और मैं। पहली बार सब साथ खड़े हुए थे। | village fair at dusk, small photo tent with a painted curtain
+quiet none | फ़ोटो वाला अजीब आदमी था। काले कपड़े के अंदर से बोला, / '{man}थोड़ा पास आइए। पीछे वाले भाई साहब, आप भी।' | old wooden box camera on a tripod under a black cloth
+uneasy none P | हम हँसे। पीछे तो कोई था ही नहीं। / बस कपड़े का पर्दा था, जिस पर ताजमहल बना था। | painted cloth backdrop in a small tent, lamp light
+uneasy whisper | फ़ोटो में वह हमारे पीछे खड़ा था। बहुत लंबा। / चेहरा धुँधला, और एक हाथ सास के कंधे पर। | tall blurred figure behind a seated old woman, old photo
+quiet wind | ससुर जी बोले, '{old_man}फ़ोटो वाले की ग़लती है।' / और उसे दीवार पर टाँग दिया। | framed photograph hanging on a mud wall, oil lamp
+## हाथ किस पर है
+uneasy none | सातवें दिन सास खेत से नहीं लौटीं। / उनकी चप्पल मेड़ पर मिली। दोनों साथ-साथ रखी हुई। | pair of old slippers on a field path, evening fog
+dread heartbeat P | मैं दीया लेकर फ़ोटो के सामने गई। सास उसमें नहीं थीं। / उनकी जगह ख़ाली थी, और वह आदमी थोड़ा आगे आ गया था। | woman holding an oil lamp before a framed photo on a wall
+uneasy none | अब उसका हाथ ससुर जी के कंधे पर था। / मैंने पति को दिखाया। उनका गला सूख गया। | old photo with a long dark hand on an old man's shoulder
+dread wind | हमने ससुर जी को कमरे में बिठाया। दरवाज़े पर हम तीनों बैठे। / सुबह कमरा अंदर से बंद था, और ख़ाली। | empty cot in a closed mud room, morning light
+dread whisper P | फ़ोटो में अब तीन लोग बचे थे। / और उस आदमी का चेहरा साफ़ होने लगा था। | old group photo with empty spaces, blurred tall figure
+uneasy footsteps P | अगला हाथ मेरे देवर पर था। / हम उसी रात फ़ोटो लेकर फ़ोटो वाले को ढूँढने निकले। | two people walking at night with a lantern on a village path
+## फ़ोटो वाला
+quiet wind | मेला उठ चुका था। मैदान में एक ही तंबू बचा था। / वह अंदर बैठा लेंस पोंछ रहा था। | single lit tent in an empty dark field, fog
+uneasy none P | मैंने फ़ोटो उसके सामने रखी। 'यह कौन है?' / '{man}जिसे किसी ने फ़ोटो में नहीं बुलाया, उसने ख़ुद जगह बना ली।' | photographer in shadows cleaning a camera lens, lamp
+uneasy none | '{man}वह हर मेले में आता है। उसे बस एक परिवार चाहिए।' / '{man}जगह भर जाए, तो रुक जाता है।' | old photographs of families hanging on a string, dim lamp
+dread heartbeat | तंबू की हर फ़ोटो में वह था। / कहीं अकेला, कहीं किसी ख़ाली कुर्सी के पीछे। | many old photos with the same tall dark figure
+uneasy none P | मैंने क़ैंची उठाई और उसे फ़ोटो से काट दिया। / टुकड़ा दीये में जला दिया। | piece of an old photograph burning in an oil lamp flame
+silence none | फ़ोटो वाला पीछे हट गया। / '{man}काटने से वह मरता नहीं, बहन। फ़ोटो से बाहर आ जाता है।' | frightened photographer stepping back in a tent, shadows
+## छठा आदमी
+dread footsteps P | हम घर की तरफ़ चले। आगे पति, बीच में देवर, पीछे मैं। / चाँदनी में ज़मीन पर परछाइयाँ पड़ रही थीं। | three people walking on a moonlit village path, long shadows
+dread none P | मैंने गिनीं। / चार। | four long shadows on a moonlit path, charcoal
+uneasy crickets P | किसी ने पीछे मुड़कर नहीं देखा। घर पहुँचकर हमने दरवाज़ा बंद किया। / वह अंदर ही था। वह बस एक कोने में बैठ गया। | tall dark figure sitting quietly in a corner of a mud house
+quiet none P | अब तीन साल हो गए। उसने किसी को नहीं छुआ। / मैं रोज़ पाँच थालियाँ लगाती हूँ, और वह चुपचाप खा लेता है। | five brass plates on a mud floor, oil lamp
+uneasy none | कल देवर का रिश्ता पक्का हुआ। घर में ख़ुशी है। / लड़की वाले कह रहे थे, शादी में फ़ोटो ज़रूर खिंचवाएँगे। | village wedding decorations on a mud house at night
+dread whisper | कोने से पहली बार उसकी आवाज़ आई। / '{man~}थोड़ा पास आइए।' | tall dark figure standing up in the corner of a room

@@ -1,0 +1,35 @@
+title: इस हवेली में रात को 13 घंटियाँ बजती थीं
+title_en: Raat Ko 13 Ghantiyan
+thumb: तेरहवीं घंटी
+look: indian man, 45, grey beard, watchmaker, small leather bag, waistcoat
+thumb_pic: huge old grandfather clock in a dark haveli hall with thirteen on its dial, candle light, long shadow
+core: A watchmaker repairs a haveli clock that strikes thirteen. The thirteenth stroke holds an extra hour where the dead family lives, and his repair lets that hour out.
+hook: घड़ी रात बारह बजे तेरह बार बजती थी। सबने कहा ख़राब है। घड़ीसाज़ ने उसे ठीक कर दिया, और यही ग़लती थी।
+## ख़राब घड़ी
+uneasy bell | हवेली की घड़ी रात बारह बजे तेरह बार बजती थी। / मुझे उसे ठीक करने के पैसे मिले थे। | huge old grandfather clock in a dark haveli hall, candles
+quiet none P | मैं इमरती लाल, घड़ीसाज़। तीस साल में ऐसी घड़ी नहीं देखी थी। / मालिक नया था। उसे हवेली में होटल खोलना था। | watchmaker with a leather bag looking up at a tall clock
+quiet creak P | मैंने घड़ी का पल्ला खोला। अंदर एक भी पुर्ज़ा ख़राब नहीं था। / बस एक दाँता ज़्यादा था। किसी ने जान-बूझकर जोड़ा था। | brass gears inside an old clock, candle light, close view
+uneasy none | उस दाँते पर बारीक अक्षरों में खुदा था, / 'इसे मत निकालना।' | tiny engraved letters on an old brass gear
+uneasy footsteps | रसोइए ने मुझसे कहा, '{old_man}बारह के बाद वाली घंटी पर अपनी जगह से मत हिलना।' / '{old_man}जब तक घड़ी चुप न हो जाए।' | old cook with a lamp in a haveli kitchen, worried
+quiet none P | मैं रात को हॉल में ही रुक गया। सुनना चाहता था कि तेरहवीं घंटी कैसी है। / ग्यारह बजकर उनसठ मिनट। | watchmaker sitting on a chair before a tall clock at night
+## तेरहवीं घंटी
+uneasy bell P | घंटियाँ शुरू हुईं। मैं गिनता गया। / दस। ग्यारह। बारह। | swinging brass pendulum in the dark, candle light
+silence none | फिर सब रुक गया। मोमबत्ती की लौ तक। / पंखे से गिरता हुआ एक पत्ता हवा में ठहर गया। | candle flame frozen still, dry leaf hanging in the air
+shock bell | तेरह। | clock dial glowing in complete darkness
+dread footsteps | हॉल में लोग थे। पुराने कपड़ों में, खाना खाते हुए। / बच्चे मेज़ के नीचे खेल रहे थे। | ghostly family in old royal clothes dining in a haveli hall
+uneasy none P | किसी ने मुझे नहीं देखा। मैं साँस रोके बैठा रहा। / फिर घर की मालकिन ने सिर उठाया, और मेरी कुर्सी की तरफ़ देखा। | elegant old woman at a long table looking toward the viewer
+dread whisper | '{old_woman~}आज कोई बैठा है वहाँ।' / और मोमबत्ती की लौ फिर हिलने लगी। हॉल ख़ाली था। | empty dark haveli hall with a long table, one candle
+## मरम्मत
+quiet none P | सुबह मैंने मालिक को सब बताया। वह हँसा। / '{man}दाँता निकाल दो। मेहमान तेरह घंटियाँ नहीं सुनेंगे।' | rich man in a suit laughing in a haveli hall, morning
+uneasy creak P | मैं मना कर सकता था। पर मुझे अपनी बेटी की फ़ीस भरनी थी। / मैंने दाँता निकाल लिया। | hand tool and one brass gear on a cloth, candle light
+quiet bell | उस रात घड़ी ने ठीक बारह बजाए। / मालिक ने ताली बजाई। रसोइया रोने लगा। | old cook crying beside a tall clock, night
+uneasy none | रसोइए ने कहा, '{old_man}वह घड़ी ख़राब नहीं थी, बाबू। ताला थी।' / '{old_man}पूरा दिन उनका एक घंटा उस घंटी में बंद रहता था।' | old man touching a tall clock, sad face, lamp light
+dread heartbeat P | मैंने पूछा, 'और अब वह घंटा कहाँ है?' / उसने हॉल की तरफ़ इशारा किया। | dark doorway of a haveli hall, warm light inside
+dread footsteps | खाने की मेज़ लगी हुई थी। बच्चे खेल रहे थे। / इस बार मोमबत्ती की लौ हिल रही थी। | ghostly family at a long dining table, flickering candles
+## खुला घंटा
+uneasy none P | मैं भागकर घड़ी के पास गया। दाँता वापस लगाना चाहा। / वह मेरी जेब में नहीं था। | empty palm in candle light before an old clock
+dread whisper | मेज़ के नीचे से छोटी लड़की निकली। दाँता उसके हाथ में था। / '{child~}अब हम वापस नहीं जाएँगे।' | small ghost girl in old clothes holding a brass gear
+uneasy none | मालकिन ने एक कुर्सी खींची। / '{old_woman}बैठिए। घर में अब बहुत समय है।' | old ghost woman offering an empty chair at a long table
+silence none P | मैंने घड़ी देखी। सुइयाँ बारह पर खड़ी थीं। / बाहर सुबह हो ही नहीं रही थी। | clock hands at twelve, black windows, candles
+dread bell | होटल खुल गया है। मेहमान कहते हैं, हॉल में एक घड़ीसाज़ की मूर्ति है। / इतनी असली कि लगता है, अभी पलक झपकेगी। | still man sitting on a chair like a statue beside a tall clock
+dread heartbeat P | मैं झपकता हूँ। / हर तेरह साल में एक बार। | face of a still bearded man in the dark, one tear

@@ -1,0 +1,35 @@
+title: GPS बोला: 500 मीटर बाद पीछे मत देखना
+title_en: GPS Bola Peeche Mat Dekhna
+thumb: पीछे मत देखना
+look: indian man, 29, black jacket, short beard, motorbike helmet in hand
+thumb_pic: glowing phone map on a car dashboard showing a road into black empty space, night rain, blue light
+core: A GPS voice leads a lost driver with strange warnings. He thinks it is the danger; it is the last driver who died there, and the danger is using his friend's voice.
+hook: रास्ता बंद था, तो रोहन ने नया रास्ता चुना। फिर GPS ने वह कहा जो GPS नहीं कहता।
+## नया रास्ता
+uneasy hum | रात के 1:15। फ़ोन का GPS कहता है, / '{woman}500 मीटर बाद, पीछे मत देखना।' | phone with a glowing map on a car dashboard at night
+quiet rain P | मैं रोहन। घर 90 किलोमीटर दूर है। मेन हाईवे पर पेड़ गिरा है। / मैप ने एक छोटा रास्ता दिखाया, तो मैं मुड़ गया। | car turning into a narrow dark forest road, rain
+quiet none P | मुझे लगा, मैंने ग़लत सुना। मैं आवाज़ बढ़ाता हूँ। / '{woman}सीधे चलते रहिए। शीशा ऊपर कर लीजिए।' | finger near a phone screen in a dark car, blue light
+uneasy none P | मैं शीशा ऊपर करता हूँ। / उसी पल बाहर से काँच पर उँगलियाँ फिसलती हैं। | long finger marks on a wet car window at night
+dread heartbeat | '{woman}धन्यवाद। अब मत रुकिए।' / रफ़्तार 60 है। किसी की उँगलियाँ काँच तक कैसे पहुँचीं? | car speeding on a dark forest road, headlights, rain
+uneasy static P | मैं फ़ोन बंद करने की सोचता हूँ। / '{woman}मुझे बंद मत कीजिए, रोहन।' | phone screen lighting a scared driver's face, night
+## रोहन
+dread none P | मैंने फ़ोन में अपना नाम कभी नहीं डाला। / मैं नेटवर्क देखता हूँ। बीस मिनट से सिग्नल है ही नहीं। | phone with no signal in a dark car, blue glow
+uneasy rain | मैप पर सड़क ख़त्म हो जाती है। आगे सिर्फ़ काला है। / हमारा छोटा नीला तीर काले में चल रहा है। | small blue arrow on a black empty map screen
+uneasy none | तभी फ़ोन बजता है। स्क्रीन पर नाम है, 'विकी'। मेरा सबसे पुराना दोस्त। / बिना सिग्नल के। | ringing phone glowing on a car dashboard, rain outside
+quiet none P | मैं उठाता हूँ। विकी हाँफ रहा है। / '{man}भाई, GPS मत सुन! वह तुझे फँसा रही है। गाड़ी रोक!' | scared driver holding a phone to his ear, dark car
+uneasy hum | '{woman}गाड़ी मत रोकिए।' / '{man}रोक दे यार, मैं तेरे पीछे ही हूँ। देख तो!' | headlights of a vehicle far behind in a rear mirror, rain
+dread horn P | पीछे सच में दो बत्तियाँ हैं। वे पलक झपकाती हैं। / गाड़ियों की बत्तियाँ पलक नहीं झपकातीं। | two pale round lights in fog behind a car, like eyes
+## दो आवाज़ें
+uneasy heartbeat P | मैं विकी से पूछता हूँ, 'बता, मेरे स्कूल का नाम क्या था?' / चुप्पी। फिर वह हँसता है। | dark car interior, phone glowing on the seat
+dread whisper | '{man~}पीछे देख, बता दूँगा।' / मेरी गर्दन अपने आप मुड़ने लगती है। | driver's face half turned, terrified, dark background
+shock horn | '{woman}सामने देखिए!' | sharp road bend in headlights, cliff edge, rain
+dread thunder P | मैं स्टीयरिंग घुमाता हूँ। पहिया खाई के किनारे को छूकर निकल जाता है। / नीचे एक गाड़ी पड़ी है। पुरानी। बेल चढ़ी हुई। | old wrecked car covered with vines deep in a ravine
+uneasy none | '{woman}वह मेरी है।' / '{woman}मैंने पीछे देखा था।' | rusted car in a dark forest ravine, rain, blue light
+quiet rain P | मैं कुछ नहीं बोल पाता। वह फिर मशीन जैसी हो जाती है। / '{woman}अगले मोड़ से बाएँ। 4 किलोमीटर में बाहर आ जाएँगे।' | car driving out of a dark forest, faint light ahead
+## बाहर
+uneasy knock | पीछे वाली बत्तियाँ तेज़ हो जाती हैं। छत पर कुछ कूदता है। / विकी की आवाज़ अब फ़ोन से नहीं, छत से आ रही है। | dents in a car roof from inside, dark, rain
+dread whisper | '{man~}रोहन। रोहन। रोहन।' / '{woman}बस 200 मीटर। गाना गाइए। उसकी आवाज़ मत सुनिए।' | car racing toward street lights, dark shape on its roof
+quiet rain P | मैं गला फाड़कर गाता हूँ। और अचानक सड़क चौड़ी हो जाती है। / बत्तियाँ, ट्रक, चाय की दुकान। छत ख़ाली है। | bright highway with trucks and a tea stall at night
+quiet none P | मैं रो रहा हूँ। फ़ोन से आख़िरी बार आवाज़ आती है। / '{woman}आप अपनी मंज़िल पर पहुँच गए हैं।' | man crying at a steering wheel, warm street light
+uneasy static P | मैं कहता हूँ, 'और आप?' / मैप पर एक छोटा नीला तीर मुड़कर वापस काले में चला जाता है। | blue arrow on a phone map turning back into black
+dread hum | पीछे उस रास्ते पर एक और गाड़ी मुड़ रही है। / उसके ड्राइवर का फ़ोन अभी बोलने वाला है। | car turning into a dark forest road, red tail lights

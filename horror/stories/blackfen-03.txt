@@ -1,0 +1,36 @@
+title: The School Play Had One Extra Child
+title_en:
+narrator: male
+thumb: ROW 3, SEAT 9
+look: man, 52, school janitor, grey work shirt, flashlight
+thumb_pic: empty school stage with a painted forest set, one small figure in a paper owl mask standing at the back, vhs
+core: A 1994 school play tape shows a child in an owl mask nobody cast. The janitor finds that she was never on stage; she was in the audience, saving seats for the ones who left town.
+hook: Twenty-two kids were in the 1994 spring play. The tape shows twenty-three. I was the janitor. I swept up the feathers.
+## The spring play
+uneasy none | There were twenty-two children in the 1994 spring play. / Count the owls on the tape, and you get twenty-three. | school stage with children in paper animal masks, vhs
+quiet hum P | I was the janitor at Blackfen Elementary for nineteen years. / I ran the camera that night because nobody else wanted to. | man in a work shirt behind a camcorder in a school gym
+quiet none | It was called 'The Forest at Midnight.' Paper trees. Paper masks. / Foxes on the left, owls at the back. | painted cardboard forest on a small school stage
+uneasy static | Mrs. Weller had made six owl masks. You can hear her counting them backstage. / '{woman}Four, five, six.' Then a long pause. '{woman}Who made this one?' | paper owl masks on a table backstage, dim light
+uneasy none | The seventh owl does not sing. She doesn't dance. / She stands behind the paper trees and looks at the seats. | small child in an owl mask behind cardboard trees
+quiet footsteps P | After the show I swept the stage. Glitter, tape, a shoelace. / And real feathers. Grey ones. | grey feathers on a wooden stage floor, broom, dim light
+## Row three
+uneasy static P | I watched the tape again that summer, when the school was empty. / That's when I saw she wasn't looking at the crowd. She was counting it. | old television playing a school play in an empty classroom
+uneasy none | Her hand moves. One finger for each chair. / She stops at row three, seat nine, and she nods. | rows of folding chairs in a dark school gym
+dread none P | I had the seating chart in my desk. Row three, seat nine was Walter Pruitt. / He moved away that June. No goodbye. Left the lights on. | empty farmhouse at night with every light on, fog
+uneasy hum P | So I found the tape from 1993. / Different play. Different children. Same owl. | stack of old vhs tapes on a school desk, lamp
+uneasy whisper | Row five, seat two. The Millers. Gone by August. / 1992. Row one, seat seven. The doctor. | empty chair in a spotlight in a dark gym
+dread heartbeat P | I went back nine years. She never got any taller. / And nobody she nodded at ever wrote back. | old tv showing a child in an owl mask, static
+## Closing up
+quiet none P | In the spring of '95, they asked me to run the camera again. / I said yes. I wanted to see her come in. | man setting up a camcorder in an empty school gym
+uneasy footsteps P | I filled the gym with chairs and I locked both doors. / It was four in the afternoon. I was alone in the building. | rows of folding chairs in a school gym, afternoon light
+uneasy static P | I looked through the viewfinder to check the focus. / Every chair was taken. | camcorder viewfinder showing a full audience in dim light
+dread none P | Pruitt. The Millers. The doctor, with his hat on his knees. / They were all facing the stage, and they were all very quiet. | silent people sitting in rows in a dark school gym
+dread none P | I took my eye away. Empty chairs. / I put it back. They had turned around. | crowd of pale faces looking straight at the camera
+shock none | So had she. | child in a paper owl mask very close in the dark
+## Seat nine
+uneasy whisper | She lifted the mask a little, just enough to talk. / '{child~}We're not scary,' she said. '{child~}We're just saving seats.' | small girl lifting a paper owl mask, dim stage light
+uneasy none P | I asked her who for. / '{child}For when the town goes,' she said. '{child}Somebody has to remember where everybody sat.' | girl sitting on the edge of a school stage, dim light
+quiet none | Then she looked down the rows with that one finger. / One. Two. Three. | dark gym with rows of chairs, one spotlight moving
+silence none P | I have never been so afraid of a child's hand. / It went past me. It stopped at the chair beside the camera. | empty folding chair beside a camcorder on a tripod
+quiet wind P | I was the only one who left Blackfen and knew it. I took the tapes. / The road behind me was already getting hard to see. | car leaving on a foggy road, dark town fading behind
+dread static P | I'm old now, and I keep one folding chair by the television. / Last night there was a grey feather on it. | folding chair beside an old tv, one grey feather on it
