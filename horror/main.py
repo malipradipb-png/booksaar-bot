@@ -5,7 +5,7 @@ sys.path[:0] = [HERE, os.path.join(HERE, "..", "bot")]
 import film, pics, sound, story, voice
 from channels import CHANNELS, PRIVATE_ONLY, WAITING
 
-LOOK = 3  # thumbnail design; one higher = the older thumbnails are drawn again
+LOOK = 4  # thumbnail design; one higher = the older thumbnails are drawn again
 
 
 def describe(c, p):
