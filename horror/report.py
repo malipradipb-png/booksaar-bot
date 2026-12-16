@@ -13,7 +13,7 @@ since = now - datetime.timedelta(hours=float(sys.argv[1]) if len(sys.argv) > 1 e
 def uploaded(x, path):
     t = x.get("up")
     if not t:  # older entries: the moment the bot saved them (needs full git history)
-        t = subprocess.run(["git", "log", "--reverse", "--format=%cI", "-S", x["id"], "--", path], cwd=os.path.dirname(HERE),
+        t = subprocess.run(["git", "log", "--reverse", "--format=%cI", "-S" + x["id"], "--", path], cwd=os.path.dirname(HERE),
                            capture_output=True, text=True).stdout.split("\n")[0] or x["at"]
     return datetime.datetime.fromisoformat(t).astimezone(IST)
 
