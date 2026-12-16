@@ -6,7 +6,7 @@
   "at": "2026-12-16T21:45:00+05:30",
   "file": "highway-01.txt",
   "auto": true,
-  "state": "private until 2026-12-16T16:15:00Z",
+  "state": "public",
   "look": 3,
   "thumb": true
  },
@@ -19,7 +19,7 @@
   "auto": true,
   "thumb": true,
   "look": 3,
-  "state": "scheduled",
+  "state": "private until 2026-12-17T16:15:00Z",
   "up": "2026-12-16T15:17:11+00:00"
  },
  {
@@ -31,7 +31,7 @@
   "auto": true,
   "thumb": true,
   "look": 3,
-  "state": "scheduled",
+  "state": "private until 2026-12-18T16:15:00Z",
   "up": "2026-12-16T15:49:30+00:00"
  }
 ]
