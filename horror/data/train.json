@@ -3,8 +3,10 @@
   "title": "इस ट्रेन में अपनी सीट किसी को मत देना",
   "core": "Each station shows someone you miss. At the last one your dead father asks for your seat, and something wearing his face goes home as you.",
   "id": "fwdBaDIKB_8",
-  "at": "2026-12-16T22:30:00+05:30",
+  "at": "2026-12-17T22:30:00+05:30",
   "file": "train-01.txt",
-  "thumb": false
+  "thumb": false,
+  "auto": true,
+  "state": "private until 2026-12-17T17:00:00Z"
  }
 ]
