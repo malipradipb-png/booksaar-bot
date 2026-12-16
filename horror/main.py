@@ -1,9 +1,9 @@
 """One run = one finished horror film for one channel:  python horror/main.py <channel>"""
-import datetime, hashlib, json, os, sys, traceback
+import datetime, hashlib, json, os, shutil, subprocess, sys, time, traceback
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.join(HERE, "..", "bot")]
 import film, pics, sound, story, voice
-from channels import CHANNELS, PRIVATE_ONLY
+from channels import CHANNELS, PRIVATE_ONLY, WAITING
 
 
 def describe(c, p):
@@ -21,27 +21,66 @@ def describe(c, p):
     return "\n\n".join([p["hook"], "\n".join(marks), tail, " ".join("#" + t.replace(" ", "") for t in c["tags"][:3])]).replace("<", "").replace(">", "")
 
 
+def save(book, past, note):
+    json.dump(past, open(book, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if os.environ.get("GITHUB_ACTIONS"):  # at once, so a later failure never makes the same film twice
+        subprocess.run(["bash", os.path.join(HERE, "save.sh"), note], check=True)
+
+
+def missing_thumbs(key, c, past):
+    """Draw again the thumbnails that YouTube refused and that were not kept."""
+    import yt
+    for x in past:
+        out = os.path.join(yt.THUMBS, x["id"] + ".jpg")
+        if x.get("thumb") is False and x.get("file") and not os.path.exists(out):
+            p = story.ready(c, key, [y for y in past if y is not x and y.get("file") != x["file"]] + [
+                dict(file=f) for f in os.listdir(os.path.join(HERE, "stories")) if f != x["file"]])
+            if p:
+                work = os.path.join(HERE, "..", "work", key + "-thumb")
+                os.makedirs(work, exist_ok=True)
+                os.makedirs(yt.THUMBS, exist_ok=True)
+                tp = pics.make(f"{p['thumb_pic'].rstrip('.')}, {c['art']}, high contrast", 4242, os.path.join(work, "t.jpg"), steps=8)
+                film.thumbnail(c, p, tp, out)
+
+
 def run(key):
     import yt
     c = CHANNELS[key]
     test = os.environ.get("HORROR_TEST") == "1"
     book = os.path.join(HERE, "data", key + ".json")
     past = json.load(open(book, encoding="utf-8")) if os.path.exists(book) else []
-    when = None
-    if not test:
-        if not yt.connected(key):
-            print(f"::warning::{c['name']}: not connected to YouTube yet, nothing made")
-            return
-        yt.check(c)
-        when = yt.slot(c, yt.waiting() + [datetime.datetime.fromisoformat(x["at"]) for x in past])
-        if not when and os.environ.get("HORROR_EXTRA") == "1":  # make-up film for a day that was missed
-            when = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
-        if not when:
-            print("the next slot already has a film")
-            return
+    if test:
+        return one(key, c, past, None, book, True)
+    if not yt.connected(key):
+        print(f"::warning::{c['name']}: not connected to YouTube yet, nothing made")
+        return
+    yt.check(c)
+    try:
+        missing_thumbs(key, c, past)
+    except Exception as e:
+        print("::warning::thumbnail not redrawn:", e)
+    yt.arrange(c, past)
+    save(book, past, f"Horror schedule: {key}")
+    begin = time.time()
+    while time.time() - begin < 3.3 * 3600:
+        taken = yt.waiting() + yt.times(past)
+        now = datetime.datetime.now(datetime.timezone.utc)
+        ahead = len({t.astimezone(datetime.timezone.utc) for t in taken if t > now})
+        if ahead >= WAITING:
+            print(f"{ahead} films are waiting, enough")
+            break
+        if ahead >= WAITING - 1 and not story.ready(c, key, past):  # the AI writer is only for emergencies
+            print("::warning::no hand-written story left, waiting for one")
+            break
+        one(key, c, past, taken, book, False)
+
+
+def one(key, c, past, taken, book, test):
+    import yt
     work = os.path.join(HERE, "..", "work", key)
-    os.makedirs(work, exist_ok=True)
-    seed = int(hashlib.sha1(f"{key}{datetime.datetime.now():%Y%m%d%H}".encode()).hexdigest()[:7], 16)
+    shutil.rmtree(work, ignore_errors=True)
+    os.makedirs(work)
+    seed = int(hashlib.sha1(f"{key}{len(past)}{datetime.datetime.now():%Y%m%d%H}".encode()).hexdigest()[:7], 16)
 
     p = story.write(c, past, key)
     voice.record(c, p["scenes"], os.path.join(work, "voice"), p.get("narrator"))
@@ -70,12 +109,13 @@ def run(key):
     print(f"DONE {total / 60:.1f} min, {os.path.getsize(mp4) / 1e6:.0f} MB")
     if test:
         return
-    vid = yt.upload(c, p, mp4, desc, when, thumb)
-    state = "PRIVATE hai, public aap karenge" if PRIVATE_ONLY else f"{when:%d %b, %H:%M} ({c['tz']}) par public hoga"
+    when = yt.slot(c, taken)  # chosen now, when the film is ready
+    vid, thumb_ok = yt.upload(c, p, mp4, desc, when, thumb)
+    state = "PRIVATE hai" if PRIVATE_ONLY else f"{when:%d %b, %H:%M} ({c['tz']}) par public hoga"
     print(f"UPLOADED https://youtu.be/{vid} {state}")
-    past.append(dict(title=p["title"], core=p["core"], id=vid, at=when.isoformat(), file=p.get("file"),
-                     up=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")))
-    json.dump(past, open(book, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    past.append(dict(title=p["title"], core=p["core"], id=vid, at=when.isoformat(), file=p.get("file"), auto=not PRIVATE_ONLY, thumb=thumb_ok,
+                     state="private" if PRIVATE_ONLY else "scheduled", up=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")))
+    save(book, past, f"Horror story: {key}")
     try:
         import deliver
         deliver.say(f"👻 {c['name']}: {p['title']}\n{state}\nhttps://youtu.be/{vid}")

@@ -1,3 +1,2 @@
-# Make-up films. Replace the lines below this comment with channel keys, one per line, and push to main:
-# haveli, gaon, highway, train, blackfen. Each one gets ONE extra private film at once. Remove old names before the next push.
-# No name below = nothing is made.
+# Start at once. Put channel keys below, one per line, and push to main: haveli, gaon, highway, train, blackfen.
+# Each one makes films until enough are waiting (see WAITING in channels.py). Change the date when the names stay the same: 2026-12-16

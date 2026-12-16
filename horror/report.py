@@ -1,9 +1,8 @@
-"""How many films went up in the last 24 hours:  python3 horror/report.py [hours]"""
+"""What went public and what is waiting:  python3 horror/report.py [hours]"""
 import datetime, json, os, subprocess, sys
-import urllib.error, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from channels import CHANNELS, PRIVATE_ONLY
+from channels import CHANNELS, PRIVATE_ONLY, WAITING
 
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 now = datetime.datetime.now(IST)
@@ -18,25 +17,24 @@ def uploaded(x, path):
     return datetime.datetime.fromisoformat(t).astimezone(IST)
 
 
-def seen(vid):
-    """What a stranger gets: private films answer 401/403, deleted ones 404."""
-    try:
-        urllib.request.urlopen(f"https://www.youtube.com/oembed?format=json&url=https://youtu.be/{vid}", timeout=20)
-        return "PUBLIC or unlisted!"
-    except urllib.error.HTTPError as e:
-        return {401: "private", 403: "private", 404: "NOT FOUND"}.get(e.code, f"unknown ({e.code})")
-    except Exception:
-        return "not checked (no access to youtube.com)"
-
-
-done = 0
-print(f"{since:%d %b %H:%M} to {now:%d %b %H:%M} IST | PRIVATE_ONLY = {PRIVATE_ONLY}")
+print(f"{since:%d %b %H:%M} to {now:%d %b %H:%M} IST | PRIVATE_ONLY = {PRIVATE_ONLY} | state = what YouTube said at the bot's last check")
+live = low = 0
 for key, c in CHANNELS.items():
     path = os.path.join(HERE, "data", key + ".json")
     films = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else []
-    new = [(t, x) for x in films if (t := uploaded(x, path)) >= since]
-    done += bool(new)
-    print(f"{'OK     ' if new else 'MISSING'} {key:9} {c['name']} (total {len(films)})")
-    for t, x in new:
-        print(f"          {t:%d %b %H:%M}  {x['title']}  https://youtu.be/{x['id']}  {seen(x['id'])}")
-print(f"CHANNELS WITH A NEW FILM: {done} of {len(CHANNELS)}")
+    at = lambda x: datetime.datetime.fromisoformat(x["at"]).astimezone(IST)
+    out = [x for x in films if x.get("auto") and since <= at(x) <= now]
+    wait = [x for x in films if x.get("auto") and at(x) > now]
+    live += any(x.get("state") == "public" for x in out)
+    low += len(wait) < WAITING - 1
+    print(f"\n{key}: {c['name']} | all films {len(films)} | waiting {len(wait)}" + ("  <-- TOO FEW WAITING" if len(wait) < WAITING - 1 else ""))
+    for x in out:
+        print(f"   PUBLIC TIME PASSED {at(x):%d %b %H:%M}  {x['title']}  https://youtu.be/{x['id']}  state: {x.get('state')}" + ("" if x.get("state") == "public" else "  <-- CHECK"))
+    for x in films:
+        if (t := uploaded(x, path)) >= since:
+            print(f"   uploaded {t:%d %b %H:%M}  {x['title']}")
+        if x.get("thumb") is False:
+            print(f"   NO THUMBNAIL YET  {x['title']}  (phone verification of the channel)")
+    for x in wait:
+        print(f"   scheduled {at(x):%d %b %H:%M}  {x['title']}  state: {x.get('state')}")
+print(f"\nWENT PUBLIC: {live} of {len(CHANNELS)} | CHANNELS WITH TOO FEW WAITING: {low}")

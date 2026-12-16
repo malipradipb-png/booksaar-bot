@@ -1,12 +1,13 @@
 """Upload to the right channel and schedule it. Uses the existing Google connection code of the book bot."""
-import datetime, json, os, sys
+import datetime, json, os, shutil, sys
 from zoneinfo import ZoneInfo
 import requests
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "bot"))
 import youtube
-from channels import PRIVATE_ONLY
+from channels import PRIVATE_ONLY, START
 
 API = "https://www.googleapis.com/youtube/v3/"
+THUMBS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "thumbs")
 
 
 def connected(key):
@@ -26,18 +27,64 @@ def check(c):
         raise RuntimeError(f"this key is for {sn.get('title')!r} ({sn.get('customUrl')}), not @{c['handle']}")
 
 
-def slot(c, taken, now=None):
-    """Today's slot in the viewers' time zone, or tomorrow's. None when both already have a film."""
+def slot(c, taken, now=None, lead=20):
+    """The first evening slot (viewers' time zone) that has no film yet and is at least `lead` minutes away."""
     tz = ZoneInfo(c["tz"])
     now = (now or datetime.datetime.now(datetime.timezone.utc)).astimezone(tz)
     hh, mm = map(int, c["slot"].split(":"))
-    for add in (0, 1):
+    for add in range(30):
         x = (now + datetime.timedelta(days=add)).replace(hour=hh, minute=mm, second=0, microsecond=0)
-        if x > now + datetime.timedelta(minutes=20):
-            if any(abs((x - y).total_seconds()) < 3600 * 6 for y in taken):
-                return None
+        if x >= datetime.datetime.fromisoformat(START) and x > now + datetime.timedelta(minutes=lead) and not any(abs((x - y).total_seconds()) < 3600 * 6 for y in taken):
             return x
     return None
+
+
+def times(past):
+    """Public times already given to films by the bot."""
+    return [datetime.datetime.fromisoformat(x["at"]) for x in past if x.get("auto")]
+
+
+def set_thumb(vid, path):
+    with open(path, "rb") as f:
+        requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}", timeout=120,
+                      headers={"Authorization": "Bearer " + youtube.access_token(), "Content-Type": "image/jpeg"}, data=f).raise_for_status()
+
+
+def arrange(c, past):
+    """Look at every film on YouTube, note its real state, give a public time to films that have none, put missing thumbnails."""
+    h = {"Authorization": "Bearer " + youtube.access_token()}
+    found = {}
+    recent = past[-40:]
+    if recent:
+        r = requests.get(API + "videos", params={"part": "status", "id": ",".join(x["id"] for x in recent)}, headers=h, timeout=60)
+        r.raise_for_status()
+        found = {v["id"]: v["status"] for v in r.json().get("items", [])}
+    for x in recent:
+        st = found.get(x["id"])
+        if st and not x.get("auto") and not PRIVATE_ONLY:
+            if st["privacyStatus"] == "private" and not st.get("publishAt"):
+                when = slot(c, waiting() + times(past), lead=60)
+                body = {k: st[k] for k in ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids", "containsSyntheticMedia") if k in st}
+                body.update(privacyStatus="private", containsSyntheticMedia=True, selfDeclaredMadeForKids=False,
+                            publishAt=when.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
+                r = requests.put(API + "videos", params={"part": "status"}, headers=h, json={"id": x["id"], "status": body}, timeout=60)
+                if not r.ok:
+                    print("::warning::could not schedule", x["id"], r.status_code, r.text[:300].replace("\n", " "))
+                    continue
+                st = r.json()["status"]
+                x["at"] = when.isoformat()
+            x["auto"] = True  # from here on the owner's own changes are never touched
+        x["state"] = "deleted" if not st else st["privacyStatus"] + (" until " + st["publishAt"] if st.get("publishAt") else "")
+        pic = os.path.join(THUMBS, x["id"] + ".jpg")
+        if st and x.get("thumb") is False and os.path.exists(pic):
+            try:
+                set_thumb(x["id"], pic)
+                x["thumb"] = True
+                os.remove(pic)
+            except Exception as e:
+                print("::warning::thumbnail still not accepted (phone verification):", x["id"], e)
+    for x in past[-4:]:
+        print(f"::notice::{c['handle']} {x['id']} {x.get('state')} thumb={x.get('thumb', True)}")
 
 
 def waiting():
@@ -73,9 +120,10 @@ def upload(c, p, mp4, desc, when, thumb):
     v.raise_for_status()
     vid = v.json()["id"]
     try:
-        with open(thumb, "rb") as f:
-            requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}", timeout=120,
-                          headers={**h, "Content-Type": "image/jpeg"}, data=f).raise_for_status()
+        set_thumb(vid, thumb)
+        return vid, True
     except Exception as e:
         print("::warning::thumbnail not set (phone verification of the channel is needed):", e)
-    return vid
+        os.makedirs(THUMBS, exist_ok=True)
+        shutil.copy(thumb, os.path.join(THUMBS, vid + ".jpg"))  # arrange() tries again later
+        return vid, False

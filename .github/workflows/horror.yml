@@ -4,12 +4,12 @@ on:
   schedule:
     - cron: "23 7 * * *"    # 12:53 IST -> the four Hindi films, public the same evening (20:30, 21:00, 21:45, 22:30 IST)
     - cron: "41 16 * * *"   # 11:41 New York (winter) -> Blackfen Tapes, public at 20:00 New York
-    # Second and third tries. A channel that already has its film for the day makes nothing.
+    # Second and third tries. A channel that already has enough films waiting makes nothing.
     - cron: "47 10 * * *"   # 16:17 IST, Hindi
     - cron: "53 12 * * *"   # 18:23 IST, Hindi
     - cron: "41 19 * * *"   # 01:11 IST, Blackfen
     - cron: "37 22 * * *"   # 04:07 IST, Blackfen
-  push:                     # make-up films: channel names, one per line, in horror/retry.txt
+  push:                     # start at once: channel names, one per line, in horror/retry.txt
     branches: [main]
     paths: ["horror/retry.txt"]
   workflow_dispatch:
@@ -52,7 +52,7 @@ jobs:
     needs: pick
     if: needs.pick.outputs.list != '[]'
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 345
     strategy:
       fail-fast: false
       max-parallel: 2
@@ -62,7 +62,6 @@ jobs:
       group: horror-${{ matrix.channel }}
       cancel-in-progress: false
     env:
-      HORROR_EXTRA: ${{ github.event_name == 'push' && '1' || '' }}
       GROQ_KEY: ${{ secrets.GROQ_KEY }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -92,11 +91,5 @@ jobs:
         if: steps.c.outputs.ok
         run: python horror/main.py ${{ matrix.channel }}
       - name: Remember the story
-        if: steps.c.outputs.ok
-        run: |
-          git config user.name "horror-bot"
-          git config user.email "booksaar-bot@users.noreply.github.com"
-          git add horror/data
-          git commit -qm "Horror story: ${{ matrix.channel }}" || exit 0
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep $((i * 7)); done
-          exit 1
+        if: always() && steps.c.outputs.ok
+        run: bash horror/save.sh "Horror data ${{ matrix.channel }}"

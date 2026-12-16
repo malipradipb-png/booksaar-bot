@@ -1,0 +1,37 @@
+name: Horror channels (check)
+
+on:
+  schedule:
+    - cron: "33 1 * * *"    # 07:03 IST, after all five evening slots and before the morning report
+  push:
+    branches: [main]
+    paths: ["horror/check.txt"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        channel: [haveli, gaon, highway, train, blackfen]
+    concurrency:
+      group: horror-${{ matrix.channel }}
+      cancel-in-progress: false
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q requests cryptography
+      - run: python horror/audit.py ${{ matrix.channel }}
+      - run: bash horror/save.sh "Horror check ${{ matrix.channel }}"

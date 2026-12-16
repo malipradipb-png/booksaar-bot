@@ -1,7 +1,11 @@
 """The five horror channels. Each one has its own world, picture style, film look, sounds and story shape."""
 # True: every film is uploaded as PRIVATE and stays private until the owner makes it public himself.
 # False: films go public by themselves at the channel's evening slot.
-PRIVATE_ONLY = True
+PRIVATE_ONLY = False
+# How many finished films should be waiting on YouTube: the next one plus two spare days.
+WAITING = 3
+# No film goes public before this moment.
+START = "2026-12-17T12:00:00+05:30"
 
 CHANNELS = {
     "blackfen": dict(
