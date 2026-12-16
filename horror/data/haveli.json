@@ -21,5 +21,17 @@
   "look": 3,
   "state": "scheduled",
   "up": "2026-12-16T14:48:03+00:00"
+ },
+ {
+  "title": "इस हवेली में रात को 13 घंटियाँ बजती थीं",
+  "core": "A watchmaker repairs a haveli clock that strikes thirteen. The thirteenth stroke holds an extra hour where the dead family lives, and his repair lets that hour out.",
+  "id": "tqDA8P-uHbM",
+  "at": "2026-12-18T20:30:00+05:30",
+  "file": "haveli-03.txt",
+  "auto": true,
+  "thumb": true,
+  "look": 3,
+  "state": "scheduled",
+  "up": "2026-12-16T15:05:56+00:00"
  }
 ]
