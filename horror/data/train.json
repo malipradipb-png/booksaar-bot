@@ -10,13 +10,13 @@
   "state": "public",
   "look": 4,
   "seen": {
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-17T08:04+00:00"
+   "when": "2026-12-17T08:59+00:00"
   },
   "listed": true,
-  "seo": 3
+  "seo": 4
  },
  {
   "title": "बर्थ के नीचे वाली डायरी में मेरा नाम था",
@@ -30,7 +30,7 @@
   "state": "private until 2026-12-17T17:00:00Z",
   "up": "2026-12-16T15:42:42+00:00",
   "listed": true,
-  "seo": 3
+  "seo": 4
  },
  {
   "title": "1974 में जा चुकी ट्रेन रात 2:10 पर कैसे आई?",
@@ -44,7 +44,7 @@
   "state": "private until 2026-12-18T17:00:00Z",
   "up": "2026-12-16T16:20:59+00:00",
   "listed": true,
-  "seo": 3
+  "seo": 4
  },
  {
   "title": "इस डिब्बे में आपकी हर खोई चीज़ रखी है",
@@ -55,8 +55,9 @@
   "auto": true,
   "thumb": false,
   "look": 4,
-  "seo": 3,
-  "state": "scheduled",
-  "up": "2026-12-17T08:59:17+00:00"
+  "seo": 4,
+  "state": "private until 2026-12-19T17:00:00Z",
+  "up": "2026-12-17T08:59:17+00:00",
+  "listed": true
  }
 ]
