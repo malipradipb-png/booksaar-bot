@@ -13,7 +13,7 @@
    "views": 3,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-17T14:33+00:00"
+   "when": "2026-12-17T18:04+00:00"
   },
   "listed": true,
   "seo": 4
@@ -27,10 +27,16 @@
   "auto": true,
   "thumb": false,
   "look": 4,
-  "state": "private until 2026-12-17T17:00:00Z",
+  "state": "public",
   "up": "2026-12-16T15:42:42+00:00",
   "listed": true,
-  "seo": 4
+  "seo": 4,
+  "seen": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "when": "2026-12-17T18:04+00:00"
+  }
  },
  {
   "title": "1974 में जा चुकी ट्रेन रात 2:10 पर कैसे आई?",
