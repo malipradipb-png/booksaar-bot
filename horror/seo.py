@@ -5,7 +5,7 @@ import requests
 import story, yt, youtube
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-VERSION = 3  # one higher = all films and the channel get the new words at the next check
+VERSION = 4  # one higher = all films and the channel get the new words at the next check
 SEO = dict(
     haveli=dict(end="Haveli Horror Story in Hindi", line="Haveli horror story in Hindi: पुरानी हवेली की डरावनी कहानी, bhoot ki kahani, हर रात एक नया राज़।",
                 tags=["haveli horror story", "haveli horror story in hindi", "horror story in hindi", "bhoot ki kahani", "bhutiya haveli ki kahani", "darawni kahani", "haveli horror",
@@ -84,6 +84,7 @@ def channel(key, c):
         b = get("channels", part="brandingSettings", mine="true")[0]
         ch = b["brandingSettings"]["channel"]
         ch["keywords"] = " ".join(f'"{t}"' for t in SEO[key]["tags"])[:480].rsplit('" ', 1)[0].rstrip('"') + '"'
+        ch["description"] = ch.get("description", "").replace("स्याही और कोयले जैसी तस्वीरों में", "2D एनीमे तस्वीरों में")
         ch["country"] = "US" if c["lang"] == "en" else "IN"
         call("put", "channels", "brandingSettings", {"id": b["id"], "brandingSettings": {"channel": ch}})
         if not n.get("playlist"):

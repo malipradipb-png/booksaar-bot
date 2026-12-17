@@ -5,7 +5,7 @@ import cv2, numpy as np
 W, H = 768, 432
 MODEL = "SimianLuo/LCM_Dreamshaper_v7"
 TOON_MODEL = "Lykon/dreamshaper-8"  # with the LCM speed-up: clean drawn pictures with Indian faces and places
-NEG = "photo, realistic, 3d render, text, watermark, signature, extra fingers, extra limbs, deformed, blurry, lowres, nsfw, two moons"
+NEG = "photo, realistic, 3d render, text, watermark, signature, extra fingers, extra limbs, deformed, blurry, lowres, nsfw, two moons, border, picture frame, angry"
 TOON = False  # set by use()
 _pipe = None
 
@@ -57,8 +57,8 @@ def make(prompt, seed, out, w=W, h=H, steps=5):
 def prompt(c, p, s):
     cut = lambda t, n: " ".join(str(t).split()[:n]).rstrip(".,")  # the picture model only reads about 55 words
     who = cut(p["look"], 10) + ", " if s.get("person") else ""
-    if c.get("toon") and s.get("person") and s["mood"] in ("dread", "shock"):
-        who += "frightened face, "
+    if c.get("toon") and s.get("person"):  # faces carry these films: come closer, and show the fear
+        who = ("close shot, scared face, wide eyes, " if s["mood"] in ("dread", "shock") else "medium shot, ") + who
     return f"{cut(s['pic'], 20)}, {who}{c['art']}"
 
 
