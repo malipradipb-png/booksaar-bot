@@ -60,3 +60,5 @@ So, for new stories (06 on):
   At least half of the pictures show a person's face. Never write names of film studios, other channels or their characters, and never copy another channel's plot: only the kind of subject.
 - thumb_pic: one or two frightened faces close up on the right, the strange thing visible behind a window, door or in the dark.
 - blackfen: one extreme premise that fits in a single sentence, told as an official tape, log or file, with rules that stop working.
+- blackfen titles: copy the manner of INSTITUTE 19 (AI made, 28 thousand subscribers, 8-9 minute films; "Secret Soviet Experiment: The Boy Who Never Stops Growing" had 511 thousand views
+  in 5 days): the whole impossible fact in one or two short plain sentences. Good: "22 Kids Were in the School Play. The Tape Shows 23". Weak: "The School Play Had One Extra Child".

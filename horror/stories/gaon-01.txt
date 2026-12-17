@@ -1,5 +1,5 @@
-title: रात को कोई नाम ले तो रुकना मत
-title_en: Raat Ko Koi Naam Le To Rukna Mat
+title: रात को कोई 2 बार नाम पुकारे, तो मत रुकना
+title_en: Raat Ko Naam Kaun Le Raha Tha
 thumb: तीसरी आवाज़
 look: young indian village man, 22, white dhoti kurta, towel on shoulder
 thumb_pic: a lone dark figure standing on a village path at night under a huge banyan tree, moon behind

@@ -1,5 +1,5 @@
-title: इस ट्रेन में अपनी सीट किसी को मत देना
-title_en: Apni Seat Kisi Ko Mat Dena
+title: रात 12:10 की ट्रेन में अपनी सीट किसी को मत देना
+title_en: Seat Mat Dena
 thumb: सीट मत देना
 look: indian man, 32, blue shirt, office bag, tired
 thumb_pic: old man in a white kurta standing alone on an empty railway platform at night, green light, steam

@@ -1,5 +1,5 @@
-title: स्टेशन मास्टर ने कहा, वह ट्रेन 1974 में जा चुकी है
-title_en: Woh Train Ja Chuki Hai
+title: 1974 में जा चुकी ट्रेन रात 2:10 पर कैसे आई?
+title_en: 1974 Ki Train
 thumb: प्लेटफ़ॉर्म नंबर 0
 look: indian railway station master, 50, white uniform, cap, lantern
 narrator: male

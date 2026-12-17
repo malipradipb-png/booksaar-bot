@@ -5,7 +5,7 @@ import requests
 import story, yt, youtube
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-VERSION = 2  # one higher = all films and the channel get the new words at the next check
+VERSION = 3  # one higher = all films and the channel get the new words at the next check
 SEO = dict(
     haveli=dict(end="Haveli Horror Story in Hindi", line="Haveli horror story in Hindi: पुरानी हवेली की डरावनी कहानी, bhoot ki kahani, हर रात एक नया राज़।",
                 tags=["haveli horror story", "haveli horror story in hindi", "horror story in hindi", "bhoot ki kahani", "bhutiya haveli ki kahani", "darawni kahani", "haveli horror",
@@ -27,7 +27,7 @@ SEO = dict(
                      "ट्रेन की डरावनी कहानी", "भूतिया ट्रेन", "भूतिया रेलवे स्टेशन", "डरावनी कहानी", "hindi horror story", "animated horror story in hindi", "2d animation horror story"],
                hash=["trainhorrorstory", "horrorstoryinhindi", "bhootkikahani"],
                playlist=("Train Horror Stories in Hindi | भूतिया ट्रेन की कहानियाँ", "आधी रात की ट्रेन और वे स्टेशन जो नक्शे में नहीं हैं। Train horror stories in Hindi, हर रात एक नया यात्री।")),
-    blackfen=dict(end="Analog Horror VHS Story", line="An analog horror / found footage story told through recovered VHS tapes. A new scary story every night from the town of Blackfen.",
+    blackfen=dict(end="Analog Horror", line="An analog horror / found footage story told through recovered VHS tapes. A new scary story every night from the town of Blackfen.",
                   tags=["analog horror", "analog horror vhs", "analog horror series", "found footage horror", "scary stories", "vhs horror", "horror stories", "creepy tapes", "scary stories for sleep",
                         "lost tapes horror", "horror story narration", "unsettling videos"],
                   hash=["analoghorror", "scarystories", "foundfootage"],
@@ -127,12 +127,14 @@ def tune(key, c, past):
             continue
         sn = v[0]["snippet"]
         marks = re.findall(r"^\d+:\d\d .+$", sn.get("description", ""), re.M)
-        own = not sn["title"].startswith(p["title"])  # he changed it himself
+        own = not sn["title"].startswith((p["title"], x["title"]))  # he changed it himself
         body = dict(title=sn["title"] if own else title(key, p), description=describe(key, c, p, marks, past[:i], pl), tags=tags(key, p),
                     categoryId=sn.get("categoryId", "24"), defaultLanguage=c["lang"], defaultAudioLanguage=c["lang"])
         try:
             call("put", "videos", "snippet", {"id": x["id"], "snippet": body})
             x["seo"] = VERSION
+            if not own:
+                x["title"] = p["title"]
             done += 1
         except Exception as e:
             print("::warning::search words not set:", x["id"], e)

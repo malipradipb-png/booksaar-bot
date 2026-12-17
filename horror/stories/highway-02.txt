@@ -1,5 +1,5 @@
-title: टोल की रसीद में एक सवारी ज़्यादा थी
-title_en: Toll Ki Raseed Mein Ek Sawari Zyada
+title: टैक्सी में मैं अकेला था, रसीद पर लिखा था: सवारी 8
+title_en: Sawari 8
 thumb: सवारी: 8
 look: indian taxi driver, 38, moustache, khaki shirt
 thumb_pic: white taxi alone at a toll booth at night, dark silhouettes of many people sitting inside, rain

@@ -1,5 +1,5 @@
-title: यह आईना एक दिन पीछे चलता है
-title_en: Aaina Jo Ek Din Peeche Hai
+title: यह आईना एक दिन पीछे चलता है, उसमें कौन था?
+title_en: Aaine Mein Kaun Tha
 narrator: female
 thumb: आईने में कौन?
 look: indian woman, 34, plain blue saree, hair tied, notebook
