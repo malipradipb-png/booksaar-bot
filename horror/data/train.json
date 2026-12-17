@@ -65,5 +65,18 @@
   "state": "unlisted",
   "up": "2026-12-17T08:59:17+00:00",
   "listed": true
+ },
+ {
+  "title": "1996 की ट्रेन में चाय वाला हर बार 5 कप क्यों देता था?",
+  "core": "In 1996 a family of four takes the night train to Nani's village. At every station the same tea seller serves five cups. The fifth is for the mother's little sister, lost on this train in 1971. The grandmother who meets them on the platform died the night before; she only came to fetch her child.",
+  "id": "E9W4LVG21ko",
+  "at": "2026-12-20T22:30:00+05:30",
+  "file": "train-04b.txt",
+  "auto": true,
+  "thumb": false,
+  "look": 4,
+  "seo": 4,
+  "state": "scheduled",
+  "up": "2026-12-17T19:48:07+00:00"
  }
 ]
