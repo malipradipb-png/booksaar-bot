@@ -1,12 +1,6 @@
 # Thumbnail pictures to try. One line per story: <story file without .txt> | picture. Push to main: the workflow
 # "Horror thumbnail pictures" draws 8 pictures for each line on the branch horror-thumbs. Save the best one as horror/thumbs/<story>.jpg
-haveli-04 | close up of a ghost man in an old black coat with a blank pale face and no eyes, staring at viewer from a half open dark door, candle light from below
-haveli-05 | close up of a giant cracked wooden puppet face with big painted eyes and a wide painted grin, black strings hanging, staring at viewer, darkness
-gaon-04 | close up of a pale ghost village woman with empty white eyes and a wide unnatural smile at a dark door, staring at viewer, moonlight
-gaon-05 | close up of a pale ghost man with hollow black eyes pressing his face against a wooden door, staring at viewer, moonlight fog
-highway-04 | close up of a creepy pale little girl ghost staring through a wet car window at night, strange smile, cold blue light
-highway-05 | close up of a creepy old man with black eyes and a wide evil smile under a red light bulb, staring at viewer, night
-train-04 | close up of a pale old woman ghost with long white hair holding a glowing lantern beside her face, staring at viewer, dark train coach
-train-05 | close up of a woman lying on a train berth with wide open white eyes staring at viewer, pale face, green light, darkness
-blackfen-04 | close up of a pale drowned ghost woman with long wet black hair standing in dark lake water, staring at viewer, camcorder flash
-blackfen-05 | close up of a smiling woman receptionist with black hollow eyes and a too wide smile on an old television screen, static
+gaon-04 | close up of a terrifying old indian ghost woman with a dark shawl over black hair, pure white eyes, very wide open grin with dark teeth, staring at viewer, black background
+highway-04 | close up of a scary ghost girl with long wet black hair and black hollow eyes behind a rainy car window at night, evil smile, cold blue light
+train-05 | extreme close up of a terrifying ghost woman with huge wide open white eyes without pupils, pale cracked skin, open mouth, green light, black background
+blackfen-05 | extreme close up of a terrifying ghost woman with black empty eye sockets and a huge unnatural wide grin, distorted old television screen, static
