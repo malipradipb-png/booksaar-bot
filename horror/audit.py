@@ -15,3 +15,26 @@ yt.check(CHANNELS[key])
 yt.arrange(CHANNELS[key], past)
 seo.tune(key, CHANNELS[key], past)
 json.dump(past, open(book, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+# Health: anything that would keep viewers away
+bad = []
+ids = [x["id"] for x in past if x.get("state") != "deleted"][-50:]
+for v in seo.get("videos", part="snippet,status,contentDetails,processingDetails", id=",".join(ids)) if ids else []:
+    sn, st, cd = v["snippet"], v["status"], v["contentDetails"]
+    w = []
+    if st.get("uploadStatus") != "processed": w.append("upload " + str(st.get("uploadStatus")) + " " + str(st.get("rejectionReason") or st.get("failureReason") or ""))
+    if cd.get("definition") != "hd": w.append("not HD")
+    if cd.get("contentRating"): w.append("age limit " + str(cd["contentRating"]))
+    if cd.get("regionRestriction"): w.append("blocked in countries " + str(cd["regionRestriction"])[:80])
+    if st.get("madeForKids"): w.append("marked for kids")
+    if not st.get("embeddable", True): w.append("embedding off")
+    if sn.get("defaultAudioLanguage") != CHANNELS[key]["lang"]: w.append("language " + str(sn.get("defaultAudioLanguage")))
+    if "maxres" not in sn.get("thumbnails", {}): w.append("no large thumbnail")
+    bad += [f"{v['id']}: {', '.join(w)}"] if w else []
+    print(v["id"], cd["duration"], cd.get("caption"), len(sn.get("tags", [])), "tags", sn["title"])
+b = seo.get("channels", part="snippet,brandingSettings,status,contentDetails", mine="true")[0]
+ch = b["brandingSettings"]["channel"]
+print(f"::notice::health {key}: {len(ids)} films, {len(bad)} with a problem. channel: country {ch.get('country')}, keywords {len(ch.get('keywords', ''))} letters, "
+      f"banner {'yes' if b['brandingSettings'].get('image', {}).get('bannerExternalUrl') else 'NO'}, about {len(ch.get('description', ''))} letters, long uploads {b['status'].get('longUploadsStatus')}")
+for x in bad:
+    print("::warning::health", key, x)
