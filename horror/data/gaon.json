@@ -1,6 +1,6 @@
 [
  {
-  "title": "रात को कोई नाम ले तो रुकना मत",
+  "title": "रात को कोई 2 बार नाम पुकारे, तो मत रुकना",
   "core": "In the village the dead can only call twice. Two brothers are called by each other's voices, and two Mohans come home.",
   "id": "TrfP-yHWBN0",
   "at": "2026-12-16T21:00:00+05:30",
@@ -13,10 +13,10 @@
    "views": 11,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-17T06:32+00:00"
+   "when": "2026-12-17T08:23+00:00"
   },
   "listed": true,
-  "seo": 2
+  "seo": 4
  },
  {
   "title": "बिजूका रोज़ रात घर के पास आ रहा था",
@@ -30,10 +30,10 @@
   "up": "2026-12-16T14:35:51+00:00",
   "look": 4,
   "listed": true,
-  "seo": 2
+  "seo": 4
  },
  {
-  "title": "मेले में फ़ोटो खिंचवाई, एक आदमी ज़्यादा निकला",
+  "title": "मेले की फ़ोटो में 5 लोग थे, यह छठा कौन है?",
   "core": "A man appears in a family fair photo. Each print he stands nearer, with his hand on whoever will vanish. Cutting him out only moves him to the place behind the photographer.",
   "id": "8RrfFoHb-zE",
   "at": "2026-12-18T21:00:00+05:30",
@@ -44,7 +44,7 @@
   "state": "private until 2026-12-18T15:30:00Z",
   "up": "2026-12-16T15:12:05+00:00",
   "listed": true,
-  "seo": 2
+  "seo": 4
  },
  {
   "title": "सूरज डूबने के बाद नमक उधार मत देना",
@@ -54,9 +54,10 @@
   "file": "gaon-04.txt",
   "auto": true,
   "thumb": true,
-  "look": 1,
-  "seo": 2,
-  "state": "scheduled",
-  "up": "2026-12-17T07:13:48+00:00"
+  "look": 4,
+  "seo": 4,
+  "state": "private until 2026-12-19T15:30:00Z",
+  "up": "2026-12-17T07:13:48+00:00",
+  "listed": true
  }
 ]
