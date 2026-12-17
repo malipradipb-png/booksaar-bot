@@ -33,5 +33,17 @@
   "look": 4,
   "state": "private until 2026-12-19T01:00:00Z",
   "up": "2026-12-16T15:06:04+00:00"
+ },
+ {
+  "title": "The Lake Got Closer Every Fourth of July",
+  "core": "A father films the lake from the same porch each Fourth of July, and each year it is closer. It is not rising; it travels with the missing mother. He was not guarding the house, he was lighting her way home, and now she is looking for the daughter.",
+  "id": "57AvXN1eGEI",
+  "at": "2026-12-19T20:00:00-05:00",
+  "file": "blackfen-04.txt",
+  "auto": true,
+  "thumb": false,
+  "look": 4,
+  "state": "scheduled",
+  "up": "2026-12-17T03:11:24+00:00"
  }
 ]
