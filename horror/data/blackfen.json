@@ -13,9 +13,9 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-17T05:32+00:00"
+   "when": "2026-12-17T06:30+00:00"
   },
-  "seo": 1,
+  "seo": 2,
   "listed": true
  },
  {
@@ -30,7 +30,7 @@
   "up": "2026-12-16T14:26:11+00:00",
   "look": 4,
   "listed": true,
-  "seo": 1
+  "seo": 2
  },
  {
   "title": "The School Play Had One Extra Child",
@@ -44,7 +44,7 @@
   "state": "private until 2026-12-19T01:00:00Z",
   "up": "2026-12-16T15:06:04+00:00",
   "listed": true,
-  "seo": 1
+  "seo": 2
  },
  {
   "title": "The Lake Got Closer Every Fourth of July",
@@ -58,6 +58,6 @@
   "state": "private until 2026-12-20T01:00:00Z",
   "up": "2026-12-17T03:11:24+00:00",
   "listed": true,
-  "seo": 1
+  "seo": 2
  }
 ]
