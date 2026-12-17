@@ -36,6 +36,7 @@ for ch in ("haveli", "gaon", "highway", "train", "blackfen"):
         err += [f"missing {k}" for k in ("title", "thumb", "look", "thumb_pic", "core", "hook") if not head.get(k)]
         text = open(f, encoding="utf-8").read()
         err += [f"[{w}] has no line look_{w}:" for w in set(re.findall(r"\[(\w+)\]", text)) if "look_" + w not in head]
+        err += [f"two described people in one picture get mixed up: {ln.split('|')[2].strip()[:50]}" for ln in text.splitlines() if ln.count("|") == 2 and len(re.findall(r"\[\w+\]", ln.split("|")[2])) > 1]
         if "teaser" in head:
             said = [x for ln in text.splitlines() if ln.count("|") == 2 for x in ln.split("|")[1].split(" / ")]
             talk = sum("'{" in x for x in said) / len(said)

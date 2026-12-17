@@ -15,54 +15,54 @@ core: In 1996 a family of four takes the night train to Nani's village. At every
 hook: हम चार लोग थे, पर चाय वाला हर स्टेशन पर पाँच कप देता था। और पाँचवाँ कप हर बार ख़ाली मिलता था।
 teaser: 21
 ## रामगढ़, रात 9:40
-quiet train | '{boy}पापा, हमारी ट्रेन आ गई!' / '{father}सब हाथ पकड़ो। भीड़ बहुत है।' | [father] and [boy] on a crowded 1990s railway platform, train arriving
-quiet none | '{girl}मम्मी, नानी हमें लेने स्टेशन आएँगी ना?' / '{mother}हाँ गुड्डी। नानी हर साल आती हैं।' | [mother] holding the hand of [girl], old railway platform at night
+quiet train | '{boy}पापा, हमारी ट्रेन आ गई!' / '{father}सब हाथ पकड़ो। भीड़ बहुत है।' | [boy] pointing happily on a crowded 1990s railway platform, train arriving
+quiet none | '{girl}मम्मी, नानी हमें लेने स्टेशन आएँगी ना?' / '{mother}हाँ गुड्डी। नानी हर साल आती हैं।' | [mother] smiling on an old railway platform at night, bag on her shoulder
 quiet train | साल 1996। गर्मी की छुट्टियाँ, और नानी के गाँव की रात वाली ट्रेन। / '{boy}खिड़की वाली सीट मेरी!' | [boy] running inside an old blue sleeper train, happy
-quiet none | '{girl}बिट्टू भैया, यह खिड़की मेरी थी!' / '{father}अरे लड़ो मत। आधा रास्ता तेरा, आधा इसका।' | [boy] and [girl] arguing at a train window, [father] laughing
+quiet none | '{girl}बिट्टू भैया, यह खिड़की मेरी थी!' / '{father}अरे लड़ो मत। आधा रास्ता तेरा, आधा इसका।' | [girl] with folded arms at a train window, pouting
 quiet footsteps | '{old_man}चाय... गरम चाय...' / '{father}भैया, चार कप देना।' | [tea] standing at the train window, steam rising from the kettle
-uneasy none | '{old_man}लीजिए साहब। पाँच कप।' / '{father}पाँच नहीं, चार। हम चार लोग हैं।' | [tea] holding a tray with five small clay cups, train window
+uneasy none | '{old_man}लीजिए साहब। पाँच कप।' / '{father}पाँच नहीं, चार। हम चार लोग हैं।' | close up of five small clay tea cups on a steel tray, steam, old hands
 uneasy whisper | '{old_man~}पाँचवाँ उसका है।' / '{boy}किसका?' | [tea] looking past the camera, worried eyes, dark platform
 uneasy train | ट्रेन चल पड़ी। चाय वाला वहीं खड़ा हाथ हिलाता रहा। / '{girl}भैया, वह हमें नहीं देख रहा था। हमारे पीछे देख रहा था।' | [tea] alone on an empty platform waving, seen from the moving train
-quiet none | '{mother}चलो, चाय पियो और सो जाओ।' / मम्मी ने पाँचवाँ कप खिड़की के पास रख दिया। | clay cup of tea standing alone near a dark train window
-uneasy heartbeat | '{boy}मम्मी, यह कप किसने पिया?' / '{mother}किसी ने नहीं।' | [boy] showing an empty clay cup, surprised, train compartment
+quiet none | '{mother}चलो, चाय पियो और सो जाओ।' / मम्मी ने पाँचवाँ कप खिड़की के पास रख दिया। | close up of one single clay tea cup on a wooden table beside a dark window, steam
+uneasy heartbeat | '{boy}मम्मी, यह कप किसने पिया?' / '{mother}किसी ने नहीं।' | close up of [boy] holding an empty clay cup, surprised
 ## सोनपुर, रात 12:15
-uneasy horn | '{boy}गुड्डी, उठ! स्टेशन आया है।' / '{girl}सोने दो ना भैया।' | [boy] waking up [girl] on a train berth at night
+uneasy horn | '{boy}गुड्डी, उठ! स्टेशन आया है।' / '{girl}सोने दो ना भैया।' | [girl] sleepy on a train berth under a blanket at night
 uneasy footsteps | '{old_man}चाय... गरम चाय...' / '{boy}यह तो वही चाय वाला है!' | [tea] walking on a foggy platform with a lamp
-uneasy none | '{girl}वही कैसे? वह तो रामगढ़ में छूट गया था।' / '{boy}दाढ़ी वही। शॉल वही। केतली भी वही।' | [boy] and [girl] looking out of a train window, scared
+uneasy none | '{girl}वही कैसे? वह तो रामगढ़ में छूट गया था।' / '{boy}दाढ़ी वही। शॉल वही। केतली भी वही।' | [boy] looking out of a train window, scared, hand on the glass
 uneasy none | '{boy}बाबा, आप ट्रेन से पहले कैसे पहुँच गए?' / '{old_man}मैं तो हर स्टेशन पर होता हूँ, बेटा। पच्चीस साल से।' | [tea] close up at the train window, sad tired eyes, fog
-dread whisper | '{old_man}लो, पाँच कप।' / '{old_man~}वह ठंडी चाय नहीं पीती।' | five clay cups on an old tray, steam, hands of an old man, dark
-uneasy train | '{girl}भैया, मुझे यह चाय नहीं चाहिए।' / '{boy}मैं नज़र रखूँगा कि यह कप कौन पीता है।' | [boy] staring at a clay cup on the small train table
-uneasy none | '{boy}एक... दो... तीन...' / '{girl}तुम पलक मत झपकना।' | [boy] and [girl] sitting on a berth watching a clay cup, dim blue light
+dread whisper | '{old_man}लो, पाँच कप।' / '{old_man~}वह ठंडी चाय नहीं पीती।' | close up of five clay cups on an old tray, one cup glowing, dark
+uneasy train | '{girl}भैया, मुझे यह चाय नहीं चाहिए।' / '{boy}मैं नज़र रखूँगा कि यह कप कौन पीता है।' | close up of [boy] staring at a small clay cup on a table
+uneasy none | '{boy}एक... दो... तीन...' / '{girl}तुम पलक मत झपकना।' | [girl] sitting on a berth staring without blinking, dim blue light
 dread hum | डिब्बे की बत्ती चली गई। / '{girl~}भैया, मेरा हाथ छोड़ो।' | completely dark train compartment, only a window with faint moonlight
 dread heartbeat | '{boy~}मैंने तेरा हाथ पकड़ा ही नहीं।' / '{girl~}तो किसने पकड़ा है?' | [girl] in the dark looking down at her own hand, very scared
-uneasy none | बत्ती वापस आई। कप ख़ाली था। / '{boy}यहाँ फ़र्श पर देख। गीले पैरों के निशान।' | small wet footprints on the floor of a train corridor, dim light
-dread whisper | '{girl~}ये पैर मुझसे भी छोटे हैं।' / '{boy~}और ये हमारी सीट के नीचे जाते हैं।' | [boy] and [girl] kneeling, looking under a train berth, frightened
+uneasy none | बत्ती वापस आई। कप ख़ाली था। / '{boy}यहाँ फ़र्श पर देख। गीले पैरों के निशान।' | close up of small wet footprints on a wooden floor, dim light
+dread whisper | '{girl~}ये पैर मुझसे भी छोटे हैं।' / '{boy~}और ये हमारी सीट के नीचे जाते हैं।' | [girl] kneeling, looking under a train seat, very frightened, dark
 shock heartbeat | '{small~}दीदी?' | [munni] hiding under a train berth, big eyes looking at the viewer
 ## चंदौली, रात 2:30
-dread footsteps | '{girl}पापा! पापा! सीट के नीचे कोई है!' / '{father}क्या हुआ? कौन है?' | [girl] shaking [father] awake on a train berth at night
-uneasy none | '{father}यहाँ तो कुछ नहीं है।' / '{boy}अभी थी पापा! नीली फ़्रॉक पहने एक लड़की।' | [father] looking under a berth with a torch, [boy] pointing
+dread footsteps | '{girl}पापा! पापा! सीट के नीचे कोई है!' / '{father}क्या हुआ? कौन है?' | [father] waking up shocked on a train berth at night
+uneasy none | '{father}यहाँ तो कुछ नहीं है।' / '{boy}अभी थी पापा! नीली फ़्रॉक पहने एक लड़की।' | [father] kneeling with a torch, looking under a train seat
 dread none | मम्मी अचानक उठकर बैठ गईं। उनका चेहरा सफ़ेद था। / '{mother}कैसी फ़्रॉक?' | [mother] sitting up on a berth, shocked pale face
-dread none | '{girl}नीली। और उसके बाल गीले थे।' / '{girl}उसने मुझे दीदी बोला।' | [girl] talking to [mother] in a train compartment at night
+dread none | '{girl}नीली। और उसके बाल गीले थे।' / '{girl}उसने मुझे दीदी बोला।' | close up of [girl] speaking with fear, night
 silence none | '{mother~}मुन्नी।' / '{father}यह मुन्नी कौन है?' | [mother] crying, hand on her mouth, train window behind her
 uneasy rain | '{mother}मेरी छोटी बहन। सात साल की थी।' / '{mother}1971 में हम इसी ट्रेन से घर जा रहे थे।' | two little sisters in old frocks inside a 1970s train, warm faded light
 uneasy rain | '{mother}इसी स्टेशन पर वह चाय लेने उतरी थी। बारिश हो रही थी।' / '{mother}और ट्रेन चल पड़ी।' | small girl in blue frock running on a rainy platform beside a moving train, 1971
 dread thunder | '{boy}फिर आपने ट्रेन रुकवाई नहीं?' / '{mother}मैं चिल्लाती रही। किसी ने नहीं सुना।' | little girl crying at the window of a moving train at night, rain
 uneasy none | '{mother}अम्मा उसे ढूँढने हर साल इस स्टेशन पर आती थीं।' / '{mother}मैंने तुम लोगों को कभी नहीं बताया।' | [nani] standing alone under an umbrella on an empty platform
 uneasy horn | ट्रेन रुक गई। बाहर बोर्ड पर लिखा था, चंदौली। / '{old_man}चाय... गरम चाय...' | [tea] under a yellow lamp on a rainy platform, train stopped
-dread none | '{mother}बाबा, आपने उस रात उसे देखा था ना?' / '{old_man}वह मेरे ही पास खड़ी थी, बिटिया। पाँच कप गिन रही थी।' | [mother] talking to [tea] through the train window, rain
+dread none | '{mother}बाबा, आपने उस रात उसे देखा था ना?' / '{old_man}वह मेरे ही पास खड़ी थी, बिटिया। पाँच कप गिन रही थी।' | [tea] standing in the rain, looking up with sad eyes, night platform
 dread whisper | '{old_man}मैं उसे ट्रेन तक छोड़ने दौड़ा था।' / '{old_man~}हम दोनों नहीं पहुँचे।' | [tea] running beside a moving train with a little girl, rain, 1971
 silence none | '{old_man}तब से मैं हर स्टेशन पर उसका कप रखता हूँ।' / '{old_man}आज पहली बार किसी ने उसका नाम लिया है।' | [tea] with tears, holding one single clay cup, lamp light
 dread heartbeat | '{small}दीदी, मुझे घर जाना है।' / मम्मी ने धीरे से मुड़कर देखा। | [munni] standing in the train corridor, soft light around her
-quiet none | '{mother}आ जा मुन्नी। मेरे पास बैठ।' / '{small}तुम इतनी बड़ी कैसे हो गईं?' | [mother] opening her arms to [munni] in a train compartment, tears
-quiet train | '{girl}मौसी, मेरी खिड़की वाली सीट ले लो।' / '{small}सच में? खिड़की वाली?' | [girl] smiling and [munni] sitting at a train window, gentle light
+quiet none | '{mother}आ जा मुन्नी। मेरे पास बैठ।' / '{small}तुम इतनी बड़ी कैसे हो गईं?' | [mother] kneeling with open arms, tears and a smile, warm light
+quiet train | '{girl}मौसी, मेरी खिड़की वाली सीट ले लो।' / '{small}सच में? खिड़की वाली?' | [munni] sitting at a train window, happy smile, gentle light
 ## नानी का स्टेशन, सुबह 5:00
 quiet bell | सुबह होने वाली थी। मुन्नी खिड़की से बाहर देख रही थी। / '{small}अम्मा आएँगी ना?' | [munni] at the train window, first light of dawn over fields
 quiet horn | '{boy}नानी! वह देखो, नानी खड़ी हैं!' / '{girl}इतनी सुबह, अकेली!' | [nani] waiting alone on a small village platform at dawn, fog
 quiet none | नानी ने हमें नहीं देखा। वह सीधे उस ख़ाली सीट को देख रही थीं। / '{old_woman}आ गई मेरी बच्ची?' | [nani] close up, crying and smiling, dawn light
-silence none | '{small}अम्मा! मैं चाय लेने गई थी।' / '{old_woman}जानती हूँ। बहुत देर लगा दी।' | [nani] hugging [munni] on a village railway platform, dawn
-quiet none | '{old_woman}तुम लोग घर चलो। मैं मुन्नी को लेकर आती हूँ।' / '{mother}अम्मा, हम साथ चलते हैं ना।' | [nani] holding the hand of [munni], [mother] looking at them, platform
-uneasy wind | '{old_woman}नहीं बेटा। हमारा रास्ता उधर से है।' / दोनों कोहरे में चल दीं। चाय वाला उनके पीछे-पीछे था। | [nani], small girl and old tea seller walking away into fog on a platform
+silence none | '{small}अम्मा! मैं चाय लेने गई थी।' / '{old_woman}जानती हूँ। बहुत देर लगा दी।' | [nani] kneeling with open arms on a village platform, tears of joy, dawn
+quiet none | '{old_woman}तुम लोग घर चलो। मैं मुन्नी को लेकर आती हूँ।' / '{mother}अम्मा, हम साथ चलते हैं ना।' | [nani] turning back to look over her shoulder, gentle smile, dawn platform
+uneasy wind | '{old_woman}नहीं बेटा। हमारा रास्ता उधर से है।' / दोनों कोहरे में चल दीं। चाय वाला उनके पीछे-पीछे था। | old woman and small child walking hand in hand into white fog, seen from behind, platform
 uneasy footsteps | हम नानी के घर पहुँचे। दरवाज़े पर भीड़ थी। / '{father}क्या हुआ? इतने लोग क्यों हैं?' | crowd of villagers in front of a small mud house, early morning
 dread none | '{man}आप लोग आ गए। हम ख़बर भेजने वाले थे।' / '{man}अम्मा तो कल रात ही गुज़र गईं।' | old villager with folded hands and a sad face, morning light
 silence none | '{mother}नहीं। वह अभी स्टेशन पर थीं।' / '{man}उनकी आख़िरी बात यही थी। मेरी मुन्नी की ट्रेन आ गई।' | [mother] shocked in front of a house, villagers behind her
-quiet none | उस साल के बाद वह चाय वाला किसी को नहीं दिखा। / पर लौटते समय हमारी सीट के पास दो कप रखे थे। दोनों ख़ाली। | two empty clay cups beside a train window, soft sunrise light
+quiet none | उस साल के बाद वह चाय वाला किसी को नहीं दिखा। / पर लौटते समय हमारी सीट के पास दो कप रखे थे। दोनों ख़ाली। | close up of two empty clay tea cups on a table beside a window, soft sunrise

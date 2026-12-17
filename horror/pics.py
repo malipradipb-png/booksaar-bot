@@ -5,7 +5,7 @@ import cv2, numpy as np
 W, H = 768, 432
 MODEL = "SimianLuo/LCM_Dreamshaper_v7"
 TOON_MODEL = "Lykon/dreamshaper-8"  # with the LCM speed-up: clean drawn pictures with Indian faces and places
-NEG = "photo, realistic, 3d render, text, watermark, signature, extra fingers, extra limbs, deformed, blurry, lowres, nsfw, two moons, border, picture frame, angry"
+NEG = "photo, realistic, 3d render, text, watermark, signature, extra fingers, extra limbs, deformed, blurry, lowres, nsfw, two moons, border, picture frame, angry, woman with moustache, girl with beard"
 TOON = False  # set by use()
 _pipe = None
 

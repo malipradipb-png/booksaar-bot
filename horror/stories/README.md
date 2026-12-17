@@ -71,7 +71,9 @@ The film with 3.7 million views was taken apart on 17 Dec 2026. How it is built 
 - The first ten seconds are the most frightening moment of the middle, then the story begins calmly. Header line `teaser: <number of that scene>`.
 - A new picture about every 8-10 seconds: 45-58 scenes, two short lines each. Ordinary, loving family first (tickets, tea, window seat), the wrong thing after one minute, then one strange thing after the other.
 - The ghost is not evil. It wants something simple (a child, a way home). The children help, the ending is warm and sad, and the last line leaves one thing unexplained.
-- The same people look the same in every picture: header lines `look_boy: indian boy age 11 in red shirt`, and in the pictures write [boy]. At most two or three of them in one picture,
+- The same people look the same in every picture: header lines `look_boy: indian boy age 11 in red shirt`, and in the pictures write [boy]. Only ONE described person in a picture (with two, the drawing model mixes them: a girl got her father's moustache); others only as 'people behind him',
   each description under 9 words, always with one fixed colour of clothes.
 - The pictures there are still drawings with a slow zoom, exactly like ours: the story, the voices and the familiar faces make the difference, not the technique.
 - blackfen keeps its own form (first-person tapes), but may also use `teaser:`.
+- Small things that carry the story (a cup, a ticket, footprints) need their own picture that begins with "close up of ...", otherwise the model draws only the train or the house.
+- `python3 horror/check_stories.py` finds pictures with two described people.
