@@ -1,6 +1,6 @@
 [
  {
-  "title": "आठवीं थाली किसके लिए थी?",
+  "title": "हवेली में 7 लोग थे, फिर आठवीं थाली किसकी थी?",
   "core": "A new accountant finds that the haveli cooks for eight though seven people live there; the eighth plate is his own, he died there in 1931.",
   "id": "tnq5ZFaMY14",
   "at": "2026-12-16T20:30:00+05:30",
@@ -10,16 +10,16 @@
   "look": 4,
   "thumb": true,
   "seen": {
-   "views": 8,
+   "views": 9,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-17T06:33+00:00"
+   "when": "2026-12-17T08:25+00:00"
   },
-  "seo": 2,
+  "seo": 4,
   "listed": true
  },
  {
-  "title": "यह आईना एक दिन पीछे चलता है",
+  "title": "यह आईना एक दिन पीछे चलता है, उसमें कौन था?",
   "core": "A haveli mirror shows the room one day late. A valuer leaves, but the next day the mirror shows she never came home yesterday, so something else did.",
   "id": "vxs-7bZ3uQQ",
   "at": "2026-12-17T20:30:00+05:30",
@@ -30,7 +30,7 @@
   "state": "private until 2026-12-17T15:00:00Z",
   "up": "2026-12-16T14:48:03+00:00",
   "listed": true,
-  "seo": 2
+  "seo": 4
  },
  {
   "title": "इस हवेली में रात को 13 घंटियाँ बजती थीं",
@@ -44,7 +44,7 @@
   "state": "private until 2026-12-18T15:00:00Z",
   "up": "2026-12-16T15:05:56+00:00",
   "listed": true,
-  "seo": 2
+  "seo": 4
  },
  {
   "title": "बंद हवेली में रोज़ एक चिट्ठी आती थी",
@@ -53,10 +53,11 @@
   "at": "2026-12-19T20:30:00+05:30",
   "file": "haveli-04.txt",
   "auto": true,
-  "thumb": false,
-  "look": 1,
-  "seo": 2,
-  "state": "scheduled",
-  "up": "2026-12-17T07:42:50+00:00"
+  "thumb": true,
+  "look": 4,
+  "seo": 4,
+  "state": "private until 2026-12-19T15:00:00Z",
+  "up": "2026-12-17T07:42:50+00:00",
+  "listed": true
  }
 ]
