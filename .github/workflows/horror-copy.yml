@@ -11,7 +11,7 @@ permissions:
 jobs:
   copy:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 240
     env:
       HORROR_TEST: "1"
     steps:
