@@ -1,6 +1,6 @@
 [
  {
-  "title": "इस ट्रेन में अपनी सीट किसी को मत देना",
+  "title": "रात 12:10 की ट्रेन में अपनी सीट किसी को मत देना",
   "core": "Each station shows someone you miss. At the last one your dead father asks for your seat, and something wearing his face goes home as you.",
   "id": "fwdBaDIKB_8",
   "at": "2026-12-16T22:30:00+05:30",
@@ -13,10 +13,10 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-17T06:30+00:00"
+   "when": "2026-12-17T08:04+00:00"
   },
   "listed": true,
-  "seo": 2
+  "seo": 3
  },
  {
   "title": "बर्थ के नीचे वाली डायरी में मेरा नाम था",
@@ -30,10 +30,10 @@
   "state": "private until 2026-12-17T17:00:00Z",
   "up": "2026-12-16T15:42:42+00:00",
   "listed": true,
-  "seo": 2
+  "seo": 3
  },
  {
-  "title": "स्टेशन मास्टर ने कहा, वह ट्रेन 1974 में जा चुकी है",
+  "title": "1974 में जा चुकी ट्रेन रात 2:10 पर कैसे आई?",
   "core": "A new station master must never wave the green lamp at 2:10. A missing train keeps asking to enter; he learns the passengers will live if he signals red, and it costs him his own journey.",
   "id": "XSeJ8AHYwd8",
   "at": "2026-12-18T22:30:00+05:30",
@@ -44,6 +44,6 @@
   "state": "private until 2026-12-18T17:00:00Z",
   "up": "2026-12-16T16:20:59+00:00",
   "listed": true,
-  "seo": 2
+  "seo": 3
  }
 ]
