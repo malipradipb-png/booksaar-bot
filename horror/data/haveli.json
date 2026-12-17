@@ -45,5 +45,18 @@
   "up": "2026-12-16T15:05:56+00:00",
   "listed": true,
   "seo": 2
+ },
+ {
+  "title": "बंद हवेली में रोज़ एक चिट्ठी आती थी",
+  "core": "A postman delivers a letter a day to a haveli locked since 1931. Each envelope holds a piece of its master, who mailed himself to escape death; the last one makes the postman's own house his new address.",
+  "id": "mmUfat97UfY",
+  "at": "2026-12-19T20:30:00+05:30",
+  "file": "haveli-04.txt",
+  "auto": true,
+  "thumb": false,
+  "look": 4,
+  "seo": 2,
+  "state": "scheduled",
+  "up": "2026-12-17T07:42:50+00:00"
  }
 ]
