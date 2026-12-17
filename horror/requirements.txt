@@ -9,3 +9,4 @@ accelerate==1.3.0
 huggingface_hub==0.28.1
 cryptography
 kokoro>=0.9.4
+peft==0.14.0

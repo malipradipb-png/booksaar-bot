@@ -41,3 +41,22 @@ Check before committing: `python horror/check_stories.py`
   one only a month old with 2.2 million views; our first films are 6-7 minutes. Longer must mean more story, never more words: two or three extra turns,
   a second character with their own secret, a failed escape, a false explanation that breaks. If a scene can be removed without anyone missing it, remove it.
   Every 90 seconds (about every 7 scenes) something must happen that makes the viewer need the next scene, above all at the end of each part.
+
+## What is working on YouTube right now (looked up 17 Dec 2026; look again every week and keep this list fresh)
+Hindi: nearly every horror film that took off in the last month is drawn (2D anime / cartoon), 9-21 minutes long, with ordinary families in it.
+- "1994 की वो डरावनी ट्रेन, आखिरी डिब्बे में कौन था?": 3.7 million views in 6 days on a channel with only FOUR videos. Its other three films got 4-17 thousand:
+  one strong idea makes the channel, so every film must be a real attempt, not filler.
+- "रात 12 बजे ट्रेन में कौन आता था?" 3.8 m in 10 days. A 20-year-old train ticket 3 m. A ghostly tea seller at a station at 1 AM 1.5 m. A haunted dhaba 1 m. A new postman in an old village 3 m.
+  Ghost wedding procession in the village 5 m. A mysterious roti count 0.9 m. Haveli film of 21 minutes 2.2 m.
+- What they share: the 1990s, summer holidays at nani's house, power cuts, sleeping on the roof, night buses and sleeper trains; a family or a group of brothers and sisters
+  who are afraid together; a title with an exact year, time or number and a question ("कौन था?"); thumbnails with two or three frightened faces and the thing behind the window.
+US (blackfen): invented "recovered files" with one extreme, clear premise ("They tested every gas on one man", "2011 Jupiter incident, full recovered tape") got 300-600 thousand in weeks.
+
+So, for new stories (06 on):
+- Hindi channels: mostly the years 1988-1999, seen through a family, cousins or friends (children may be scared, never hurt; they are the ones who notice). Warm first, then wrong.
+  Humour and love between the characters make the fear work. Each channel keeps its own place: haveli, village, road (truck, night bus, taxi, dhaba), train and station.
+- Title: exact year, time or number + the strange fact, as a question or a warning. Under 55 letters.
+- Pictures are drawn in 2D anime style: describe people with age, clothes and expression, the place, and where the strange thing is. One clear action per picture.
+  At least half of the pictures show a person's face. Never write names of film studios, other channels or their characters, and never copy another channel's plot: only the kind of subject.
+- thumb_pic: one or two frightened faces close up on the right, the strange thing visible behind a window, door or in the dark.
+- blackfen: one extreme premise that fits in a single sentence, told as an official tape, log or file, with rules that stop working.

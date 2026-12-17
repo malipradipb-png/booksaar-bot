@@ -1,6 +1,10 @@
 # Thumbnail pictures to try. One line per story: <story file without .txt> | picture. Push to main: the workflow
-# "Horror thumbnail pictures" draws 8 pictures for each line on the branch horror-thumbs. Save the best one as horror/thumbs/<story>.jpg
-gaon-04 | close up of a terrifying old indian ghost woman with a dark shawl over black hair, pure white eyes, very wide open grin with dark teeth, staring at viewer, black background
-highway-04 | close up of a scary ghost girl with long wet black hair and black hollow eyes behind a rainy car window at night, evil smile, cold blue light
-train-05 | extreme close up of a terrifying ghost woman with huge wide open white eyes without pupils, pale cracked skin, open mouth, green light, black background
-blackfen-05 | extreme close up of a terrifying ghost woman with black empty eye sockets and a huge unnatural wide grin, distorted old television screen, static
+# "Horror thumbnail pictures" draws 8 pictures for each line on the branch horror-thumbs-<channel>. Save the best one as horror/thumbs/<story>.jpg
+haveli-04 | frightened young indian postman in khaki close up, faceless man in old black coat and gloves standing behind him in a dark doorway
+haveli-05 | frightened indian puppeteer close up, nine pale unblinking people sitting in a row behind him, thin strings on their wrists
+gaon-04 | frightened indian boy close up holding a pinch of salt, pale old woman with white eyes standing at the dark door behind him
+gaon-05 | frightened indian man with a lantern close up, small lonely mud house with a glowing red window behind him
+highway-04 | pale little indian girl looking out of the back window of a white car at night, frightened petrol pump worker in front
+highway-05 | frightened young indian man close up at a roadside dhaba table, smiling pale dhaba owner with hollow eyes behind him
+train-04 | frightened young indian man close up in a train seat holding an old umbrella, shelves full of lost things and a pale face behind him
+train-05 | frightened indian woman close up in a sleeper train, rows of sleeping passengers behind her, one of them with open white eyes

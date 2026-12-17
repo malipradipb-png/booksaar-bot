@@ -83,7 +83,7 @@ jobs:
         if: steps.c.outputs.ok
         with:
           path: ~/.cache/huggingface
-          key: lcm-dreamshaper-1
+          key: horror-models-2
       - name: Install tools
         if: steps.c.outputs.ok
         run: bash horror/setup.sh

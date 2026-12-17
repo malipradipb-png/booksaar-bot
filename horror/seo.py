@@ -5,26 +5,26 @@ import requests
 import story, yt, youtube
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-VERSION = 1  # one higher = all films and the channel get the new words at the next check
+VERSION = 2  # one higher = all films and the channel get the new words at the next check
 SEO = dict(
     haveli=dict(end="Haveli Horror Story in Hindi", line="Haveli horror story in Hindi: पुरानी हवेली की डरावनी कहानी, bhoot ki kahani, हर रात एक नया राज़।",
                 tags=["haveli horror story", "haveli horror story in hindi", "horror story in hindi", "bhoot ki kahani", "bhutiya haveli ki kahani", "darawni kahani", "haveli horror",
-                      "हवेली की डरावनी कहानी", "भूतिया हवेली", "भूत की कहानी", "डरावनी कहानी", "hindi horror story"],
+                      "हवेली की डरावनी कहानी", "भूतिया हवेली", "भूत की कहानी", "डरावनी कहानी", "hindi horror story", "animated horror story in hindi", "2d animation horror story"],
                 hash=["havelihorrorstory", "horrorstoryinhindi", "bhootkikahani"],
                 playlist=("Haveli Horror Stories in Hindi | भूतिया हवेली की कहानियाँ", "पुरानी हवेलियाँ, बंद कमरे और खानदानी राज़। Haveli horror stories in Hindi, हर रात एक नई कहानी।")),
     gaon=dict(end="Gaon Ki Horror Story in Hindi", line="Gaon ki horror story in Hindi: गाँव की डरावनी कहानी, bhoot ki kahani, दादी की चेतावनी वाले किस्से।",
               tags=["gaon ki horror story", "gaon ki horror story in hindi", "gaon ki horror kahani", "horror story in hindi", "bhoot ki kahani", "bhoot ki kahaniyan", "darawni kahani",
-                    "गाँव की डरावनी कहानी", "भूत की कहानी", "डरावनी कहानी", "village horror story in hindi", "hindi horror story"],
+                    "गाँव की डरावनी कहानी", "भूत की कहानी", "डरावनी कहानी", "village horror story in hindi", "hindi horror story", "animated horror story in hindi", "2d animation horror story"],
               hash=["gaonkihorrorstory", "horrorstoryinhindi", "bhootkikahani"],
               playlist=("Gaon Ki Horror Story in Hindi | गाँव की डरावनी कहानियाँ", "पीपल, सूखा कुआँ, खेत और दादी की चेतावनी। Gaon ki horror kahaniya, हर रात एक नई कहानी।")),
     highway=dict(end="Highway Horror Story in Hindi", line="Highway horror story in Hindi: सुनसान हाईवे की डरावनी कहानी, truck driver aur taxi ke raat ke kisse।",
                  tags=["highway horror story", "highway horror stories in hindi", "highway horror", "horror story in hindi", "truck driver horror story", "taxi horror story in hindi", "bhoot ki kahani",
-                       "हाईवे की डरावनी कहानी", "सुनसान हाईवे", "डरावनी कहानी", "darawni kahani", "hindi horror story"],
+                       "हाईवे की डरावनी कहानी", "सुनसान हाईवे", "डरावनी कहानी", "darawni kahani", "hindi horror story", "animated horror story in hindi", "2d animation horror story"],
                  hash=["highwayhorrorstory", "horrorstoryinhindi", "bhootkikahani"],
                  playlist=("Highway Horror Stories in Hindi | सुनसान हाईवे की डरावनी कहानियाँ", "रात का हाईवे, ट्रक, टैक्सी, ढाबा और टोल। Highway horror stories in Hindi, हर रात एक नया सफ़र।")),
     train=dict(end="Train Horror Story in Hindi", line="Train horror story in Hindi: ट्रेन और रेलवे स्टेशन की डरावनी कहानी, bhootiya train ka safar।",
                tags=["train horror story", "train horror story in hindi", "railway station horror story", "horror story in hindi", "bhootiya train", "bhoot ki kahani", "darawni kahani",
-                     "ट्रेन की डरावनी कहानी", "भूतिया ट्रेन", "भूतिया रेलवे स्टेशन", "डरावनी कहानी", "hindi horror story"],
+                     "ट्रेन की डरावनी कहानी", "भूतिया ट्रेन", "भूतिया रेलवे स्टेशन", "डरावनी कहानी", "hindi horror story", "animated horror story in hindi", "2d animation horror story"],
                hash=["trainhorrorstory", "horrorstoryinhindi", "bhootkikahani"],
                playlist=("Train Horror Stories in Hindi | भूतिया ट्रेन की कहानियाँ", "आधी रात की ट्रेन और वे स्टेशन जो नक्शे में नहीं हैं। Train horror stories in Hindi, हर रात एक नया यात्री।")),
     blackfen=dict(end="Analog Horror VHS Story", line="An analog horror / found footage story told through recovered VHS tapes. A new scary story every night from the town of Blackfen.",
@@ -37,9 +37,10 @@ SEO = dict(
 
 def title(key, p):
     """The story's own title first, then what people type into the search box."""
+    own = p["title"] + (" 😱" if p["title"][0] > "\u0900" and p["title"][0] < "\u097f" else "")  # what the successful Hindi films do
     en = f" | {p['title_en']}" if p.get("title_en") else ""
     end = " | " + SEO[key]["end"]
-    return next((x for x in (p["title"] + en + end, p["title"] + end, p["title"]) if len(x) <= 98), p["title"][:98])
+    return next((x for x in (own + en + end, own + end, p["title"]) if len(x) <= 98), p["title"][:98])
 
 
 def tags(key, p):
@@ -52,7 +53,7 @@ def describe(key, c, p, marks, past=(), playlist=None):
     more = [x for x in past if x.get("auto") and x.get("state") != "deleted"][-3:]  # older films are public before this one
     more = ("और कहानियाँ:" if hi else "More stories:") + "".join(f"\n{x['title']}: https://youtu.be/{x['id']}" for x in reversed(more)) if more else ""
     every = (("▶ सारी कहानियाँ एक साथ: " if hi else "▶ All stories in order: ") + f"https://www.youtube.com/playlist?list={playlist}") if playlist else ""
-    tail = ("🎧 हेडफ़ोन के साथ सुनें और देखें।\n\nयह कहानी, पात्र और जगहें पूरी तरह काल्पनिक हैं। तस्वीरें और आवाज़ AI से बनी हैं।" if hi else
+    tail = ("🎧 हेडफ़ोन के साथ सुनें और देखें।\n\nयह कहानी, पात्र और जगहें पूरी तरह काल्पनिक हैं। तस्वीरें और आवाज़ AI से बनी हैं। 13 साल से बड़े दर्शकों के लिए।" if hi else
             "🎧 Best with headphones.\n\nThis story, its people and places are entirely fictional. Pictures and voice are made with AI.")
     out = [p["hook"], SEO[key]["line"], every, "\n".join(marks), more, tail, " ".join("#" + t for t in SEO[key]["hash"])]
     return "\n\n".join(x for x in out if x).replace("<", "").replace(">", "")

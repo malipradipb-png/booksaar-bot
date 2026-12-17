@@ -30,6 +30,7 @@ def thumb_picture(p, c, seed, out):
     best = os.path.join(HERE, "thumbs", os.path.splitext(p.get("file") or "-")[0] + ".jpg")
     if os.path.exists(best):
         return best
+    pics.use(c)
     return pics.make(f"{p['thumb_pic'].rstrip('.')}, {c['art']}, high contrast", seed, out, steps=8)
 
 

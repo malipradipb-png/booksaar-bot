@@ -99,19 +99,20 @@ class Film:
         self.f = font(c["font"], c["size"])
         self.small = font(c["font"], int(c["size"] * .6))
         self.ui = font("VT323-Regular.ttf", 46)
-        g = GRADE[self.look]
+        self.toon = bool(c.get("toon"))  # drawn pictures keep their own colours: light grade, little grain, no bars
+        g = ((1, 1, 0), (1, 1, 0), (1, 1, 0), 1.1) if self.toon else GRADE[self.look]
         self.lut = np.dstack([curve(*g[0]), curve(*g[1]), curve(*g[2])])
         self.sat = g[3]
         yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
         d = np.sqrt(((xx - W / 2) / (W * .62)) ** 2 + ((yy - H / 2) / (H * .66)) ** 2)
-        v = np.clip(1.12 - d ** 2.4 * dict(haveli=.95, gaon=.8).get(self.look, .7), .04, 1)
+        v = np.clip(1.12 - d ** 2.4 * (.4 if self.toon else dict(haveli=.95, gaon=.8).get(self.look, .7)), .04, 1)
         v *= 1 - .45 * np.clip((yy - H * .66) / (H * .34), 0, 1)  # darker floor for the captions
         if self.look == "vhs":
             v[::3] *= .84
         self.vig = cv2.merge([(v * 255).astype(np.uint8)] * 3)
         n = self.rng.normal(0, 1, (H + 64, W + 64)).astype(np.float32)
         n = cv2.GaussianBlur(n, (0, 0), .8)
-        amt = dict(vhs=16, gaon=14, haveli=8, highway=8, train=10)[self.look]
+        amt = dict(vhs=16, gaon=14, haveli=8, highway=8, train=10)[self.look] * (.3 if self.toon else 1)
         n = np.clip(n / n.std() * amt, -90, 90)
         self.gp, self.gm = [cv2.merge([np.clip(s * n, 0, 255).astype(np.uint8)] * 3) for s in (1, -1)]
         fog = np.zeros((270, 960), np.float32)
@@ -122,7 +123,7 @@ class Film:
         fog = (fog - fog.min()) / (fog.max() - fog.min())
         fog = np.clip(fog - .42, 0, 1) * np.linspace(.35, 1.25, 270)[:, None]
         tint = dict(vhs=(40, 46, 42), haveli=(18, 34, 58), gaon=(90, 90, 90), highway=(74, 56, 40), train=(44, 62, 46))[self.look]
-        self.fog = np.clip(np.hstack([fog, fog])[..., None] * np.array(tint, np.float32) * 1.5, 0, 255).astype(np.uint8)
+        self.fog = np.clip(np.hstack([fog, fog])[..., None] * np.array(tint, np.float32) * (.6 if self.toon else 1.5), 0, 255).astype(np.uint8)
         self.dust = self.rng.random((70, 5))
         self.layers = {}
 
@@ -207,7 +208,7 @@ class Film:
                 fr[y:y + 4] = 190
         gx, gy = (n * 37) % 64, (n * 23) % 64
         fr = cv2.subtract(cv2.add(fr, self.gp[gy:gy + H, gx:gx + W]), self.gm[gy:gy + H, gx:gx + W])
-        if L == "train":
+        if L == "train" and not self.toon:
             fr[:118] = 0; fr[-118:] = 0
         return fr
 
@@ -218,7 +219,7 @@ class Film:
             put(fr, self.layer("play", "PLAY >", self.ui, (235, 235, 235), 900, "left"), 60, 30, .9)
             put(fr, self.layer(f"vt{sec}", f"SP {sec // 3600}:{sec // 60 % 60:02d}:{sec % 60:02d}", self.ui, (235, 235, 235), 900, "left"), W - 400, 30, .9)
             self.layers.pop(f"vt{sec - 1}", None)
-        elif L == "highway":
+        elif L == "highway" and not self.toon:
             sec = int(tt)
             put(fr, self.layer("hud", "CAM 1   REC", self.ui, (200, 225, 255), 1200, "left"), 40, 20, .7)
             if sec % 2 == 0:
@@ -236,7 +237,7 @@ class Film:
             ly = self.layer((i, k), ln, f, col, 1500, "left" if left and not shock else "center")
             h, w = ly[0].shape[:2]
             x = 90 if left and not shock else (W - w) / 2
-            y = (H - h) / 2 if shock else H - h - (130 if self.look == "train" else 62)
+            y = (H - h) / 2 if shock else H - h - (130 if self.look == "train" and not self.toon else 62)
             put(fr, ly, x, y + (1 - min(1, o)) * 10, o)
 
     def card(self, big, small, u, tt, n, bg=None):
@@ -318,7 +319,7 @@ def render(c, p, total, wav, out, seed, only=None):
 def thumbnail(c, p, pic, out):
     """Big words in the upper left, the picture's subject moved to the right. The lower right corner stays free for YouTube's clock."""
     F = Film(c, p, 60, 5)
-    im = cv2.convertScaleAbs(F.base(pic), alpha=1.4, beta=8)
+    im = cv2.convertScaleAbs(F.base(pic), alpha=1.15 if F.toon else 1.4, beta=8)
     h, w = im.shape[:2]
     M = np.float32([[1, 0, (W - w) / 2 + W * .15], [0, 1, (H - h) / 2]])
     im = cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)

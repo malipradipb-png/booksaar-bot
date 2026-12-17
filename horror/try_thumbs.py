@@ -8,6 +8,7 @@ from channels import CHANNELS
 
 key, out = sys.argv[1:3]
 os.makedirs(out, exist_ok=True)
+pics.use(CHANNELS[key])
 for ln in open(os.path.join(HERE, "thumbs", "ask.txt"), encoding="utf-8"):
     if ln.startswith("#") or "|" not in ln or ln.split("-")[0].strip() != key:
         continue

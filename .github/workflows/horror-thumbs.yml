@@ -29,12 +29,12 @@ jobs:
         if: steps.n.outputs.ok
         with:
           path: ~/.cache/huggingface
-          key: lcm-dreamshaper-1
+          key: horror-models-2
       - name: Draw
         if: steps.n.outputs.ok
         run: |
           pip install -q torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
-          pip install -q numpy opencv-python-headless diffusers==0.32.2 transformers==4.48.3 accelerate==1.3.0 huggingface_hub==0.28.1
+          pip install -q numpy opencv-python-headless diffusers==0.32.2 transformers==4.48.3 accelerate==1.3.0 huggingface_hub==0.28.1 peft==0.14.0
           python horror/try_thumbs.py ${{ matrix.channel }} /tmp/pics
       - name: Put them on their own branch
         if: steps.n.outputs.ok
