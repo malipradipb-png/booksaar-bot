@@ -13,7 +13,7 @@
    "views": 9,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-17T05:24+00:00"
+   "when": "2026-12-17T05:25+00:00"
   },
   "listed": true,
   "seo": 1
@@ -39,7 +39,7 @@
   "at": "2026-12-18T21:00:00+05:30",
   "file": "gaon-03.txt",
   "auto": true,
-  "thumb": false,
+  "thumb": true,
   "look": 4,
   "state": "private until 2026-12-18T15:30:00Z",
   "up": "2026-12-16T15:12:05+00:00",
