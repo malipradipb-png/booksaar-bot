@@ -10,10 +10,10 @@
   "look": 4,
   "thumb": true,
   "seen": {
-   "views": 15,
+   "views": 16,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-17T14:31+00:00"
+   "when": "2026-12-17T16:58+00:00"
   },
   "listed": true,
   "seo": 4
@@ -26,11 +26,17 @@
   "file": "gaon-02.txt",
   "auto": true,
   "thumb": true,
-  "state": "private until 2026-12-17T15:30:00Z",
+  "state": "public",
   "up": "2026-12-16T14:35:51+00:00",
   "look": 4,
   "listed": true,
-  "seo": 4
+  "seo": 4,
+  "seen": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "when": "2026-12-17T16:58+00:00"
+  }
  },
  {
   "title": "मेले की फ़ोटो में 5 लोग थे, यह छठा कौन है?",
