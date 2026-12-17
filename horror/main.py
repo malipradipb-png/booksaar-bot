@@ -58,6 +58,8 @@ def run(key):
     book = os.path.join(HERE, "data", key + ".json")
     past = json.load(open(book, encoding="utf-8")) if os.path.exists(book) else []
     if test:
+        if os.environ.get("HORROR_STORY"):  # a copy of one certain story
+            past = [dict(file=f) for f in os.listdir(os.path.join(HERE, "stories")) if f != os.environ["HORROR_STORY"]]
         return one(key, c, past, None, book, True)
     if not yt.connected(key):
         print(f"::warning::{c['name']}: not connected to YouTube yet, nothing made")

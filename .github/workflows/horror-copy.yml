@@ -1,0 +1,39 @@
+name: Horror film copy for viewing
+
+on:
+  push:
+    branches: [main]
+    paths: ["horror/copy.txt"]   # one line: <channel> <story file>. Nothing is uploaded to YouTube.
+
+permissions:
+  contents: write
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      HORROR_TEST: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: horror-models-2
+      - run: bash horror/setup.sh
+      - name: Make the film
+        run: |
+          read -r ch st < horror/copy.txt
+          HORROR_STORY="$st" python horror/main.py "$ch"
+          ffmpeg -v error -y -i "work/$ch/$ch.mp4" -vf scale=1280:720 -c:v libx264 -preset medium -crf 29 -maxrate 1500k -bufsize 3M -c:a aac -b:a 112k -movflags +faststart /tmp/film.mp4
+          ls -la /tmp/film.mp4
+      - name: Keep it on its own branch
+        run: |
+          git config user.name "horror-bot"
+          git config user.email "booksaar-bot@users.noreply.github.com"
+          git checkout -q --orphan horror-copy
+          git rm -rqf . && cp /tmp/film.mp4 . && git add film.mp4 && git commit -qm "Copy ${{ github.sha }}"
+          git push -qf origin horror-copy
