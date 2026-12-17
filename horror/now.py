@@ -17,7 +17,19 @@ if todo:
             print(f"::notice::{key} {vid} thumbnail set")
             continue
         st = yt.status(vid)
-        if st["privacyStatus"] != "private":
+        if when == "show":  # unlisted, so the owner can watch it by link. First make sure the evening can be set again afterwards.
+            at = st.get("publishAt")
+            if st["privacyStatus"] == "private" and at:
+                back = datetime.datetime.fromisoformat(at.replace("Z", "+00:00"))
+                yt.set_time(vid, st, None, "unlisted")
+                again = yt.set_time(vid, st, back)
+                if not again.get("publishAt"):
+                    print(f"::warning::{key} {vid} could not be scheduled again, now {again}")
+                    sys.exit(1)
+                st = yt.set_time(vid, st, None, "unlisted")
+            print(f"::notice::{key} {vid} {st['privacyStatus']}, was planned for {at}")
+            continue
+        if st["privacyStatus"] == "public":
             print(f"::warning::{vid} is already {st['privacyStatus']}, left alone")
             continue
         st = yt.set_time(vid, st, None if when == "hold" else datetime.datetime.fromisoformat(when))

@@ -1,8 +1,5 @@
 # Change the public time of films at once. One line per film: <channel> <video id> <time with zone, or the word hold>
 # or the word thumb = put horror/thumbs/now/<video id>.jpg on the film.
 # hold = stays private, never goes public by itself. Remove old lines before the next push.
-haveli tnq5ZFaMY14 thumb
-haveli vxs-7bZ3uQQ thumb
-gaon TrfP-yHWBN0 thumb
-gaon JfTckYABBB4 thumb
-highway -qk83sFszU8 thumb
+# show = unlisted now, after checking that the planned time can be set again.
+gaon D91L9j3qoA8 show

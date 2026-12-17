@@ -90,10 +90,10 @@ def status(vid):
     return r.json()["items"][0]["status"]
 
 
-def set_time(vid, st, when):
+def set_time(vid, st, when, privacy="private"):
     """Private film: public at `when`, or (None) private for good. Returns the new status."""
     body = {k: st[k] for k in ("embeddable", "license", "publicStatsViewable") if k in st}
-    body.update(privacyStatus="private", containsSyntheticMedia=True, selfDeclaredMadeForKids=False)
+    body.update(privacyStatus=privacy, containsSyntheticMedia=True, selfDeclaredMadeForKids=False)
     if when:
         body["publishAt"] = when.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     r = requests.put(API + "videos", params={"part": "status"}, json={"id": vid, "status": body}, timeout=60,
