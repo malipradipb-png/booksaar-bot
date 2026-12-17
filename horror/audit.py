@@ -11,6 +11,8 @@ book = os.path.join(HERE, "data", key + ".json")
 past = json.load(open(book, encoding="utf-8")) if os.path.exists(book) else []
 if not yt.connected(key):
     sys.exit(f"{key} is not connected")
+if not yt.quota_left(wait=False):
+    sys.exit(0)
 yt.check(CHANNELS[key])
 yt.arrange(CHANNELS[key], past)
 seo.tune(key, CHANNELS[key], past)

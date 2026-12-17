@@ -1,5 +1,5 @@
 """Upload to the right channel and schedule it. Uses the existing Google connection code of the book bot."""
-import datetime, json, os, shutil, sys
+import datetime, json, os, shutil, sys, time
 from zoneinfo import ZoneInfo
 import requests
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "bot"))
@@ -8,6 +8,22 @@ from channels import PRIVATE_ONLY, START
 
 API = "https://www.googleapis.com/youtube/v3/"
 THUMBS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "thumbs")
+
+
+def quota_left(wait=True):
+    """YouTube allows a fixed amount of requests a day, counted from midnight in Los Angeles. If it is used up, wait for the new day
+    (at most 4 hours) instead of throwing a finished film away."""
+    for k in range(3):
+        r = requests.get(API + "channels", params={"part": "id", "mine": "true"}, timeout=60, headers={"Authorization": "Bearer " + youtube.access_token()})
+        if r.ok or "quota" not in r.text.lower():
+            return True
+        la = datetime.datetime.now(ZoneInfo("America/Los_Angeles"))
+        s = ((la + datetime.timedelta(days=1)).replace(hour=0, minute=4, second=0, microsecond=0) - la).total_seconds()
+        print(f"::warning::YouTube's daily request limit is used up, new day in {s / 60:.0f} minutes")
+        if not wait or s > 4 * 3600:
+            return False
+        time.sleep(s)
+    return False
 
 
 def connected(key):
@@ -146,6 +162,7 @@ def waiting():
 
 
 def upload(c, p, mp4, desc, when, thumb, tags):
+    quota_left()
     h = {"Authorization": "Bearer " + youtube.access_token()}
     body = {"snippet": {"title": p["yt_title"], "description": desc[:4900], "tags": tags,
                         "categoryId": "24", "defaultLanguage": c["lang"], "defaultAudioLanguage": c["lang"]},

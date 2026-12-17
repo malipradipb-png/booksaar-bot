@@ -62,6 +62,8 @@ def run(key):
     if not yt.connected(key):
         print(f"::warning::{c['name']}: not connected to YouTube yet, nothing made")
         return
+    if not yt.quota_left():
+        return
     yt.check(c)
     try:
         missing_thumbs(key, c, past)
@@ -124,6 +126,7 @@ def one(key, c, past, taken, book, test):
     print(f"DONE {total / 60:.1f} min, {os.path.getsize(mp4) / 1e6:.0f} MB")
     if test:
         return
+    yt.quota_left()
     when = yt.slot(c, taken)  # chosen now, when the film is ready
     vid, thumb_ok = yt.upload(c, p, mp4, desc, when, thumb, seo.tags(key, p))
     state = "PRIVATE hai" if PRIVATE_ONLY else f"{when:%d %b, %H:%M} ({c['tz']}) par public hoga"
