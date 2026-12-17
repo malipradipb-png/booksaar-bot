@@ -65,5 +65,18 @@
   "state": "unlisted",
   "up": "2026-12-17T09:17:58+00:00",
   "listed": true
+ },
+ {
+  "title": "इस ढाबे पर पैसे नहीं लिए जाते",
+  "core": "A dhaba takes no money; each guest pays the next guest's bill with a memory. A truck driver picks two worthless ones to get away, and then a little girl calls him papa and he does not know her.",
+  "id": "kk3Dh4aS3C8",
+  "at": "2026-12-20T21:45:00+05:30",
+  "file": "highway-05.txt",
+  "auto": true,
+  "thumb": true,
+  "look": 4,
+  "seo": 4,
+  "state": "scheduled",
+  "up": "2026-12-17T18:25:11+00:00"
  }
 ]
