@@ -31,3 +31,9 @@ mood sound [P] | line 1 / line 2 | English picture description, max 18 words
   no caste or religion as the evil, no calling women witches.
 
 Check before committing: `python horror/check_stories.py`
+
+## Owner's rules and what keeps viewers (17 Dec 2026)
+- Only long films on these channels. Never make or upload Shorts.
+- The film opens with scene 1 in the first second; the title card comes after it. So scene 1 must hold the strangest fact of the whole story in
+  its first line (under 12 words), understandable without any background. Never start with a name, a place or the weather.
+- The title promises one concrete, strange thing from the story; the thumbnail words add to it and do not repeat it.

@@ -4,6 +4,7 @@ import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS = 1920, 1080, 24
+TITLE = 3.4  # seconds
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.environ.get("HORROR_FONTS", os.path.join(HERE, "..", "fonts"))
 
@@ -14,13 +15,15 @@ def font(name, size):
 
 def timing(scenes):
     """Reading time decides the length of every line. Adds start/end and per-line times."""
-    at = 5.0  # title card
+    at = 0.0  # the story starts in the first second; the title card comes after the first scene
     for i, s in enumerate(scenes):
         if i and s["part"] != scenes[i - 1]["part"]:
             at += 4.0  # part card
+        elif i == 1:
+            at += TITLE
         s["start"] = at
         s["black"] = 1.3 if s["mood"] == "shock" else 0
-        q = at + .7 + s["black"]
+        q = at + (.7 if i else .1) + s["black"]
         s["when"] = []
         for k, ln in enumerate(s["lines"]):
             spoken = (s.get("voice") or [0, 0])[k]
@@ -278,8 +281,9 @@ def render(c, p, total, wav, out, seed, only=None):
         if cur != idx:
             img, cur = F.base(s["file"]), idx
             F.layers = {k: v for k, v in F.layers.items() if not (isinstance(k, tuple) and isinstance(k[0], int) and k[0] < idx)}
-        if tt < 5:
-            fr = F.card(p["title"], T["sub"], tt / 5, tt, n, F.camera(img, tt / 5, 0, s, tt))
+        if tt < s["start"] and idx == 1 and s["part"] == sc[0]["part"]:
+            u = (tt - (s["start"] - TITLE)) / TITLE
+            fr = F.card(p["title"], T["sub"], u, tt, n, F.camera(img, u, 0, s, tt))
         elif tt < s["start"]:
             u = (tt - (s["start"] - 4)) / 4
             fr = F.card(p["parts"][s["part"]]["name"], T["part"][s["part"]], u, tt, n)

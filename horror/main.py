@@ -8,7 +8,7 @@ from channels import CHANNELS, PRIVATE_ONLY, WAITING
 LOOK = 4  # thumbnail design; one higher = the older thumbnails are drawn again
 
 
-def describe(c, p):
+def describe(c, p, past=()):
     marks = ["0:00 " + ("शुरुआत" if c["lang"] == "hi" else "Start")]
     seen = set()
     for s in p["scenes"]:
@@ -20,7 +20,9 @@ def describe(c, p):
             "यह कहानी, पात्र और जगहें पूरी तरह काल्पनिक हैं। तस्वीरें और आवाज़ AI से बनी हैं।" if c["lang"] == "hi" else
             "🎧 Best with headphones.\n\n"
             "This story, its people and places are entirely fictional. Pictures and voice are made with AI.")
-    return "\n\n".join([p["hook"], "\n".join(marks), tail, " ".join("#" + t.replace(" ", "") for t in c["tags"][:3])]).replace("<", "").replace(">", "")
+    more = [x for x in past if x.get("auto") and x.get("state") != "deleted"][-3:]  # older films are public before this one
+    more = ("और कहानियाँ:" if c["lang"] == "hi" else "More stories:") + "".join(f"\n{x['title']}: https://youtu.be/{x['id']}" for x in reversed(more)) if more else ""
+    return "\n\n".join(x for x in [p["hook"], "\n".join(marks), more, tail, " ".join("#" + t.replace(" ", "") for t in c["tags"][:3])] if x).replace("<", "").replace(">", "")
 
 
 def save(book, past, note):
@@ -115,7 +117,7 @@ def one(key, c, past, taken, book, test):
     thumb = film.thumbnail(c, p, tp, os.path.join(work, "thumb.jpg"))
     wav = sound.build(key, p["scenes"], total, os.path.join(work, "sound.wav"), seed)
     mp4 = film.render(c, p, total, wav, os.path.join(work, key + ".mp4"), seed)
-    desc = describe(c, p)
+    desc = describe(c, p, past)
     open(os.path.join(work, "text.txt"), "w", encoding="utf-8").write(p["yt_title"] + "\n\n" + desc)
     print(f"DONE {total / 60:.1f} min, {os.path.getsize(mp4) / 1e6:.0f} MB")
     if test:
