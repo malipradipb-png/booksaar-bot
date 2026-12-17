@@ -1,6 +1,6 @@
 [
  {
-  "title": "Who Was Holding the Camera?",
+  "title": "Four of Us Are in Every Home Video. So Who Filmed Them?",
   "core": "All four family members are in every home video. Someone else was always filming, and the family never owned a camera.",
   "id": "_RQF3TbOdms",
   "at": "2026-12-16T20:00:00-05:00",
@@ -13,13 +13,13 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-17T06:30+00:00"
+   "when": "2026-12-17T08:23+00:00"
   },
-  "seo": 2,
+  "seo": 4,
   "listed": true
  },
  {
-  "title": "The 3 AM Weather Report Knew Our Names",
+  "title": "At 3 AM, a Weatherman We Never Hired Read Our Names",
   "core": "A local TV station's 3 AM forecast predicts what happens to named townspeople. The studio is empty. The last forecast explains why Blackfen is on no map.",
   "id": "eBxtJ9BMWZE",
   "at": "2026-12-17T20:00:00-05:00",
@@ -30,10 +30,10 @@
   "up": "2026-12-16T14:26:11+00:00",
   "look": 4,
   "listed": true,
-  "seo": 2
+  "seo": 4
  },
  {
-  "title": "The School Play Had One Extra Child",
+  "title": "22 Kids Were in the School Play. The Tape Shows 23",
   "core": "A 1994 school play tape shows a child in an owl mask nobody cast. The janitor finds that she was never on stage; she was in the audience, saving seats for the ones who left town.",
   "id": "SSIkmLWA-i4",
   "at": "2026-12-18T20:00:00-05:00",
@@ -44,20 +44,20 @@
   "state": "private until 2026-12-19T01:00:00Z",
   "up": "2026-12-16T15:06:04+00:00",
   "listed": true,
-  "seo": 2
+  "seo": 4
  },
  {
-  "title": "The Lake Got Closer Every Fourth of July",
+  "title": "On Every Tape, the Lake Is Closer to Our House",
   "core": "A father films the lake from the same porch each Fourth of July, and each year it is closer. It is not rising; it travels with the missing mother. He was not guarding the house, he was lighting her way home, and now she is looking for the daughter.",
   "id": "57AvXN1eGEI",
   "at": "2026-12-19T20:00:00-05:00",
   "file": "blackfen-04.txt",
   "auto": true,
   "thumb": true,
-  "look": 3,
+  "look": 4,
   "state": "private until 2026-12-20T01:00:00Z",
   "up": "2026-12-17T03:11:24+00:00",
   "listed": true,
-  "seo": 2
+  "seo": 4
  }
 ]
