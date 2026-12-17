@@ -104,6 +104,11 @@ def tune(key, c, past):
         pl = note(key)[1].get("playlist")
     files = os.listdir(os.path.join(HERE, "stories"))
     done = 0
+    if pl and any(not x.get("listed") for x in past):
+        there = {i["snippet"]["resourceId"]["videoId"] for i in get("playlistItems", part="snippet", playlistId=pl, maxResults=50)}
+        for x in past:
+            if x["id"] in there:
+                x["listed"] = True
     for i, x in enumerate(past):
         if x.get("state") == "deleted":
             continue
