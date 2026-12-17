@@ -109,6 +109,12 @@ def one(key, c, past, taken, book, test):
         film.thumbnail(c, p, tp, os.path.join(work, "thumb.jpg"))
         return
     pics.all_scenes(c, p, work, seed)
+    if not test:  # one small sheet with every picture of the newest film, for checking by eye
+        import cv2, numpy as np
+        g = [cv2.resize(cv2.imread(x["file"]), (320, 180)) for x in p["scenes"]]
+        g += [np.zeros_like(g[0])] * (-len(g) % 6)
+        os.makedirs(os.path.join(HERE, "data", "preview"), exist_ok=True)
+        cv2.imwrite(os.path.join(HERE, "data", "preview", key + ".jpg"), np.vstack([np.hstack(g[i:i + 6]) for i in range(0, len(g), 6)]), [cv2.IMWRITE_JPEG_QUALITY, 75])
     tp = thumb_picture(p, c, seed + 500, os.path.join(work, "t.jpg")) or p["scenes"][-1]["file"]
     thumb = film.thumbnail(c, p, tp, os.path.join(work, "thumb.jpg"))
     wav = sound.build(key, p["scenes"], total, os.path.join(work, "sound.wav"), seed)
