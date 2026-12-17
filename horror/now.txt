@@ -2,4 +2,6 @@
 # or the word thumb = put horror/thumbs/now/<video id>.jpg on the film.
 # hold = stays private, never goes public by itself. Remove old lines before the next push.
 # show = unlisted now, after checking that the planned time can be set again.
-gaon D91L9j3qoA8 show
+haveli mmUfat97UfY show
+highway nvnqAHNos1w show
+train VKuBVcYgNCw show
