@@ -197,6 +197,12 @@ def ready(c, key, past):
             else:
                 k, v = ln.split(":", 1)
                 p[k] = v.strip()
+        for s in p["scenes"]:  # [boy] in a picture = the words of the header line "look_boy:", so a person looks the same in every scene
+            n = s["pic"]
+            s["pic"] = re.sub(r"\[(\w+)\]", lambda m: p.get("look_" + m.group(1), m.group(1)), n)
+            s["long"] = s["pic"] != n
+        if str(p.get("teaser", "")).isdigit():  # the most frightening moment, shown first for a few seconds
+            p["scenes"].insert(0, {**p["scenes"][int(p["teaser"]) - 1], "part": 0})
         return p
     return None
 

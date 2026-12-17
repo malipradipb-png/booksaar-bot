@@ -23,9 +23,11 @@ def speakable(text, lang):
 # The cast. (engine, voice, pitch, pace). Pitch 0.9 = deeper, 1.1 = younger.
 CAST = dict(
     hi=dict(male=("k", "hm_psi", .93, .95), deep=("k", "hm_omega", .86, .90), female=("k", "hf_alpha", .95, .95), old_man=("k", "hm_omega", .90, .82),
-            old_woman=("k", "hf_beta", .86, .80), woman=("k", "hf_beta", .97, .92), child=("k", "hf_alpha", 1.17, .95), man=("k", "hm_omega", 1.0, .95)),
+            old_woman=("k", "hf_beta", .86, .80), woman=("k", "hf_beta", .97, .92), child=("k", "hf_alpha", 1.17, .95), man=("k", "hm_omega", 1.0, .95),
+            boy=("k", "hf_alpha", 1.10, 1.0), girl=("k", "hf_beta", 1.16, 1.0), small=("k", "hf_alpha", 1.27, .93), father=("k", "hm_psi", 1.02, 1.0), mother=("k", "hf_alpha", .99, .98)),
     en=dict(male=("k", "am_onyx", .96, .92), deep=("k", "am_onyx", .90, .88), female=("k", "af_nicole", .98, 1.0), old_man=("k", "am_fenrir", .88, .85),
-            old_woman=("k", "af_bella", .88, .85), woman=("k", "af_bella", .97, .92), child=("k", "af_sky", 1.15, .95), man=("k", "am_michael", .97, .95)))
+            old_woman=("k", "af_bella", .88, .85), woman=("k", "af_bella", .97, .92), child=("k", "af_sky", 1.15, .95), man=("k", "am_michael", .97, .95),
+            boy=("k", "af_sky", 1.08, 1.0), girl=("k", "af_bella", 1.14, 1.0), small=("k", "af_sky", 1.25, .95), father=("k", "am_michael", .95, .98), mother=("k", "af_bella", .99, .97)))
 PACE = dict(quiet=1.0, uneasy=.96, dread=.87, shock=.84, silence=.88)
 REST = dict(quiet=.30, uneasy=.40, dread=.62, shock=.8, silence=.75)  # pause between two sentences
 _pipes = {}

@@ -62,3 +62,16 @@ So, for new stories (06 on):
 - blackfen: one extreme premise that fits in a single sentence, told as an official tape, log or file, with rules that stop working.
 - blackfen titles: copy the manner of INSTITUTE 19 (AI made, 28 thousand subscribers, 8-9 minute films; "Secret Soviet Experiment: The Boy Who Never Stops Growing" had 511 thousand views
   in 5 days): the whole impossible fact in one or two short plain sentences. Good: "22 Kids Were in the School Play. The Tape Shows 23". Weak: "The School Play Had One Extra Child".
+
+## The family-drama form: use it for EVERY Hindi story from 06 on. Model to copy in craft: `train-04b.txt`
+The film with 3.7 million views was taken apart on 17 Dec 2026. How it is built (copy the craft, never the plot):
+- Almost no narrator. The characters talk all the time, in very short everyday sentences a ten-year-old understands. At least 60% of our lines must be spoken words
+  ('{boy}...', '{girl}...', '{small}...', '{father}...', '{mother}...', '{old_man}...', '{old_woman}...', '{man}...', '{woman}...'); the checker counts them.
+  The narrator only says what cannot be heard or seen.
+- The first ten seconds are the most frightening moment of the middle, then the story begins calmly. Header line `teaser: <number of that scene>`.
+- A new picture about every 8-10 seconds: 45-58 scenes, two short lines each. Ordinary, loving family first (tickets, tea, window seat), the wrong thing after one minute, then one strange thing after the other.
+- The ghost is not evil. It wants something simple (a child, a way home). The children help, the ending is warm and sad, and the last line leaves one thing unexplained.
+- The same people look the same in every picture: header lines `look_boy: indian boy age 11 in red shirt`, and in the pictures write [boy]. At most two or three of them in one picture,
+  each description under 9 words, always with one fixed colour of clothes.
+- The pictures there are still drawings with a slow zoom, exactly like ours: the story, the voices and the familiar faces make the difference, not the technique.
+- blackfen keeps its own form (first-person tapes), but may also use `teaser:`.

@@ -59,6 +59,8 @@ def prompt(c, p, s):
     who = cut(p["look"], 10) + ", " if s.get("person") else ""
     if c.get("toon") and s.get("person"):  # faces carry these films: come closer, and show the fear
         who = ("close shot, scared face, wide eyes, " if s["mood"] in ("dread", "shock") else "medium shot, ") + who
+    if s.get("long"):  # people are described in the picture itself
+        return f"{cut(s['pic'], 40)}, {c['art']}"
     return f"{cut(s['pic'], 20)}, {who}{c['art']}"
 
 

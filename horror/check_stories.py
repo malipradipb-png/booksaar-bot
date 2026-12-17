@@ -3,7 +3,7 @@ import glob, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 MOODS = "quiet uneasy dread shock silence".split()
 SOUNDS = "none wind rain static whisper crickets heartbeat knock footsteps creak bell hum train horn thunder".split()
-WHO = "man woman old_man old_woman child male female".split()
+WHO = "man woman old_man old_woman child male female boy girl small father mother".split()
 bad = 0
 for ch in ("haveli", "gaon", "highway", "train", "blackfen"):
     data = os.path.join(HERE, "data", ch + ".json")
@@ -34,9 +34,16 @@ for ch in ("haveli", "gaon", "highway", "train", "blackfen"):
             else:
                 err.append(f"line {n}: not understood")
         err += [f"missing {k}" for k in ("title", "thumb", "look", "thumb_pic", "core", "hook") if not head.get(k)]
+        text = open(f, encoding="utf-8").read()
+        err += [f"[{w}] has no line look_{w}:" for w in set(re.findall(r"\[(\w+)\]", text)) if "look_" + w not in head]
+        if "teaser" in head:
+            said = [x for ln in text.splitlines() if ln.count("|") == 2 for x in ln.split("|")[1].split(" / ")]
+            talk = sum("'{" in x for x in said) / len(said)
+            if talk < .6: err.append(f"only {talk:.0%} of the lines are spoken by the characters, at least 60% needed")
+            if not 1 <= int(head["teaser"]) <= sum(map(len, parts)): err.append("teaser: no such scene")
         if len(head.get("title", "")) > 62: err.append("title too long")
         if len(parts) != 4: err.append(f"{len(parts)} parts instead of 4")
-        least, most = (22, 36) if int(re.search(r"-(\d+)", os.path.basename(f)).group(1)) <= 5 else (40, 56)
+        least, most = (22, 36) if int(re.search(r"-(\d+)", os.path.basename(f)).group(1)) <= 5 and "teaser" not in head else (40, 60)
         if not least <= sum(map(len, parts)) <= most: err.append(f"{sum(map(len, parts))} scenes instead of {least}-{most}")
         if err:
             bad += 1; print("PROBLEM", os.path.basename(f), *err, sep="\n   ")
