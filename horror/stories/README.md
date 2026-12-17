@@ -14,7 +14,7 @@ look: 8-10 English words: how the main person looks
 thumb_pic: one English sentence, the scariest single picture
 core: idea and twist in 1-2 English sentences
 hook: 2 sentences for the description, no spoiler
-## Part name          (exactly 4 parts, 5-7 scenes each, 23-30 scenes in all)
+## Part name          (exactly 4 parts, 10-13 scenes each, 42-52 scenes in all = a film of 10-12 minutes)
 mood sound [P] | line 1 / line 2 | English picture description, max 18 words
 ```
 - mood: quiet, uneasy, dread, shock, silence. At most one shock per part; a shock scene has ONE line of 2-7 words.
@@ -37,3 +37,7 @@ Check before committing: `python horror/check_stories.py`
 - The film opens with scene 1 in the first second; the title card comes after it. So scene 1 must hold the strangest fact of the whole story in
   its first line (under 12 words), understandable without any background. Never start with a name, a place or the weather.
 - The title promises one concrete, strange thing from the story; the thumbnail words add to it and do not repeat it.
+- From number 06 on every story is LONG (42-52 scenes). On 17 Dec 2026 the top search results for "haveli horror story in hindi" were films of 11-21 minutes,
+  one only a month old with 2.2 million views; our first films are 6-7 minutes. Longer must mean more story, never more words: two or three extra turns,
+  a second character with their own secret, a failed escape, a false explanation that breaks. If a scene can be removed without anyone missing it, remove it.
+  Every 90 seconds (about every 7 scenes) something must happen that makes the viewer need the next scene, above all at the end of each part.

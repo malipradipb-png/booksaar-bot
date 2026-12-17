@@ -36,7 +36,8 @@ for ch in ("haveli", "gaon", "highway", "train", "blackfen"):
         err += [f"missing {k}" for k in ("title", "thumb", "look", "thumb_pic", "core", "hook") if not head.get(k)]
         if len(head.get("title", "")) > 62: err.append("title too long")
         if len(parts) != 4: err.append(f"{len(parts)} parts instead of 4")
-        if not 22 <= sum(map(len, parts)) <= 36: err.append(f"{sum(map(len, parts))} scenes")
+        least, most = (22, 36) if int(re.search(r"-(\d+)", os.path.basename(f)).group(1)) <= 5 else (40, 56)
+        if not least <= sum(map(len, parts)) <= most: err.append(f"{sum(map(len, parts))} scenes instead of {least}-{most}")
         if err:
             bad += 1; print("PROBLEM", os.path.basename(f), *err, sep="\n   ")
     print(f"{ch}: {sum(os.path.basename(f) not in used for f in files)} stories waiting, {len(files)} in all")
