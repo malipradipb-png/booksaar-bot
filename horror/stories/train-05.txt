@@ -1,0 +1,37 @@
+title: इस ट्रेन में सोए यात्री को मत जगाना
+title_en: Soye Yatri Ko Mat Jagana
+narrator: female
+thumb: जगाना मत
+look: indian woman, 30, dark green saree, loose hair, water bottle
+thumb_pic: sleeping train passenger with suddenly wide open white eyes, close, dark berth, green light
+core: Every station of the night train is dreamed by one of its sleeping passengers; when a sleeper wakes, the station is gone. The woman who is awake finds her own berth taken by a girl who is dreaming her, and the alarm is set.
+hook: पूरे डिब्बे में सिर्फ़ आप जाग रही हैं। और टिकट चेकर आपसे धीरे बोलने को कह रहा है।
+## सरसों हाल्ट
+uneasy train P | पूरा डिब्बा सो रहा है। सिर्फ़ आप जाग रही हैं। / टिकट चेकर आपके पास आता है। '{old_man~}धीरे बोलिए। किसी को जगाना मत।' | ticket checker with a finger on his lips in a dark sleeper coach
+quiet none | बाहर एक स्टेशन आता है। सरसों हाल्ट। / रात के दो बजे हैं, और प्लेटफ़ॉर्म पर धूप निकली हुई है। | sunlit platform with yellow flowers seen from a dark train window
+uneasy none P | धूप में एक जवान आदमी दौड़ रहा है। आप उसे पहचान लेती हैं। / वह बर्थ नंबर 9 पर सो रहा है। बस वहाँ वह अस्सी साल का है। | very old man sleeping on a train berth, peaceful face
+uneasy whisper | '{old_man~}यह पटरी ज़मीन पर नहीं बिछी, मैडम,' चेकर कहता है। / '{old_man~}हर स्टेशन इनमें से किसी एक का सपना है।' | railway track floating through clouds and darkness, train lights
+uneasy none P | आप अपना टिकट देखती हैं। न नाम, न तारीख़। / बस इतना लिखा है, 'बर्थ 32।' | blank old railway ticket under green tube light
+uneasy hum P | आप अपनी बोतल से पानी पीती हैं। आप रात भर से पी रही हैं। / बोतल अब भी पूरी भरी है। | woman in green saree holding a full water bottle, train
+## झूला नगर
+quiet bell | अगला स्टेशन एक स्कूल के मैदान में है। वहाँ बहुत सारे झूले हैं, और भीड़ है। / बर्थ 17 पर एक मास्टरनी नींद में मुस्कुरा रही है। | school ground with swings and people glowing beside a train at night
+quiet none P | एक औरत प्लेटफ़ॉर्म से आपको हाथ हिलाती है। आप भी हाथ हिलाती हैं। / बोतल आपकी गोद से फिसल जाती है। | woman on a glowing platform waving at a train window
+shock knock | बर्थ 17 की आँखें खुल गईं। | woman on a dark train berth with suddenly wide open eyes
+dread none P | बाहर झूले हवा में ही रुक जाते हैं। फिर मैदान, भीड़, वह हाथ हिलाती औरत, सब एक साथ मिट जाते हैं। / खिड़की के बाहर अब अँधेरा भी नहीं है। | empty swings frozen in the air, dissolving into blank white fog
+uneasy footsteps | मास्टरनी बैग उठाती है, और किसी साधारण सुबह में उतर जाती है। / '{old_man}वह तो घर गई,' चेकर कहता है। '{old_man}जो उसके स्टेशन पर थे, वे कहाँ जाएँगे?' | woman with a bag stepping off a train into morning light
+dread none P | आप बोतल उठाती हैं। ढक्कन खुला हुआ है। / फ़र्श पर एक बूँद भी नहीं गिरी। | open water bottle on a completely dry train floor
+## बर्थ 32
+uneasy heartbeat P | आप सोचती हैं, मैं किस स्टेशन से चढ़ी थी? / आपको याद नहीं आता। | woman in green saree looking at her reflection, dark window
+uneasy none P | आप अपने घर का दरवाज़ा याद करती हैं। नीला। उसके अंदर क्या है, याद नहीं। / माँ का चेहरा याद करती हैं। वह हर बार अलग निकलता है। | blue door standing alone in complete darkness
+uneasy footsteps P | बर्थ 32 आपकी है। तो आप रात भर खड़ी क्यों हैं? / आप गलियारे के आख़िर तक जाती हैं, और पर्दा हटाती हैं। | closed curtain of a train berth at the end of a corridor
+dread whisper P | वहाँ कॉलेज की एक लड़की सो रही है। नींद में उसके होंठ हिलते हैं। / '{female~}किसी को जगाना मत।' वही शब्द आपके मुँह से भी निकलते हैं। | young woman sleeping on a berth behind a curtain, green light
+dread none | चेकर आपके पीछे खड़ा है। '{old_man~}स्टेशन किसी न किसी का सपना होते हैं, मैडम।' / '{old_man~}कभी-कभी कोई यात्री भी।' | old ticket checker in a black coat in a dark corridor
+silence heartbeat P | आप डरती हैं। लड़की नींद में सिहर जाती है। / आप साँस रोकती हैं। उसकी साँस भी रुक जाती है। | two women's faces close together, one asleep, dim green light
+## 4:52
+uneasy hum P | लड़की के तकिए के पास फ़ोन रखा है। पाँच बजे का अलार्म लगा है। / आपकी घड़ी पहली बार चलने लगती है। 4:52। | phone glowing beside a sleeping girl's pillow, dark berth
+dread none P | आप अलार्म बंद करना चाहती हैं। / आपकी उँगलियाँ फ़ोन के आर-पार निकल जाती हैं। | faded transparent woman bending over a glowing phone
+uneasy none P | आप चेकर का कोट पकड़ लेती हैं। 'मुझे बचा लीजिए।' / '{old_man}बर्थ 9 वाला तीस साल से नहीं उठा। ऐसा सोने वाला हर किसी को नहीं मिलता।' | old ticket checker with sad eyes, green tube light
+quiet whisper P | आप लड़की के सिरहाने बैठ जाती हैं, और उसे धीरे-धीरे लोरी सुनाती हैं। / 4:58। वह मुस्कुराती है। करवट लेती है। | woman sitting beside a sleeping girl on a train berth
+shock bell | अलार्म। | phone screen flashing bright in a dark train berth
+quiet footsteps | लड़की उठती है, बैग उठाती है, और स्टेशन पर उतर जाती है। सहेली पूछती है, नींद आई? / '{female}हाँ। सपने में कोई थी। चेहरा याद नहीं।' | college girl walking on a sunny railway platform, morning
+dread train | अगली रात वह फिर उसी ट्रेन में सोती है। और पूरे डिब्बे में सिर्फ़ आप जाग रही हैं। / आपको याद नहीं, आप किस स्टेशन से चढ़ी थीं। | woman in green saree standing alone in a dark sleeper coach

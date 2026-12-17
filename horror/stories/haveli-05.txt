@@ -1,0 +1,37 @@
+title: उन्होंने पूरी रात एक भी ताली नहीं बजाई
+title_en: Haveli Mein Kathputli Ka Tamasha
+narrator: male
+thumb: ऊपर मत देखना
+look: indian puppeteer, 35, red turban, thin moustache, white kurta
+thumb_pic: giant cracked wooden puppet face with painted eyes looking down from the darkness, black strings hanging, candle light
+core: A puppeteer performs for a haveli family that never claps, and finds strings on their wrists. He cuts them free, so the thing above, his grandfather's lost tenth puppet, takes him, and his own nine puppets sit down to watch.
+hook: सामने नौ लोग बैठे थे। उन्होंने न खाना खाया, न पलक झपकाई, न ताली बजाई। फिर मुझे उनकी कलाइयों पर धागे दिखे।
+## नौ दर्शक
+uneasy none | मैंने नौ लोगों को पूरी रात तमाशा दिखाया। / किसी ने एक भी ताली नहीं बजाई। | nine people in old royal clothes sitting stiffly in a dark hall
+quiet bell P | मैं भैरू, कठपुतली वाला। मेरे पास नौ कठपुतलियाँ थीं, सब दादा की बनाई हुई। / दादा कहते थे, दस बनाई थीं। दसवीं कहाँ गई, यह कभी नहीं बताया। | puppeteer opening a wooden box of old string puppets, lamp
+quiet footsteps | 1958 की सर्दी में एक मुनीम मुझे कंचन हवेली ले गया। / '{old_man}परिवार सात रात तमाशा देखेगा। पैसे पहले ही ले लो।' | old clerk with a lantern before a huge haveli, winter night
+uneasy none P | '{old_man}बस एक बात। बड़े कमरे में छत की तरफ़ मत देखना।' / मैंने वजह पूछी, तो वह बोला, '{old_man}परिवार को बुरा लगता है।' | dark hall with a very high ceiling lost in blackness, candles
+uneasy creak | नौ लोग एक साथ आए। एक साथ बैठे। / एक साथ गर्दन घुमाई, और मुझे देखा। | pale royal family in a row all staring at the viewer
+uneasy bell P | मैंने राजा को नचाया, रानी को घुमाया, जोकर को गिराया। / कोई नहीं हँसा। बस सबसे छोटी लड़की की उँगली मेरे ढोल पर हिल रही थी। | string puppets of a king and queen dancing on a small stage
+## धागे
+uneasy none | दूसरी रात मैंने उनकी थालियाँ देखीं। खाना कल वाला ही था। / रोटियों पर धूल जम गई थी। | dusty brass plates with old bread on a long table, candles
+uneasy creak | तमाशे के बीच बूढ़ी मालकिन का सिर एक तरफ़ लटक गया। / फिर झटके से सीधा हो गया। जैसे किसी ने ऊपर से खींचा हो। | old woman in royal clothes with her head hanging sideways
+dread none P | मोमबत्ती की रोशनी में उनकी कलाइयों पर कुछ चमका। / धागे। पतले, काले, ऊपर अँधेरे में जाते हुए। | thin black strings rising from a seated woman's wrists into darkness
+dread whisper | छोटी लड़की के होंठ नहीं हिले, पर आवाज़ आई। / '{child~}भैया, आपके पास क़ैंची है?' | pale little girl in old royal dress sitting very still, candle
+uneasy none P | मैंने मुनीम को पकड़ा। उसने सिर झुका लिया। / '{old_man}सत्तर साल से नाच रहे हैं, बेटा। जो नचाता है, वह थकता नहीं।' | old clerk with a sad face in a dark corridor, lantern
+dread footsteps P | उस रात मैं सोया नहीं। छत पर कोई चल रहा था। / एक क़दम कमरे के इस कोने में। दूसरा क़दम उस कोने में। | puppeteer lying awake looking up at a dark ceiling, dust falling
+## क़ैंची
+quiet none P | तीसरी रात मैंने क़ैंची आस्तीन में छिपा ली। / कठपुतली नचाते-नचाते मैं परिवार के पास पहुँच गया। | puppeteer walking toward a seated silent family, candle light
+uneasy none P | पहला धागा कटा। लड़की का हाथ गोद में गिर गया। / उसने अपनी उँगलियाँ ख़ुद मोड़कर देखीं, और रो पड़ी। | little girl in royal dress crying and smiling, cut strings around
+dread bell P | मैं काटता गया। मालकिन, बेटे, बहुएँ। / हर धागा कटते ही ऊपर कोई ग़ुस्से में पैर पटकता। | dust and plaster falling from a dark ceiling on candles
+uneasy wind | नौ लोग दरवाज़े की तरफ़ भागे। मुनीम ने पल्ले खोल दिए। / बाहर की हवा लगते ही वे हँसे, और धुएँ की तरह उड़ गए। | people in royal clothes turning into smoke at an open gate
+silence none P | मैं कमरे में अकेला रह गया। कटे हुए धागे हवा में लटक रहे थे। / फिर वे नीचे आकर कुछ टटोलने लगे। | many black strings hanging in a dark hall, one man below
+shock thunder | मैंने ऊपर देख लिया। | terrified man in a red turban looking up, candle light
+## दसवीं
+dread heartbeat | वहाँ छत थी ही नहीं। अँधेरे में एक बहुत बड़ा चेहरा झुका हुआ था। / लकड़ी का। | giant wooden puppet face leaning down out of the darkness
+uneasy none P | उसकी आँखें मैं पहचानता था। वैसी आँखें सिर्फ़ मेरे दादा बनाते थे। / दसवीं यहाँ थी। और इतने साल में बहुत बड़ी हो गई थी। | huge painted wooden eyes above a tiny standing man, dark hall
+dread creak P | पहला धागा मेरी कलाई पर बँधा। फिर दूसरा। / मेरा हाथ अपने आप उठा, और मैंने झुककर सलाम किया। | puppeteer bowing with black strings tied to his arms, candles
+dread footsteps | मेरे बक्से का ढक्कन खुला। / मेरी नौ कठपुतलियाँ बाहर निकलीं। अपने पैरों पर। | small wooden puppets climbing out of an open box by themselves
+uneasy none | वे जाकर ख़ाली कुर्सियों पर बैठ गईं। राजा, रानी, जोकर। / एक साथ गर्दन घुमाई, और मुझे देखा। | row of wooden puppets sitting on big old chairs, staring
+quiet bell P | अब मैं हर रात नाचता हूँ। कभी गिराया जाता हूँ, कभी उठाया जाता हूँ। / मुनीम रोज़ मोमबत्तियाँ बदल देता है। | man dancing on strings like a puppet on a small stage
+dread none | मेरी कठपुतलियाँ बहुत अच्छी दर्शक हैं। / वे हर बार ताली बजाती हैं। | wooden puppets with wide painted smiles clapping in candle light

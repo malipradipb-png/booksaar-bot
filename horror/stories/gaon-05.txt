@@ -1,0 +1,37 @@
+title: रात को रास्ता पूछे, तो गाँव मत बताना
+title_en: Gaon Ka Aakhri Ghar
+narrator: male
+thumb: गाँव मत बताना
+look: indian village man, 30, thin beard, brown shawl
+thumb_pic: pale man with hollow black eyes leaning his forehead against a wooden door at night, charcoal, fog
+core: The last house must send a nightly voice on to some other village. The new tenant finds that those villages are empty, and that his own childhood village was once named from this same door.
+hook: गाँव के आख़िरी घर का कोई किराया नहीं था। बस रोज़ रात एक सवाल का जवाब देना पड़ता था।
+## आख़िरी घर
+uneasy knock | गाँव के आख़िरी घर का कोई किराया नहीं था। / बस रोज़ रात एक सवाल का जवाब देना पड़ता था। | lonely mud house at the edge of dark fields, moonlight
+quiet footsteps P | मैं माधव। मेरा अपना गाँव झिरनी बचपन में ही उजड़ गया था। / बीस साल मज़दूरी की, फिर यहाँ के मुखिया ने मुझे यह घर दे दिया। | man with a bundle walking toward a lonely mud house, dusk
+uneasy none | अंदर दीवार पर किसी ने कोयले से चार गाँवों के नाम लिखे थे। / तीन नाम कटे हुए थे। | mud wall with charcoal lines crossed out, oil lamp
+uneasy none P | मुखिया जी ने कहा, '{old_man}रात को कोई रास्ता पूछे, तो इस गाँव का नाम मत लेना।' / '{old_man}कहना, गाँव आगे है। बेलाडीह।' | old village headman with a stick speaking in lamp light
+uneasy crickets | पहली ही रात, बारह बजे, बाहर से एक थकी हुई, भली आवाज़ आई। / '{man}भाई, गाँव कहाँ है? बहुत दूर से आया हूँ।' | closed wooden door from inside, moonlight through the cracks
+uneasy footsteps P | मैंने दरवाज़ा खोले बिना कहा, 'आगे है। बेलाडीह।' / क़दम दूर जाने लगे। बहुत देर तक जाते रहे। बहुत सारे क़दम। | many footprints on a muddy village path in moonlight
+## बेलाडीह
+uneasy none P | सुबह रास्ते पर एक आदमी के निशान नहीं थे। / जैसे पूरी बारात निकली हो। | hundreds of footprints on a muddy path through fields, dawn
+uneasy wind P | आठवें दिन मैं बेलाडीह के बाज़ार गया। दुकानें खुली थीं। चूल्हे जल रहे थे। / आदमी एक भी नहीं था। | empty village market with open shops and smoke, nobody there
+dread none P | थालियों में खाना परोसा हुआ था। अभी गर्म था। / और हर दरवाज़े पर, माथे की ऊँचाई पर, एक गोल काला निशान था। | row of wooden doors each with a round dark mark, fog
+uneasy none P | मैंने लौटकर मुखिया जी को बताया। वह हैरान नहीं हुए। / '{old_man}चलो, अपना गाँव तो बच गया।' | old headman smoking calmly on a cot, evening shadows
+uneasy creak P | घर पहुँचकर मैंने दीवार देखी। बेलाडीह का नाम कटा हुआ था। / मैंने नहीं काटा था। | man with an oil lamp staring at charcoal marks on a wall
+dread crickets | रात बारह बजे वही आवाज़ आई। इस बार थोड़ी भारी। / '{man}वहाँ हो आया, भाई। अब कहाँ जाऊँ?' | dark shape standing outside a door, seen through a crack
+## चूने के नीचे
+dread knock P | मैंने जवाब नहीं दिया। वह गया भी नहीं। / रात भर दरवाज़े से माथा टिकाए खड़ा रहा। मैं लकड़ी को दबते हुए सुनता रहा। | man sitting awake with his back against a wooden door
+uneasy none P | सुबह मैंने दीवार का चूना खुरचा। नीचे और नाम थे। पुराने, सब कटे हुए। / बीस। पच्चीस। तीस गाँव। | old wall covered with hundreds of charcoal lines, lamp light
+uneasy heartbeat P | मैं नीचे की लाइन तक पहुँचा। वहाँ एक नाम मैं पढ़े बिना पहचान गया। | man kneeling before a scratched mud wall, oil lamp
+shock none | झिरनी। मेरा गाँव। | ruined empty village under a huge moon, charcoal drawing
+dread whisper | उस रात मैं छह साल का था। माँ ने मुझे अनाज की कोठी में छिपाया था। / मैंने उन्हें दरवाज़े पर पूछते सुना, '{woman~}हमारे गाँव का नाम आपको किसने बताया?' | village woman at a door at night, seen from a dark hiding place
+uneasy none P | मैं मुखिया जी के सामने खड़ा हो गया। 'झिरनी का नाम किसने लिया था?' / उनकी आँखें झुक गईं। '{old_man}उस साल आख़िरी घर में मैं रहता था।' | ashamed old headman looking at the ground, lamp light
+## रास्ता
+uneasy none P | '{old_man}एक नाम और ले दे, बेटा। हम सब बच जाएँगे।' / मैंने पूछा, 'और जब नाम ख़त्म हो जाएँगे?' वह चुप रहे। | two men facing each other in a dark courtyard, one lamp
+quiet none P | उस शाम मैंने दीवार के सारे नाम चूने से मिटा दिए। / फिर दरवाज़े के पास बैठकर बारह बजने का इंतज़ार किया। | man sitting beside a wooden door with a lamp, waiting
+dread knock | इस बार एक आवाज़ नहीं थी। आदमी, औरतें, बूढ़े, सब एक साथ बोले। / '{male}भाई, गाँव कहाँ है?' | crowd of dark figures outside a mud house in moonlit fog
+silence whisper P | उनमें एक आवाज़ मैं पहचानता था। / '{woman~}बेटा, हम बहुत थक गए हैं।' | pale woman's kind face among dark figures in the fog
+dread creak P | मैंने पहली बार दरवाज़ा खोला। खेत के आख़िर तक लोग खड़े थे। / हर उजड़े गाँव के लोग। बस एक घर ढूँढते हुए। | endless crowd of pale villagers standing in a moonlit field
+uneasy footsteps P | मैंने मुखिया के बड़े घर की तरफ़ इशारा किया। / 'गाँव यही है। सबसे पहले वहाँ पूछ लीजिए।' | crowd of dark figures walking toward a big village house
+dread knock P | अब मैं शहर में रहता हूँ। कल रात मेरे दरवाज़े की लकड़ी दबने लगी। / '{man~}भाई, वहाँ भी हो आए। अब कहाँ जाएँ?' | apartment door at night with a round dark mark on it

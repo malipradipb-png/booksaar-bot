@@ -1,0 +1,37 @@
+title: इस ढाबे पर पैसे नहीं लिए जाते
+title_en: Is Dhabe Par Paise Nahi Lagte
+narrator: male
+thumb: यह बिल मत भरना
+look: indian truck driver, 41, beard, brown jacket, scarf
+thumb_pic: old dhaba owner with black eyes and a wide smile under a red bulb holding out a small bill, night
+core: A dhaba takes no money; each guest pays the next guest's bill with a memory. A truck driver picks two worthless ones to get away, and then a little girl calls him papa and he does not know her.
+hook: ढाबे वाले ने पैसे लौटा दिए। बोला, आपका बिल पिछला ग्राहक भर गया। पर्ची पर लिखा था, क़ीमत: एक।
+## क़ीमत: एक
+uneasy hum P | रात के 1:20। ढाबे वाला मेरे पैसे लौटा देता है। / '{old_man}आपका बिल पिछला ग्राहक भर गया।' | old dhaba owner under a red bulb, empty highway behind
+quiet none P | मैं बलवंत। ट्रक में प्याज़ भरा है, सुबह छह बजे मंडी पहुँचना है। / डैशबोर्ड पर मेरी बेटी गुड्डी की फ़ोटो लगी है। | small photo of a girl on a truck dashboard, night
+quiet static | रात में वह मुझे आवाज़ वाले संदेश भेजती है। मैं हर संदेश दो बार सुनता हूँ। / '{child}पापा, सो तो नहीं गए?' | glowing phone on a truck dashboard, dark road ahead
+uneasy none | ढाबे वाला एक पर्ची बढ़ाता है। '{old_man}अब आप अगले ग्राहक का भर दीजिए। यहाँ यही चलता है।' / लिखा है, 'दाल, दो रोटी, चाय। क़ीमत: एक।' | small paper bill on a steel table beside a tea glass
+uneasy none P | मैं पूछता हूँ, 'एक क्या? एक रुपया?' / वह मुस्कुराता है। '{old_man}जो सबसे हल्का लगे, वही दे दीजिए।' | smiling old man with shadowed eyes under a red bulb
+uneasy creak P | कोने में एक ड्राइवर अपनी ही चाबी को घूर रहा है, जैसे पहली बार देखी हो। / मुझे अजीब लगता है। मैं पर्ची छोड़कर निकल जाता हूँ। | confused man staring at a key in a dark dhaba corner
+## वही लाल बल्ब
+uneasy hum P | 1:50। तीस किलोमीटर बाद बायीं तरफ़ एक ढाबा आता है। / वही लाल बल्ब। वही टूटी हुई चारपाई। | roadside dhaba with one red bulb seen from a truck window
+uneasy rain P | मैं नहीं रुकता। 2:15 पर वह फिर आता है। / ढाबे वाला अब सड़क के किनारे खड़ा है, हाथ में पर्ची लिए। | old man standing at the roadside in headlights, rain
+uneasy none P | मंडी वाला बोर्ड निकलता है। '180 किलोमीटर।' / पिछले एक घंटे से यही बोर्ड निकल रहा है। | green highway distance board in truck headlights, rain
+uneasy static P | फ़ोन में नया संदेश है। गुड्डी का। / '{child}पापा, यहाँ तो सुबह हो गई। आप कहाँ हो?' बाहर घुप्प अँधेरा है। | truck driver staring at a phone in a dark cabin
+dread thunder P | 2:40। इंजन ढाबे के ठीक सामने बंद हो जाता है। / पर्ची मेरी सीट पर रखी है। अब लिखा है, 'क़ीमत: दो।' | small paper bill on a truck seat, red light outside
+shock knock | कोई दरवाज़ा खटखटाता है। | dark shape of a man at a wet truck window
+## हल्की यादें
+uneasy none P | वही कोने वाला ड्राइवर है। '{man}भाई साहब, आप मुझे जानते हैं क्या?' / '{man}मैं सबसे पूछता हूँ। कोई बताता ही नहीं।' | lost man with empty eyes standing in the rain, red light
+uneasy none P | मैं उसके लाइसेंस से उसका नाम पढ़कर सुनाता हूँ। वह ध्यान से सुनता है। / '{man}अच्छा नाम है। किसका है?' | old driving licence in weak torch light, rain drops
+dread heartbeat P | अब मैं समझता हूँ। यहाँ क़ीमत पैसों में नहीं, यादों में है। / और यह आदमी बहुत सारे बिल भर चुका है। | many small paper bills stuck on a nail, red light
+uneasy none | ढाबे वाला मेज़ पोंछता है। '{old_man}तब एक दे देते, तो एक ही जाती।' / '{old_man}अब दो दीजिए। रास्ता खुल जाएगा।' | old dhaba owner wiping a steel table, red bulb above
+uneasy none P | मैं दो ऐसी यादें चुनता हूँ, जिनका कोई काम नहीं। / पड़ोसी से हुआ एक झगड़ा। और बारिश में भीगकर चढ़े बुख़ार वाली एक रात। | truck driver thinking with closed eyes at a dhaba table
+dread whisper | वह पर्ची पर मुहर लगाता है, और धीरे से पढ़ता है, '{old_man~}बुख़ार वाली रात।' / '{old_man~}उस रात आपके माथे पर पट्टी कौन रख रहा था, यह नहीं पूछा मैंने।' | stamp on a small paper bill, dark table, red light
+## मंडी
+quiet hum P | 3:05। इंजन पहली बार में चालू हो जाता है। मन बहुत हल्का है। / बोर्ड आता है, 'मंडी, 60 किलोमीटर।' | truck driving on a clear empty highway at night
+quiet horn P | ढाबा दोबारा नहीं आता। मैं गाना गाता हूँ। / 4:30 पर शहर की बत्तियाँ दिखने लगती हैं। | city lights in the distance seen from a truck cabin
+uneasy static P | फ़ोन बजता है। किसी बच्ची की आवाज़ है। / '{child}पापा, पहुँच गए?' | ringing phone glowing in a dark truck cabin
+dread none P | मैं प्यार से कहता हूँ, 'बेटा, ग़लत नंबर लग गया है।' / वह हँसती है। फिर उसकी हँसी रुक जाती है। | truck driver holding a phone with a polite blank smile
+silence none | '{child}पापा, मज़ाक़ मत करो। मैं गुड्डी हूँ।' / मैं फ़ोन रख देता हूँ। सुबह-सुबह लोग कैसे-कैसे खेल खेलते हैं। | phone lying face down on a truck seat, dawn light
+uneasy none P | डैशबोर्ड पर किसी छोटी लड़की की फ़ोटो लगी है। / शायद ट्रक के पुराने मालिक की होगी। मैं उसे निकाल लेता हूँ। | old photo of a smiling little girl, truck dashboard, dawn
+dread heartbeat | पीछे कुछ लिखा है। लिखावट मेरी है। / 'मेरी गुड्डी। जिस रात मुझे बुख़ार था, यह सोई नहीं।' | back of an old photo with handwriting, cold dawn light

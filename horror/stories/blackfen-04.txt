@@ -1,0 +1,37 @@
+title: The Lake Got Closer Every Fourth of July
+title_en:
+narrator: female
+thumb: 41 FEET AWAY
+look: woman, 38, brown hair, grey cardigan, glasses
+thumb_pic: pale woman in a long wet coat standing waist deep in a dark lake, head down, facing the camera, vhs
+core: A father films the lake from the same porch each Fourth of July, and each year it is closer. It is not rising; it travels with the missing mother. He was not guarding the house, he was lighting her way home, and now she is looking for the daughter.
+hook: My father left me nine tapes of the same porch and the same lake. In every one of them, the lake is closer.
+## Nine tapes
+uneasy static | My father filmed the lake every Fourth of July, from the same porch. / In every tape, the lake is closer. | old wooden porch rail with a small flag, lake beyond, vhs
+quiet hum P | He died in March. He left me a house in Blackfen and nine tapes. / I'm a bookkeeper. I like things that add up. | woman with a box of vhs tapes in a dim living room
+quiet none | 1988. A porch rail, a flag, a long lawn going down to the water. / '{man}Two hundred and twelve feet,' my father says behind the camera. | long lawn going down to a still grey lake, evening
+uneasy none | 1989. Same rail, same flag. You can hear a tape measure snap shut. / '{man}One eighty-five.' | metal tape measure lying in wet grass near dark water
+uneasy static P | I called the county to ask about flooding. The man looked it up for me. / The lake at Blackfen had not risen one inch since 1940. | woman on an old telephone in a dark kitchen
+uneasy none | In the 1990 tape there is a post in the water. Thin and dark, straight out from the house. / It is not there in 1989. | thin dark post standing far out in a still lake, fog
+## The post
+uneasy none P | 1991. The water is thirty feet closer. / The post is closer too. The water still comes exactly halfway up it. | dark post in a lake, closer now, grainy camcorder picture
+dread heartbeat P | I held a ruler to the television and went back through the years. / The post and the lake were moving together. | woman holding a ruler against a glowing old television
+uneasy wind | 1992. My father doesn't say the number right away. I can hear him breathing. / '{man}Ninety-eight,' he says. '{man}She's got her arms down now.' | dark narrow figure standing in a lake at dusk, vhs
+shock none | It was not a post. | woman in a long coat standing waist deep in a lake
+dread none | 1993. A woman, up to her waist in the water, with her head down. / The ducks go around her. | ducks swimming around a still woman standing in a lake
+dread heartbeat P | I knew the coat. Green wool, one torn pocket. / My mother was wearing it in 1987, the night she went out on the marsh to call our dog. I was six. | woman in a green coat walking onto a foggy marsh with a lantern
+## What he was measuring
+quiet none | They searched for eleven days. They found the dog on the second one. / He was sitting on the marsh road, and he was perfectly dry. | dog sitting alone on a foggy marsh road at dawn
+uneasy none | 1994. Sixty feet. My father has carried a lamp out onto the porch. / The lake has covered the flower beds, and it's flat as glass. | porch lamp shining over flat black water at night
+dread none P | That was when it finally added up. The lake wasn't rising. / It was coming with her. | dark water lying over a lawn close to a house
+uneasy footsteps | I thought he'd been standing guard. I thought he was afraid. / Then, in 1995, he steps in front of the camera. He's wearing his good suit. | older man in a suit on a porch at night, vhs
+uneasy none | '{man}Forty-one feet, Ellen,' he calls across the water. / '{man}You're doing fine. Just keep coming to the light.' | man holding up a lamp toward a figure in dark water
+silence none | For the first time, she lifts her head. / She isn't looking at him. She's looking into the camera. | pale wet woman in a lake staring straight at the viewer
+## Nineteen feet
+uneasy static | The last tape is from 1996. Nobody is on the porch, and the water is over the bottom step. / I can hear him inside the house, talking softly. | empty porch with black water over the steps, lit window
+dread whisper | '{man~}She's home,' he says. '{man~}But she won't sit down.' / '{man~}She just walks from room to room, asking where Annie is.' | wet footprints in the hallway of an old house, dim lamp
+quiet none P | I'm Annie. He had sent me to live with my aunt the winter before, three hundred miles away. / He never let me come back, and he never told me why. | young girl with a suitcase looking out of a car window
+uneasy footsteps P | I drove up there last week. The house is dry. The lake is back where it belongs. / There were wet footprints on the porch. They went down the steps and up the road. | wet footprints going down porch steps toward an empty road
+dread none P | I live on the third floor. This morning the man below me called about a leak. / It isn't a leak. My hallway is an inch deep, and it smells like the marsh. | apartment hallway covered with still dark water, dim light
+uneasy heartbeat P | I got out my father's tape measure. From the front door to my bed. / Nineteen feet. | metal tape measure stretched across a wet apartment floor
+dread creak | I have decided to leave the light on. / '{woman~}Annie? You got so tall.' | wet woman in a green coat standing in an open doorway

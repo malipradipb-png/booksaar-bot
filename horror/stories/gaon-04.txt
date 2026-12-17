@@ -1,0 +1,37 @@
+title: सूरज डूबने के बाद नमक उधार मत देना
+title_en: Raat Ko Namak Udhaar Mat Dena
+narrator: male
+thumb: नमक मत देना
+look: young indian village man, 23, white kurta, short hair
+thumb_pic: pale smiling village woman with empty eyes at a dark door holding out an empty bowl, charcoal, moonlight
+core: Something borrows small things after sunset and always returns them, but what comes back only looks the same. Grandmother once lent it her husband, and tonight the returned grandfather lends it the narrator's brother.
+hook: दादी कहती थीं, सूरज डूबने के बाद किसी को कुछ उधार मत देना। किशन ने बस एक चुटकी नमक दिया था।
+## एक चुटकी नमक
+uneasy knock | दादी कहती थीं, सूरज डूबने के बाद किसी को कुछ उधार मत देना। / नमक भी नहीं। | closed wooden door of a mud house at night, small oil lamp
+quiet crickets P | मैं किशन। उस शाम दादी दूसरे गाँव गई हुई थीं। / घर पर मैं था, भाई बिरजू था, और दादाजी, जो बरसों से चुप रहते थे। | silent old man sitting in the corner of a village courtyard
+uneasy knock | अँधेरा होते ही दस्तक हुई। कमला काकी ख़ाली कटोरी लिए खड़ी थीं। / '{woman}बेटा, एक चुटकी नमक दे दो। सुबह लौटा दूँगी।' | village woman at a dark doorway holding an empty bowl
+quiet none P | मुझे दादी की बात याद आई। पर काकी तो अपनी थीं। / मैंने कटोरी भर दी। | young man pouring salt into a brass bowl, oil lamp
+uneasy none P | सुबह कटोरी चौखट पर रखी थी। नमक पूरा था। / मैंने चखा। उसमें कोई स्वाद ही नहीं था। | brass bowl full of salt on a mud doorstep, morning fog
+uneasy footsteps P | मैं काकी के घर गया। वहाँ ताला लटक रहा था। / पड़ोसी बोला, '{man}वह तो चार दिन से अपने मायके में हैं।' | locked door of a mud house with an iron padlock, morning
+## सब लौट आता है
+uneasy crickets | दूसरी शाम मास्टर जी आए, और लालटेन माँगी। / चेहरा मास्टर जी का ही था। पर उन्होंने चप्पलें उलटे पैरों में पहनी थीं। | thin man in glasses smiling at a dark doorway, moonlight
+uneasy none P | मैंने डर के मारे लालटेन पकड़ा दी। सुबह वह खूँटी पर टँगी मिली। / वह जलती थी, पर उसकी रोशनी में किसी की परछाईं नहीं बनती थी। | lit lantern hanging on a mud wall, no shadows around
+uneasy wind | तीसरी शाम मैं बाज़ार में था। किसी ने बाहर से आवाज़ दी, / '{man}एक रात के लिए बैल दे दो।' बिरजू ने पड़ोसी समझकर रस्सी थमा दी। | dark figure leading a white bull away into the fog
+dread none P | सुबह बैल अपनी जगह खड़ा था। मैंने भूसा डाला। उसने मुँह नहीं लगाया। / वह बस दीवार को देखता रहा। | white bull standing still facing a mud wall, dawn fog
+dread heartbeat P | बैल हमारा ही था। माथे का काला निशान भी वही था। / मैंने उसकी छाती पर कान लगाया। अंदर कुछ नहीं धड़क रहा था। | young man leaning his head against a white bull, frightened
+## जो लौटता है
+quiet footsteps | चौथे दिन दादी लौटीं। बैल को देखा, और वहीं ज़मीन पर बैठ गईं। / '{old_woman}किसने उधार दिया?' | old village woman sitting on the ground in shock, courtyard
+uneasy none P | मैंने कहा, 'पर दादी, वह तो हर चीज़ लौटा देता है।' / '{old_woman}हाँ। डर उसी बात का है।' | old woman with a lined face in lamp light, charcoal
+dread whisper | '{old_woman~}जो ले जाता है, वह उसी के पास रहता है।' / '{old_woman~}जो लौटाता है, वह बस वैसा दिखता है।' | dark empty field with many stolen things standing in fog
+uneasy none P | मैंने पूछा, 'आपको कैसे पता?' / दादी ने जवाब नहीं दिया। वह आँगन के कोने की तरफ़ देखने लगीं। | old woman looking toward a dark corner of a courtyard
+dread rain | '{old_woman}चालीस साल पहले बाढ़ आई थी। रात को किसी ने पुकारा, नाव खींचने के लिए एक आदमी चाहिए।' / '{old_woman}मैंने कहा, ले जाओ। सुबह लौटा देना।' | flooded village at night, small boat and a dark figure, rain
+shock heartbeat | दादाजी ने धीरे से गर्दन घुमाई। | old man in a dark corner staring at the viewer, pale eyes
+dread none P | मैंने उन्हें कभी खाते नहीं देखा था। कभी सोते नहीं देखा था। / मैं समझता था, बूढ़े लोग ऐसे ही होते हैं। | old man sitting upright in the dark all alone, moonlight
+## आख़िरी उधार
+uneasy creak | उस शाम दादी ने साँकल चढ़ाई। / '{old_woman}आज वह जो भी माँगे, बस इतना कहना, हमारे पास नहीं है।' | old iron chain lock on a wooden door, oil lamp
+dread knock P | आधी रात को दस्तक हुई। '{man~}किशन, एक रात के लिए अपना भाई दे दो।' / मैंने कहा, 'हमारे पास नहीं है।' | young man standing before a closed door at night, frightened
+silence none | बाहर सन्नाटा हो गया। फिर कोने से एक आवाज़ आई, जो मैंने कभी नहीं सुनी थी। / '{old_man}ले जाओ। सुबह लौटा देना।' | old man smiling in a dark corner of a mud house
+dread creak P | दादाजी दरवाज़े पर खड़े थे। साँकल खुली हुई थी। / और बिरजू की चारपाई ख़ाली थी। | old man at an open door, moonlit fog outside, empty cot
+quiet none P | सुबह बिरजू आँगन में बैठा मिला। उसने मुझे देखकर हाथ हिलाया। / दादी ने काँपते हुए उसके सामने दाल रखी। | young man sitting in a courtyard before a brass plate, morning
+uneasy none | उसने एक कौर खाया, और मुस्कुराया। / '{man}वाह दादी, आज नमक बिल्कुल ठीक है।' | young man smiling with a brass plate, strange empty eyes
+dread heartbeat | दादी ने मेरी तरफ़ देखा। / उन्होंने दाल में नमक डाला ही नहीं था। | terrified old village woman in a courtyard, charcoal, fog

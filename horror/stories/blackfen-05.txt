@@ -1,0 +1,38 @@
+title: The Training Tape Had a Rule About Me
+title_en:
+narrator: female
+thumb: RULE 11
+look: woman, 24, blond ponytail, maroon motel blazer
+thumb_pic: smiling motel clerk with frightened eyes staring at the camera on an old television, vhs static
+core: A motel training tape gains a new rule each night about what the new clerk just did. The smiling clerks inside it are the ones who obeyed the last rule; she breaks it, escapes, and the guest starts looking for her.
+hook: The training tape had ten rules when I started. The next night it had eleven, and the new one had my name in it.
+## Welcome to the team
+uneasy static | The training tape had ten rules when I started. / The next night it had eleven, and the new one was about me. | old television and vcr on a motel reception desk, static
+quiet hum P | In 1993 I took the night desk at the Blackfen Motor Lodge. Twelve rooms and an ice machine. / The manager gave me a tape and a blazer, and he went home. | young woman in a maroon blazer behind a motel desk
+quiet none | On the tape, a smiling clerk stands at my desk in the same blazer. / '{female}Welcome to the team! There are ten simple rules.' | smiling motel clerk on an old tv screen, vhs
+uneasy none | Answer by the second ring. Fresh coffee at four. / '{female}Rule nine. The gentleman in the wet coat may wait in the lobby as long as he likes.' | empty motel lobby with one chair and a wet carpet
+uneasy static | '{female}Rule ten. Never leave the desk before sunrise.' / She keeps smiling, but her head moves. Just a little. Left, then right. | smiling clerk on a tv screen with scared eyes, close
+uneasy footsteps P | He came in at two. Long grey coat, dripping on the floor. It hadn't rained in a week. / '{old_man}Room twelve, please,' he said. So I gave him the key. | old man in a dripping grey coat at a motel desk
+## Rule eleven
+quiet hum P | The next night I put the tape on again, just for the company. / It didn't end where it had ended before. | woman drinking coffee before a small glowing television at night
+dread static | '{female}Rule eleven,' said the clerk. '{female}Do not give him the key to room twelve.' / '{female}Dana gave him the key.' | motel clerk on tv holding up a room key, static
+uneasy none P | I'm Dana. I figured it was the manager, having some fun with me. / Then I looked at the board. Key twelve was back on its hook, and it was dripping. | wet room key hanging on a wooden key board
+uneasy creak P | I told myself somebody ought to check the room. The bed was made. The carpet was dry. / The bathtub was full, right up to the edge. | motel bathtub filled to the brim with dark water
+dread static P | When I got back, the tape was still running. / '{female}Rule twelve. Do not go and look. Dana went to look.' | glowing television on an empty motel desk, dark lobby
+shock bell | The desk bell rang beside me. | brass desk bell on a dark motel counter, close
+## Rule thirteen
+dread none | Nobody was there. Just a puddle on the counter and a guest card in blue ink. / Room, twelve. Number of nights, all of them. | wet guest card on a motel counter, small puddle
+dread heartbeat P | '{female}Rule thirteen,' said the tape. '{female}Do not cry. Dana will cry.' / I touched my face. It was already wet. | frightened young woman in a blazer lit by a television
+uneasy none P | That one had come before I broke it. So I stopped listening to her. / I turned the sound down, and I watched her instead. | woman sitting very close to a small old television
+uneasy static | She smiled with her mouth. Her eyes kept going to the front door. / Down by the counter, where the light was bad, one finger was pointing the same way. | clerk on a tv screen glancing at a dark door
+dread none P | I ran it back four times. Every time the picture jumped, it was a different woman. / Ruth. Connie. Marie. Same desk, same blazer, same smile. | three smiling women in maroon blazers on a distorted tv
+uneasy none P | I found their time cards in a drawer. Each of them had worked one week. / Not one of them had ever clocked out early. | old yellow time cards in an open desk drawer
+## Rule ten
+uneasy none P | I thought about rule ten, and the way she had shaken her head. / It was the only rule she was trying to tell me to break. | dark motel front door with a red exit sign
+dread footsteps | At 4:40 the door of room twelve opened. Wet shoes came down the hall, in no hurry at all. / '{female}Rule fourteen,' said the tape. '{female}Smile for the camera, Dana.' | long motel hallway at night, one open door, wet floor
+dread none P | I looked up. There was a camera above the desk, with its red light on. / There had never been a camera above that desk. | security camera with a red light in a dark ceiling corner
+uneasy wind P | I pulled the tape out of the machine and walked out into the dark. / Behind me, three women said it together, very quietly. '{female~}Good girl.' | woman running from a motel with a red neon sign, night
+quiet static P | That was a long time ago. The motel is gone, and so is the road it was on. / I kept the tape. Last night I finally played it. | old vhs tape on a living room table, lamp
+uneasy none | The desk is empty. No clerk, no smile, no rules. / Just the man in the wet coat, waiting to be helped. | man in a wet coat standing at an empty desk on tv
+dread none | He waits for eleven minutes. Then he turns around and looks out of my television. / '{old_man}Oh,' he says. '{old_man}There you are.' | pale old man staring out of an old television screen
+dread bell P | I don't own a desk bell. / It rang at two o'clock this morning. | brass desk bell on a dark bedside table, night

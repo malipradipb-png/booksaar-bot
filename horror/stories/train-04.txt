@@ -1,0 +1,37 @@
+title: इस डिब्बे में आपकी हर खोई चीज़ रखी है
+title_en: Khoya Paya Dibba
+narrator: female
+thumb: खोया-पाया डिब्बा
+look: indian woman, 29, yellow scarf, long black hair, handbag
+thumb_pic: pale old woman ghost with white hair holding a lantern in a dark train coach, staring at the viewer, green light
+core: The last coach holds everything the passenger ever lost, and what is taken must be replaced. She finds a tag for a lost daughter: herself. Her dead mother takes back what is hers, and the living husband loses a wife.
+hook: सीट पर वह छाता रखा था, जो आपने इक्कीस साल पहले खोया था। उस पर आपके नाम की पर्ची थी।
+## भूलपुर
+uneasy train P | ट्रेन की सीट पर आपको एक छाता मिलता है। / यह आपने इक्कीस साल पहले खोया था। | old small red umbrella on an empty train seat, green light
+quiet hum P | आप तन्वी हैं। रात की गाड़ी से अपने पति के पास लौट रही हैं। / जल्दी में आप आख़िरी डिब्बे में चढ़ गई थीं। | woman with a yellow scarf in an old empty train coach
+uneasy none | छाते के हैंडल पर लाल धागा है। माँ ने बाँधा था। / उसी धागे में एक पर्ची है। 'छाता। मालिक: तन्वी।' | umbrella handle with red thread and a small paper tag
+uneasy none P | हर सीट पर कुछ रखा है। आपकी पहली घड़ी। नानी का चश्मा। नदी में गिरी हुई अँगूठी। / सब पर आपके नाम की पर्ची है। | train seats covered with old lost things and paper tags
+uneasy footsteps | एक बूढ़ी औरत लालटेन लेकर आती है। रेलवे का पुराना कोट, सफ़ेद बाल। / '{old_woman}यह खोया-पाया डिब्बा है, बेटी। जो तुम्हारा है, उठा लो।' | old woman in a long railway coat holding a lantern
+uneasy horn | बाहर भूलपुर का बोर्ड निकलता है। वह लालटेन नीचे करती है। / '{old_woman}बस एक क़ायदा है। जितना उठाओगी, उतना यहाँ छोड़ना पड़ेगा।' | yellow station board in fog through a train window, night
+## धुंधनगर
+quiet none P | आप नानी का चश्मा उठाती हैं, और बदले में अपना पीला दुपट्टा रख देती हैं। / दुपट्टे पर तुरंत एक पर्ची बन जाती है। | yellow scarf on a train seat with a small paper tag
+uneasy none P | आप अँगूठी उठाती हैं, और सौ का नोट रखती हैं। नोट फिसलकर गिर जाता है। / '{old_woman}पैसा नहीं। जो उतना ही प्यारा हो।' | banknote falling from an old train seat, green light
+uneasy footsteps P | आप अँगूठी वापस रख देती हैं, और आगे बढ़ती हैं। आगे की चीज़ें और पुरानी हैं। / एक छोटी चप्पल। एक फटी हुई फ़्रॉक। ये आपको याद नहीं। | tiny old slipper and a torn child's frock on a train seat
+uneasy none | फ़्रॉक की पर्ची पर नाम है, 'मुन्नी।' तारीख़ चौबीस साल पुरानी है। / वही तारीख़, जिस दिन घर में आपका जन्मदिन मनाया जाता है। | old paper tag on a child's frock, close view, dim light
+dread bell P | आप कहती हैं, 'यह मेरी नहीं है।' औरत लालटेन आपके चेहरे के पास लाती है। / '{old_woman}तुम्हारे बायें कान के पीछे एक तिल है न?' | old woman raising a lantern close to a frightened woman
+dread heartbeat P | वहाँ सच में तिल है। / आपने यह बात कभी किसी को नहीं बताई। | frightened woman touching her hair, dark train window behind
+## बिसरा जंक्शन
+uneasy static P | आप माँ को फ़ोन करती हैं। 'माँ, मुन्नी कौन है?' / उधर बहुत देर तक कोई नहीं बोलता। | woman on a phone in a dark train corridor, worried
+dread none | '{woman}तुम हमें एक स्टेशन पर मिली थीं, तन्वी। तब तुम पाँच साल की थीं।' / '{woman}हमने तीन दिन पूछा। कोई लेने नहीं आया।' | little girl alone on a foggy railway platform at night
+uneasy train P | ट्रेन बिसरा जंक्शन पर रुकती है। आप बाहर देखती हैं। / इस प्लेटफ़ॉर्म की टूटी हुई बेंच आपको याद है। | broken bench on an empty foggy platform, one lamp
+dread none P | आख़िरी सीट पर कोई सामान नहीं है। बस एक पर्ची है। / 'खोई हुई: बेटी। उम्र: पाँच साल। ढूँढने वाली: माँ।' | single paper tag on an empty train seat, green light
+dread heartbeat P | आप औरत का कोट देखती हैं। उसकी जेब पर कपड़े का एक टुकड़ा सिला है। / उसी फटी हुई फ़्रॉक का टुकड़ा। | patch of a child's frock sewn on an old railway coat
+shock whisper | '{old_woman~}मुझे आने में देर हो गई थी, मुन्नी।' | pale old woman's face in lantern light, tears, dark coach
+## घर
+quiet none P | वह आपके सिर पर हाथ रखती है। हाथ बर्फ़ जैसा ठंडा है। आप पीछे नहीं हटतीं। / '{old_woman}तुम्हें लेने आ रही थी। उसी रात मेरी साँस छूट गई।' | old woman and young woman together in lantern light, train
+uneasy horn P | ट्रेन धीमी होती है। बाहर आपका शहर है। प्लेटफ़ॉर्म पर आपके पति खड़े हैं। / आप कहती हैं, 'मेरे साथ चलिए, माँ।' | man waiting on a lit platform seen from a train window
+dread none | '{old_woman}मैं उतर नहीं सकती। और क़ायदा तुम्हें याद है।' / '{old_woman}मैंने अपनी चीज़ उठा ली है।' | old woman standing before a closed train door, lantern
+dread train P | दरवाज़ा नहीं खुलता। आप काँच पीटती हैं। / आपके पति आपको नहीं देखते। वह घड़ी देख रहे हैं। | woman behind a train window, man outside looking away
+dread heartbeat P | आपके गले में कुछ चुभता है। लाल धागे में बँधी एक पर्ची। / 'खोई हुई: पत्नी। उम्र: उनतीस साल। ढूँढने वाला: पति।' | woman with a paper tag on a red thread around her neck
+uneasy train | कई साल बाद एक आदमी जल्दी में आख़िरी डिब्बे में चढ़ता है। / उसे एक सीट पर पीला दुपट्टा मिलता है। | tired man in an old train coach finding a yellow scarf
+dread whisper | आप लालटेन उठाती हैं। / 'बस एक क़ायदा है। जितना उठाओगे, उतना यहाँ छोड़ना पड़ेगा।' | woman in an old railway coat holding a lantern, dark coach

@@ -1,0 +1,37 @@
+title: पंप पर हर बारह मिनट में वही कार आती है
+title_en: Petrol Pump Par Wahi Car
+narrator: male
+thumb: फिर वही कार
+look: young indian petrol pump worker, 22, blue uniform, cap
+thumb_pic: little girl with a strange smile pressed against the back window of a white car at night, petrol pump light, fog
+core: On his first night shift a pump attendant serves the same car every twelve minutes, and its little girl is years older each time. One night there is a lifetime outside, and he can only leave when the next boy arrives.
+hook: बारह मिनट पहले यही कार आई थी। तब पीछे बैठी बच्ची के सारे दाँत थे।
+## 1:52
+uneasy hum | रात के 1:52। एक सफ़ेद कार पंप पर रुकती है। / बारह मिनट पहले भी यही कार आई थी। | white car stopping at a lonely petrol pump at night, fog
+quiet none P | मैं दीपक। उम्र बाईस साल। आज इस पंप पर मेरी पहली रात है। / ड्यूटी सुबह छह बजे तक है। | young worker in a blue uniform at an empty petrol pump
+uneasy none | मुझसे पहले वाला बूढ़ा चाबी देते हुए रो रहा था। / '{old_man}जब तक अगला आदमी न आए, पंप ख़ाली मत छोड़ना।' | crying old man in a blue uniform under a pump light
+quiet footsteps | फिर वह किसी की कार में बैठकर चला गया। / मैंने सोचा, शायद आज उसकी नौकरी का आख़िरी दिन था। | red tail lights of a car leaving in thick fog, night
+quiet none P | 1:40 पर यह सफ़ेद कार आई। पति, पत्नी, और पीछे एक छोटी बच्ची। / बच्ची ने मुझे एक टॉफ़ी दी। | little girl waving from the back window of a white car
+uneasy heartbeat P | अब वही बच्ची खिड़की से झाँकती है। सामने के दो दाँत टूटे हुए हैं। / '{child}भैया, पिछले साल भी आप ही थे न?' | smiling little girl with missing teeth at a car window, night
+## 2:04
+uneasy horn | 2:04। फिर वही कार। बच्ची अब मेरे कंधे तक आती है। / उसके पिता के आधे बाल सफ़ेद हैं। | tired grey haired man at the wheel of a white car
+uneasy none P | मैं पूछता हूँ, 'साहब, आप बार-बार क्यों लौट रहे हैं?' / '{man}बार-बार? हम तो छह साल बाद इधर आए हैं।' | pump worker bending toward a car window, confused, cold light
+dread static P | मैं दफ़्तर के फ़ोन से घर मिलाता हूँ। माँ की आवाज़ बहुत बूढ़ी है। / '{old_woman}दीपक? तू कहाँ चला गया था, बेटा? सात साल हो गए।' | old telephone on a desk in a small pump office, night
+dread none P | लाइन कट जाती है। दीवार की घड़ी में 2:07 बजे हैं। / मेरी जेब में टॉफ़ी अभी तक नरम भी नहीं पड़ी। | round wall clock in a small dirty office, tube light
+uneasy footsteps P | मैं पंप छोड़कर सड़क पर भागता हूँ। दो सौ क़दम। / कोहरे के पार फिर वही पंप है, वही बत्ती। | lonely petrol pump glowing in fog at the end of a road
+shock horn | पीछे हॉर्न बजता है। | blinding car headlights in thick fog, night
+## 2:16
+uneasy hum | 2:16। गाड़ी अब वह लड़की ख़ुद चला रही है। / '{woman}भैया, आप बिल्कुल नहीं बदले।' वह मुझे अपनी शादी का कार्ड देती है। | young woman driving a white car at a petrol pump, night
+uneasy none P | मैं काग़ज़ पर अपने गाँव का पता लिखता हूँ। / 'मेरी माँ को बता दीजिए, मैं सुबह आ जाऊँगा।' वह सिर हिलाती है। | pump worker handing a folded paper through a car window
+uneasy rain | 2:28। कार अब नीली है। लड़की के बालों में सफ़ेदी है, और पीछे उसका अपना बेटा बैठा है। / वह मुझसे नज़र नहीं मिलाती। | middle aged woman in a blue car looking down, rain
+dread none | '{woman}आपकी माँ मिली थीं। वह हर रात दरवाज़े पर एक लालटेन रखती थीं।' / '{woman}पिछली सर्दियों तक।' | lantern burning on the doorstep of a small village house
+silence none P | मैं कुछ नहीं कह पाता। / मैंने आज शाम ही उनके हाथ का खाना खाया था। | steel lunch box open on a pump office table, tube light
+dread heartbeat P | मैं पैसे लेने के लिए हाथ बढ़ाता हूँ। / हाथ पर झुर्रियाँ हैं। | wrinkled old man's face reflected in a wet car window
+## 2:40
+uneasy creak | 2:40। कार से एक बूढ़ी औरत उतरती है। सफ़ेद बाल, हाथ में छड़ी। / वह मेरे सामने एक टॉफ़ी रखती है। वैसी ही। | old woman with a walking stick at a petrol pump, fog
+dread none | '{old_woman}भैया, यह पंप तो मेरे बचपन में ही बंद हो गया था।' / '{old_woman}फिर भी हर बार मुझे इसकी बत्ती जलती मिली।' | abandoned ruined petrol pump covered with weeds, one light on
+uneasy none P | '{old_woman}चलिए, मैं आपको घर छोड़ देती हूँ।' / मैं कहता हूँ, 'अगला आदमी आए बिना नहीं जा सकता।' | two old people talking under a pump light, fog
+uneasy footsteps | कोहरे से एक लड़का निकलता है। नई वर्दी, चमकते जूते। / '{man}नमस्ते बाबा। आज मेरी पहली रात है।' | young man in a new blue uniform walking out of fog
+dread heartbeat P | बाबा। मैं दीवार की घड़ी देखता हूँ। / वह 1:30 बजा रही है। | old man in a blue uniform under a wall clock, tears
+dread none P | मैं उसे सब बताना चाहता हूँ। पर मैं रो रहा हूँ, और मुँह से बस एक बात निकलती है। / 'जब तक अगला आदमी न आए, पंप ख़ाली मत छोड़ना।' | crying old man giving keys to a young worker, pump light
+dread horn | कार चल पड़ती है। मैं शीशे में पंप को छोटा होते देखता हूँ। / वहाँ एक सफ़ेद कार रुक रही है। पीछे एक छोटी बच्ची बैठी है। | petrol pump shrinking in a car mirror, white car arriving there

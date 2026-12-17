@@ -1,0 +1,37 @@
+title: बंद हवेली में रोज़ एक चिट्ठी आती थी
+title_en: Band Haveli Ki Chitthi
+narrator: male
+thumb: आख़िरी चिट्ठी
+look: indian postman, 27, khaki uniform, cap, cloth letter bag
+thumb_pic: faceless man in an old black coat and gloves standing behind a half open haveli door, candle light
+core: A postman delivers a letter a day to a haveli locked since 1931. Each envelope holds a piece of its master, who mailed himself to escape death; the last one makes the postman's own house his new address.
+hook: हवेली इक्कीस साल से बंद थी, फिर भी वहाँ रोज़ एक चिट्ठी आती थी। और अंदर से कोई उसे पकड़ लेता था।
+## नीलम हवेली
+uneasy knock | नीलम हवेली इक्कीस साल से बंद थी। / फिर भी वहाँ रोज़ एक चिट्ठी आती थी। | huge locked wooden door of an old haveli, evening, dry leaves
+quiet footsteps P | मैं दीनदयाल, डाकिया। 1952 में मेरी नई-नई नौकरी लगी थी। / थैले में सबसे ऊपर वही लिफ़ाफ़ा होता। 'राय साहब, नीलम हवेली।' | postman in khaki walking toward an old haveli, dusk
+uneasy none | डाकघर के बड़े बाबू ने पहले दिन एक ही बात समझाई। / '{old_man}जो चिट्ठी न पहुँचे, उसे लौटा देना। रात को अपने घर मत ले जाना।' | old postmaster behind a desk full of letters, oil lamp
+quiet creak P | दरवाज़े पर ताला था, और बीच में चिट्ठी डालने की एक झिरी। / मैंने लिफ़ाफ़ा अंदर सरकाया। | postman standing before a tall locked door with a brass letter slot
+uneasy none P | वह नीचे नहीं गिरा। / किसी ने अंदर से पकड़ लिया। | white envelope stuck in a brass letter slot of a dark door
+uneasy heartbeat P | मैंने झिरी से झाँका। अंदर एक जोड़ी काले जूते रखे थे। / बस जूते। दरवाज़े की तरफ़ मुँह किए हुए। | pair of old black shoes on a dusty haveli floor, thin light
+## लिफ़ाफ़े में क्या था
+uneasy none P | दूसरे दिन लिफ़ाफ़ा भारी था। दबाया, तो अंदर बटन जैसा कुछ लगा। / उस दिन जूतों के ऊपर एक काला कोट खड़ा था। अकेला। | empty black coat standing upright by itself in a dark hall
+dread whisper P | सातवें दिन लिफ़ाफ़े के अंदर से खाँसने की आवाज़ आई। / और शाम को वही खाँसी हवेली के अंदर से आ रही थी। | postman holding an envelope away from himself, frightened, lantern
+uneasy none P | मैं समझ गया। उन चिट्ठियों में काग़ज़ नहीं था। / हर लिफ़ाफ़े में राय साहब थोड़े-थोड़े लौट रहे थे। | pile of old sealed envelopes on a dark floor, candle
+quiet none P | मैंने बड़े बाबू से पूछा। उन्होंने चश्मा उतारकर मेज़ पर रख दिया। / '{old_man}राय साहब को मौत से बहुत डर लगता था।' | old postmaster with a worried face, oil lamp, dark office
+dread none | '{old_man}1931 में उन्होंने अपने ही नाम तीस चिट्ठियाँ डाक में डालीं। हर चिट्ठी अलग शहर से।' / '{old_man}फिर एक सुबह हवेली ख़ाली मिली। न आदमी, न लाश।' | rich man in a black coat posting a letter at night
+uneasy heartbeat P | '{old_man}वे चिट्ठियाँ इक्कीस साल से रास्ते में थीं।' / मैंने मन में गिना। मैं उनतीस पहुँचा चुका था। | postman counting in a dark post office, shelves of letters
+## तीसवीं चिट्ठी
+uneasy rain P | तीसवीं चिट्ठी बरसात वाले दिन आई। वह हल्की थी, और गर्म। / मैंने उसे लालटेन की रोशनी के सामने किया। | envelope glowing in front of a lantern flame, rain outside
+shock heartbeat | अंदर एक आँख झपकी। | shape of a human eye seen through a glowing paper envelope
+dread footsteps P | फिर भी मैं हवेली तक गया, और झिरी से देखा। / जूते, कोट, दस्ताने। और कॉलर के ऊपर कुछ भी नहीं। | headless figure in a black coat and gloves in a dark hall
+dread whisper | एक दस्ताना झिरी से बाहर आया, हथेली खोलकर। / '{old_man~}आख़िरी वाली भी दे दो, बेटा।' | black glove reaching out of a letter slot in a heavy door
+uneasy thunder P | मैं भाग आया। डाकघर बंद हो चुका था, और सड़क पर घुटनों तक पानी था। / चिट्ठी मेरे थैले में ही रह गई। | postman running through a flooded old street at night, lightning
+uneasy none P | घर पर मैंने उसे चूल्हे में डाला। आग बुझ गई, चिट्ठी वैसी ही रही। / मैंने उसे संदूक़ में रखकर ताला लगा दिया। | old iron trunk with a lock in a small dark room
+## नया पता
+quiet none P | सुबह मैंने संदूक़ खोला। चिट्ठी वहीं थी। मुझे चैन आया। / फिर मैंने पता पढ़ा। | open iron trunk with one white envelope inside, morning light
+dread none | 'नीलम हवेली' कटा हुआ था। नीचे ताज़ी स्याही से लिखा था, / 'जिस घर में यह चिट्ठी रात बिताए, वही मेरा घर है।' | old envelope with fresh wet ink, close view, candle light
+uneasy footsteps P | मैं भागकर हवेली पहुँचा। ताला टूटा हुआ था। / धूल में जूतों के निशान थे। बाहर की तरफ़ जाते हुए। | shoe prints in thick dust leading out of an open door
+dread heartbeat P | निशान मेरी गली तक आते थे। मेरे दरवाज़े तक। / उसके आगे एक भी निशान नहीं था। | muddy shoe prints ending at the door of a small house
+uneasy knock P | दरवाज़ा अंदर से बंद था। मैं खटखटा ही रहा था कि पीछे साइकिल की घंटी बजी। / एक नया डाकिया खड़ा था। '{man}राय साहब का घर यही है न?' | young postman with a bicycle in a narrow old lane, fog
+silence none P | मैंने कहा, 'नहीं, यह मेरा घर है।' / अंदर से मेरी पत्नी की आवाज़ आई, '{woman}हाँ भैया, यही है।' | closed wooden door of a small old house, warm light under it
+dread creak | '{woman}ज़रा रुकिए।' / '{woman}वह अपना चेहरा लगा रहे हैं।' | shadow of a man in a long coat before a mirror, lamp
