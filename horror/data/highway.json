@@ -13,7 +13,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-17T14:32+00:00"
+   "when": "2026-12-17T17:34+00:00"
   },
   "seo": 4,
   "listed": true
@@ -27,10 +27,16 @@
   "auto": true,
   "thumb": true,
   "look": 4,
-  "state": "private until 2026-12-17T16:15:00Z",
+  "state": "public",
   "up": "2026-12-16T15:17:11+00:00",
   "listed": true,
-  "seo": 4
+  "seo": 4,
+  "seen": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "when": "2026-12-17T17:34+00:00"
+  }
  },
  {
   "title": "GPS बोला: 500 मीटर बाद पीछे मत देखना",
