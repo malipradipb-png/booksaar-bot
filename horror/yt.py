@@ -145,10 +145,10 @@ def waiting():
         raise
 
 
-def upload(c, p, mp4, desc, when, thumb):
+def upload(c, p, mp4, desc, when, thumb, tags):
     h = {"Authorization": "Bearer " + youtube.access_token()}
-    body = {"snippet": {"title": p["yt_title"], "description": desc[:4900], "tags": youtube.clean_tags(c["tags"] + p.get("tags", [])),
-                        "categoryId": "24", "defaultLanguage": c["lang"], "defaultAudioLanguage": "zxx"},
+    body = {"snippet": {"title": p["yt_title"], "description": desc[:4900], "tags": tags,
+                        "categoryId": "24", "defaultLanguage": c["lang"], "defaultAudioLanguage": c["lang"]},
             "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
     if not PRIVATE_ONLY:
         body["status"]["publishAt"] = when.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")

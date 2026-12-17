@@ -8,7 +8,7 @@ from channels import CHANNELS, PRIVATE_ONLY, WAITING
 LOOK = 4  # thumbnail design; one higher = the older thumbnails are drawn again
 
 
-def describe(c, p, past=()):
+def chapters(c, p):
     marks = ["0:00 " + ("शुरुआत" if c["lang"] == "hi" else "Start")]
     seen = set()
     for s in p["scenes"]:
@@ -16,13 +16,7 @@ def describe(c, p, past=()):
             seen.add(s["part"])
             if s["start"] > 10:
                 marks.append(f"{int(s['start']) // 60}:{int(s['start']) % 60:02d} {p['parts'][s['part']]['name']}")
-    tail = ("🎧 हेडफ़ोन के साथ सुनें और देखें।\n\n"
-            "यह कहानी, पात्र और जगहें पूरी तरह काल्पनिक हैं। तस्वीरें और आवाज़ AI से बनी हैं।" if c["lang"] == "hi" else
-            "🎧 Best with headphones.\n\n"
-            "This story, its people and places are entirely fictional. Pictures and voice are made with AI.")
-    more = [x for x in past if x.get("auto") and x.get("state") != "deleted"][-3:]  # older films are public before this one
-    more = ("और कहानियाँ:" if c["lang"] == "hi" else "More stories:") + "".join(f"\n{x['title']}: https://youtu.be/{x['id']}" for x in reversed(more)) if more else ""
-    return "\n\n".join(x for x in [p["hook"], "\n".join(marks), more, tail, " ".join("#" + t.replace(" ", "") for t in c["tags"][:3])] if x).replace("<", "").replace(">", "")
+    return marks
 
 
 def save(book, past, note):
@@ -73,6 +67,8 @@ def run(key):
     except Exception as e:
         print("::warning::thumbnail not redrawn:", e)
     yt.arrange(c, past)
+    import seo
+    seo.tune(key, c, past)
     save(book, past, f"Horror schedule: {key}")
     begin = time.time()
     while time.time() - begin < 3.3 * 3600:
@@ -98,9 +94,8 @@ def one(key, c, past, taken, book, test):
     p = story.write(c, past, key)
     voice.record(c, p["scenes"], os.path.join(work, "voice"), p.get("narrator"))
     total = film.timing(p["scenes"])
-    extra = f" | {p['title_en']}" if c["lang"] == "hi" and p.get("title_en") else ""
-    end = " | Horror Story in Hindi" if c["lang"] == "hi" else " | Analog Horror Story"
-    p["yt_title"] = next((x for x in (p["title"] + extra + end, p["title"] + end, p["title"] + extra, p["title"]) if len(x) <= 98), p["title"][:98])
+    import seo
+    p["yt_title"] = seo.title(key, p)
     json.dump({**p, "scenes": [{k: v for k, v in s.items() if k != "say"} for s in p["scenes"]]}, open(os.path.join(work, "story.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if os.environ.get("HORROR_QUICK"):  # test: story and a few pictures only
         p["scenes"] = p["scenes"][::6]
@@ -117,16 +112,16 @@ def one(key, c, past, taken, book, test):
     thumb = film.thumbnail(c, p, tp, os.path.join(work, "thumb.jpg"))
     wav = sound.build(key, p["scenes"], total, os.path.join(work, "sound.wav"), seed)
     mp4 = film.render(c, p, total, wav, os.path.join(work, key + ".mp4"), seed)
-    desc = describe(c, p, past)
+    desc = seo.describe(key, c, p, chapters(c, p), past, seo.note(key)[1].get("playlist"))
     open(os.path.join(work, "text.txt"), "w", encoding="utf-8").write(p["yt_title"] + "\n\n" + desc)
     print(f"DONE {total / 60:.1f} min, {os.path.getsize(mp4) / 1e6:.0f} MB")
     if test:
         return
     when = yt.slot(c, taken)  # chosen now, when the film is ready
-    vid, thumb_ok = yt.upload(c, p, mp4, desc, when, thumb)
+    vid, thumb_ok = yt.upload(c, p, mp4, desc, when, thumb, seo.tags(key, p))
     state = "PRIVATE hai" if PRIVATE_ONLY else f"{when:%d %b, %H:%M} ({c['tz']}) par public hoga"
     print(f"UPLOADED https://youtu.be/{vid} {state}")
-    past.append(dict(title=p["title"], core=p["core"], id=vid, at=when.isoformat(), file=p.get("file"), auto=not PRIVATE_ONLY, thumb=thumb_ok, look=LOOK,
+    past.append(dict(title=p["title"], core=p["core"], id=vid, at=when.isoformat(), file=p.get("file"), auto=not PRIVATE_ONLY, thumb=thumb_ok, look=LOOK, seo=seo.VERSION,
                      state="private" if PRIVATE_ONLY else "scheduled", up=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")))
     save(book, past, f"Horror story: {key}")
     try:
