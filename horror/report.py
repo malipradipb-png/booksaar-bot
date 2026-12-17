@@ -37,4 +37,10 @@ for key, c in CHANNELS.items():
             print(f"   NO THUMBNAIL YET  {x['title']}  (phone verification of the channel)")
     for x in wait:
         print(f"   scheduled {at(x):%d %b %H:%M}  {x['title']}  state: {x.get('state')}")
+print("\nVIEWS (all public films)")
+for key, c in CHANNELS.items():
+    path = os.path.join(HERE, "data", key + ".json")
+    for x in json.load(open(path, encoding="utf-8")) if os.path.exists(path) else []:
+        if n := x.get("seen"):
+            print(f"   {key:9} {n['views']:>7} views {n['likes']:>4} likes {n['comments']:>3} comments  {x['title']}  (counted {datetime.datetime.fromisoformat(n['when']).astimezone(IST):%d %b %H:%M})")
 print(f"\nWENT PUBLIC: {live} of {len(CHANNELS)} | CHANNELS WITH TOO FEW WAITING: {low}")

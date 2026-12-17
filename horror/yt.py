@@ -93,9 +93,20 @@ def arrange(c, past):
     found = {}
     recent = past[-40:]
     if recent:
-        r = requests.get(API + "videos", params={"part": "status", "id": ",".join(x["id"] for x in recent)}, headers=h, timeout=60)
+        r = requests.get(API + "videos", params={"part": "status,statistics", "id": ",".join(x["id"] for x in recent)}, headers=h, timeout=60)
         r.raise_for_status()
         found = {v["id"]: v["status"] for v in r.json().get("items", [])}
+        stats = {v["id"]: v.get("statistics", {}) for v in r.json().get("items", [])}
+        for x in recent:
+            n = stats.get(x["id"], {})
+            if found.get(x["id"], {}).get("privacyStatus") == "public":
+                x["seen"] = dict(views=int(n.get("viewCount", 0)), likes=int(n.get("likeCount", 0)), comments=int(n.get("commentCount", 0)),
+                                 when=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes"))
+        try:
+            s = requests.get(API + "channels", params={"part": "statistics", "mine": "true"}, headers=h, timeout=60).json()["items"][0]["statistics"]
+            print(f"::notice::{c['handle']} channel: {s.get('subscriberCount')} subscribers, {s.get('viewCount')} views")
+        except Exception as e:
+            print("channel numbers not read:", e)
     for x in recent:
         st = found.get(x["id"])
         if st and not x.get("auto") and not PRIVATE_ONLY:
@@ -121,7 +132,7 @@ def arrange(c, past):
                 print("::warning::thumbnail still not accepted (phone verification):", x["id"], e)
     close_gaps(c, recent, found)
     for x in past[-4:]:
-        print(f"::notice::{c['handle']} {x['id']} {x.get('state')} thumb={x.get('thumb', True)}")
+        print(f"::notice::{c['handle']} {x['id']} {x.get('state')} thumb={x.get('thumb', True)} {x.get('seen', '')}")
 
 
 def waiting():
