@@ -1,7 +1,6 @@
 # Thumbnail pictures to try. One line per story: <story file without .txt> | picture. Push to main: the workflow
 # "Horror thumbnail pictures" draws 8 pictures for each line on the branch horror-thumbs-<channel>. Save the best one as horror/thumbs/<story>.jpg
-haveli-06 | close up of a frightened indian boy in blue shirt staring into the dark, right side of the frame, an old brass lantern floating alone in a black haveli corridor behind him
-gaon-06 | close up of a frightened indian boy in green shirt holding an old black telephone receiver to his ear, right side of the frame, dark village post office, cut wire hanging
-highway-06 | close up of a frightened indian girl in a woollen cap looking through a car windshield, right side of the frame, an old truck with glowing yellow headlights and an empty cabin in thick fog
-train-06 | close up of a frightened indian girl in white cardigan on a dark train berth, right side of the frame, two knitting needles with red wool floating alone in the air behind her
-blackfen-06 | close up of a man with huge bloodshot wide open eyes staring at the camera, right side of the frame, bright white clinic room, vhs grain, his dark shadow curled asleep on the floor
+haveli-07 | close up of a frightened indian boy in yellow shirt at a dark haveli window, right side of the frame, a big red kite flying against a full moon behind him, still night
+gaon-07 | close up of a frightened indian boy in orange shirt hiding behind a field ridge at night, right side of the frame, two glowing white bullocks pulling a plough with nobody behind it under the moon
+highway-07 | close up of a frightened indian girl in a pink scarf at a night bus window, right side of the frame, pale silent people standing outside in the dark under one dim bulb, staring
+blackfen-07 | close up of a pale frightened young woman in a red bowling shirt staring at the camera, right side of the frame, dark bowling alley behind her, one lit lane with pins, vhs grain
