@@ -85,5 +85,18 @@
   "state": "private until 2026-12-20T16:15:00Z",
   "up": "2026-12-17T18:25:11+00:00",
   "listed": true
+ },
+ {
+  "title": "1995 की धुंध: हर पत्थर पर लिखा था, रतनपुर 12 किमी",
+  "core": "In 1995 a family driving to the mother's sister's wedding is caught in fog where every milestone says 12 km. A driverless truck with a familiar horn tune leads them away from a broken bridge. It is the mother's father, who vanished in fog in 1979 before his younger daughter was born; he only wanted to give her his wedding blessing himself.",
+  "id": "XWaSsR4MuF0",
+  "at": "2026-12-21T21:45:00+05:30",
+  "file": "highway-06.txt",
+  "auto": true,
+  "thumb": true,
+  "look": 4,
+  "seo": 4,
+  "state": "scheduled",
+  "up": "2026-12-18T18:46:44+00:00"
  }
 ]
