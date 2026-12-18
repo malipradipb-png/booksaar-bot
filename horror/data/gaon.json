@@ -13,7 +13,7 @@
    "views": 18,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-18T14:03+00:00"
+   "when": "2026-12-18T16:32+00:00"
   },
   "listed": true,
   "seo": 4
@@ -35,7 +35,7 @@
    "views": 2,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-18T14:03+00:00"
+   "when": "2026-12-18T16:32+00:00"
   }
  },
  {
@@ -47,10 +47,16 @@
   "auto": true,
   "thumb": true,
   "look": 4,
-  "state": "private until 2026-12-18T15:30:00Z",
+  "state": "public",
   "up": "2026-12-16T15:12:05+00:00",
   "listed": true,
-  "seo": 4
+  "seo": 4,
+  "seen": {
+   "views": 3,
+   "likes": 0,
+   "comments": 0,
+   "when": "2026-12-18T16:32+00:00"
+  }
  },
  {
   "title": "सूरज डूबने के बाद नमक उधार मत देना",
