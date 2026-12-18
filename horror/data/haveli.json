@@ -85,5 +85,18 @@
   "state": "private until 2026-12-20T15:00:00Z",
   "up": "2026-12-17T18:02:00+00:00",
   "listed": true
+ },
+ {
+  "title": "1993: बिजली जाते ही हवेली में कौन हमें गिनता था?",
+  "core": "In 1993 cousins at Nani's haveli hear someone count the family with a lantern at every power cut. It is Ramdin, the old servant who led everyone out of the 1971 fire and counted them at the gate, but nobody counted him. When little Golu goes missing the count stops at seven and the lantern leads them to him; that night the children count Ramdin, and he finally rests.",
+  "id": "kiNMDzk7VIo",
+  "at": "2026-12-21T20:30:00+05:30",
+  "file": "haveli-06.txt",
+  "auto": true,
+  "thumb": true,
+  "look": 4,
+  "seo": 4,
+  "state": "scheduled",
+  "up": "2026-12-18T17:38:46+00:00"
  }
 ]
