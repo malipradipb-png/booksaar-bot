@@ -13,7 +13,7 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-18T14:06+00:00"
+   "when": "2026-12-18T18:46+00:00"
   },
   "listed": true,
   "seo": 4
@@ -35,7 +35,7 @@
    "views": 1,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-18T14:06+00:00"
+   "when": "2026-12-18T18:46+00:00"
   }
  },
  {
@@ -47,10 +47,16 @@
   "auto": true,
   "thumb": false,
   "look": 4,
-  "state": "private until 2026-12-18T17:00:00Z",
+  "state": "public",
   "up": "2026-12-16T16:20:59+00:00",
   "listed": true,
-  "seo": 4
+  "seo": 4,
+  "seen": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "when": "2026-12-18T18:46+00:00"
+  }
  },
  {
   "title": "इस डिब्बे में आपकी हर खोई चीज़ रखी है",
