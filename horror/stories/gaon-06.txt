@@ -1,0 +1,70 @@
+title: 1991: गाँव के कटे फ़ोन पर रात 11 बजे किसका कॉल आता था?
+title_en: Kata Hua Phone
+narrator: male
+thumb: बस से मत आना
+look: indian boy, 11, green shirt, short black hair
+look_boy: indian boy age 11 in green shirt
+look_girl: indian girl age 9 in red frock, one long braid
+look_dada: old indian grandfather, white moustache, white kurta, walking stick
+look_amma: very old indian woman in white saree, cloudy weak eyes, oil lamp
+look_dakbabu: thin indian postmaster in grey safari suit and spectacles
+look_shambhu: indian man in brown shirt, short hair, kind eyes
+thumb_pic: frightened indian boy in green shirt close up on the right holding an old black telephone receiver, dark village post office, pale old woman with an oil lamp in the doorway behind
+core: In 1991 the cut telephone of a village post office rings at 11 every night. It is Shambhu calling from the night of 7 August 1971, before the bus he died on. The children bring his old mother to the phone; she tells him to walk instead, and the next morning Shambhu is alive and fifty, and only the children remember the other past.
+hook: गाँव के डाकख़ाने का फ़ोन महीने भर से कटा पड़ा था। फिर भी वह हर रात ठीक ग्यारह बजे बजता था।
+teaser: 19
+## भीमपुर, जून 1991
+quiet horn | '{boy}दादा जी! हम आ गए!' / '{old_man}आओ मेरे शेरो! बस में उल्टी तो नहीं हुई?' | [boy] jumping down from a dusty village bus, happy, afternoon
+quiet none | '{girl}दादा जी, गाँव में अब भी टीवी नहीं आया?' / '{old_man}टीवी नहीं, पर डाकख़ाने में फ़ोन आ गया है। पूरे गाँव का एक फ़ोन।' | [dada] laughing with a walking stick on a village lane
+quiet none | साल 1991। गर्मी की छुट्टियाँ, और दादा जी का गाँव। / '{boy}गुड्डी, आज रात छत पर सोएँगे!' | [girl] spreading a mattress on a village rooftop at sunset
+quiet crickets | हमारी छत के ठीक सामने पुराना डाकख़ाना था। / उसके बगल वाले घर के दरवाज़े पर एक बूढ़ी अम्मा दीया लेकर बैठी थीं। | [amma] sitting at a mud house door with an oil lamp, night
+uneasy none | '{girl}दादा जी, वो अम्मा इतनी रात को किसका इंतज़ार कर रही हैं?' / '{old_man}अपने बेटे का। बीस साल से। अब सो जाओ।' | [dada] looking away sadly on a rooftop at night
+uneasy bell | रात के ठीक ग्यारह बजे डाकख़ाने में फ़ोन की घंटी बजी। / ट्रिन... ट्रिन... ट्रिन... | close up of an old black telephone ringing on a wooden desk, moonlight
+uneasy bell | '{boy}इतनी रात को किसका फ़ोन?' / '{girl}भैया, डाकख़ाना तो बंद है। ताला लगा है।' | [boy] sitting up on a rooftop mattress, looking at a dark post office
+uneasy bell | घंटी बजती रही, पूरे दस मिनट। / फिर अपने आप रुक गई। | dark village post office with a locked door, window glowing faintly
+quiet none | अगली सुबह हम डाकबाबू के पास गए। / '{man}फ़ोन? कल रात? बच्चो, वह फ़ोन तो ख़राब है।' | [dakbabu] sitting at a post office desk with stamps, surprised
+uneasy none | '{man}तार पिछले महीने की आँधी में कट गया था। वो देखो।' / '{boy}अरे, तार तो खंभे से लटक रहा है।' | close up of a cut telephone wire hanging from a wooden pole
+uneasy none | '{girl}तो फिर वह बजा कैसे?' / '{man}किसी और घर में बजा होगा। गाँव में आवाज़ें गूँजती हैं।' | [dakbabu] laughing nervously, wiping his spectacles
+dread bell | पर उस रात घंटी फिर बजी, ठीक ग्यारह बजे। / '{boy}गुड्डी, चल। आज उठाकर देखते हैं।' | [boy] climbing down a mud staircase in the dark with a torch
+## ग्यारह बजे का फ़ोन
+uneasy creak | डाकख़ाने की पीछे वाली खिड़की खुली थी। हम अंदर कूद गए। / '{girl~}भैया, मुझे डर लग रहा है।' | [girl] climbing through a small window into a dark room
+dread bell | फ़ोन बज रहा था। मैंने काँपते हाथ से रिसीवर उठाया। / '{boy}ह... हेलो?' | [boy] holding a black telephone receiver to his ear, scared, torchlight
+dread static | '{male}हेलो? भीमपुर डाकख़ाना? मैं शंभू बोल रहा हूँ, शहर से।' / '{male}मेरी अम्मा को बुला दो। बस दो मिनट।' | close up of an old telephone receiver with a faint glow, dark room
+uneasy static | '{boy}कौन अम्मा?' / '{male}पारो अम्मा। डाकख़ाने के बगल वाला घर। उन्हें बोलो, मैं कल रात की बस से आ रहा हूँ।' | [boy] looking at his sister with wide eyes, receiver in hand
+dread static | '{girl~}भैया, पूछो आज तारीख़ क्या है।' / '{male}तारीख़? सात अगस्त। तुम्हें इतना भी नहीं पता?' | [girl] whispering into her brother's ear, frightened
+dread none | '{girl~}आज तो बारह जून है।' / '{male}हेलो? आवाज़ कट रही है। अम्मा को बोलना, कल रात...' | close up of a wall calendar in a dark post office, torchlight
+silence none | फ़ोन चुप हो गया। मैंने टॉर्च नीचे की। उसका तार फ़र्श पर पड़ा था, कटा हुआ। / '{boy}गुड्डी, यह फ़ोन किसी से जुड़ा ही नहीं है।' | close up of a telephone with its cut wire lying on the floor, torchlight
+uneasy none | सुबह हमने दादा जी को सब बताया। शंभू का नाम सुनते ही उनके हाथ से गिलास गिर गया। / '{old_man}किसने बताया तुम्हें यह नाम?' | [dada] shocked, a glass falling from his hand, morning
+uneasy rain | '{old_man}शंभू पारो का इकलौता बेटा था। शहर में मज़दूरी करता था।' / '{old_man}1971 में सात अगस्त की रात वह बस से घर आ रहा था। बहुत बारिश थी।' | old bus on a flooded road at night in heavy rain, 1971
+dread thunder | '{old_man}नदी वाले पुल पर बस फिसल गई।' / '{old_man}उस रात कोई घर नहीं पहुँचा।' | river in flood at night under an old bridge, lightning
+uneasy none | '{old_man}पारो ने यह बात कभी नहीं मानी। आज भी उसके लिए दीया जलाती है।' / '{girl}तो वह फ़ोन... शंभू चाचा का है?' | [amma] lighting an oil lamp at her door with a hopeful face, dusk
+dread none | '{old_man}उस डाकख़ाने में दोबारा मत जाना।' / '{old_man}मरे हुए लोगों की बात सुनने से रात लंबी हो जाती है।' | close up of [dada] with a stern frightened face, lantern light
+dread footsteps | उस रात हम छत पर लेटे रहे। ग्यारह बजे घंटी नहीं बजी। / '{girl~}भैया... सीढ़ियों पर कोई है।' | dark village rooftop at night, two mattresses, moonlight
+shock heartbeat | '{old_woman}शंभू का फ़ोन आया क्या?' | [amma] standing at the edge of a dark rooftop with an oil lamp
+## पारो अम्मा
+dread none | '{boy}अ... अम्मा, आप यहाँ?' / '{old_woman}बीस साल से वह घंटी सुनती हूँ, बेटा। पर मुझे कोई वहाँ नहीं ले जाता।' | close up of [amma] holding an oil lamp, weak eyes full of tears
+uneasy none | '{old_woman}डाकबाबू कहते हैं फ़ोन ख़राब है। गाँव वाले कहते हैं, बुढ़िया पगला गई है।' / '{old_woman}तुमने उसकी आवाज़ सुनी ना? कैसी थी?' | [amma] sitting on a rooftop, leaning forward eagerly, lamp light
+quiet none | '{girl}बहुत अच्छी थी, अम्मा। वह आपको बहुत याद कर रहे थे।' / अम्मा हँसीं, और फिर रो पड़ीं। | [girl] holding an old woman's oil lamp with a gentle smile, night
+uneasy none | '{boy}गुड्डी, कल रात हम अम्मा को डाकख़ाने ले चलेंगे।' / '{girl}और दादा जी को पता चल गया तो?' | [boy] whispering under a blanket with a serious face
+uneasy crickets | अगली रात दस बजे हम अम्मा का हाथ पकड़कर चुपके से निकले। / '{old_woman}धीरे चलो। मेरी आँखें कमज़ोर हैं, पर रास्ता मुझे याद है।' | old woman and two children walking on a dark village lane, seen from behind
+dread creak | डाकख़ाने का दरवाज़ा पहले से खुला था। अंदर मोमबत्ती जल रही थी। / '{man}मुझे पता था तुम लोग आओगे।' | [dakbabu] sitting in a dark post office with a candle, tired face
+uneasy none | '{boy}डाकबाबू, आप हमें रोकेंगे?' / '{man}नहीं। मैं भी रोज़ रात यहाँ बैठता हूँ। पर उठाने की हिम्मत कभी नहीं हुई।' | [dakbabu] looking at an old telephone on his desk, candle light
+dread bell | ठीक ग्यारह बजे घंटी बजी। / अम्मा का हाथ काँप रहा था। | close up of a black telephone ringing, candle flame shaking beside it
+dread static | मैंने रिसीवर उनके कान से लगा दिया। / '{male}हेलो? अम्मा? अम्मा, तुम हो?' | [amma] holding a telephone receiver with both hands, trembling
+silence none | '{old_woman}शंभू... मेरे लाल...' / '{male}अम्मा! कल रात की बस से आ रहा हूँ। पूरा बोनस मिला है। तेरे लिए चश्मा ला रहा हूँ।' | close up of [amma] crying with a receiver at her ear, candle light
+dread thunder | बाहर अचानक बादल गरजे। फ़ोन में भी बारिश की आवाज़ आने लगी। / '{male}अम्मा, बस निकलने वाली है। अब रखता हूँ।' | rain pouring outside a post office window at night, lightning
+dread heartbeat | '{girl}अम्मा! उन्हें बोलो बस से मत आएँ!' / '{man}बच्चो, जो हो चुका है, उसे कोई नहीं बदल सकता।' | [girl] shouting with tears beside an old telephone, candle light
+## सुबह की बस
+dread static | अम्मा ने रिसीवर कसकर पकड़ लिया। / '{old_woman}शंभू, मेरी बात सुन। बस से मत आना।' | close up of [amma] with a determined face, candle light
+uneasy static | '{male}पर अम्मा, उसके बाद कोई बस नहीं है।' / '{old_woman}तो पैदल आ जा। रास्ता लंबा है, पर आ जा। मैं जागती रहूँगी।' | [amma] speaking firmly into a telephone, rain on the window behind
+silence static | फ़ोन में बहुत देर तक सिर्फ़ बारिश की आवाज़ आती रही। / '{male}ठीक है अम्मा। पैदल आता हूँ।' | close up of a telephone receiver, raindrops on window glass behind
+silence none | फिर फ़ोन चुप हो गया। उस रात वह दोबारा नहीं बजा। / '{old_woman}अब घर चलो। मुझे उसके लिए खाना बनाना है।' | [amma] smiling peacefully with her lamp in a dark post office
+quiet none | अगली सुबह मैं जल्दी उठा। अम्मा के दरवाज़े पर दीया नहीं था। / '{girl}भैया, अम्मा के घर से चाय की ख़ुशबू आ रही है।' | [girl] standing on a rooftop at dawn, sniffing the air, curious
+uneasy none | अम्मा के आँगन में एक आदमी बैठा चाय पी रहा था। पचास साल का, भूरी कमीज़ में। / '{male}अरे, तुम रामेश्वर काका के पोते हो ना? आओ, चाय पियो।' | [shambhu] middle aged, drinking tea in a mud courtyard, morning
+dread none | '{boy}आप... आप कौन हैं?' / '{male}शंभू। हर गर्मी अम्मा के पास आता हूँ। बीस साल से शहर में हूँ।' | close up of [shambhu] middle aged, smiling kindly, steam from a tea glass
+uneasy none | अंदर से अम्मा की आवाज़ आई। / '{old_woman}शंभू! बच्चों को गुड़ भी दे देना!' | [amma] cooking at a clay stove, wearing round spectacles, happy
+uneasy none | हम भागकर दादा जी के पास गए। / '{boy}दादा जी! शंभू चाचा! वह तो पुल पर... बस में...' | [boy] running to his grandfather in a courtyard, out of breath
+uneasy none | '{old_man}कौन सी बस? उस रात बस पुल से गिरी थी, पर शंभू तो पैदल आया था।' / '{old_man}पूरा गाँव जानता है। पारो ने उसे बस से आने से मना कर दिया था।' | [dada] smiling on a charpai, reading a newspaper, morning
+silence none | '{girl~}भैया, यह सिर्फ़ हमें याद है।' / '{boy~}और शायद डाकबाबू को।' | [girl] looking at her brother, amazed and scared
+quiet none | डाकबाबू ने हमें देखा और धीरे से मुस्कुराए। / '{man}तार आज जुड़ गया है। पर उस फ़ोन को मैं अब कभी नहीं जोड़ूँगा।' | [dakbabu] standing by a telephone pole in the morning, smiling sadly
+quiet rain | उसके बाद हम हर गर्मी भीमपुर गए, और शंभू चाचा हर बार मिले। / बस डाकख़ाने का वह पुराना फ़ोन हमेशा गीला मिलता था, जैसे किसी ने उसे बारिश में उठाया हो। | close up of an old black telephone with water drops on it, morning light

@@ -1,0 +1,64 @@
+title: 1995 की धुंध: हर पत्थर पर लिखा था, रतनपुर 12 किमी
+title_en: Peeli Battiyon Wala Truck
+narrator: male
+thumb: ट्रक में कोई नहीं
+look: indian boy, 11, white t-shirt, blue sweater
+look_boy: indian boy age 11 in blue sweater
+look_girl: indian girl age 9 in purple sweater and woollen cap
+look_father: indian father with glasses and brown jacket
+look_mother: indian mother in maroon saree and grey shawl
+look_dhaba: old dhaba owner with white beard and blue muffler
+thumb_pic: frightened indian boy in blue sweater and girl in woollen cap close up on the right in a car at night, an old truck with yellow headlights and an empty cabin behind them in fog
+core: In 1995 a family driving to the mother's sister's wedding is caught in fog where every milestone says 12 km. A driverless truck with a familiar horn tune leads them away from a broken bridge. It is the mother's father, who vanished in fog in 1979 before his younger daughter was born; he only wanted to give her his wedding blessing himself.
+hook: धुंध वाली रात, घाट की सड़क, और हर मील के पत्थर पर एक ही गिनती। फिर पीछे से एक ट्रक ने वह धुन बजाई, जो मम्मी ने सोलह साल से नहीं सुनी थी।
+teaser: 13
+## शादी का सफ़र, दिसंबर 1995
+quiet none | '{girl}पापा, मौसी की शादी में हम सबसे पहले पहुँचेंगे ना?' / '{father}अगर तुम्हारी मम्मी ने दस बार गाड़ी नहीं रुकवाई, तो।' | [father] laughing at the wheel of an old white car, evening highway
+quiet none | '{mother}अरे, शगुन के लिफ़ाफ़े गिन रही थी। एक कम लग रहा है।' / '{boy}मम्मी, आप तीन बार गिन चुकी हो!' | [mother] counting envelopes in the front seat of a car, smiling
+quiet none | साल 1995, दिसंबर। छोटी मौसी की शादी रतनपुर में थी। / '{girl}भैया, अंताक्षरी खेलें?' | [girl] in the back seat of a car with a woollen cap, excited
+uneasy wind | रात नौ बजे घाट वाली सड़क पर धुंध उतर आई। / '{father}अरे बाप रे। हाथ को हाथ नहीं दिख रहा।' | old white car with headlights in thick fog on a mountain road, night
+uneasy none | सड़क किनारे एक मील का पत्थर दिखा। रतनपुर, बारह किलोमीटर। / '{boy}बस बारह! आधे घंटे में पहुँच जाएँगे।' | close up of a white roadside milestone in fog, car headlights
+uneasy none | आधे घंटे बाद एक और पत्थर आया। / '{girl}पापा, इस पर भी बारह लिखा है।' | close up of another white milestone in fog, night
+uneasy none | '{father}पेंट करने वाले से गलती हुई होगी।' / '{mother}पर देखो, इस पर भी वही खरोंच है। नीचे कोने में।' | [mother] leaning to the car window, staring outside, worried
+dread wind | '{father}एक घंटा हो गया। हर पत्थर पर बारह, और हर पत्थर पर वही खरोंच।' / '{boy}पापा, हम गोल-गोल घूम रहे हैं।' | [boy] pressing his face to a car window, scared, fog outside
+dread horn | तभी पीछे से एक ट्रक का हॉर्न बजा। अजीब सा, गाने जैसा। / पों... पों-पों... पों। | old truck with round yellow headlights appearing in fog behind a car
+uneasy none | '{boy}मम्मी, आप ऐसे क्यों बैठ गईं?' / '{mother}यह हॉर्न... यह धुन मैंने कहीं सुनी है।' | close up of [mother] frozen with shocked eyes, dashboard light
+uneasy horn | ट्रक हमसे आगे निकला। उसकी पीछे वाली बत्ती दो बार जली, फिर बुझी। / '{father}वह कह रहा है, मेरे पीछे आओ।' | red tail lights of a truck blinking in fog, seen through a windshield
+shock heartbeat | '{girl}उस ट्रक में कोई नहीं है।' | [girl] staring through a windshield, terrified, fog ahead
+## पुराना पुल
+dread none | '{father}बकवास मत करो। अँधेरे में दिखा नहीं होगा।' / पर मैंने भी देखा था। ड्राइवर की सीट ख़ाली थी, और स्टीयरिंग अपने आप घूम रहा था। | empty driver cabin of an old truck, steering wheel turning by itself, fog
+uneasy horn | ट्रक हमें एक मोड़ से बाईं तरफ़ ले गया। / '{boy}पापा, देखो! अगले पत्थर पर नौ लिखा है!' | truck lights passing a white milestone as the fog thins a little
+quiet none | '{father}अरे वाह! आख़िर सही रास्ता मिल गया।' / '{mother}उस ट्रक वाले को धन्यवाद बोलना चाहिए।' | [father] relieved at the wheel, smiling, fog outside
+uneasy none | आगे सड़क दो हिस्सों में बँट गई। एक तरफ़ नया पुल, दूसरी तरफ़ पुराना पत्थर वाला पुल। / '{boy}पापा, ट्रक नए पुल की तरफ़ जा रहा है।' | fork in a foggy road at night, an old stone bridge on one side
+dread none | पर पापा ने गाड़ी पुराने पुल की तरफ़ मोड़ दी। / '{father}यह छोटा रास्ता है। मैंने नक्शे में देखा था।' | [father] turning the steering wheel with a determined face, fog
+dread horn | ट्रक ज़ोर-ज़ोर से हॉर्न बजाने लगा। वही धुन, बार-बार। / '{mother}रुको! गाड़ी रोको!' | truck stopped across the road in fog, headlights blazing
+dread none | पापा ने ब्रेक मारा। गाड़ी फिसलकर रुकी। / '{girl}मम्मी... आगे देखो।' | car stopped in fog, headlights shining on a road that ends in darkness
+silence wind | पुराने पुल का बीच वाला हिस्सा था ही नहीं। नीचे काली नदी बह रही थी। / '{father~}हम... हम बस दो क़दम दूर थे।' | broken old stone bridge with its middle missing, dark river below, fog
+dread none | हमने पीछे मुड़कर देखा। ट्रक वहीं धुंध में खड़ा था। / '{mother}मैं उसे शुक्रिया बोलकर आती हूँ।' | [mother] stepping out of a car into fog, shawl around her
+dread footsteps | मम्मी ट्रक के पास पहुँचीं। उसका दरवाज़ा अपने आप खुल गया। / अंदर कोई नहीं था। सिर्फ़ डैशबोर्ड पर एक पुरानी तस्वीर थी। | [mother] standing at the open door of an empty truck cabin, fog
+uneasy none | '{mother}यह... यह मेरी तस्वीर है। जब मैं सात साल की थी।' / '{boy}मम्मी, आपकी तस्वीर इस ट्रक में कैसे?' | close up of an old faded photo of a little girl on a truck dashboard
+shock horn | ट्रक की बत्तियाँ अपने आप जल उठीं। | old truck headlights suddenly blazing in fog, very bright
+## बाबूजी
+dread none | मम्मी दौड़कर गाड़ी में आईं। उनके हाथ में वही तस्वीर थी। / '{father}क्या हुआ? किसका ट्रक है यह?' | [mother] in the car holding an old photo, shaking
+silence none | '{mother}बाबूजी का।' / '{girl}नाना जी का? पर नाना जी तो...' | [girl] in the back seat of a car with a shocked face, fog outside
+uneasy rain | '{mother}1979 में बाबूजी इसी रास्ते पर ट्रक लेकर निकले थे। धुंध वाली रात थी।' / '{mother}फिर वह कभी नहीं लौटे। न ट्रक मिला, न वह।' | old truck driving into fog on a mountain road at night, 1979
+uneasy none | '{mother}तब छोटी पैदा भी नहीं हुई थी। बाबूजी उसका चेहरा तक नहीं देख पाए।' / '{boy}और कल छोटी मौसी की शादी है।' | [mother] crying quietly, looking at an old photo
+uneasy horn | ट्रक ने फिर दो बार बत्ती जलाई। / '{father}वह हमें रास्ता दिखाना चाहते हैं। चलो।' | truck tail lights blinking in fog, waiting on the road
+uneasy none | हम ट्रक के पीछे-पीछे चले। मम्मी पूरे रास्ते खिड़की से बाहर देखती रहीं। / '{mother~}बाबूजी, आप इतने साल यहीं थे?' | [mother] looking out of a car window at a truck ahead, tears
+uneasy footsteps | एक बंद ढाबे के सामने ट्रक रुक गया। / अंदर एक लालटेन जल रही थी। | closed roadside dhaba with one lantern inside, truck parked, fog
+uneasy none | '{old_man}आओ, आओ। चाय पियोगे? इस धुंध में तो अच्छे-अच्छे रास्ता भूल जाते हैं।' / '{father}बाबा, वह ट्रक किसका है?' | [dhaba] pouring tea under a lantern, kind face
+dread none | '{old_man}कौन सा ट्रक?' / '{girl}पापा, ट्रक कहाँ गया? सड़क तो ख़ाली है!' | empty foggy road in front of a dhaba at night, no truck
+uneasy none | '{old_man}अच्छा, पीली बत्तियों वाला? सोलह साल से हर धुंध वाली रात आता है।' / '{old_man}भटके हुए लोगों को पुराने पुल से दूर ले जाता है, फिर यहाँ छोड़ जाता है।' | close up of [dhaba] speaking softly, steam from a glass of tea
+uneasy none | '{mother}बाबा, आपने कभी उसके ड्राइवर को देखा है?' / '{old_man}एक बार। ख़ाकी वर्दी, काली टोपी। बहुत बातें करता था अपनी बेटियों की।' | [mother] holding a glass of tea, eyes full of tears, lantern
+silence none | '{old_man}कहता था, दोनों बेटियों की शादी में शगुन मैं ख़ुद दूँगा।' / '{old_man}फिर उसी रात पुराना पुल टूट गया।' | close up of an old khaki cap lying on a dhaba bench, lantern light
+## शगुन
+uneasy none | '{girl}मम्मी, देखो! आपकी सीट पर कुछ रखा है।' / मम्मी की सीट पर एक पुराना लिफ़ाफ़ा पड़ा था, धूल से भरा। | close up of a dusty old envelope lying on a car seat, dim light
+silence none | लिफ़ाफ़े में एक सौ एक रुपये थे, पुराने नोट। ऊपर लिखा था, छोटी के लिए। / '{mother}यह बाबूजी की लिखावट है।' | [mother] holding an old envelope, crying and smiling
+quiet none | '{boy}मम्मी, आपने कहा था ना कि एक लिफ़ाफ़ा कम लग रहा है?' / '{mother}हाँ बेटा। अब पूरे हो गए।' | [boy] smiling in the back seat of a car, first light of dawn
+quiet horn | धुंध छँटने लगी। दूर पहाड़ी पर दो पीली बत्तियाँ दिखीं, फिर धीरे से बुझ गईं। / पों... पों-पों... पों। | two yellow lights fading on a distant hill at dawn, fog clearing
+quiet bell | सुबह-सुबह हम रतनपुर पहुँचे। घर में शहनाई बज रही थी। / '{woman}दीदी! तुम लोग आ गए!' | young indian bride in yellow clothes smiling at a decorated house door
+quiet none | मम्मी ने वह लिफ़ाफ़ा छोटी मौसी के हाथ में रख दिया। / '{mother}यह बाबूजी ने भेजा है। रास्ते में मिले थे।' | [mother] giving an old envelope to a young bride, morning light
+silence none | मौसी हँसी नहीं। उन्होंने लिफ़ाफ़ा सीने से लगा लिया। / '{woman}कल रात सपने में एक ट्रक वाले आए थे। बोले, बिटिया, मुझे थोड़ी देर हो जाएगी।' | young bride crying softly, holding an envelope to her chest
+quiet none | लौटते समय हम दिन में उसी पुराने पुल पर रुके। / '{father}यह पुल तो दस साल पहले पूरा तोड़ दिया गया था। यहाँ अब बस नदी है।' | wide river in bright daylight with only two broken stone pillars, no bridge
+uneasy none | '{boy}तो कल रात हम किस पुल के आगे रुके थे?' / पापा ने कोई जवाब नहीं दिया। | [boy] standing at a riverbank in daylight, confused
+quiet wind | नदी किनारे की गीली मिट्टी में ट्रक के टायरों के निशान थे। / वे सीधे पानी में जाते थे, और उस पार निकलकर रतनपुर की तरफ़ मुड़ जाते थे। | close up of big truck tyre tracks in wet mud leading into a river

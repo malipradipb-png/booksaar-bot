@@ -1,0 +1,65 @@
+title: 1997 की ट्रेन में रात भर कौन स्वेटर बुन रहा था?
+title_en: Raat Bhar Ki Bunai
+narrator: female
+thumb: नाप किसका?
+look: indian girl, 10, blue frock, white cardigan
+look_girl: indian girl age 10 in blue frock and white cardigan
+look_small: small indian boy age 7 in red striped t-shirt
+look_father: indian father with moustache, spectacles and grey sweater vest
+look_mother: indian mother in yellow salwar suit
+look_dadi: old woman in white saree and brown shawl with thick glasses, knitting
+look_tte: railway ticket checker in black coat and white shirt
+thumb_pic: frightened indian girl in white cardigan close up on the right on a dark train berth, red wool thread around her sleeve, knitting needles moving alone in the air behind her
+core: In 1997 a girl on a two-night train hears an unseen old woman knitting on an unbooked berth and feels red wool take her measurements. It is her father's grandmother, who died on that berth in 1975 bringing ten-year-old Bablu a sweater; she finishes it on his ten-year-old daughter and gets off at dawn. In the old family album, Bablu is wearing the sweater he never received.
+hook: बर्थ नंबर सात पर किसी की बुकिंग नहीं थी। फिर भी आधी रात को वहाँ से सलाइयों की आवाज़ आती थी, और लाल ऊन का धागा मेरी कलाई तक आ गया।
+teaser: 20
+## पहली रात
+quiet train | '{small}दीदी, ऊपर वाली बर्थ मेरी!' / '{girl}तू गिर जाएगा, बुद्धू। ऊपर मैं सोऊँगी।' | [small] climbing a ladder to an upper train berth, laughing
+quiet none | '{mother}लड़ो मत। आज बहुत ठंड है, दोनों स्वेटर पहनो।' / '{father}हमारे बचपन में तो ऐसी ठंड में हम बिना स्वेटर घूमते थे।' | [father] laughing and rubbing his hands in a sleeper train at night
+quiet train | साल 1997, जनवरी। हम दो रात के सफ़र पर पापा के पुराने शहर जा रहे थे। / '{girl}पापा, आपका बचपन वाला घर अब भी है?' | [girl] at a train window with fog outside, curious
+quiet none | '{father}घर है, पर अब वहाँ कोई नहीं रहता। बड़ी दादी के जाने के बाद सब बिखर गया।' / '{girl}बड़ी दादी कौन?' | [father] looking out of a train window, a little sad, night
+uneasy none | '{father}मेरी दादी। फिर कभी बताऊँगा। अब सो जाओ।' / डिब्बे की बत्तियाँ बुझ गईं। | dim blue night light in a sleeper train coach
+uneasy none | आधी रात को एक आवाज़ से मेरी नींद खुली। टिक... टिक... टिक... / सलाइयों की आवाज़। जैसे कोई स्वेटर बुन रहा हो। | close up of two knitting needles with red wool in a dark train compartment
+uneasy whisper | सामने वाली नीचे की बर्थ पर एक बूढ़ी औरत बैठी थीं। सफ़ेद साड़ी, भूरी शॉल। / '{old_woman~}एक सीधा... एक उल्टा...' | [dadi] knitting in the dark on a lower berth, face in shadow
+uneasy none | शाम को वह बर्थ ख़ाली थी। मुझे पक्का याद था। / '{girl~}दादी, आप किस स्टेशन से चढ़ीं?' | [girl] peeking down from an upper berth, sleepy and curious
+dread whisper | बुनाई रुक गई। उन्होंने सिर नहीं उठाया। / '{old_woman~}सो जा बिटिया। अभी बहुत बाकी है।' | close up of an old woman's brown shawl hiding her face, wool ball on her lap
+uneasy train | सुबह वह बर्थ फिर ख़ाली थी। बस फ़र्श पर ऊन का एक लंबा लाल धागा पड़ा था। / '{small}दीदी, यह धागा कहाँ से आया?' | close up of a long red wool thread lying across a train floor, morning
+uneasy none | '{man}बर्थ नंबर सात? उस पर तो किसी की बुकिंग नहीं है।' / '{man}वह बर्थ हमेशा ख़ाली जाती है, बेटा।' | [tte] checking a chart with a pen, puzzled, daylight
+dread none | '{girl}हमेशा क्यों?' / '{man}पता नहीं। पुराने टीटी कहते थे, वह किसी की है।' | [tte] walking away down a train corridor, looking back
+## दूसरी रात
+uneasy none | '{mother}कोई दादी होंगी, किसी स्टेशन पर उतर गई होंगी।' / '{girl}मम्मी, पर ट्रेन तो रात भर कहीं रुकी ही नहीं।' | [mother] combing her hair in a train, smiling, daylight
+uneasy none | '{small}दीदी, आज रात मैं भी जागूँगा।' / '{girl}ठीक है। पर डरना मत।' | [small] holding a torch under a blanket, excited
+dread none | रात के बारह बजे। टिक... टिक... टिक... / '{small~}दीदी, वो आ गईं।' | [small] peeking from a blanket at a dark lower berth
+dread whisper | लाल ऊन का गोला अपने आप लुढ़कता हुआ पूरे डिब्बे में घूम रहा था। / '{old_woman~}नाप लेना है... नाप लेना है...' | close up of a red wool ball rolling alone along a dark train corridor
+dread heartbeat | धागा मेरी बर्थ तक आया और धीरे से मेरी कलाई पर लिपट गया। / फिर कंधे तक गया, जैसे कोई मेरा नाप ले रहा हो। | close up of red wool wrapped gently around a girl's cardigan sleeve, dark
+dread none | '{girl~}आप मेरा नाप क्यों ले रही हैं?' / '{old_woman~}पुराना नाप छोटा पड़ गया होगा। बबलू बड़ा हो गया होगा।' | [dadi] in shadow, knitting fast, face hidden by her shawl
+uneasy none | '{small~}दीदी, बबलू कौन है?' / बुनाई फिर शुरू हो गई। टिक... टिक... टिक... | [small] trembling under a blanket with wide eyes
+dread footsteps | मैंने टॉर्च जलाई। बर्थ ख़ाली थी, पर सलाइयाँ हवा में चल रही थीं। / '{small}दीदी! वहाँ कोई नहीं है!' | close up of knitting needles moving by themselves above an empty berth
+dread none | पापा की नींद खुल गई। / '{father}क्या शोर है? क्या हुआ?' | [father] waking up on a berth, spectacles in hand, annoyed
+dread none | '{girl}पापा, यहाँ एक दादी स्वेटर बुन रही थीं। वह बबलू का नाम ले रही थीं।' / पापा का चेहरा सफ़ेद पड़ गया। | close up of [father] turning pale in the night light
+shock none | '{father}बबलू तो मैं हूँ।' | [father] frozen on a dark train berth, shocked
+## बड़ी दादी
+uneasy train | पापा बहुत देर तक कुछ नहीं बोले। फिर उन्होंने अपने पुराने बटुए से एक चिट्ठी निकाली। / '{father}यह बड़ी दादी की आख़िरी चिट्ठी है। 1975 की।' | close up of an old folded letter on yellow paper under train light
+uneasy none | '{father}लिखा है, बबलू, इस ठंड में तेरे लिए स्वेटर ला रही हूँ। दो हिरन वाला।' / '{father}मुझे हिरन बहुत पसंद थे।' | [father] reading an old letter with spectacles, soft light
+uneasy rain | '{father}वह इसी ट्रेन से आ रही थीं। रास्ते भर बुनती आ रही थीं।' / '{father}पर सुबह वह स्टेशन पर उतरी ही नहीं।' | old woman knitting by a train window in 1975, warm faded light
+dread none | '{mother}क्या हुआ था उन्हें?' / '{father}नींद में ही चली गईं। बर्थ नंबर सात पर।' | [mother] holding her husband's arm, worried, night
+silence none | '{father}स्वेटर कभी नहीं मिला। मैं बहुत रोया था। तब मैं दस साल का था।' / '{girl}पापा, मैं भी दस साल की हूँ।' | close up of [girl] realising something, train night light
+uneasy whisper | तभी फिर से आवाज़ आई। टिक... टिक... / '{old_woman~}बस एक बाँह बाकी है, बबलू।' | close up of a half finished red sweater with two white deer on a berth
+dread none | पापा उठकर बर्थ सात के पास गए। / '{father}दादी? आप हो?' | [father] kneeling beside an empty lower berth, shaking
+dread hum | डिब्बे की बत्ती झपकी, और एक पल के लिए हम सबने उन्हें देखा। / झुर्रियों वाला चेहरा, मोटा चश्मा, और बहुत प्यारी मुस्कान। | [dadi] smiling kindly behind thick glasses, knitting, soft glow
+uneasy none | '{old_woman}तू इतना लंबा कैसे हो गया रे? यह तो छोटा पड़ेगा।' / '{father}दादी, बाईस साल हो गए।' | [dadi] looking up in surprise, needles in her lap, soft glow
+uneasy none | '{old_woman}बाईस साल? मैं तो बस एक रात सोई थी।' / '{old_woman}तेरा स्टेशन निकल गया क्या?' | close up of [dadi] confused and sad, train light
+silence none | पापा कुछ बोल नहीं पाए। मैं आगे बढ़ी। / '{girl}दादी, स्वेटर मुझे आएगा। मैं बबलू की बेटी हूँ।' | [girl] standing in front of a lower berth with a brave smile
+## दो हिरन
+quiet none | '{old_woman}बबलू की बेटी? इतनी बड़ी?' / '{old_woman}आ, बैठ। आख़िरी बाँह तेरे नाप की बनाती हूँ।' | [dadi] patting the berth beside her with a warm smile, night
+quiet train | मैं उनके पास बैठ गई। उनकी शॉल से इलायची की ख़ुशबू आ रही थी। / '{old_woman}तेरे पापा भी ऐसे ही बैठते थे। बस चुप नहीं बैठते थे।' | [girl] sitting on a lower berth with red wool on her lap, soft light
+quiet none | '{small}मैं भी बैठूँ?' / '{old_woman}आ जा, छोटू। ऊन का गोला पकड़कर रख।' | [small] holding a red wool ball, happy, night train
+quiet none | पापा सामने बैठे देखते रहे। उनकी आँखों से आँसू गिर रहे थे, पर वह मुस्कुरा रहे थे। / '{father}दादी, आप हमेशा उल्टा फंदा भूल जाती थीं।' | [father] crying and smiling on a train berth at night
+quiet none | '{old_woman}चुप कर। अब तू मुझे बुनाई सिखाएगा?' / हम सब हँस पड़े। उस डिब्बे में पहली बार गर्माहट थी। | [mother] laughing with tears in a warmly lit train coach
+quiet train | सुबह होने से थोड़ा पहले आख़िरी फंदा बंद हुआ। / '{old_woman}ले, पहनकर दिखा।' | close up of a finished red sweater with two white deer, dawn light
+quiet none | मैंने स्वेटर पहना। वह बिल्कुल मेरे नाप का था। / '{old_woman}देख बबलू। तेरे हिरन।' | [girl] wearing a red sweater with two white deer, proud smile, dawn
+silence bell | ट्रेन एक छोटे स्टेशन पर धीरे-धीरे रुक रही थी। / '{old_woman}मेरा स्टेशन आ गया। अब मैं चलूँ।' | small old station at dawn seen from a train window, fog
+silence none | '{father}दादी, रुक जाओ ना।' / '{old_woman}पगले। स्वेटर पहुँचा दिया, अब काहे को रुकूँ।' | close up of [father] pleading, dawn light on his face
+quiet wind | वह उठीं और दरवाज़े की तरफ़ चल दीं। प्लेटफ़ॉर्म के कोहरे में उनकी शॉल धीरे-धीरे ओझल हो गई। / '{small}दीदी, उन्होंने मुड़कर हमें देखा था।' | old woman in a brown shawl walking into platform fog, seen from behind
+uneasy none | '{man}बर्थ सात पर कोई था क्या? कंबल तो अब भी गरम है।' / '{mother}हाँ भैया। कोई था।' | [tte] touching a folded blanket on an empty berth, puzzled
+quiet none | पापा के पुराने घर में हमें एक धूल भरी एल्बम मिली। / उसमें 1975 की एक तस्वीर थी। दस साल का बबलू, वही लाल स्वेटर पहने, दो हिरन वाला। | close up of an old faded photo of a small boy in a red sweater with two deer

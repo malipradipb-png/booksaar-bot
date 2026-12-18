@@ -1,0 +1,54 @@
+title: He Stayed Awake 40 Days. On Day 31, His Shadow Fell Asleep
+title_en:
+narrator: female
+thumb: LIGHTS STAY ON
+look: man, 40, crew cut, grey sweatshirt, hospital wristband
+thumb_pic: man with huge bloodshot wide open eyes staring at the camera in a bright white room, his dark shadow curled asleep on the floor beside him, vhs
+core: A sleep clinic keeps a man awake for 40 days; on day 31 his shadow falls asleep apart from him, holding all the sleep he skipped, and the basement holds the shadows of earlier subjects. The night technician turns the lights off to give it back to him, and the sleep that has to go somewhere goes to her: her shadow has been asleep since 1989.
+hook: The study paid forty dollars a day to stay awake. On day thirty-one, Walter stood up, and his shadow stayed asleep on the floor.
+## Day one
+uneasy static | On day thirty-one, Walter's shadow lay down on the floor. / Walter was still standing up. | grainy lab tape, a man standing, his dark shadow lying flat on the floor apart from him
+quiet hum | In 1989 I was the night technician at the Blackfen County Sleep Clinic. / Dr. Haines wanted to know how long a man could stay awake. Forty days. | small brick clinic beside a dark marsh at night, one lit window
+quiet none P | Walter Pruitt answered the ad. Forty dollars a day and all the coffee he wanted. / '{man}Forty days?' he laughed. '{man}I've done worse on night shift at the mill.' | cheerful man in a grey sweatshirt sitting on a hospital bed, camcorder view
+quiet hum | My job was the camera. Change the tape every six hours, write the log, keep him talking. / And one rule from Dr. Haines: every light in the room stays on. | old camcorder on a tripod in a white room, many bright lamps
+uneasy none | '{old_man}Shadows make them drowsy,' Dr. Haines said. '{old_man}No dark corners. Not one.' / So the room had eight lamps, and the corners were painted round. | white room lit by eight lamps, rounded corners, almost no shadows
+quiet none P | The first week was easy. We played cards. He told me about his daughter in Ohio. / '{man}She thinks I'm crazy,' he said. '{man}Forty days for a used truck.' | man laughing over playing cards at a small table, bright room
+quiet none P | On day nine his daughter called the clinic. He held the phone like it was made of glass. / '{man}Your dad's going to be the most awake man in Ohio, sweetheart.' | man smiling on a wall telephone in a clinic corridor, night
+uneasy static P | Day twelve. His eyes were red, but he was still cheerful. / On the tape, his shadow moves one second after he does. | grainy lab tape, a man raising his arm, his shadow on the wall still down
+uneasy none | I rewound it ten times. Always one second late. / Dr. Haines said the tape was stretching, and he gave me a new box of tapes. | old vcr with a tape half ejected, dim lab desk, lamp
+uneasy none P | Day sixteen. Walter was standing at the window. His shadow was sitting on the bed. / '{man}Ruth?' he said, without turning around. '{man}Is somebody else in here?' | man at a dark window, a seated human shadow on the bed behind him
+## Day twenty
+dread static | I checked the room. Eight lamps, all on. Nothing could throw a shadow on that bed. / When I looked back, it was behind him again, where it belonged. | bright white room, a shadow on the wall in the wrong place
+uneasy hum P | Day twenty. Walter stopped yawning. He stopped rubbing his eyes. / '{man}I feel great,' he said. '{man}I feel like I could stay up forever.' | smiling man with very wide clear eyes, bright lab light
+uneasy none | The shadow did not feel great. / On the tape it rubs its eyes, while Walter's hands lie still on the table. | grainy tape, a man sitting still, his shadow on the wall rubbing its eyes
+dread whisper | Day twenty-four, 3 AM. The microphone picked up a soft sound. / A yawn. Long and tired. Walter's mouth was closed. | close up of an old microphone on a stand, dim lab
+uneasy none | '{old_man}He's fine,' Dr. Haines said. '{old_man}Better than fine. Keep going.' / I asked him about the shadow. He wrote something in his notebook and didn't answer. | serious old doctor in a white coat writing in a notebook, lab corridor
+dread static | Day thirty-one, 2:14 AM. Walter was doing push-ups, counting out loud. / His shadow lay beside him on the floor, curled up. Breathing. | grainy tape, man doing push-ups, a curled dark shadow lying separately beside him
+dread heartbeat P | '{man}Twenty-nine. Thirty.' He stood up. The shadow stayed on the floor. / It did not follow him. It was asleep. | man standing, looking down at a dark human shape lying on a white floor
+shock none | '{man~}Ruth. Don't wake it.' | man with very wide eyes staring at the camera, finger on his lips
+dread none | Dr. Haines came at once. He didn't look surprised. / '{old_man}Day thirty-one,' he said. '{old_man}The others only got to twenty-eight.' | old doctor in a white coat at a doorway, calm, bright lab
+dread none | The others. There had been three men before Walter. / Their files were in his cabinet. Each one ended with the same line. Subject released. Shadow retained. | old metal filing cabinet with an open drawer of folders, dim office
+dread hum | I asked him what retained meant. / He pointed at the basement door. | closed grey basement door at the end of a lab corridor
+## The basement
+uneasy creak | The basement had no lamps. Only one bulb on a cord. / On the walls lay three shadows, curled up asleep. Nobody there to cast them. | dark basement, single hanging bulb, three human shadows lying sideways on the walls
+dread whisper | '{old_man}They sleep,' said Dr. Haines. '{old_man}All the sleep those men never had. It has to go somewhere.' / '{old_man}The men went home. They never get tired again.' | old doctor standing under a bare bulb in a basement, shadows on the walls
+dread none | I called the first number in the files. A man answered before it even rang. / '{male}Is it night there? It's always night here. I count the ceiling tiles. Four thousand and twelve.' | old telephone receiver off the hook on a desk at night
+dread none | I hung up. Behind me, the phone started ringing, and it did not stop until morning. / Dr. Haines didn't answer it. | old office telephone ringing on a desk, lamp, empty chair
+uneasy hum P | Day thirty-six. Walter talked all night. Fast, happy, never stopping. / '{man}I'll drive to Ohio without stopping. Who needs to stop? Nobody needs to stop.' | man talking fast with a huge smile and very red wide eyes, bright lab
+uneasy none | On the floor, the shadow slept on. Sometimes it twitched, like a dog dreaming. / I started to feel sorry for it. | dark human shadow curled up on a white floor, twitching
+dread static | Day thirty-nine, I made a mistake. I bumped a lamp. / For one second the room was dimmer, and the sleeping shadow opened its eyes. | grainy tape, a tipping lamp, two pale eyes open in a shadow on the floor
+dread whisper | The microphone picked up a cracked, tired voice. / '{male~}Please. Turn them off. Let me go back to him.' | close up of an old microphone, sound needle jumping, dim lab
+dread heartbeat | I put the lamp back. The eyes closed. / But after that, every time I changed the tape, the shadow was turned toward me. | grainy tape, a curled shadow on the floor facing the camera
+dread none P | Walter didn't hear any of it. He was laughing at something on the wall. / '{man}Day forty tomorrow, Ruth. Then I'm out of here.' | man laughing at an empty white wall, unnaturally happy, bright light
+dread none | That night I saw Walter's file on the desk. The last line was already written. Subject released. Shadow retained. / It was dated the day before he came in. | clinic file folder open on a desk under a lamp, night
+## Day forty
+dread heartbeat | At 3 AM on day forty, I did the only thing I could think of. / I turned off the lights. All eight. | row of lamps going dark one by one in a white lab room
+silence none | It was very dark. I heard the shadow get up off the floor. / '{man}Ruth? What did you do?' | pitch dark room, faint outline of a standing man
+dread footsteps P | When the lights came back, Walter was asleep on the floor. Snoring, peaceful, like a child. / His shadow lay under him, the right way round. | man asleep on the floor of a white room, his shadow beneath him, peaceful
+quiet none P | He slept for nineteen hours. When he woke up, he asked for his money and a hamburger. / He didn't remember the shadow at all. | tired man eating a hamburger at a small table, morning light
+quiet none P | A week later he drove off in a used truck and waved from the window. / His shadow waved too. On time. | man waving from an old pickup truck, morning, long shadow on the road
+dread none | Dr. Haines didn't shout at me. He just looked at me for a long time. / '{old_man}It has to go somewhere, Ruth.' | old doctor in a white coat standing very still in a corridor, cold light
+dread none | The clinic closed that winter. I took the tapes home. / That was ten years ago. | box of old vhs tapes on a kitchen table, dim lamp
+dread hum | I haven't been tired since. Not once. / I work nights. I work days. I don't yawn. | quiet kitchen at 4 AM, coffee cup, wall clock, lamp on
+dread static | Last week I finally digitised the last tape. Day forty, after the lights came back. / Walter sleeps on the floor. And at the edge of the frame, beside the camera, a second shadow lies curled up. | grainy tape, a sleeping man, and at the frame's edge a woman's shadow lying curled
+silence none | It's mine. / I'm still standing. I've been standing since 1989. | woman's shadow curled asleep on a kitchen floor under a bright lamp

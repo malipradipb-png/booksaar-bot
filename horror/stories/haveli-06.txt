@@ -1,0 +1,70 @@
+title: 1993: बिजली जाते ही हवेली में कौन हमें गिनता था?
+title_en: Ginti Wale Kaka
+narrator: male
+thumb: आज एक कम
+look: indian boy, 11, blue shirt, short black hair
+look_boy: indian boy age 11 in blue shirt
+look_girl: indian girl age 9, two ponytails, pink frock
+look_golu: chubby indian boy age 6 in yellow vest
+look_nani: old grandmother in white saree, round glasses
+look_mama: indian man in his forties, moustache, cream kurta
+look_mother: indian mother in orange saree
+look_father: indian father with spectacles, white shirt
+look_kaka: old servant in white dhoti and red turban holding a brass lantern
+thumb_pic: frightened indian boy in blue shirt and girl in pink frock close up on the right in a dark haveli corridor, a brass lantern floating alone far behind them
+core: In 1993 cousins at Nani's haveli hear someone count the family with a lantern at every power cut. It is Ramdin, the old servant who led everyone out of the 1971 fire and counted them at the gate, but nobody counted him. When little Golu goes missing the count stops at seven and the lantern leads them to him; that night the children count Ramdin, and he finally rests.
+hook: नानी की हवेली में हर रात नौ बजे बिजली जाती थी। और अँधेरे में कोई लालटेन लेकर हम सबको एक-एक करके गिनता था।
+teaser: 18
+## नानी की हवेली, जून 1993
+quiet bell | '{boy}पापा, वो देखो! नानी की हवेली!' / '{father}पूरे दो साल बाद आए हैं। चलो, सामान उठाओ।' | [boy] pointing happily at a big old rajasthani haveli from a jeep, afternoon
+quiet none | '{girl}चिंटू भैया! आप आ गए!' / '{boy}पिंकी! तू तो कितनी लंबी हो गई!' | [girl] running out of a carved haveli gate, laughing, sunny day
+quiet none | '{old_woman}आ गया मेरा चिंटू। इधर आ, नज़र उतार दूँ।' / '{boy}नानी, मैं अब बड़ा हो गया हूँ।' | [nani] smiling with open arms in a sunny haveli courtyard
+quiet none | साल 1993। गर्मी की छुट्टियाँ। हवेली में हम आठ लोग थे। / '{small}भैया, मेरे साथ कंचे खेलोगे?' | [golu] holding glass marbles with a big smile in a courtyard
+quiet none | '{man}बच्चो, एक बात सुन लो। यहाँ रोज़ रात नौ बजे बिजली जाती है।' / '{girl}रोज़? मामाजी, फिर चित्रहार कैसे देखेंगे?' | [mama] laughing on a charpai in a haveli courtyard, evening
+uneasy none | '{old_woman}और जब बिजली जाए, तो अपनी जगह से हिलना मत।' / '{boy}क्यों नानी?' | [nani] suddenly serious, holding a hand fan, evening lamp light
+uneasy none | '{old_woman}बस गिनती पूरी होने देना। फिर सो जाना।' / '{girl}कैसी गिनती, नानी?' | close up of [nani] looking away toward a dark corridor
+uneasy hum | ठीक नौ बजे पंखा रुक गया। पूरी हवेली अँधेरे में डूब गई। / '{small}मम्मी! अँधेरा!' | dark haveli courtyard at night with charpais under the stars
+dread footsteps | दूर के कमरे में एक लालटेन जली। / '{girl~}भैया, कोई इधर आ रहा है।' | a single glowing lantern far away in a dark arched haveli corridor
+dread whisper | '{old_man~}एक... दो... तीन...' / '{girl~}भैया, यह कौन गिन रहा है?' | [girl] hiding under a blanket with wide frightened eyes, lantern glow
+dread whisper | '{old_man~}छह... सात... आठ।' / '{old_man~}सब हैं।' | lantern glow moving past sleeping charpais, no person visible
+uneasy none | लालटेन बुझ गई। एक मिनट बाद बिजली आ गई। / '{boy}नानी! यहाँ कोई था!' | [boy] sitting up on a charpai in shock as the lights come back
+## लालटेन
+quiet none | '{man}अरे, सपना देखा होगा। गर्मी में ऐसा होता है।' / '{girl}मामाजी, हम दोनों ने एक ही सपना देखा?' | [mama] drinking tea in the morning in a sunny courtyard, smiling
+uneasy none | '{boy}पिंकी, नानी चुप क्यों हैं?' / '{girl}पता नहीं। उन्होंने सुबह से कुछ खाया भी नहीं।' | [nani] sitting alone at a window, staring at a closed part of the haveli
+uneasy creak | हवेली का एक हिस्सा हमेशा बंद रहता था। उसकी दीवारें काली थीं। / '{girl}वहाँ कभी आग लगी थी। मम्मी बताती हैं।' | burnt black wing of an old haveli behind a locked wooden door, daylight
+uneasy none | '{boy}आज रात हम देखेंगे कि लालटेन किसके हाथ में है।' / '{small}मैं भी देखूँगा!' | [boy] holding a torch with a determined face, evening
+dread hum | नौ बजे बिजली गई। मैंने टॉर्च तैयार रखी। / '{girl~}आ रहा है... वो आ रहा है...' | [girl] peeking from a blanket at a lantern glow coming closer
+dread whisper | '{old_man~}एक... दो...' / मैंने टॉर्च जलाई। लालटेन हवा में थी। उसे किसी ने नहीं पकड़ा था। | close up of a brass lantern floating in the dark air, nobody holding it
+dread heartbeat | '{boy}पिंकी, वहाँ कोई हाथ नहीं था।' / '{girl}और गिनती रुकी भी नहीं।' | [boy] shaking with a torch in a dark haveli corridor
+uneasy none | अगली सुबह हमें स्टोर रूम में एक पुरानी तस्वीर मिली। / '{girl}भैया, यह देखो। यही लालटेन!' | close up of an old black and white photo of a servant holding a lantern
+uneasy none | '{boy}मम्मी, ये कौन हैं?' / '{mother}रामदीन काका। मेरे बचपन में यहीं रहते थे। यह तुम्हें कहाँ मिली?' | [mother] holding an old photo, surprised, soft smile
+uneasy none | '{mother}नानी को यह तस्वीर मत दिखाना।' / '{boy}क्यों मम्मी?' | [mother] looking worried over her shoulder in a haveli room
+uneasy none | '{man}मैं बताता हूँ। अम्मा नींद में चलती हैं। लालटेन वही उठाती हैं।' / '{girl}तो आज रात नानी के दरवाज़े पर घंटी बाँध देते हैं।' | [mama] explaining with a laugh, children around him, evening
+dread bell | उस रात घंटी नहीं बजी। नानी अपने बिस्तर पर गहरी नींद में थीं। / '{old_man~}एक... दो... तीन... चार... पाँच... छह... सात...' | small bell tied to a closed door, lantern glow at the far end
+dread whisper | '{old_man~}सात।' / '{old_man~}सात... सात... सात...' | lantern glow stopped in the middle of a dark haveli courtyard
+shock heartbeat | '{girl}गोलू कहाँ है?' | [girl] staring at an empty small charpai in torch light
+## जला हुआ हिस्सा
+dread none | '{mother}गोलू! गोलू!' / '{man}सब कमरों में देखो! छत पर देखो!' | [mother] calling out in a dark courtyard with a candle, terrified
+dread none | गोलू कहीं नहीं था। और लालटेन अब भी वहीं रुकी थी। / '{old_man~}सात... एक कम है।' | a lantern hanging in the air at the door of the burnt wing
+dread creak | '{boy}वो हमें कुछ दिखा रहा है।' / लालटेन धीरे-धीरे बंद हिस्से की तरफ़ बढ़ी। | a lantern moving toward a burnt door with chains, dark corridor
+dread none | '{man}वहाँ नहीं जाना! वह हिस्सा कभी भी गिर सकता है!' / '{girl}मामाजी, देखिए! ताला खुला है।' | close up of an old open lock hanging on a burnt wooden door
+uneasy creak | हम अंदर गए। हर तरफ़ राख थी, जले हुए पर्दे थे। / '{small~}भैया...' | [boy] stepping into a burnt dark room with a torch, ash in the air
+dread none | आवाज़ एक पुरानी अलमारी से आ रही थी। उसका दरवाज़ा अटका हुआ था। / '{small}मैं बिल्ली के पीछे आया था। फिर दरवाज़ा बंद हो गया।' | [golu] crying inside a dusty cupboard, torchlight on his face
+quiet none | मामाजी ने ज़ोर लगाया। दरवाज़ा खुल गया। / '{mother}मेरा बच्चा!' | [mother] hugging her small son tightly in a burnt room
+uneasy none | '{small}मम्मी, मैं डरा नहीं। लालटेन वाले बाबा मेरे पास बैठे थे।' / '{small}वो बोले, गिनती पूरी होगी।' | close up of [golu] speaking calmly, ash on his cheeks
+dread whisper | पीछे से वही आवाज़ आई। / '{old_man~}आठ। सब हैं।' | warm lantern glow in the doorway of a burnt room
+silence none | नानी दरवाज़े पर खड़ी थीं। उनकी आँखों में आँसू थे। / '{old_woman}शुक्रिया, रामदीन।' | [nani] standing in a dark doorway with a candle, crying
+uneasy none | '{boy}नानी, आप सब जानती थीं?' / '{old_woman}बाईस साल से जानती हूँ, बेटा।' | [nani] sitting tired on the floor of a burnt room
+uneasy thunder | '{old_woman}1971 में इसी हिस्से में आग लगी थी। रात के नौ बजे।' / '{old_woman}तब हवेली में ग्यारह लोग थे।' | haveli wing burning at night in 1971, orange glow, smoke
+## बारहवाँ
+uneasy thunder | '{old_woman}रामदीन लालटेन लेकर अंदर गया। एक-एक को बाहर लाया।' / '{old_woman}हर बार फाटक पर गिनता। एक... दो... तीन...' | [kaka] carrying a lantern through smoke in a burning corridor
+uneasy none | '{old_woman}आख़िर में उसने गिना, ग्यारह। सब आ गए।' / '{old_woman}हम सब रोते हुए एक-दूसरे से लिपट गए।' | family in old clothes crying together outside a haveli gate at night
+silence none | '{old_woman}किसी ने रामदीन को नहीं गिना।' / '{old_woman}सुबह वह उसी अलमारी के पास मिला।' | close up of a burnt brass lantern lying in ash
+uneasy none | '{girl}वह वापस अंदर क्यों गया था, नानी?' / '{old_woman}तेरी बुआ की गुड़िया लाने। वह तब छह साल की थी, और रो रही थी।' | close up of an old cloth doll with burnt edges in an open cupboard
+quiet none | '{boy}तब से वह रोज़ गिनते हैं?' / '{old_woman}हाँ। ताकि कोई फिर पीछे न छूटे।' | [nani] holding an old doll, smiling sadly
+quiet none | '{girl}पर उन्हें आज तक किसी ने नहीं गिना।' / '{boy}तो आज रात हम गिनेंगे।' | [girl] looking up with determined eyes, night courtyard
+quiet hum | नौ बजे बिजली गई। इस बार कोई कंबल में नहीं छिपा। / '{old_man~}एक... दो... तीन... चार... पाँच... छह... सात... आठ।' | whole family sitting together in a dark courtyard, lantern glow coming
+silence none | '{girl}और नौ।' / '{boy}नौ, रामदीन काका। आप भी हैं।' | [boy] smiling in the dark, looking at a lantern
+quiet wind | लालटेन देर तक हवा में रुकी रही। / '{old_man~}नौ...' फिर उसकी लौ धीरे से बुझ गई। | a lantern flame softly going out with a last warm glow
+quiet bell | उस रात के बाद हवेली में किसी ने नहीं गिना। / '{small}भैया, बाबा चले गए?' | [golu] sleeping peacefully on a charpai at dawn
+quiet none | अगली गर्मी हम फिर गए। बिजली गई, और अँधेरे में किसी ने धीरे से कहा, नौ। / हम आठ ही थे। एक हफ़्ते बाद मामी ने बताया कि घर में नन्हा मेहमान आने वाला है। | close up of an empty wooden baby cradle in a dark haveli room, faint lantern glow

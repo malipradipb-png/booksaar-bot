@@ -1,10 +1,7 @@
 # Thumbnail pictures to try. One line per story: <story file without .txt> | picture. Push to main: the workflow
 # "Horror thumbnail pictures" draws 8 pictures for each line on the branch horror-thumbs-<channel>. Save the best one as horror/thumbs/<story>.jpg
-haveli-04 | frightened young indian postman in khaki close up, faceless man in old black coat and gloves standing behind him in a dark doorway
-haveli-05 | frightened indian puppeteer close up, nine pale unblinking people sitting in a row behind him, thin strings on their wrists
-gaon-04 | frightened indian boy close up holding a pinch of salt, pale old woman with white eyes standing at the dark door behind him
-gaon-05 | frightened indian man with a lantern close up, small lonely mud house with a glowing red window behind him
-highway-04 | pale little indian girl looking out of the back window of a white car at night, frightened petrol pump worker in front
-highway-05 | frightened young indian man close up at a roadside dhaba table, smiling pale dhaba owner with hollow eyes behind him
-train-04 | frightened young indian man close up in a train seat holding an old umbrella, shelves full of lost things and a pale face behind him
-train-05 | frightened indian woman close up in a sleeper train, rows of sleeping passengers behind her, one of them with open white eyes
+haveli-06 | close up of a frightened indian boy in blue shirt staring into the dark, right side of the frame, an old brass lantern floating alone in a black haveli corridor behind him
+gaon-06 | close up of a frightened indian boy in green shirt holding an old black telephone receiver to his ear, right side of the frame, dark village post office, cut wire hanging
+highway-06 | close up of a frightened indian girl in a woollen cap looking through a car windshield, right side of the frame, an old truck with glowing yellow headlights and an empty cabin in thick fog
+train-06 | close up of a frightened indian girl in white cardigan on a dark train berth, right side of the frame, two knitting needles with red wool floating alone in the air behind her
+blackfen-06 | close up of a man with huge bloodshot wide open eyes staring at the camera, right side of the frame, bright white clinic room, vhs grain, his dark shadow curled asleep on the floor
