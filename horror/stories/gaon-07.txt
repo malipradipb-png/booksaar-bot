@@ -1,0 +1,64 @@
+title: 1987 का सूखा: रात को हमारे खेत में हल कौन चलाता था?
+title_en: Raat Ka Halwaha
+narrator: male
+thumb: रात 2 बजे की घंटी
+look: indian boy, 11, orange shirt, short hair
+look_boy: indian boy age 11 in orange shirt
+look_girl: indian girl age 8 in blue frock with short hair
+look_dada: thin old indian grandfather with grey stubble in a white vest
+look_dadi: old grandmother in green saree with a big red bindi
+look_mother: indian mother in pink saree
+look_halwaha: tall old farmer in white dhoti and white turban, two white bullocks
+thumb_pic: frightened indian boy in orange shirt close up on the right hiding behind a field ridge at night, two glowing white bullocks pulling a plough with no one behind them in the moonlight
+core: In the drought of 1987 a sick grandfather cannot plough before the rain, yet each night his field is ploughed by two white bullocks and a tall farmer. It is his father, who died at the plough in the 1958 drought on the night ten-year-old Bhola fell asleep and forgot his food. Bhola brings the food at last, and the first rain falls only on their field.
+hook: उस साल गाँव में एक भी बैल नहीं बचा था। फिर भी रात के दो बजे हमारे खेत से बैलों की घंटियाँ आती थीं, और सुबह खेत थोड़ा और जुता मिलता था।
+teaser: 17
+## सूखा, जून 1987
+quiet none | '{girl}दादी! दादा जी कहाँ हैं? हर बार तो बस अड्डे पर लेने आते हैं।' / '{old_woman}बीमार हैं, बिटिया। अंदर लेटे हैं।' | [dadi] at a village house door with a tired smile, hot afternoon
+uneasy none | '{old_man}आ गए मेरे बच्चे... पप्पू, इधर आ।' / '{boy}दादा जी, आपको क्या हो गया?' | [dada] lying weak on a charpai inside a mud house, smiling
+quiet none | साल 1987। गर्मी की छुट्टियाँ। उस साल गाँव में बहुत बड़ा सूखा पड़ा था। / '{mother}दो महीने से एक बूँद नहीं गिरी।' | cracked dry fields under a hot white sky, village
+uneasy none | '{old_man}बारिश आने वाली है, पर खेत नहीं जुता। बैल बिक गए, और मैं उठ नहीं पा रहा।' / '{old_woman}चुप रहो। पहले ठीक हो जाओ।' | close up of [dada] worried, looking toward the window
+quiet none | '{boy}दादा जी, मैं जोत दूँगा खेत!' / '{old_man}तू? हल तुझसे उठेगा भी नहीं, पहलवान।' | [boy] flexing his thin arm proudly inside a mud house
+quiet none | '{girl}दादी, मैं भी खेत जोतूँगी।' / '{old_woman}पहले रोटी तो पूरी खा ले, बिटिया।' | [girl] laughing beside a clay stove, evening
+uneasy crickets | उस रात हम आँगन में सोए। दो बजे एक आवाज़ से मेरी नींद खुली। / टन... टन... टन... | dark village courtyard at night, charpais under the stars
+uneasy none | '{girl~}भैया, यह कैसी घंटी है?' / '{boy~}बैलों की। जैसे उनके गले में बँधी होती है।' | [girl] sitting up on a charpai, listening, moonlight
+dread crickets | '{girl~}पर भैया, गाँव में तो अब किसी के पास बैल नहीं हैं।' / आवाज़ हमारे खेत की तरफ़ से आ रही थी। | dark empty fields at night, a faint lantern glow moving far away
+dread footsteps | सुबह हम खेत पर भागे। / '{girl}भैया, देखो! खेत का एक कोना जुता हुआ है!' | close up of fresh wet furrows at the edge of a dry cracked field, morning
+uneasy none | '{mother}किसने जोता यह? पड़ोस वाले रामू काका ने?' / '{old_woman}रामू के पास न हल है, न बैल।' | [mother] standing at the edge of a field, confused, morning
+uneasy none | '{girl}दादी, मिट्टी गीली कैसे है? बारिश तो हुई ही नहीं।' / दादी ने मिट्टी उठाकर सूँघी, और चुप हो गईं। | close up of [dadi] smelling a lump of wet soil, worried
+dread none | मिट्टी में बड़े-बड़े खुरों के निशान थे, और बीच में नंगे पैरों के। / '{boy}ये पैर तो किसी बहुत लंबे आदमी के हैं।' | close up of hoof prints and big bare footprints in wet soil
+## रात का हलवाहा
+uneasy none | '{boy}छुटकी, आज रात हम छुपकर देखेंगे।' / '{girl}मैं टॉर्च लाऊँगी। तुम लाठी लाना।' | [girl] holding a torch with a serious face, evening
+dread crickets | रात दो बजे फिर घंटी बजी। हम मेड़ के पीछे छिप गए। / '{girl~}भैया... वो देखो।' | two children hiding behind a field ridge at night, seen from behind
+dread none | चाँदनी में दो सफ़ेद बैल हल खींच रहे थे। पीछे एक लंबा बूढ़ा आदमी था, सफ़ेद धोती, सफ़ेद पगड़ी। / '{boy~}छुटकी, उसके पैरों की कोई आवाज़ नहीं है।' | [halwaha] ploughing with two white bullocks under the moon, seen from afar
+dread whisper | वह धीरे-धीरे कुछ गुनगुना रहा था। / '{man~}चल रे हीरा... चल रे मोती...' | close up of two white bullocks with bells, glowing faintly in moonlight
+dread none | छुटकी ने टॉर्च जला दी। रोशनी में न बैल थे, न आदमी। / '{girl}भैया! हल अपने आप चल रहा है!' | close up of a wooden plough moving by itself in a dark field, torchlight
+dread heartbeat | छुटकी के हाथ से टॉर्च गिर गई। हल रुक गया। / '{man}डरो मत, बच्चो।' | [girl] dropping a torch in a dark field, terrified
+dread none | टॉर्च बुझी, तो वह फिर दिखा। हमारी तरफ़ देखता हुआ। / '{man}भोला का पोता है ना तू? बिल्कुल उसी जैसी नाक है।' | [halwaha] looking down kindly from the field, moonlight, seen from afar
+uneasy none | '{boy}आप... आप दादा जी को जानते हैं?' / '{man}जानता हूँ? गोद में खिलाया है। भूख लगी है, बेटा। भोला खाना लाता था, आज कोई नहीं लाया।' | close up of [boy] frightened but curious, moonlight
+uneasy none | '{boy}कल ले आऊँगा, बाबा।' / '{man}नमक और प्याज़ के साथ। और भोला को मत बताना, वह परेशान होगा।' | [halwaha] turning back to his plough, moonlight, seen from afar
+shock bell | '{old_man}तुम रात को खेत पर गए थे?' | [dada] sitting upright in bed at dawn, staring at the viewer
+## भाता
+dread none | '{boy}न... नहीं दादा जी।' / '{old_man}तेरे पैरों में मिट्टी है। और यह मिट्टी गीली है।' | close up of [dada] pointing at muddy feet, serious, dawn
+uneasy none | '{old_man}बता पप्पू। किसे देखा? सफ़ेद बैल? हीरा और मोती?' / '{girl}दादा जी, आपको कैसे पता?' | [dada] leaning forward from his bed, trembling, morning light
+uneasy none | दादा जी ने दीवार पर टँगी एक पुरानी तस्वीर की तरफ़ देखा। / '{old_man}मेरे बापू। और उनके बैल, हीरा-मोती।' | close up of an old faded photo of a farmer with two white bullocks on a mud wall
+uneasy rain | '{old_man}1958 का सूखा भी ऐसा ही था। बापू रात-रात भर खेत जोतते थे।' / '{old_man}मैं दस साल का था। रोज़ रात उनके लिए भाता ले जाता था। रोटी, नमक, प्याज़।' | small boy carrying a cloth bundle across a moonlit field in 1958, faded light
+uneasy none | '{old_man}एक रात मैं सो गया। भाता नहीं ले गया।' / '{old_man}सुबह बापू खेत में ही मिले, हल के पास। फिर कभी नहीं उठे।' | an old plough lying alone in a half ploughed field at dawn, 1958
+silence none | '{old_man}उनतीस साल से यही सोचता हूँ कि उस रात वह भूखे थे।' / '{girl}दादा जी, वह आज भी भूखे हैं। उन्होंने खाना माँगा है।' | close up of [dada] crying silently in bed, morning light
+uneasy none | दादी ने चूल्हा जलाया। मोटी रोटियाँ, नमक, प्याज़। / '{old_woman}बापू जी को घी पसंद था। थोड़ा घी भी रख देती हूँ।' | [dadi] making thick rotis at a clay stove, smoke, evening
+uneasy none | '{old_man}आज भाता मैं ले जाऊँगा।' / '{mother}बाबूजी, आप तो उठ भी नहीं सकते!' | [dada] trying to stand up from his bed, determined, evening
+uneasy crickets | '{boy}दादा जी, मेरे कंधे पर हाथ रखो।' / हम दोनों ने उन्हें सहारा दिया, और धीरे-धीरे खेत की तरफ़ चल पड़े। | old man walking slowly with two children on a moonlit path, seen from behind
+dread bell | घंटी बजी। टन... टन... / '{old_man~}बापू?' | [dada] standing at the edge of a moonlit field, holding a cloth bundle
+silence none | सफ़ेद बैल रुक गए। लंबा आदमी पलटा। / '{man}भोला? इतना बूढ़ा कैसे हो गया रे?' | [halwaha] turning around in a moonlit field with his bullocks, seen from afar
+silence none | '{old_man}बापू, उस रात मैं सो गया था। माफ़ कर दो।' / '{man}पगले। बच्चे सो ही जाते हैं। मैंने कभी बुरा नहीं माना।' | close up of [dada] kneeling and crying in a moonlit field
+## पहली बारिश
+quiet none | दोनों मेड़ पर बैठ गए। परदादा ने रोटी तोड़ी, प्याज़ फोड़ा। / '{man}वाह। घी भी है। तेरी माँ जैसी रोटी।' | [halwaha] sitting on a field ridge eating roti under the moon, seen from afar
+quiet none | '{man}खेत पूरा जुत गया है, भोला। कल बीज डाल देना।' / '{old_man}बापू, आप रुक जाओ ना।' | close up of [dada] pleading softly, moonlight
+quiet none | '{man}मुझे बस तेरे भाते का इंतज़ार था। अब पेट भर गया।' / '{man}पप्पू, अपने दादा को घर ले जा। और इसे रोज़ ठीक से खाना खिलाना।' | [boy] nodding with tears in a moonlit field
+quiet bell | घंटियाँ धीरे-धीरे दूर होती गईं। बैल और आदमी चाँदनी में घुल गए। / '{girl}भैया, जाते-जाते वो मुड़कर हँसे थे।' | two white bullocks and a farmer fading into moonlight, seen from behind
+quiet thunder | तभी आसमान में बादल गरजे। पहली बूँद दादा जी के माथे पर गिरी। / '{old_man}बारिश... बारिश आ गई!' | first raindrops falling on a dry field at night, lightning far away
+quiet rain | हम तीनों भीगते हुए घर लौटे। दादा जी बिना सहारे चल रहे थे। / '{old_woman}अरे! तुम तो अपने पैरों पर खड़े हो!' | [dadi] at a door with a lantern, amazed, rain falling
+quiet none | अगले दिन हमने मिलकर बीज डाले। दादा जी सबसे आगे थे। / '{old_man}ऐसे, पप्पू। सीधी लाइन में। बापू ऐसे ही सिखाते थे।' | [dada] sowing seeds in a wet field, smiling, morning
+quiet none | '{boy}दादा जी, अगले साल मैं हल चलाऊँगा।' / '{old_man}ज़रूर। पर भाता छुटकी लाएगी।' | [boy] sowing seeds in a wet green field, proud smile
+quiet none | फ़सल कटी, तो दादी ने पहली रोटी खेत की मेड़ पर रख दी। / '{old_woman}बापू जी का भाता।' | close up of a roti with salt and an onion on a cloth at a field edge, evening
+uneasy bell | सुबह कपड़ा ख़ाली था, और मेड़ की मिट्टी में खुरों के ताज़ा निशान थे। / '{girl}भैया, सुनो।' दूर कहीं बैलों की घंटी बज रही थी। | close up of fresh hoof prints beside an empty cloth at a field edge, morning

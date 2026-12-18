@@ -1,0 +1,53 @@
+title: Every Night at 3 AM, a Team From 1971 Bowls on Lane 7
+title_en:
+narrator: female
+thumb: THEY NEED FOUR
+look: woman, 23, short brown hair, red bowling shirt
+thumb_pic: grainy security camera still of an empty lit bowling lane at 3 am, pins flying, faint shadows of three men on the bench, vhs
+core: A closed bowling alley's security tape shows a team bowling on lane 7 every night at 3 AM; they drowned in the marsh on the way to the 1971 league final and still need a fourth. The owner's daughter learns the missing fourth was her father, who stayed home that night. He bowls the final frame, they win, and he leaves with them into the fog; now four names come up.
+hook: My dad had one rule at the bowling alley: lane seven stays off. Then I watched the security tape, and at 3 AM, lane seven turned itself on.
+## Lane seven
+uneasy static | The security tape shows lane seven at 3 AM. The pins fall. / The alley had been closed for four hours. | grainy security camera view of an empty bowling lane, pins scattering
+quiet hum P | In 1996 I worked nights at Blackfen Lanes. My dad's place. Twelve lanes, a snack bar, a jukebox nobody fixed. / I mopped the floors and changed the security tapes at sunrise. | young woman mopping a bowling alley floor under neon light, night
+quiet none | Dad had one rule, older than me. / '{old_man}Lane seven stays off. Don't oil it, don't fix it, don't bowl on it.' | old man in a cardigan behind a bowling alley counter, serious
+uneasy static | On the morning tape, the score screen over lane seven turns on by itself at 3:00. / Three names come up. Gus. Ed. Frank. And one empty line. | grainy tape, an old overhead score screen glowing above a dark lane
+uneasy none | Then the pins fall. Strike. Spare. Strike. Nobody is on the lane. / The ball return rumbles, and the balls come back. | dark bowling lane, ball return machine, bowling balls rolling back alone
+uneasy none P | In the morning I checked lane seven. Three balls sat in the return. / They were warm, and wet. Marsh water, green and cold. | three old bowling balls dripping water on a ball return, morning light
+uneasy none P | Three pairs of rental shoes were back on the shelf. Sizes ten, eleven, twelve. / Mud in the soles, and a reed caught in one lace. | three pairs of old rental bowling shoes on a shelf, muddy, a reed
+dread static P | Night two, I stayed. I hid behind the snack bar at 2:55. / At three, the lights over lane seven came on, and the jukebox started playing. | dark bowling alley, one lane suddenly lit, an old jukebox glowing
+dread footsteps | I didn't see anyone. I heard them. / Three men laughing, slapping hands, the clink of bottles. | empty lit bowling lane, three beer bottles on a table, nobody there
+dread none | One of them was keeping score out loud. He sounded young and happy. / '{male}Strike, Frankie! That's the county trophy if we do this Friday.' | close up of an old paper score sheet and a pencil on a lit table
+dread whisper | '{male}Where's the kid?' another one said. / '{male}He'll show. He promised he'd show for the final.' | close up of an empty scorer's chair beside a lit lane
+## The Marsh Kings
+uneasy none | Dad's trophy case had one empty shelf. Under it, a small brass plate. Marsh Kings, 1971 League Final. / The trophy was never handed out. | dusty trophy case in a bowling alley with one empty shelf, dim
+uneasy none | Next to it hung a team photo. Three men in matching shirts, grinning. / A fourth at the edge, cut off by the frame. Just an elbow. | old faded team photo of three bowlers in matching shirts, one edge cut off
+uneasy none P | I asked Dad about them. He kept wiping the counter. / '{old_man}They were good,' he said. '{old_man}Best team in the county.' | old man wiping a counter without looking up, neon light
+uneasy none P | The library had the Blackfen Ledger on microfilm. October 1971. / Three bowlers drove off the causeway in fog on the night of the league final. The car was never found. | old microfilm reader glowing in a dark library
+dread none | The story said the team had a fourth man. A nineteen-year-old who didn't show up that night. / It didn't give his name. | close up of a glowing microfilm screen with a blurred old newspaper column
+uneasy wind P | I drove out to the causeway that afternoon. Just reeds and black water. / At the edge of the road lay a bowling pin, white as bone, half sunk in the mud. | young woman standing on a foggy marsh causeway, looking at black water
+dread static P | Night four. 3 AM. The score screen came up on the tape as always. / Gus. Ed. Frank. And on the fourth line, letter by letter, Marla. | grainy tape, a young woman staring up at a glowing score screen, shocked
+dread heartbeat P | A ball rolled out of the return by itself and stopped at my feet. / Wet. Warm. Waiting. | wet bowling ball resting at a young woman's sneakers on a dark lane
+dread whisper | '{male}Come on, kid,' someone said right behind me. / '{male}Tenth frame. We need four.' | dark bowling alley, lit lane seven, nobody visible near the camera
+shock none | Every light in the alley went out. | pitch black bowling alley, only a score screen glowing
+## The fourth line
+dread none | When the lights came back, my name was gone from the screen. / Dad was standing at lane seven in his old league shirt. It still fit. | old man in a faded bowling shirt standing at a lit lane, night
+dread none | '{old_man}It's not your name they want, sweetheart. It's mine.' / '{old_man}I was the kid.' | old man looking down the lane with tired eyes, neon light
+uneasy rain | '{old_man}It was foggy that night. I was scared of the causeway, so I said I was sick.' / '{old_man}They went without me. They wanted to win it for the alley.' | old car headlights in thick fog on a marsh causeway, 1971
+uneasy none | '{old_man}I bought this place afterwards. I never bowled again.' / '{old_man}Twenty-five years. Every night I hear them asking where I am.' | old man sitting on a bench lacing old bowling shoes, dim light
+dread none | 'Don't,' I said. 'Dad, if you bowl with them...' / '{old_man}It's one frame, Marla. I owe them one frame.' | old man picking up a wet bowling ball, determined face
+dread footsteps | The jukebox started on its own. Somebody whooped. / '{male}There he is! Took you long enough, kid!' | glowing old jukebox in a dark bowling alley, lane lights
+dread none P | I couldn't see them. But I saw the bench sink, three times, as they sat down. / I saw the bottles start to sweat. | bench beside a bowling lane pressed down as if people sat, three bottles
+dread heartbeat | Dad rolled. Eight pins. Then the spare. / Behind him, three men I couldn't see started to cheer. | old man bowling on a lit lane, pins flying, neon light
+dread none | One last ball. On the screen, the Marsh Kings needed nine pins. / Dad looked back at me once and smiled like a nineteen-year-old. | old man looking back over his shoulder on a lit lane, young smile
+silence none | Strike. | ten bowling pins exploding on a lit lane, frozen moment
+## Final score
+quiet none | The whole alley shook with cheering. Somebody popped a bottle. / '{male}Marsh Kings! Champions of the county!' | lit bowling lane with dust glittering in the light, empty bench
+quiet none | Dad was laughing and crying at the same time. / '{old_man}We won, Marla. We won it.' | old man laughing with tears at a lane, neon light
+uneasy wind | The front door swung open by itself. Cold fog rolled in off the marsh. / '{male}Ride's here, kid. You coming this time?' | bowling alley front door open to thick night fog, headlights outside
+dread none | Dad looked at the door for a long time. / Then he kissed my forehead and said, '{old_man}Lock up, honey.' | old man at an open door facing the fog, back to the camera
+dread none P | I must have closed my eyes. When I opened them, the door was shut and the lights were on. / Dad was gone. | young woman alone in an empty bowling alley under bright lights
+dread none | His shoes were on lane seven, side by side. Size ten. Full of marsh water. / The trophy shelf wasn't empty anymore. | pair of wet bowling shoes side by side on a lane, small puddle
+dread none | A tarnished trophy. Marsh Kings, 1971. And the photo beside it had changed. / Four men now. The fourth is nineteen and has my father's grin. | dusty trophy case with an old trophy and a photo of four bowlers
+uneasy none | The sheriff found nothing. No car on the causeway, no tracks in the mud. / Dad is listed as missing. | sheriff's car with headlights on an empty marsh causeway, morning fog
+dread static P | I still run the alley. Lane seven stays off. / Every night at 3 AM, the tape shows the score screen come on. | grainy tape, lane seven lit at night, score screen glowing
+silence static | Four names now. They bowl a perfect game, every night. / And at the end, someone on the tape always turns and waves at the camera. | grainy tape, an empty lit lane, a faint human shadow waving at the camera

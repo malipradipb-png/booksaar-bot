@@ -1,0 +1,64 @@
+title: 1998: उस बस अड्डे पर सब 1984 की बस के इंतज़ार में थे
+title_en: Aakhri Bus Ka Intezaar
+narrator: male
+thumb: सीट ख़ाली है?
+look: indian boy, 11, black jacket, blue jeans
+look_boy: indian boy age 11 in black jacket
+look_girl: indian girl age 9 in white sweater with a pink scarf
+look_father: indian father with thick moustache and brown shawl
+look_mother: indian mother in purple saree and grey cardigan
+look_conductor: bus conductor in khaki uniform with a leather cash bag
+look_schoolboy: pale indian schoolboy age 10 in grey school uniform with a satchel
+thumb_pic: frightened indian girl in pink scarf close up on the right at a night bus window, pale silent people standing outside in the dark staring at the bus, one dim bulb
+core: In 1998 a night bus breaks down at a bus stand closed since 1984, where silent people still wait for the last bus that a snowstorm stopped that night; they all froze waiting. The conductor's own father is among them. The family persuades him to let them board, and the bus drops each one home in the dark; in the morning the fare bag holds 1984 coins.
+hook: वह बस अड्डा 1984 से बंद था। फिर भी रात के ढाई बजे उसमें बल्ब जल रहा था, और बेंचों पर बैठे लोग एक बस का इंतज़ार कर रहे थे जो कभी नहीं आई।
+teaser: 23
+## नाइट बस, जनवरी 1998
+quiet horn | '{boy}पापा, हम सबसे पीछे वाली सीट पर बैठेंगे!' / '{father}पीछे बहुत झटके लगते हैं, विक्की। बीच में बैठो।' | [boy] climbing into an old night bus at a busy bus stand, evening
+quiet none | '{mother}अनु, शॉल ओढ़ ले। पहाड़ में रात को बहुत ठंड होती है।' / '{girl}मम्मी, मैं खिड़की के पास सोऊँगी।' | [mother] holding a shawl in a bus seat, smiling, evening light
+quiet none | साल 1998, जनवरी। नानी के घर से लौटते हुए हम रात की बस में थे। / '{man}टिकट! टिकट! किसका टिकट बाकी है?' | [conductor] walking down a bus aisle with a leather cash bag, night
+quiet none | '{father}चार टिकट, शिवपुर तक।' / '{man}सुबह छह बजे पहुँचा देंगे, साहब। रास्ते में एक पुराना अड्डा पड़ता है, पर वहाँ हम रुकते नहीं।' | [conductor] tearing tickets with a smile, dim bus light
+uneasy none | '{girl}क्यों नहीं रुकते?' / '{man}बंद पड़ा है, बिटिया। 1984 से।' | close up of [conductor] answering a little too quickly, bus light
+uneasy hum | रात के ढाई बजे बस खड़खड़ाकर रुक गई। इंजन बंद हो गया। / '{male}लो, फिर गया। पंखे का पट्टा टूट गया।' | old bus stopped on a dark mountain road, steam rising from the engine
+uneasy wind | बाहर घना अँधेरा था। सड़क किनारे एक पुराना बस अड्डा था, जिसमें एक बल्ब जल रहा था। / '{boy}पापा, वहाँ तो लोग बैठे हैं!' | old abandoned bus stand with a single bulb, people sitting on benches, night
+uneasy none | '{man}यही है वो पुराना अड्डा।' / '{father}पर वहाँ रोशनी है। चलो, शायद चाय मिल जाए।' | [father] standing at the bus door, looking at a lit old bus stand
+uneasy footsteps | अंदर लकड़ी की बेंचों पर बीस-पच्चीस लोग बैठे थे। सब चुप, सब सड़क की तरफ़ देखते हुए। / '{girl~}मम्मी, ये लोग हिल क्यों नहीं रहे?' | waiting room of an old bus stand, silent people on wooden benches, dim bulb
+uneasy none | दीवार पर बसों का पुराना टाइम टेबल टँगा था, पीला पड़ चुका। / '{boy}पापा, यहाँ किराया लिखा है, एक रुपया बीस पैसे!' | close up of an old yellowed bus timetable board on a wall, dim bulb
+uneasy none | दीवार घड़ी रुकी हुई थी, दो बजकर चालीस मिनट पर। / '{girl}भैया, अपनी घड़ी में भी दो चालीस है।' | close up of an old round wall clock covered in cobwebs, dim bulb
+dread none | एक स्कूल वाला लड़का मेरे पास आकर बैठ गया। धूसर वर्दी, कंधे पर बस्ता। / '{child}तुम भी आख़िरी बस के इंतज़ार में हो?' | [schoolboy] sitting on a bench with a satchel, pale, looking at the viewer
+## आख़िरी बस
+uneasy none | '{boy}कौन सी आख़िरी बस?' / '{child}रामगढ़ वाली। दो चालीस पर आती है। आज बहुत देर कर दी।' | close up of [schoolboy] looking at the road with hopeful eyes
+uneasy none | '{boy}तुम कब से इंतज़ार कर रहे हो?' / '{child}स्कूल की छुट्टी हुई, तब से। माँ खीर बनाकर रखेगी।' | [schoolboy] holding his satchel tightly with a small smile
+uneasy none | '{girl}भैया, उसकी किताब देखो।' / किताब पर लिखा था, कक्षा पाँच, सत्र 1983-84। | close up of an old school book with a brown paper cover on a bench
+dread none | मम्मी एक बूढ़ी अम्मा के पास गईं। '{mother}अम्मा, यहाँ चाय मिलेगी?' / '{old_woman}चाय वाला भी बस के इंतज़ार में है, बेटी।' | old woman in a white shawl on a bench holding a cloth bag, dim bulb
+dread none | अम्मा ने मम्मी का हाथ पकड़ लिया। उनका हाथ बर्फ़ जैसा ठंडा था। / '{old_woman}तुम्हारी बस में जगह है क्या? हम बहुत थक गए हैं।' | [mother] shivering and frightened in a dim waiting room
+dread none | मम्मी घबराकर पीछे हटीं। तभी कंडक्टर अंदर आया। / '{man}साहब, बच्चों को लेकर बस में चलिए। अभी।' | [conductor] at the waiting room door, pale and serious, bulb light
+dread none | '{father}क्या हुआ? ये लोग कौन हैं?' / '{man}जनवरी 1984। इसी रात रामगढ़ वाली आख़िरी बस बर्फ़ में फँस गई थी। ये सब उसी के इंतज़ार में थे।' | [conductor] whispering, looking over his shoulder at the benches
+dread none | '{man}बर्फ़ ने रास्ता बंद कर दिया। ये लोग पूरी रात यहीं बैठे रहे।' / '{man}सुबह कोई नहीं उठा।' | old bus stand buried in deep snow at dawn in 1984, silent
+dread wind | मैंने मुड़कर देखा। सारे लोग अब हमारी बस को देख रहे थे। / '{child}तुम्हारी बस आ गई ना? वह हमें भी ले जाएगी?' | [schoolboy] standing up with his satchel, hopeful pale face
+dread horn | '{male}कोई अंदर नहीं आएगा! पट्टा जुड़ गया, जल्दी चढ़ो!' / ड्राइवर ज़ोर-ज़ोर से हॉर्न बजा रहा था। | old bus with headlights on outside a bus stand at night
+shock heartbeat | '{girl}मम्मी, वे सब बाहर आ रहे हैं।' | silent pale people walking out of a waiting room toward a bus, bulb light
+## जगह है
+dread none | हम भागकर बस में चढ़ गए। ड्राइवर ने दरवाज़ा बंद कर दिया। / '{girl~}पापा, वे सब खिड़कियों के बाहर खड़े हैं।' | pale silent people standing outside the windows of a bus at night
+dread none | स्कूल वाला लड़का मेरी खिड़की के बाहर खड़ा था। उसने शीशे पर धीरे से हथेली रखी। / '{child}माँ खीर बनाकर रखेगी।' | [schoolboy] outside a bus window, palm on the glass, sad pale face
+uneasy none | '{girl}पापा, वे बुरे नहीं हैं। वे बस घर जाना चाहते हैं।' / '{father}अनु, बेटा...' | [girl] pleading with tears in a dark bus
+uneasy none | '{mother}चौदह साल से ठंड में बैठे हैं। हमारी बस में इतनी सीटें ख़ाली हैं।' / '{male}मैडम, मुर्दों को कोई नहीं बिठाता!' | [mother] standing in the bus aisle with a determined face, night
+uneasy none | कंडक्टर बहुत देर तक खिड़की से बाहर देखता रहा। फिर उसने टिकट की गड्डी निकाली। / '{man}मेरे बापू भी उस रात इसी अड्डे पर थे।' | [conductor] holding a bundle of tickets, eyes wet, bus light
+silence none | '{man}मैं हर रात यहाँ से गुज़रता हूँ, और कभी नहीं रुकता। आज बस ख़ुद रुक गई।' / उसने दरवाज़ा खोला। '{man}आइए। जगह है।' | [conductor] opening the bus door to cold wind, people waiting outside
+uneasy footsteps | वे एक-एक करके चढ़ने लगे। हर एक के साथ बस और ठंडी होती गई। / '{old_woman}भगवान तुम्हारा भला करे, बेटा।' | pale passengers in old clothes boarding a night bus one by one
+uneasy none | एक बूढ़ा आदमी कंडक्टर के सामने रुक गया। / '{old_man}अरे... तू तो मेरा गोपाल है ना? इतना बड़ा हो गया?' | [conductor] frozen at the bus door, tears in his eyes, bus light
+silence none | '{man}हाँ बापू। मैं गोपाल।' / '{old_man}तुझे टिकट काटना आ गया? चल, मेरा भी काट दे।' | close up of [conductor] crying and smiling, tearing a ticket
+quiet none | स्कूल वाला लड़का मेरे बग़ल में आकर बैठा। उसके बस्ते से पुरानी स्याही की ख़ुशबू आ रही थी। / '{child}तुम्हारा नाम क्या है? मेरा नाम दीपू है।' | [schoolboy] sitting on a bus seat with his satchel, shy smile
+quiet hum | इंजन अपने आप चालू हो गया। / '{male}यह... यह कैसे हुआ?' | close up of an old bus dashboard lighting up by itself, night
+quiet horn | बस चल पड़ी। पूरी बस भरी हुई थी, और पूरी बस चुप थी। / '{girl~}भैया, कोई साँस नहीं ले रहा।' | full night bus with silent passengers, dim blue light, mountain road
+## हर अँधेरे में एक दीया
+uneasy none | कुछ देर बाद बूढ़ी अम्मा उठीं। / '{old_woman}बस रोको, बेटा। मेरा गाँव आ गया।' | [conductor] ringing the bus bell, dark empty road outside
+uneasy none | बाहर सिर्फ़ अँधेरा था, कोई गाँव नहीं। फिर दूर एक दीया जल उठा। / '{mother}देखो, कोई उनके लिए दीया लिए खड़ा है।' | old woman in a white shawl walking toward a far lamp in the dark
+uneasy horn | हर कुछ मील पर कोई उठता। '{old_man}यहाँ रोकना।' / और हर बार अँधेरे में कहीं एक दीया जल उठता। | small lamps lighting up one by one in dark hills, seen from a bus
+quiet none | कंडक्टर के बापू सबसे आख़िर में उतरे। / '{old_man}गोपाल, अपनी माँ को बोलना, मैं पहुँच गया।' | close up of [conductor] waving at a dark roadside with tears, bus light
+quiet none | आख़िर में बस में सिर्फ़ दीपू बचा। / '{child}विक्की, रामगढ़ आ गया। वो देखो, मेरा घर।' | [schoolboy] pointing out of a bus window at a small house with a lit window
+quiet none | '{child}माँ ने खीर बनाई होगी। तुम भी आओगे?' / '{mother}नहीं बेटा। तुम जाओ। माँ इंतज़ार कर रही है।' | [mother] smiling with tears at the bus door, blue dawn light
+quiet wind | दीपू बस्ता झुलाता हुआ उस घर की तरफ़ दौड़ा। दरवाज़ा खुला, और रोशनी में कोई खड़ा था। / '{boy}दीपू! टाटा!' फिर दरवाज़ा बंद हुआ, और बत्ती बुझ गई। | small schoolboy running toward a lit house door in the blue dawn
+uneasy none | सुबह छह बजे हम शिवपुर पहुँचे। कंडक्टर ने कैश बैग खोला। / '{man}साहब, ज़रा यह देखिए।' | [conductor] opening his leather cash bag at a sunny bus stand, morning
+uneasy none | बैग में पुराने सिक्के थे। गिनती में बाईस किराए, हर एक पूरा, एक रुपया बीस पैसे। सब 1984 के। / '{father}किसी ने किराया नहीं छोड़ा।' | close up of old coins in a leather bag, morning sunlight
+quiet none | मेरी सीट पर एक पुरानी किताब पड़ी थी, भूरे कवर वाली। / उसके आख़िरी पन्ने पर पेंसिल से लिखा था, विक्की के लिए, दीपू। | close up of an old school book with a brown cover on a bus seat, morning

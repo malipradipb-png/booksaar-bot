@@ -1,0 +1,65 @@
+title: 1989: बिना हवा के हवेली की छत पर रात को पतंग किसकी?
+title_en: Aakhri Pench
+narrator: male
+thumb: छोटे, चरखी पकड़
+look: indian boy, 11, yellow shirt, khaki shorts
+look_boy: indian boy age 11 in yellow shirt and khaki shorts
+look_girl: indian girl age 9 in green frock with a red hair band
+look_dada: old indian grandfather, bald, round glasses, white kurta
+look_dadi: old grandmother in blue saree with a silver nose pin
+look_father: indian father with moustache in a checked shirt
+look_bhaiya: tall young indian man in an old army sweater holding a kite reel
+thumb_pic: frightened indian boy in yellow shirt close up on the right at a dark haveli window, a big red kite flying against the full moon behind him, tall shadow on the roof
+core: In 1989 a red kite flies at midnight from Dada's haveli roof, locked since 1962, though there is no wind, and a young voice calls the boy "chhote". It is Dada's elder brother, who went to the army promising one last kite fight and never came back. Dada unlocks the roof, loses the fight, and his cut kite comes back with a note in his brother's hand.
+hook: हवेली की ऊपर वाली छत सत्ताईस साल से बंद थी। फिर भी आधी रात को वहाँ से एक लाल पतंग उड़ती थी, और कोई पुकारता था, छोटे, चरखी पकड़।
+teaser: 18
+## दादा जी की हवेली, मई 1989
+quiet none | '{boy}दादा जी, इस बार मुझे पतंग उड़ाना सिखाओगे ना?' / '{old_man}सिखाऊँगा। पर छत पर नहीं, आँगन में।' | [boy] excited, holding a paper kite in a haveli courtyard, afternoon
+quiet none | '{girl}आँगन में? छत तो इतनी बड़ी है!' / '{old_woman}ऊपर वाली छत बंद है, बिटिया। सत्ताईस साल से।' | [dadi] shelling peas in a sunny courtyard with a gentle smile
+quiet none | साल 1989, मई। गर्मी की छुट्टियाँ, दादा जी की पुरानी हवेली। / '{boy}रिंकू, देखना, मैं सबसे ऊँची पतंग उड़ाऊँगा।' | [girl] laughing on a haveli balcony with a kite reel
+quiet wind | शाम को दादा जी ने आँगन से पतंग उड़ाई। वह कमाल के पतंगबाज़ थे। / '{old_man}ढील दे... अब खींच! ऐसे लड़ते हैं पेंच।' | [dada] flying a kite from a haveli courtyard, smiling, sunset
+uneasy none | '{boy}दादा जी, आपको किसने सिखाया?' / '{old_man}किसी ने। बहुत पहले।' | close up of [dada] suddenly sad, kite string in his hand, dusk
+uneasy none | उस रात हम छत के ठीक नीचे वाले कमरे में सोए। बाहर हवा बिल्कुल बंद थी। / '{girl}भैया, कितनी गर्मी है। एक पत्ता भी नहीं हिल रहा।' | [girl] fanning herself on a bed in a dark haveli room, night
+uneasy creak | आधी रात को ऊपर से चरखी घूमने की आवाज़ आई। खर्र... खर्र... / '{boy}रिंकू, कोई ऊपर पतंग उड़ा रहा है।' | close up of an old wooden kite reel spinning by itself, moonlight
+dread wind | मैं खिड़की तक गया। चाँद के सामने एक बड़ी लाल पतंग उड़ रही थी। / '{girl}पर हवा तो है ही नहीं!' | big red kite flying high against a full moon above a haveli roof, still night
+dread none | उसकी डोर बंद छत से आ रही थी। / '{boy}पर उस दरवाज़े पर तो बाहर से ताला है। मैंने ख़ुद देखा है।' | locked door to a haveli rooftop, a thin kite string coming through the keyhole
+dread whisper | तभी ऊपर से किसी ने हँसकर पुकारा। / '{male~}छोटे! चरखी पकड़, जल्दी!' | [boy] frozen at a window, looking up, moonlight on his face
+uneasy none | सुबह मैंने दादी को सब बताया। / '{old_woman}छोटे कहा? ठीक-ठीक बता, आवाज़ कैसी थी?' | close up of [dadi] holding a boy's shoulder, worried, morning
+uneasy none | '{boy}किसी जवान आदमी की। हँसती हुई।' / '{old_woman}तेरे दादा जी को यह बात मत बताना।' | [dadi] with eyes closed, hand on her chest, morning light
+## बंद छत
+uneasy none | '{girl}पापा, दादा जी को दादी छोटे क्यों बुलाती हैं?' / '{father}क्योंकि वह घर में सबसे छोटे थे। उनके एक बड़े भाई थे।' | [father] reading a newspaper on a charpai, looking up
+uneasy none | '{boy}थे? अब कहाँ हैं?' / '{father}1962 में फ़ौज में गए थे। फिर कभी लौटे नहीं।' | [father] slowly folding his newspaper, serious face
+uneasy none | '{father}दादा जी तब चौदह साल के थे। उसी दिन उन्होंने ऊपर वाली छत पर ताला लगा दिया।' / '{girl}क्यों पापा?' | old haveli rooftop with kites and reels covered in dust
+uneasy none | '{father}वहीं दोनों भाई पतंग उड़ाते थे। भैया जाते समय बोले थे, लौटकर आख़िरी पेंच लड़ेंगे।' / '{boy}और वह पेंच कभी नहीं हुआ।' | two brothers flying kites on a haveli roof in 1962, warm faded light
+dread none | उस रात चरखी फिर घूमी। मैं और रिंकू चुपके से सीढ़ियाँ चढ़ गए। / '{girl~}भैया, ताला तो अब भी बंद है।' | [girl] on a dark staircase holding a torch, frightened
+dread creak | मैंने चाबी के छेद से झाँका। छत पर कोई नहीं था। / पर चरखी अपने आप घूम रही थी, और डोर आसमान तक जा रही थी। | empty moonlit haveli rooftop, a kite reel spinning alone, string rising to the sky
+dread whisper | '{male~}छोटे, आ गया? कब से इंतज़ार कर रहा हूँ।' / '{girl~}भैया, वो तुम्हें दादा जी समझ रहे हैं।' | [boy] pressed against a locked door, scared, torchlight
+dread heartbeat | तभी डोर दरवाज़े के नीचे से सरककर आई और मेरी कलाई पर लिपट गई। / '{male~}चल ना, छोटे। पेंच बाकी है।' | close up of a thin kite string wrapped around a yellow shirt sleeve, dark stairs
+dread none | '{old_man}सोनू! रिंकू! नीचे आओ!' / दादा जी सीढ़ियों के नीचे खड़े थे। उनके हाथ काँप रहे थे। | [dada] at the bottom of a dark staircase with a lantern, trembling
+dread none | '{old_man}किसने बुलाया तुम्हें ऊपर?' / '{boy}दादा जी, कोई छोटे-छोटे पुकार रहा है। चरखी पकड़ने को बोल रहा है।' | close up of [dada] shocked, lantern light on his face
+shock wind | '{old_man~}भैया।' | [dada] looking up a dark staircase with tears, lantern in hand
+## आख़िरी पेंच
+silence none | दादा जी सीढ़ियों पर बैठ गए। बहुत देर तक कुछ नहीं बोले। / '{old_man}सत्ताईस साल से मैं इस आवाज़ से भाग रहा हूँ।' | [dada] sitting on a staircase with his head bowed, lantern beside him
+uneasy none | '{old_man}भैया की चिट्ठी आई थी। अगले महीने छुट्टी पर आ रहा हूँ, पतंग तैयार रखना।' / '{old_man}उसी हफ़्ते तार आया। भैया नहीं आएँगे।' | close up of an old letter and a faded telegram on a wooden table
+uneasy none | '{old_man}मैंने छत पर ताला लगा दिया। सारी पतंगें वहीं छोड़ दीं।' / '{old_man}सोचा, जब तक मैं ऊपर नहीं जाऊँगा, पेंच अधूरा रहेगा, और भैया लौटने वाले रहेंगे।' | [dada] speaking with wet eyes in lantern light
+uneasy none | '{girl}दादा जी, पर वो तो हर रात आपका इंतज़ार करते हैं।' / '{boy}शायद वो भी पेंच पूरा करना चाहते हैं।' | [girl] holding her grandfather's arm with a gentle face
+uneasy none | दादा जी ने कुर्ते की जेब से एक पुरानी चाबी निकाली। / '{old_man}सत्ताईस साल से यह जेब में है। कभी हिम्मत नहीं हुई।' | close up of an old rusty brass key lying on a stone step, lantern light
+dread creak | ताला खुला। दरवाज़ा चरमराकर खुल गया। / '{girl}भैया, ठंडी हवा! जबकि बाहर तो हवा चल ही नहीं रही।' | rusty door opening onto a moonlit haveli rooftop, dust flying
+dread wind | छत की धूल में दो जोड़ी पैरों के निशान थे। एक बड़े, एक छोटे। / '{girl}भैया, छोटे वाले बिल्कुल तुम्हारे नाप के हैं।' | close up of two sets of footprints in thick dust on a rooftop, moonlight
+dread whisper | छत के कोने में एक लंबी परछाईं खड़ी थी। फ़ौजी स्वेटर, हाथ में चरखी। / '{male}आ गया छोटे? बड़ी देर लगा दी।' | [bhaiya] standing in shadow at the corner of a moonlit rooftop, seen from afar
+silence none | '{old_man}भैया... मैं बूढ़ा हो गया।' / '{male}पतंगबाज़ कभी बूढ़े नहीं होते। चल, पेंच लड़।' | close up of [dada] crying and smiling in moonlight
+quiet none | '{old_man}सोनू, मेरी चरखी पकड़।' / मैंने चरखी पकड़ी, और दादा जी ने सत्ताईस साल बाद छत से पतंग उड़ाई। | [boy] holding a kite reel on a rooftop at night, excited
+quiet wind | अचानक हवा चल पड़ी। दो पतंगें चाँद की तरफ़ उठीं, एक लाल, एक पीली। / '{girl}दादा जी, ढील दो! ढील!' | red kite and yellow kite rising toward a full moon, night sky
+dread wind | दोनों डोरें आपस में उलझ गईं। पेंच शुरू हो गया। / '{male}खींच छोटे! डर मत!' | close up of two kite strings crossing high in the moonlit sky
+dread heartbeat | डोर कटने की हल्की सी आवाज़ आई। पीली पतंग लहराती हुई दूर चली गई। / '{boy}दादा जी, आपकी पतंग कट गई!' | yellow kite drifting away across the moon, cut string trailing
+## भैया की चरखी
+silence none | दादा जी हँसने लगे, बच्चों की तरह, आँखों में आँसू लिए। / '{old_man}हार गया भैया! हमेशा की तरह!' | [dada] laughing with tears on a moonlit rooftop
+quiet none | '{male}तू हारा नहीं, छोटे। तू ऊपर आ गया, बस।' / '{old_man}फिर कब लड़ेंगे, भैया?' | [bhaiya] smiling at the edge of a moonlit rooftop, seen from afar
+quiet none | '{male}जब तू आएगा। पर जल्दी मत करना। पहले इनको सिखा दे।' / '{girl}भैया, वो तुम्हारी तरफ़ इशारा कर रहे हैं।' | [boy] looking up surprised on a moonlit rooftop
+quiet wind | लाल पतंग ऊपर उठती गई, और चाँद के अंदर कहीं खो गई। / '{boy}दादा जी, चरखी ख़ाली हो गई।' | red kite disappearing into the full moon, an empty reel on a rooftop
+quiet none | '{girl}दादा जी, वो चले गए?' / '{old_man}हाँ बिटिया। इस बार ख़ुश होकर गए।' | [girl] hugging her grandfather on a rooftop as dawn comes
+quiet bell | अगली सुबह दादा जी ने छत साफ़ करवाई और सारी पुरानी पतंगें धूप में रखीं। / '{old_woman}सत्ताईस साल बाद इस छत पर धूप आई है।' | [dadi] smiling at colourful old kites drying in the morning sun on a rooftop
+quiet none | उस पूरी गर्मी दादा जी ने हमें पतंग उड़ाना सिखाया। / '{old_man}ढील दे... अब खींच! भैया ऐसे ही सिखाते थे।' | [dada] teaching a boy to fly a kite on a sunny rooftop, laughing
+uneasy none | छुट्टियों के आख़िरी दिन छत की मुंडेर पर एक पीली पतंग अटकी मिली। / '{boy}दादा जी, यह तो आपकी कटी हुई पतंग है!' | close up of a torn yellow kite stuck on a rooftop parapet, morning
+uneasy none | '{old_man}पर वह तो उस रात पूरब की तरफ़ उड़ गई थी। मैंने ख़ुद देखा था।' / '{girl}तो वापस कैसे आई?' | [dada] holding a torn yellow kite, puzzled, morning light
+quiet wind | पतंग पर पुरानी पेंसिल से कुछ लिखा था, किसी और की लिखावट में। / अगली बार तू जीतेगा, छोटे। | close up of a yellow paper kite with faint old pencil marks, sunlight
