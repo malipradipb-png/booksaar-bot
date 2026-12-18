@@ -1,3 +1,4 @@
+import re
 """Checks every hand-written story and says how many each channel still has waiting. Needs no extra packages."""
 import glob, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -16,6 +17,7 @@ for ch in ("haveli", "gaon", "highway", "train", "blackfen"):
             if not ln:
                 continue
             if ln.startswith("## "):
+                if re.fullmatch(r"[\d:. ]+", ln[3:].strip()): err.append(f"line {n}: part name is only a time; YouTube reads it as a chapter mark")
                 parts.append([])
             elif ln.count("|") == 2:
                 a, b, pic = [x.strip() for x in ln.split("|")]

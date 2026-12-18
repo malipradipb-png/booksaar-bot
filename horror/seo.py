@@ -128,6 +128,9 @@ def tune(key, c, past):
             continue
         sn = v[0]["snippet"]
         marks = re.findall(r"^\d+:\d\d .+$", sn.get("description", ""), re.M)
+        names = [y["name"] for y in p["parts"]]
+        if len(marks) == len(names):  # the names as the story file now has them
+            marks = marks[:1] + [m.split(" ", 1)[0] + " " + n for m, n in zip(marks[1:], names[1:])]
         own = not sn["title"].startswith((p["title"], x["title"]))  # he changed it himself
         body = dict(title=sn["title"] if own else title(key, p), description=describe(key, c, p, marks, past[:i], pl), tags=tags(key, p),
                     categoryId=sn.get("categoryId", "24"), defaultLanguage=c["lang"], defaultAudioLanguage=c["lang"])

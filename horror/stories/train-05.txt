@@ -27,7 +27,7 @@ uneasy footsteps P | बर्थ 32 आपकी है। तो आप रा
 dread whisper P | वहाँ कॉलेज की एक लड़की सो रही है। नींद में उसके होंठ हिलते हैं। / '{female~}किसी को जगाना मत।' वही शब्द आपके मुँह से भी निकलते हैं। | young woman sleeping on a berth behind a curtain, green light
 dread none | चेकर आपके पीछे खड़ा है। '{old_man~}स्टेशन किसी न किसी का सपना होते हैं, मैडम।' / '{old_man~}कभी-कभी कोई यात्री भी।' | old ticket checker in a black coat in a dark corridor
 silence heartbeat P | आप डरती हैं। लड़की नींद में सिहर जाती है। / आप साँस रोकती हैं। उसकी साँस भी रुक जाती है। | two women's faces close together, one asleep, dim green light
-## 4:52
+## सुबह 4:52 बजे
 uneasy hum P | लड़की के तकिए के पास फ़ोन रखा है। पाँच बजे का अलार्म लगा है। / आपकी घड़ी पहली बार चलने लगती है। 4:52। | phone glowing beside a sleeping girl's pillow, dark berth
 dread none P | आप अलार्म बंद करना चाहती हैं। / आपकी उँगलियाँ फ़ोन के आर-पार निकल जाती हैं। | faded transparent woman bending over a glowing phone
 uneasy none P | आप चेकर का कोट पकड़ लेती हैं। 'मुझे बचा लीजिए।' / '{old_man}बर्थ 9 वाला तीस साल से नहीं उठा। ऐसा सोने वाला हर किसी को नहीं मिलता।' | old ticket checker with sad eyes, green tube light

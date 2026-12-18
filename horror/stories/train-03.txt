@@ -6,7 +6,7 @@ narrator: male
 thumb_pic: railway station master with a green lantern on an empty foggy platform, old steam train with dark windows behind
 core: A new station master must never wave the green lamp at 2:10. A missing train keeps asking to enter; he learns the passengers will live if he signals red, and it costs him his own journey.
 hook: रात 2:10 पर एक ट्रेन सिग्नल माँगती है। रजिस्टर में लिखा है: हरी बत्ती मत दिखाना। किसी ने यह नहीं लिखा कि क्यों।
-## 2:10
+## रात 2:10 बजे
 uneasy horn | रात 2:10 पर एक ट्रेन सिग्नल माँगती है। / वह 1974 में ग़ायब हुई थी। | old steam engine with one lamp in thick fog, night
 quiet none P | मैं हरीश। शीशमपुर स्टेशन का नया मास्टर। / यहाँ दिन में दो गाड़ियाँ रुकती हैं। रात में एक भी नहीं। | station master in white uniform on an empty platform, dusk
 uneasy creak | पुराने मास्टर ने मुझे चाबी, लालटेन और रजिस्टर दिया। / हर पन्ने के नीचे एक ही लाइन थी। '2:10 पर हरी बत्ती मत दिखाना।' | old register with handwriting on a desk, green lantern
