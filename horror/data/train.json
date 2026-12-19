@@ -5,7 +5,7 @@
   "id": "fwdBaDIKB_8",
   "at": "2026-12-16T22:30:00+05:30",
   "file": "train-01.txt",
-  "thumb": false,
+  "thumb": true,
   "auto": true,
   "state": "public",
   "look": 4,
@@ -13,7 +13,7 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-19T13:27+00:00"
+   "when": "2026-12-19T13:46+00:00"
   },
   "listed": true,
   "seo": 4
@@ -25,7 +25,7 @@
   "at": "2026-12-17T22:30:00+05:30",
   "file": "train-02.txt",
   "auto": true,
-  "thumb": false,
+  "thumb": true,
   "look": 4,
   "state": "public",
   "up": "2026-12-16T15:42:42+00:00",
@@ -35,7 +35,7 @@
    "views": 1,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-19T13:27+00:00"
+   "when": "2026-12-19T13:46+00:00"
   }
  },
  {
@@ -45,17 +45,17 @@
   "at": "2026-12-18T22:30:00+05:30",
   "file": "train-03.txt",
   "auto": true,
-  "thumb": false,
+  "thumb": true,
   "look": 4,
   "state": "public",
   "up": "2026-12-16T16:20:59+00:00",
   "listed": true,
   "seo": 4,
   "seen": {
-   "views": 12,
+   "views": 10,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-19T13:27+00:00"
+   "when": "2026-12-19T13:46+00:00"
   }
  },
  {
@@ -65,7 +65,7 @@
   "at": "2026-12-19T22:30:00+05:30",
   "file": "train-04.txt",
   "auto": true,
-  "thumb": false,
+  "thumb": true,
   "look": 4,
   "seo": 4,
   "state": "private until 2026-12-19T17:00:00Z",
@@ -79,7 +79,7 @@
   "at": "2026-12-20T22:30:00+05:30",
   "file": "train-04b.txt",
   "auto": true,
-  "thumb": false,
+  "thumb": true,
   "look": 4,
   "seo": 4,
   "state": "private until 2026-12-20T17:00:00Z",
@@ -93,7 +93,7 @@
   "at": "2026-12-21T22:30:00+05:30",
   "file": "train-05.txt",
   "auto": true,
-  "thumb": false,
+  "thumb": true,
   "look": 4,
   "seo": 4,
   "state": "private until 2026-12-21T17:00:00Z",
