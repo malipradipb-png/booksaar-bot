@@ -105,5 +105,18 @@
   "state": "private until 2026-12-21T16:15:00Z",
   "up": "2026-12-18T18:46:44+00:00",
   "listed": true
+ },
+ {
+  "title": "1998: उस बस अड्डे पर सब 1984 की बस के इंतज़ार में थे",
+  "core": "In 1998 a night bus breaks down at a bus stand closed since 1984, where silent people still wait for the last bus that a snowstorm stopped that night; they all froze waiting. The conductor's own father is among them. The family persuades him to let them board, and the bus drops each one home in the dark; in the morning the fare bag holds 1984 coins.",
+  "id": "WYidWx1Vvvo",
+  "at": "2026-12-22T21:45:00+05:30",
+  "file": "highway-07.txt",
+  "auto": true,
+  "thumb": true,
+  "look": 4,
+  "seo": 4,
+  "state": "scheduled",
+  "up": "2026-12-19T17:43:12+00:00"
  }
 ]
