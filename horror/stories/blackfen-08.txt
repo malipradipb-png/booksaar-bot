@@ -6,6 +6,7 @@ look: woman, 31, dark ponytail, navy transit jacket
 thumb_pic: grainy dashcam still from inside an old city bus at night, door open to a foggy marsh road, a line of pale workers with lunch pails waiting to board, vhs
 core: A 1989 night bus driver finds an unmarked 13th stop on the marsh road where silent workers board, under a logbook's rules: open the door, never speak, never take the fare. They are the 1958 cannery night shift, still riding to a shift that never ended because nobody punched them out after the fire. She punches all 31 cards, they finally go home, and one card is left over with her own name on it in 1958 ink.
 hook: Route 9 had twelve stops. I drove it every night for a month before I noticed the bus always stopped thirteen times, and that the thirteenth stop was on a road that had been underwater since 1958.
+teaser: 10
 ## Route 9
 uneasy static | The dashcam tape shows my bus stopping on an empty marsh road at 2:13 AM. / Twelve people get on. None of them shows up on the passenger count. | grainy dashcam view of a bus door opening onto a foggy marsh road at night
 quiet hum P | In October 1989 I took the night route nobody wanted. Route 9, Blackfen depot to the county line. / Twelve stops, two hours, mostly empty seats. | woman in a navy transit jacket behind the wheel of an old city bus, night

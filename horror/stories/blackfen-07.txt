@@ -6,6 +6,7 @@ look: woman, 23, short brown hair, red bowling shirt
 thumb_pic: grainy security camera still of an empty lit bowling lane at 3 am, pins flying, faint shadows of three men on the bench, vhs
 core: A closed bowling alley's security tape shows a team bowling on lane 7 every night at 3 AM; they drowned in the marsh on the way to the 1971 league final and still need a fourth. The owner's daughter learns the missing fourth was her father, who stayed home that night. He bowls the final frame, they win, and he leaves with them into the fog; now four names come up.
 hook: My dad had one rule at the bowling alley: lane seven stays off. Then I watched the security tape, and at 3 AM, lane seven turned itself on.
+teaser: 9
 ## Lane seven
 uneasy static | The security tape shows lane seven at 3 AM. The pins fall. / The alley had been closed for four hours. | grainy security camera view of an empty bowling lane, pins scattering
 quiet hum P | In 1996 I worked nights at Blackfen Lanes. My dad's place. Twelve lanes, a snack bar, a jukebox nobody fixed. / I mopped the floors and changed the security tapes at sunrise. | young woman mopping a bowling alley floor under neon light, night

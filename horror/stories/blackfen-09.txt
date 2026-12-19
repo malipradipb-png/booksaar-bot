@@ -6,6 +6,7 @@ look: woman, 24, red knit hat, puffy green coat
 thumb_pic: grainy news camera still of a small dark house at night in deep snow, dozens of snowmen standing in a ring around it, all facing the lit window, vhs
 core: After the first snow of 1993 every snowman in Blackfen turns overnight to face old Walt Hollis's house, and each night they stand closer, leaving tracks. His late wife built a snowman facing his window every winter and asked him every year to come out and build one with her; he always said next year. Now every snowman in town is her asking. On Christmas Eve he comes out and builds it; in the morning he is gone, and two snowmen hold hands in his yard.
 hook: The morning after the first snow, every snowman in Blackfen had turned around in the night. All of them. They were all looking at the same small house on Cutter Lane.
+teaser: 12
 ## First snow
 uneasy static | The news tape shows forty snowmen standing in a ring around one small house. / They were built in forty different yards. Nobody moved them. | grainy news camera footage of snowmen in a ring around a small house at night
 quiet none P | In December 1993 I was the night camera operator at Channel Six. A weather van, a cold coffee, and me. / The first snow came on the eleventh. Eight inches by morning. | young woman in a red knit hat loading a camera into a news van, snowy night
