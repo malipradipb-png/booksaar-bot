@@ -1,0 +1,67 @@
+title: 1996: रात भर हमारी कार के आगे कौन सा कुत्ता दौड़ा?
+title_en: Ghanti Wala Kutta
+narrator: male
+thumb: उसके पीछे चलो
+look: indian boy, 11, green t-shirt, dark blue jeans
+look_boy: indian boy age 11 in green t-shirt and dark blue jeans
+look_girl: indian girl age 8 in purple frock with a white hair clip
+look_father: indian father with moustache in a blue sweater driving
+look_mother: indian mother in red cardigan over a cream saree
+look_moti: white street dog with one brown ear and a brass bell on a rope collar
+thumb_pic: frightened indian boy in green t-shirt close up on the right in a car back seat at night, a glowing white dog running in the headlights on a dark mountain road behind him
+core: In 1996 a family driving a night ghat road is led by a white dog that runs ahead of the car at full speed, never tires, leaves no footprints, and stops them before every danger, including a stranger in fog on a road that ends at a cliff. It is the father's childhood dog, left behind in 1975 when the family moved to the city in a truck; it chased the truck down this road and never stopped running. The father finally opens the door and takes him home.
+hook: उस रात घाट की सड़क पर एक सफ़ेद कुत्ता हमारी कार के आगे दौड़ता रहा, पूरे अस्सी की रफ़्तार से। उसके गले की घंटी इंजन से भी ज़्यादा ज़ोर से बजती थी, और पापा उस घंटी को पहचानते थे।
+teaser: 25
+## घाट की सड़क, दिसंबर 1996
+uneasy none | रात भर एक कुत्ता हमारी कार के आगे दौड़ा, अस्सी की रफ़्तार से। / '{girl~}पापा, वो थकता क्यों नहीं? वो तो हाँफ भी नहीं रहा।' | white dog running in car headlights on a dark mountain road, night
+quiet none | साल 1996, दिसंबर। नानी के घर से लौटते हुए हमारी मारुति रात में घाट चढ़ रही थी। / '{father}सब बैठ जाओ ठीक से। सुबह तक घर पहुँच जाएँगे।' | small white car climbing a winding mountain road at night, headlights
+quiet none | '{mother}चलो, अंताक्षरी खेलते हैं। गुड़िया, तेरी बारी।' / '{girl}मुझे आलू के पराँठे चाहिए पहले! फिर गाना।' | [mother] laughing and handing parathas wrapped in foil in a car, night
+quiet none | '{boy}पापा, आप तो कहते थे बचपन में इसी सड़क से गुज़रे थे।' / '{father}हाँ। एक बार। जब हम गाँव छोड़कर शहर आए थे।' | [father] driving at night, smiling a little, dashboard glow
+uneasy none | '{mother}क्या हुआ जी? अचानक चुप क्यों हो गए?' / '{father}कुछ नहीं। सड़क देखने दो।' | close up of [father] suddenly quiet, holding the steering wheel, dim light
+uneasy bell | तभी हेडलाइट में एक सफ़ेद कुत्ता दिखा, ठीक कार के आगे दौड़ता हुआ। / '{girl}अरे! कुत्ता! पापा, धीरे!' | [moti] running in bright headlights on a dark road, looking back
+uneasy none | पापा ने गाड़ी धीमी की। कुत्ता भी धीमा हो गया। पापा ने तेज़ की, वह भी तेज़ हो गया। / '{boy}पापा, यह तो साठ पर भी आगे है! अब सत्तर! अस्सी!' | close up of a car speedometer needle at eighty, dark dashboard
+uneasy bell | उसके गले में कोई घंटी बँधी थी, जो इंजन के शोर में भी साफ़ सुनाई देती थी। / '{girl}मैं इसका नाम मोती रखूँगी। मोती! मोती!' | [girl] waving at the windscreen from the back seat, excited
+uneasy none | '{father}मोती? तूने मोती कहा?' / '{father}यह नाम तुझे किसने बताया?' | close up of [father] staring into the rear view mirror, shocked
+dread none | अचानक मोती सड़क के बीच में रुक गया, बिल्कुल हमारे सामने। / '{mother}रोको! रोको!' | [moti] standing still in the middle of a dark road, eyes glowing in headlights
+dread heartbeat | पापा ने ज़ोर से ब्रेक मारा। कार कुत्ते से एक हाथ पहले रुकी। / '{father}पागल कुत्ता! अभी मर जाता!' | small white car stopped sharply on a mountain road, dust in headlights
+dread none | मोती मोड़ के पीछे भाग गया। हम धीरे-धीरे मोड़ मुड़े। / वहाँ बीच सड़क पर बिना बत्ती का एक ट्रक खड़ा था। | big dark truck parked with no lights on a mountain bend, headlights hitting it
+## ढाबे वाले काका
+uneasy none | '{mother}अगर वह कुत्ता न रुकता, तो हम सीधे ट्रक में घुस जाते।' / '{father}इत्तफ़ाक़ है। बस इत्तफ़ाक़।' | [mother] holding her chest in the front seat, frightened, night
+uneasy none | रात एक बजे हम एक टूटी सी चाय की दुकान पर रुके। / '{old_man}इतनी रात को घाट पर? अकेले आए?' | old tea seller by a kerosene lamp at a small roadside stall, night
+uneasy none | '{boy}नहीं काका, एक सफ़ेद कुत्ता हमारे आगे-आगे दौड़ रहा है।' / चाय वाले के हाथ से केतली रुक गई। | close up of an old kettle over a small fire, steam, lamp light
+uneasy none | '{old_man}घंटी वाला? वह तो इस घाट पर बरसों से दौड़ता है।' / '{old_man}जो गाड़ी उसके पीछे चले, वह घर पहुँच जाती है।' | close up of the old tea seller's wrinkled face, lamp light
+uneasy none | '{girl}और जो उसके पीछे न चले?' / '{old_man}उसे कभी-कभी कोई और मिल जाता है, बिटिया। कोहरे में।' | [girl] holding a glass of tea with both hands, wide eyes, lamp light
+dread none | गुड़िया ने मोती को बिस्कुट दिया। उसने सूँघा तक नहीं। / '{girl}भैया, इतनी ठंड है, पर इसकी साँस से भाप नहीं निकल रही।' | [moti] sitting still by a roadside stall, no breath in the cold, lamp light
+dread none | '{boy}और देख, गीली मिट्टी में इसके पैरों के निशान भी नहीं हैं।' / '{father}बस! बैठो गाड़ी में। मुझे इस कुत्ते के पीछे नहीं चलना।' | close up of wet mud by a road with no paw prints, lamp light
+dread none | आगे एक कच्चा रास्ता था। पापा ने गाड़ी उधर मोड़ दी। / '{father}यह छोटा रास्ता है। कुत्ता पीछे छूट जाएगा।' | small car turning onto a narrow dirt road into thick fog, night
+dread wind | कच्चे रास्ते पर घना कोहरा था। मोती पीछे छूट गया। उसकी घंटी दूर होती गई। / '{mother}मुझे यह रास्ता अच्छा नहीं लग रहा।' | thick white fog swallowing car headlights on a dirt road, night
+dread none | कोहरे में सड़क किनारे एक आदमी लालटेन लिए खड़ा था, हाथ हिलाता हुआ। / '{man}साहब, रुकिए! बस अगले मोड़ तक छोड़ दीजिए!' | man in a shawl holding a lantern in thick fog by a road, face hidden
+dread none | '{mother}रुको जी। बेचारा ठंड में खड़ा है।' / पापा ने गाड़ी रोकी और दरवाज़े की तरफ़ हाथ बढ़ाया। | close up of [father] reaching for the car door lock, fog outside
+dread bell | तभी कोहरे में से मोती भौंकता हुआ आया और आदमी के सामने खड़ा हो गया। / '{girl}पापा, मत खोलो! मोती मना कर रहा है!' | [moti] barking furiously in fog between a car and a lantern, night
+dread whisper | '{man~}साहब, बस अगले मोड़ तक...' / लालटेन की रोशनी में उस आदमी की परछाईं नहीं थी। | lantern glowing in thick fog with no shadow beneath it, night
+dread heartbeat | पापा ने गाड़ी पीछे की, पूरी ताक़त से। लालटेन बुझ गई। / '{boy}पापा, वह आदमी कहाँ गया?' | small car reversing fast on a foggy dirt road, red tail lights
+shock wind | वहाँ आगे सड़क नहीं थी। सिर्फ़ खाई। | broken edge of a dirt road ending at a deep dark cliff, fog
+## घंटी
+silence none | कोई कुछ नहीं बोला। हम चुपचाप वापस हाईवे पर आए। / हेडलाइट में मोती फिर हमारे आगे दौड़ रहा था, घंटी बजाता हुआ। | [moti] running ahead in headlights on a dark highway, bell glinting
+uneasy bell | पापा ने गाड़ी किनारे रोक दी। उनकी आँखों में आँसू थे। / '{father}यह घंटी... यह मैंने बाँधी थी। अपने हाथ से।' | close up of [father] crying silently at the steering wheel, dashboard glow
+uneasy none | '{mother}क्या कह रहे हो जी?' / '{father}1975 में हम गाँव छोड़कर इसी सड़क से शहर गए थे। ट्रक में, सारे सामान के साथ।' | old loaded truck driving a mountain road in 1975, faded warm memory
+uneasy none | '{father}मेरा एक कुत्ता था। सफ़ेद, एक कान भूरा। मोती।' / '{girl}मोती? पापा, मैंने तो बस ऐसे ही नाम रखा था!' | white puppy with one brown ear in a village courtyard, faded memory
+uneasy none | '{father}बाबूजी बोले, शहर में कुत्ता कहाँ रखेंगे। उसे छोड़ दिया।' / '{father}ट्रक चला, तो मोती पीछे-पीछे दौड़ा। मैं रोता रहा, चिल्लाता रहा।' | small white dog chasing a truck on a dusty road, faded memory
+uneasy none | '{father}वह कई किलोमीटर दौड़ा। फिर अँधेरे में दिखना बंद हो गया।' / '{boy}पापा, आपने ट्रक नहीं रुकवाया?' | close up of [father] wiping his eyes in a dark car
+uneasy none | '{father}मैं दस साल का था, बेटा। मेरी किसी ने नहीं सुनी।' / '{girl}तो वह तब से दौड़ रहा है? आपको ढूँढते हुए?' | [girl] leaning forward from the back seat, tears in her eyes
+dread none | '{father}हो ही नहीं सकता। कुत्ते इक्कीस साल नहीं जीते।' / सामने मोती रुका, मुड़ा, और सीधे पापा की तरफ़ देखने लगा। | [moti] standing in headlights on the highway, looking back at the car
+dread none | पापा गाड़ी से उतरे। ठंडी हवा, अँधेरा, और सामने वह सफ़ेद कुत्ता। / '{mother}जी, संभलकर...' | [father] stepping out of a car onto a dark highway, headlights behind him
+dread bell | पापा घुटनों पर बैठ गए। मोती धीरे-धीरे पास आया। पहली बार उसकी पूँछ हिली। / '{boy~}मम्मी, वह पापा को पहचानता है।' | [moti] slowly walking toward a kneeling man on a dark road, tail wagging
+shock bell | '{father}मोती... तू अब तक दौड़ रहा है?' | close up of [father] kneeling on a highway in headlights, crying
+## घर
+quiet none | पापा ने पीछे का दरवाज़ा खोला। मोती उछलकर हम दोनों के बीच बैठ गया। / '{girl}भैया, यह बर्फ़ जैसा ठंडा है, पर इसकी पूँछ रुक ही नहीं रही।' | [moti] sitting happily on a car back seat at night, bell on its collar
+quiet none | '{father}चल, मोती। इस बार तुझे ट्रक के पीछे नहीं दौड़ना पड़ेगा।' / पापा ने गाड़ी चलाई, और सारे रास्ते मोती से बातें करते रहे। | [father] driving and smiling through tears, dashboard glow
+quiet none | '{father}मुझे माफ़ कर दे, यार। मैं बाबूजी को रोक नहीं पाया।' / मोती ने अपना सिर आगे बढ़ाकर पापा के कंधे पर रख दिया। | [moti] resting its head on the front seat beside the driver, night
+quiet none | '{mother}अब घाट ख़त्म हो गया। देखो, आगे रोशनी है।' / '{boy}मोती, देख! शहर! हमारा शहर!' | city lights appearing at the foot of a mountain road before dawn
+quiet none | पौ फटते ही हम घर पहुँचे। पापा ने दरवाज़ा खोला। / '{father}आ गया, मोती। घर आ गया।' | small white car parked outside an indian house at dawn
+quiet bell | मोती उछलकर बाहर निकला और आँगन में गोल-गोल दौड़ने लगा। / '{girl}देखो! यह अपना घर पहचान रहा है!' | [moti] running happily in circles in a house courtyard at dawn
+quiet none | फिर वह दरवाज़े की चटाई पर लेट गया, जैसे बरसों बाद लेटा हो। / '{father}सो जा, मोती। अब कहीं नहीं जाना।' | [moti] lying on a doormat in morning light, eyes closing
+quiet none | '{girl}पापा... मोती धूप में गायब हो गया! वह चला गया?' / '{father}नहीं, बेटा। वह पहुँच गया।' | empty doormat in warm morning sunlight, a few white hairs on it
+quiet bell | पीछे की सीट पर एक पुरानी पीतल की घंटी पड़ी थी, घिसी हुई रस्सी के साथ। / '{father}इक्कीस साल बाद यह घंटी घर आई है।' | close up of an old brass bell on a frayed rope on a car seat, morning
+quiet none | पापा ने वह घंटी घर के गेट पर बाँध दी। हवा चलती है तो आज भी बजती है। / '{mother}अब जब भी कोई रात में लौटता है, यह घंटी पहले बज जाती है।' | close up of a brass bell tied to an iron house gate, sunny day
+uneasy bell | अगले साल हम फिर उस घाट से गुज़रे। हेडलाइट में एक सफ़ेद कुत्ता दौड़ रहा था। / '{boy}पापा... इसके गले में तो कोई घंटी नहीं है।' | white dog with no collar running in headlights on a dark mountain road

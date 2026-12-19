@@ -1,0 +1,66 @@
+title: 1995: कुली नंबर 13 का बक्सा रात भर क्यों खटखटाता रहा?
+title_en: Kuli Number Terah
+narrator: female
+thumb: बक्सा मत खोलना
+look: indian girl, 10, mustard sweater, two plaits
+look_girl: indian girl age 10 in mustard sweater with two plaits
+look_small: small indian boy age 7 in brown sweater and monkey cap
+look_father: indian father with spectacles and moustache in a brown shawl
+look_mother: indian mother in green saree with a black shawl
+look_coolie: old railway porter in faded red shirt with a brass arm badge and white turban
+thumb_pic: frightened indian girl in mustard sweater close up on the right on a dark train berth, an old green tin trunk glowing under the berth behind her, an old porter in red at the window
+core: In 1995 an old porter with badge 13 carries a family's luggage for free and asks them only to take his green tin trunk to their town. All night the trunk ticks and knocks, nobody else can see it, and the porter stands on every platform the train passes. He died in 1971 running after the train that carried a dead migrant father's last trunk home to his son; the family delivers it, and the son, now old, finds his father's watch still running inside.
+hook: स्टेशन पर एक बूढ़े कुली ने हमारा सामान मुफ़्त में चढ़ाया और बदले में बस इतना कहा, मेरा बक्सा चंदनपुर पहुँचा देना। सारी रात वह बक्सा अंदर से खटखटाता रहा, और कुली हर स्टेशन पर खड़ा मिला।
+teaser: 19
+## कुली नंबर तेरह, जनवरी 1995
+uneasy knock | जिस बक्से को कोई और देख नहीं सकता था, वह रात भर खटखटाता रहा। / '{small~}दीदी, बक्से के अंदर कोई घड़ी चल रही है। और कोई मेरा नाम पूछ रहा है।' | old green tin trunk under a dark train berth, faint glow around its lock
+quiet train | साल 1995, जनवरी। हम दादी के शहर चंदनपुर जा रहे थे, रात की गाड़ी से। / '{small}पापा, मुझे ऊपर वाली बर्थ चाहिए! ऊपर वाली!' | [small] jumping excitedly on a crowded railway platform at night, steam
+quiet none | '{mother}पहले सामान तो चढ़ने दो। अरे, कुली कहाँ गया?' / '{man}बहनजी, मैं उठा लूँ? चलिए, कौन सा डिब्बा?' | [coolie] lifting heavy suitcases onto his head on a busy platform, night
+quiet none | वह बहुत बूढ़ा कुली था। लाल कमीज़, सफ़ेद पगड़ी, बाँह पर पीतल का बिल्ला: तेरह। / '{father}बाबा, आप रहने दो। इतना वज़न आप नहीं उठा पाओगे।' | close up of an old brass porter's badge on a faded red sleeve, platform light
+quiet none | '{man}उठा लूँगा, साहब। पचास साल से उठा रहा हूँ।' / उसने सारा सामान बर्थ के नीचे जमा दिया, और साथ में एक पुराना हरा टीन का बक्सा भी। | [coolie] pushing an old green tin trunk under a train berth, smiling
+uneasy none | '{father}बाबा, यह बक्सा हमारा नहीं है। और आपके पैसे?' / '{man}पैसे नहीं चाहिए, साहब। बस यह बक्सा चंदनपुर पहुँचा देना। वहाँ कोई लेने आएगा।' | close up of [coolie] with gentle tired eyes, steam behind him
+uneasy horn | गाड़ी ने सीटी दी। कुली प्लेटफ़ॉर्म पर उतर गया और हाथ जोड़कर खड़ा रहा। / '{man}भूलना मत, बिटिया। चंदनपुर।' | [coolie] standing on a foggy platform with folded hands as a train leaves
+uneasy none | '{mother}अजीब आदमी था। पैसे भी नहीं लिए।' / '{girl}मम्मी, बक्से पर सफ़ेद पेंट से कुछ लिखा है। मुन्ना, हवेली गली, चंदनपुर।' | [girl] bending to look at an old tin trunk under a berth, curious
+uneasy train | रात के खाने के बाद सब सो गए। मैं ऊपर की बर्थ पर लेटी थी। / '{small~}दीदी, सो गई? सुन, नीचे टिक-टिक हो रही है।' | [small] peeking down from an upper berth in a dim train coach, night
+dread knock | मैंने सुना। बक्से के अंदर से घड़ी की टिक-टिक आ रही थी। फिर, ठक, ठक, ठक। / '{girl~}किसी ने अंदर से खटखटाया।' | close up of an old green tin trunk lid trembling slightly, dim blue night light
+dread none | '{small~}दीदी, पापा को उठाऊँ?' / '{girl~}नहीं। पापा बोलेंगे, सपना है। देखते हैं, फिर बजता है या नहीं।' | [girl] lying awake on a train berth, staring down into the dark
+dread knock | ठीक एक घंटे बाद, फिर। ठक, ठक, ठक। / '{small~}दीदी, हर घंटे पर। जैसे कोई घंटा बजा रहा हो।' | dim sleeper coach at night, a faint shadow over a tin trunk
+## जो किसी को नहीं दिखा
+uneasy footsteps | रात बारह बजे टीटी आए, टॉर्च लेकर। / '{man}टिकट दिखाइए। और यह सामान सब आपका है?' | ticket checker in a black coat with a torch in a dark train corridor
+uneasy none | '{girl}सब हमारा है, बस यह हरा बक्सा एक कुली बाबा का है।' / '{man}कौन सा हरा बक्सा, बिटिया? यहाँ तो दो अटैचियाँ हैं, बस।' | torch beam on the floor under a berth, two suitcases and a dark empty space
+dread none | टीटी आगे चले गए। बक्सा वहीं था, टॉर्च की रोशनी में भी। / '{small~}दीदी, उनको बक्सा क्यों नहीं दिखा? वो तो इतना बड़ा है।' | [small] pointing at a green tin trunk under a berth, torchlight, scared
+dread train | एक बजे गाड़ी एक छोटे स्टेशन से धीरे-धीरे गुज़री। / '{girl}देख... प्लेटफ़ॉर्म पर। लाल कमीज़। पगड़ी।' | dark small railway station passing outside a train window, fog
+dread none | प्लेटफ़ॉर्म पर वही कुली खड़ा था, हाथ जोड़े, हमारी खिड़की की तरफ़ देखता हुआ। / '{small}पर वो तो दो सौ किलोमीटर पीछे रह गए थे!' | [coolie] standing alone on a foggy dark platform with folded hands, seen from a train
+dread none | अगले स्टेशन पर भी वही। और उसके अगले पर भी। / '{girl~}वो देख रहे हैं कि बक्सा अभी हमारे पास है या नहीं।' | [girl] pressing her face to a train window bars at night, frightened
+dread knock | दो बजे बक्से ने खटखटाया, पर इस बार किसी आवाज़ के साथ। / '{male~}मुन्ना? मुन्ना, सो गया बेटा?' | close up of an old tin trunk latch moving by itself, dim light
+dread none | '{small}दीदी, यह मुझे मुन्ना बोल रहा है! मम्मी भी मुझे मुन्ना बोलती हैं!' / '{girl}चुप! यह तुझे नहीं, किसी और मुन्ना को बुला रहा है।' | [small] sitting up on a berth hugging his knees, monkey cap, terrified
+dread none | मेरा भाई डर से ज़्यादा जिज्ञासा में था। उसने बक्से का कुंडा थोड़ा सा खोल दिया। / अंदर से चमेली के इत्र की ख़ुशबू आई, और किसी खिलौने की खनक। | close up of an old tin trunk opened a finger's width, warm light inside
+dread whisper | '{male~}बंद कर दो, बिटिया। अभी नहीं। मुन्ना के हाथ से खुलेगा।' / मैंने झट से कुंडा बंद कर दिया। | close up of [girl] slamming a trunk latch shut, eyes wide, dim light
+uneasy none | सुबह के चार बजे मैंने मम्मी को सब बता दिया। मम्मी ने बक्से की तरफ़ देखा। / '{mother}कौन सा बक्सा, बेटा? नीचे तो कुछ नहीं है।' | [mother] wrapped in a black shawl looking under a berth, puzzled
+shock knock | ठक। ठक। ठक। | old green tin trunk under a berth in dawn light, nobody beside it
+## तेरहवाँ स्टेशन
+dread horn | पौ फटने से पहले गाड़ी एक सुनसान हॉल्ट पर रुक गई। नक्शे में ऐसा कोई स्टेशन नहीं था। / '{father}यहाँ क्यों रुक गई? यहाँ तो कोई स्टेशन ही नहीं होता।' | empty foggy railway halt at dawn, one dim lamp, no name board
+dread none | डिब्बे का दरवाज़ा अपने आप खुल गया। बक्सा बर्थ के नीचे से सरकने लगा, दरवाज़े की तरफ़। / '{small}दीदी! बक्सा भाग रहा है!' | green tin trunk sliding by itself along a train floor toward an open door
+dread wind | बाहर कोहरे में बहुत सारे लोग खड़े थे, धुँधले, चुपचाप। सबकी नज़र बक्से पर। / '{male~}छोड़ दो। यह यहीं उतरेगा। यहीं सब उतरता है।' | many faint silent people standing in thick fog on an empty platform
+dread heartbeat | मेरा भाई बक्से पर कूद पड़ा। बक्सा उसे भी दरवाज़े तक घसीट ले गया। / '{girl}छोड़ उसे! गिर जाएगा!' | [small] clinging to a tin trunk at an open train door, fog outside
+dread none | तभी कोहरे में से एक लाल कमीज़ वाला हाथ आया और बक्से को अंदर धकेल दिया। / '{man}इसे उतरने मत देना! चंदनपुर! वादा किया है!' | [coolie] pushing a tin trunk back into a train door from the foggy platform
+dread horn | गाड़ी चल पड़ी। कोहरे वाले लोग पीछे छूट गए। कुली वहीं खड़ा रहा। / '{small}दीदी, कुली बाबा के पैर ज़मीन पर नहीं थे।' | [coolie] standing in fog as a train pulls away, his feet lost in mist
+uneasy none | अब पापा और मम्मी को भी बक्सा दिख रहा था। / '{father}यह... यह कब से यहाँ है? मुझे रात भर क्यों नहीं दिखा?' | close up of [father] staring at a green tin trunk, spectacles, dawn light
+uneasy none | '{girl}पापा, वो कुली बाबा इसे किसी मुन्ना तक पहुँचाना चाहते हैं। हवेली गली में।' / '{father}हवेली गली? वह तो दादी के घर के पीछे है।' | [girl] explaining with both hands in a sleeper coach, dawn light
+uneasy train | सात बजे गाड़ी चंदनपुर पहुँची। प्लेटफ़ॉर्म पर कोई बक्सा लेने नहीं आया था। / '{mother}अब क्या करें? किसे दें?' | small town railway platform in morning fog, a family with a tin trunk
+uneasy none | पापा ने बूढ़े स्टेशन मास्टर को बिल्ला नंबर तेरह के बारे में बताया। / '{old_man}तेरह नंबर? रामधन कुली? वह तो 1971 में ही चल बसा।' | old station master with grey hair and spectacles in a small office, shocked
+uneasy none | '{old_man}एक आदमी शहर में काम करता था। बीमार होकर वहीं गुज़र गया। उसका आख़िरी बक्सा घर भेजा जाना था।' / '{old_man}रामधन ने वादा किया था, ख़ुद पहुँचाऊँगा।' | close up of the old station master looking out at the tracks, morning
+shock none | '{old_man}और रामधन फिर कभी नहीं उठा।' | empty old platform in fog, a red turban lying on a bench
+## मुन्ना का बक्सा
+quiet none | हम बक्सा लेकर हवेली गली पहुँचे। एक पुराना घर, नीले दरवाज़े वाला। / '{small}पापा, यहाँ कोई मुन्ना रहता है क्या?' | narrow old town lane with a blue wooden door, morning sun
+quiet knock | '{old_man}किससे मिलना है, बिटिया?' / '{girl}बाबा, आप मुन्ना हो?' | old man with white hair holding a glass of tea at a blue door, morning
+quiet none | '{old_man}मुन्ना? इस नाम से तो मुझे सिर्फ़ मेरे बाबूजी बुलाते थे। चौबीस साल से किसी ने नहीं बुलाया।' / उनकी नज़र हरे बक्से पर पड़ी, और चाय का गिलास हाथ से छूट गया। | close up of the old man staring at a green tin trunk, tea spilling, morning
+quiet none | '{old_man}यह बाबूजी का बक्सा है। इस पर मेरा नाम उन्हीं की लिखावट में है।' / '{old_man}उन्होंने कहा था, दिवाली पर आऊँगा, सब लेकर। फिर वह कभी नहीं आए।' | old man kneeling and touching a tin trunk lid gently, morning light
+quiet bell | उन्होंने काँपते हुए बक्सा खोला। अंदर एक लकड़ी की छोटी रेलगाड़ी थी, एक ऊनी स्वेटर, और एक चिट्ठी। / '{small}रेलगाड़ी! बिल्कुल हमारी वाली जैसी!' | close up of a small wooden toy train and a folded wool sweater inside a tin trunk
+quiet none | सबसे ऊपर एक पुरानी जेब घड़ी थी, जो चौबीस साल बाद भी चल रही थी। टिक, टिक, टिक। / '{girl}बाबा, यही घड़ी रात भर बज रही थी।' | close up of an old pocket watch ticking inside a trunk, morning light
+quiet none | बाबा ने चिट्ठी पढ़ी और रोने लगे। / '{old_man}लिखा है, मुन्ना, तेरे लिए रेलगाड़ी ली है। जब बड़ा होगा, तो इसी में बैठकर मुझसे मिलने आना।' | old man reading a yellowed letter with tears, morning sun on him
+quiet none | '{old_man}मैं साठ साल का हो गया, और आज भी उस रेलगाड़ी का इंतज़ार कर रहा था।' / '{father}बाबा, एक कुली ने यह चौबीस साल संभाल कर रखा था।' | [father] sitting beside an old man on a doorstep, both quiet
+quiet none | '{mother}उसने हमसे पैसे नहीं लिए। बस इतना कहा, वादा किया है।' / '{old_man}रामधन काका। बचपन में मैं रोज़ स्टेशन पर उनका इंतज़ार करता था।' | [mother] holding the old man's hand, kind face, morning
+quiet horn | लौटते हुए हम उसी स्टेशन पर उतरे। सुबह की धुंध में प्लेटफ़ॉर्म के आख़िर में वह खड़ा था। / '{small}दीदी, देख! कुली बाबा! हँस रहे हैं!' | [coolie] smiling at the far end of a misty platform, waving, morning
+quiet train | उसने हाथ हिलाया, पगड़ी ठीक की, और धुंध में चलता चला गया। / '{girl}जाओ बाबा। बक्सा पहुँच गया।' | [coolie] walking away into thick platform mist, his red shirt fading
+uneasy none | घर पहुँचकर मेरे भाई ने अपनी जेब में हाथ डाला। उसमें एक छोटा सा पुराना टिकट था। / '{small}दीदी, यह तो उस लकड़ी की रेलगाड़ी में रखा था। इस पर आज की तारीख़ है, और हमारा डिब्बा।' | close up of a tiny old yellow railway ticket on a wooden table, morning
