@@ -1,0 +1,69 @@
+title: 1994: अमावस की रात बुआ के दरवाज़े पर कौन सी बारात?
+title_en: Bua Ki Baraat
+narrator: male
+thumb: दरवाज़ा मत खोलना
+look: indian boy, 11, sky blue shirt, brown shorts
+look_boy: indian boy age 11 in sky blue shirt and brown shorts
+look_girl: indian girl age 9 in yellow frock with short hair
+look_small: small indian boy age 6 in red shorts and white vest
+look_bua: old indian woman in faded green saree with white hair and kind eyes
+look_father: indian father with moustache in white kurta pyjama
+look_dulha: young man in cream sherwani with a flower veil over his face on a white horse
+thumb_pic: frightened indian boy in sky blue shirt close up on the right at a village window at night, a ghostly wedding procession with lanterns and a white horse in the dark lane behind him
+core: In a 1994 village a silent wedding procession comes from the river for three moonless nights every year and stops at old Kammo bua's door, which she never opens; her groom's boat sank on the way to her wedding in 1956. The children think he has come to take her, but when the lock falls open he only gives her the ring he never could and asks her to stop waiting and live.
+hook: अमावस की रात नदी की तरफ़ से ढोल बजता था, और एक बारात गाँव में आती थी। बावन साल से वह कम्मो बुआ के दरवाज़े पर रुकती थी, और बुआ ने कभी दरवाज़ा नहीं खोला।
+teaser: 23
+## कम्मो बुआ का अचार
+uneasy none | एक बारात हर साल आती थी, पर उसमें कोई साँस नहीं लेता था। / '{girl~}भैया, ढोल बज रहा है, पर बजाने वालों के चेहरे कहाँ हैं?' | dark village lane at night, a line of lanterns and a white horse far away, mist
+quiet none | साल 1994, मई। गर्मी की छुट्टियों में हम दादी के गाँव आए थे। / '{small}भैया, यहाँ तो भैंस भी हमें देख रही है!' | [small] laughing at a buffalo in a sunny village lane, afternoon
+quiet none | गली के आख़िरी घर में कम्मो बुआ रहती थीं, अकेली। पूरे गाँव की बुआ। / '{old_woman}आ गई मेरी बंदर सेना! चलो, आम का अचार चखो।' | [bua] laughing at her doorway holding a jar of mango pickle, afternoon
+quiet none | '{girl}बुआ, आपका अचार दुनिया में सबसे अच्छा है।' / '{old_woman}झूठी! पिछले साल भी यही बोली थी, और दो बरनी खा गई थी।' | [girl] licking her fingers on a charpai, giggling, sunny courtyard
+quiet none | '{boy}बुआ, आपके घर का आईना कपड़े से क्यों ढका है?' / '{old_woman}बूढ़ी हो गई हूँ, बेटा। अपना चेहरा देखकर डर लगता है।' | close up of an old mirror covered with a red cloth on a mud wall
+uneasy none | बुआ हँसीं, पर उन्होंने उस दिन पहली बार कैलेंडर की तरफ़ देखा। / '{old_woman}परसों अमावस है। तुम लोग जल्दी सो जाना।' | close up of [bua] looking at a wall calendar, her smile fading
+uneasy none | उस शाम दादी ने भी वही बात कही। / '{father}अमावस की रात नदी से ढोल सुनाई दे, तो दरवाज़ा मत खोलना। खिड़की से भी मत झाँकना।' | [father] closing a wooden door at dusk, serious face
+uneasy none | '{small}क्यों पापा? ढोल तो शादी में बजता है।' / '{father}बस। गाँव का नियम है। तीन रात, हर साल।' | [small] looking up with big eyes from a charpai, lamp light
+dread none | अमावस की रात आधी रात को नदी की तरफ़ से ढोल की आवाज़ आई। धीमी, भारी। / '{girl~}भैया, उठ। कोई बारात आ रही है।' | dark village at night with no moon, mist rising from a river
+dread footsteps | हमने खिड़की की दरार से झाँका। गली में लालटेनें थीं, लाल वर्दी वाला बैंड, और एक सफ़ेद घोड़ी। / '{small~}उस घोड़ी के पैरों से पानी टपक रहा है।' | ghostly wedding band in old red uniforms with lanterns in a dark lane, seen through a crack
+dread none | घोड़ी पर दूल्हा बैठा था, चेहरे पर फूलों का सेहरा। / बारात गली के आख़िरी घर पर रुक गई। कम्मो बुआ के दरवाज़े पर। | [dulha] on a white horse in a dark village lane, lanterns around, seen from afar
+dread whisper | ढोल बंद हुआ। दूल्हे ने दरवाज़ा तीन बार खटखटाया। / '{old_woman~}चले जाओ। मैं नहीं खोलूँगी।' | close up of an old wooden village door at night, lantern light on it
+## बैंड बाजा
+uneasy none | सुबह बुआ के दरवाज़े पर गीले खुरों के निशान थे, और ताज़े गेंदे के फूल। / '{girl}भैया, ये फूल अभी-अभी तोड़े गए हैं। पर गाँव में तो गेंदा उगता ही नहीं।' | close up of fresh marigold petals and wet hoof prints on a mud doorstep, morning
+uneasy none | '{boy}बुआ, रात को आपके दरवाज़े पर कौन आया था?' / '{old_woman}कोई नहीं। सपना देखा होगा। जाओ, खेलो।' | close up of [bua] with red tired eyes, forcing a smile, morning
+uneasy none | हम गाँव के बूढ़े नाई काका के पास गए। वह सब जानते थे। / '{man}वह कम्मो की बारात है, बेटा। 1956 की।' | old village barber sitting under a tree with his kit, serious face
+uneasy none | '{man}बारात नदी पार से नाव में आ रही थी। रात को तूफ़ान आया।' / '{man}नाव डूब गई। दूल्हा, बैंड, घोड़ी, कोई नहीं पहुँचा।' | old wooden boat on a stormy river at night, lanterns, seen from afar
+uneasy none | '{man}कम्मो सारी रात लाल जोड़े में बैठी रही। उसके बाद उसने कभी शादी नहीं की।' / '{girl}और वह बारात हर साल आती है?' | young bride in a red saree waiting alone by a lamp, faded old memory
+uneasy none | '{man}हर साल, तीन रात। और गाँव में कहते हैं, जो दरवाज़ा खोल दे, वह डोली में बैठ जाती है।' / '{small}डोली में बैठकर कहाँ जाती है?' | [small] holding his sister's frock, scared, under a big tree
+uneasy none | '{man}नदी के उस पार। जहाँ से वह बारात आती है।' / मुझे लगा, बुआ बावन साल से इसीलिए दरवाज़ा बंद रखती हैं। | close up of the old barber's wrinkled face, looking toward the river
+uneasy none | पापा ने सुना तो हँस दिए। / '{father}पास के गाँव का बैंड रात को अभ्यास करता है। बस इतनी सी बात है।' | [father] laughing over a glass of tea on a charpai, evening
+dread none | दूसरी रात फिर ढोल बजा। गोपू नींद में उठा और दरवाज़ा खोलकर बाहर चला गया। / '{small}बैंड! बैंड आ गया! मुझे नाचना है!' | [small] walking sleepily out of a door into a dark lane, lanterns far away
+dread footsteps | '{boy}गोपू नदी की तरफ़ जा रहा है! भाग!' / '{girl}गोपू! रुक! वापस आ!' | [girl] running barefoot down a dark village lane toward the river, mist
+dread heartbeat | शहनाई वाले ने मुड़कर हमें देखा। लालटेन की रोशनी में उसका चेहरा धुँधला था, जैसे पानी के नीचे हो। / '{male~}बारात में आओ, बच्चो। बारात में आओ।' | old band man in a red uniform with a shehnai, his face blurred in lantern light
+dread none | घाट पर एक पुरानी नाव लगी थी। गोपू उस पर पैर रखने ही वाला था। / तभी घोड़ी पर बैठे दूल्हे ने हाथ उठाया, और बैंड रुक गया। | [dulha] raising a hand on a white horse at a misty river ghat, night
+dread none | '{male}यह मेरा बाराती नहीं है। इसे घर ले जाओ।' / मैंने गोपू को खींचकर गोद में उठा लिया। | old wooden boat at a dark river ghat, lanterns reflected in black water
+shock whisper | '{male~}कम्मो से कहना, आख़िरी बार आया हूँ।' | [dulha] turning away on a white horse into river mist, lanterns fading
+## बुआ का संदूक
+uneasy none | सुबह हमने बुआ को सब बता दिया। बुआ बहुत देर चुप रहीं। / '{old_woman}आख़िरी बार? उसने ऐसा कहा?' | close up of [bua] sitting very still on a charpai, morning light
+uneasy none | बुआ ने एक पुराना लकड़ी का संदूक खोला। अंदर एक लाल चुनरी थी, तह की हुई। / '{old_woman}बावन साल से इसे किसी को नहीं दिखाया।' | close up of a folded red bridal veil inside an old wooden box
+uneasy none | '{girl}बुआ, आप दरवाज़ा क्यों नहीं खोलतीं?' / '{old_woman}डरती थी, बिटिया। कि खोला, तो मैं भी चली जाऊँगी।' | [bua] holding a red veil with trembling fingers, lamp light
+uneasy none | '{old_woman}और डरती थी कि कहीं जाना ही न चाहूँ।' / '{old_woman}पर अब थक गई हूँ। कल रात मैं दरवाज़ा खोलूँगी।' | close up of [bua] with tears and a calm face, lamp light
+dread none | '{small}नहीं बुआ! फिर अचार कौन बनाएगा?' / गोपू बुआ से लिपट गया। बुआ हँस भी रही थीं, रो भी रही थीं। | [small] hugging an old woman's waist, crying, lamp light
+dread none | हमने पापा को बताया। पापा अब हँसे नहीं। / '{father}आज रात बुआ के दरवाज़े पर बाहर से ताला लगेगा। बस।' | [father] holding a big iron lock, worried, at dusk
+dread none | '{father}चाबी मेरी जेब में रहेगी। सुबह तक कोई नहीं खोलेगा।' / '{boy}पापा, अगर वो उन्हें लेने नहीं आया तो?' | close up of a big iron lock on an old wooden door, dusk
+dread none | तीसरी रात ढोल पहले से ज़्यादा तेज़ बजा। बारात सीधे बुआ के दरवाज़े पर आई। / '{girl~}भैया, आज बैंड वाले हमारी खिड़की की तरफ़ देख रहे हैं।' | ghostly band with lanterns in a dark lane, all faces turned toward the camera
+dread knock | दूल्हे ने दरवाज़ा खटखटाया। ताला खड़खड़ाया। / '{old_woman}मुझे बाहर निकालो! इस बार मुझे उसे देखना है!' | close up of an iron lock shaking on a wooden door, lantern light
+dread none | मैं खिड़की से कूदकर बाहर निकला। दूल्हे के सामने जाकर खड़ा हो गया। / '{boy}आप बुआ को ले जाने आए हो? नदी के उस पार?' | [boy] standing in a dark lane before a white horse, trembling, lanterns
+dread none | '{male}नहीं, बेटा। मैं तो बस वह देने आया हूँ, जो 1956 में नहीं दे पाया।' / उसने सेहरे के पीछे से एक छोटी सी गीली डिबिया निकाली। | close up of a small wet velvet ring box in lantern light, dark lane
+shock creak | तभी ताला अपने आप खुलकर गिर पड़ा। | iron lock lying open on a mud doorstep, door slowly opening, lantern light
+## आख़िरी फेरा
+quiet none | बुआ बाहर आईं, पुरानी लाल चुनरी ओढ़े। बूढ़ी, काँपती हुई। / '{old_woman}देखो, मैं बूढ़ी हो गई। अब मुझे मत देखो।' | [bua] stepping out of a doorway in an old red veil, lantern light
+quiet none | दूल्हे ने अपना सेहरा उठाया। उसका चेहरा जवान था, मुस्कुराता हुआ। / '{male}कम्मो, तुम आज भी उतनी ही सुंदर हो।' | [dulha] lifting his flower veil, smiling gently, lantern light
+quiet none | '{male}मैंने तुम्हें बावन साल रोक कर रखा। हर साल आया, और तुम हर साल रुकी रहीं।' / '{old_woman}तुमने आने का वादा किया था।' | close up of [bua] crying and smiling, red veil, lantern light
+quiet none | '{male}आ गया। अब तुम मुझसे एक वादा करो।' / '{male}दरवाज़ा खुला रखना, कम्मो। जीना। मेरा इंतज़ार अब मत करना।' | [dulha] holding out a small ring box from a white horse, warm lantern light
+quiet bell | बुआ ने अँगूठी पहन ली। चाँदी की, पानी से अब भी गीली। / '{girl}बुआ, यह तो आपकी उँगली में बिल्कुल फ़िट है!' | close up of an old silver ring with a tiny red stone, wet, lantern light
+quiet none | तभी बैंड ने ख़ुशी की धुन छेड़ दी। ढोल, शहनाई, सब। / '{male}आओ बच्चो! बारात में नाचोगे नहीं?' | ghostly wedding band playing happily in a dark lane, lanterns swinging
+quiet none | '{girl}भैया, चल! बुआ ताली बजा रही हैं!' / '{small}भैया, देख! मैं घोड़ी के साथ नाच रहा हूँ!' | [small] dancing happily beside a white horse in a lantern lit lane
+quiet none | पौ फटने लगी। बारात धीरे-धीरे नदी की धुंध में चली गई। / '{old_woman}जाओ। इस बार तुम्हें रोकूँगी नहीं।' | wedding procession walking into thick river mist at dawn, lanterns fading
+quiet none | उस दिन के बाद बुआ का दरवाज़ा सारा दिन खुला रहता था। / '{old_woman}आओ, आओ, सब आओ! नया अचार डाला है!' | [bua] laughing at an open door with a big jar of pickle, sunny day
+quiet none | बुआ ने आईने से कपड़ा भी हटा दिया। / '{old_woman}देख तो, बुढ़िया अब भी इतनी बुरी नहीं लगती।' | close up of [bua] looking at herself in an old mirror, smiling, sunlight
+uneasy none | अगले साल हम फिर गाँव गए। अमावस की रात कोई ढोल नहीं बजा। / '{boy}बुआ, इस बार बारात नहीं आई।' | [boy] sitting at a village window at night, looking out at a quiet lane
+uneasy none | पर सुबह बुआ के दरवाज़े पर ताज़े गेंदे की एक माला टँगी थी, गीली। / '{old_woman}वह नहीं आया। बस इतना बता गया कि उसे याद है।' | close up of a fresh wet marigold garland hanging on an old wooden door, morning

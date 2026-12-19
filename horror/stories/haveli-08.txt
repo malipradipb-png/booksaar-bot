@@ -1,0 +1,71 @@
+title: 1991: बिजली जाते ही लुका-छिपी में पाँचवीं बच्ची कौन?
+title_en: Bijli Gayi, Khel Shuru
+narrator: male
+thumb: वो भी छिपी थी
+look: indian boy, 11, blue shirt, grey shorts
+look_boy: indian boy age 11 in blue shirt and grey shorts
+look_girl: indian girl age 10 in pink frock with two plaits
+look_small: small indian boy age 6 in green t-shirt
+look_nani: old grandmother in white saree with grey hair bun and round glasses
+look_mother: indian mother in orange salwar suit
+look_munni: indian girl age 9 in old orange ghaghra with long braid and silver anklets
+thumb_pic: frightened indian boy in blue shirt close up on the right in a dark haveli corridor, a small girl in an old orange ghaghra peeping from a hidden door behind him, lantern light
+core: In 1991 cousins playing hide-and-seek at Nani's haveli during power cuts get an extra player, a girl in old clothes who shows them hiding places behind a wall that open into the same haveli in 1945. Little Pinku is stuck there when the light returns; the girl hides him in her trunk overnight. She is Nani at nine, who spent her life believing the haveli's "ghost children" were spirits; they were her grandchildren.
+hook: नानी की हवेली में बिजली जाते ही हम लुका-छिपी खेलते थे। हम तीन थे, पर हर बार अँधेरे में कोई चौथा भी छिपा होता था, जिसके पैरों में पायल बजती थी।
+teaser: 32
+## नानी की हवेली, जून 1991
+uneasy none | हम तीन छिपे थे, पर अँधेरे में चार बच्चे पकड़े गए। / '{girl}मैंने चार को छुआ, चिंटू! चार! और एक के पैरों में पायल थी।' | dark haveli courtyard at night, four small shadows on a wall, one lantern on the floor
+quiet none | साल 1991, जून। गर्मी की छुट्टियाँ, नानी की पुरानी हवेली। / '{small}नानी! नानी! हम आ गए!' | [small] running into a sunny haveli courtyard with a small bag, laughing
+quiet none | '{old_woman}आ गए मेरे बंदर! चिंटू कितना लंबा हो गया।' / '{boy}नानी, मैं अब ग्यारह का हूँ। मुझे चिंटू मत बोलो।' | [nani] smiling at a haveli doorway with open arms, afternoon
+quiet none | मौसी की बेटी गुड्डी पहले से वहाँ थी। वह हर खेल में जीतती थी। / '{girl}इस बार लुका-छिपी में भी मैं ही जीतूँगी, देख लेना।' | [girl] grinning with hands on hips on a haveli balcony, afternoon
+quiet none | '{mother}खेलो, पर ऊपर वाले कमरों में मत जाना। वहाँ की छत कमज़ोर है।' / '{small}और नानी का बड़ा संदूक भी नहीं खोलना, है ना मम्मी?' | [mother] wagging a finger with a smile in a haveli kitchen
+quiet none | '{old_woman}उस संदूक में मेरा बचपन बंद है, पिंकू। उसे मत छेड़ना।' / नानी हँसीं, पर उनकी नज़र एक पल को ऊपर वाले कमरे पर रुक गई। | close up of an old iron trunk with a brass lock in a dim haveli room
+uneasy none | रात नौ बजे बिजली चली गई। पूरी हवेली अँधेरे में डूब गई। / '{girl}वाह! अब असली लुका-छिपी होगी। चिंटू, पहले तू ढूँढेगा।' | [girl] holding a lantern in a dark haveli courtyard, excited
+uneasy none | '{girl}पचास तक गिनना, चिंटू, और झाँकना मत!' / '{boy}अड़तालीस, उनचास, पचास! आ रहा हूँ!' | [boy] counting with his face against a stone pillar, lantern light
+uneasy footsteps | '{boy}गुड्डी परदे के पीछे! और पिंकू... चारपाई के नीचे!' / '{small}भैया, मुझे सबसे पहले क्यों ढूँढा? मैं तो बहुत अच्छा छिपा था!' | [small] crawling out from under a charpai, pouting, lantern light
+uneasy none | फिर गुड्डी ने गिना, और हम दोनों छिप गए। मैं सीढ़ियों के नीचे बैठ गया। / अँधेरे में मेरे बगल में कोई और भी आकर बैठ गया। छन से पायल बजी। | dark space under an old haveli staircase, two small shadows side by side
+dread none | '{girl}मिल गया चिंटू! और यह कौन है तेरे साथ?' / गुड्डी ने लालटेन उठाई। सीढ़ियों के नीचे सिर्फ़ मैं था। | [girl] raising a lantern toward a dark staircase, puzzled
+dread none | '{girl}अरे, बिजली आ गई! पर हम तो तीन ही हैं।' / '{small}भैया, फ़र्श पर किसके पैरों के निशान हैं? हम सबने तो चप्पल पहनी है।' | close up of small wet bare footprints on a haveli floor, bulb light
+## पाँचवीं बच्ची
+uneasy none | सुबह आँगन में एक छोटा सा चाँदी का घुँघरू पड़ा मिला। / '{girl}यह किसी पायल का है। पर इस घर में तो कोई पायल पहनता ही नहीं।' | close up of a tiny silver anklet bell on a stone floor, morning sun
+uneasy none | मैंने नानी को घुँघरू दिखाया। नानी के हाथ से चाय का गिलास छूट गया। / '{old_woman}कहाँ मिला? ...कुछ नहीं, बेटा। पुराना घर है, कुछ भी मिल जाता है।' | close up of [nani] staring, a fallen glass of tea beside her
+uneasy none | '{small}भैया, बिजली गई! ठीक नौ बजे! चलो खेलें!' / '{boy}पचास! आ रहा हूँ!' | [boy] turning from a pillar in a dark haveli courtyard, lantern light
+dread none | ऊपर वाले बरामदे में लालटेन की रोशनी में एक बच्ची खड़ी थी। / पुराना नारंगी घाघरा, लंबी चोटी, नंगे पैर, पैरों में पायल। | [munni] standing in a dark upper haveli corridor, smiling, lantern light
+dread none | '{child}तुम लोग नए हो? मेरा नाम मुन्नी है। मैं भी खेलूँ?' / '{girl~}चिंटू, यह ऊपर कैसे पहुँची? सीढ़ी तो हमारे सामने है।' | close up of [munni] with big curious eyes, warm lantern light
+uneasy none | '{small}हाँ, खेलो! पर तुम्हें छिपना आता है?' / '{child}मुझे इस हवेली की सबसे अच्छी जगह पता है। चलो, दिखाती हूँ।' | [small] laughing and pointing at the dark upper corridor
+dread creak | मुन्नी ने ऊपर वाले कमरे की दीवार पर हाथ रखा। दीवार में एक छोटा दरवाज़ा खुल गया। / '{boy}यह दरवाज़ा तो सुबह यहाँ नहीं था!' | small hidden door opening in an old haveli wall, warm light spilling out
+dread none | '{child}बस एक बात। बिजली आने से पहले लौट आना।' / '{child}नहीं तो उधर ही रह जाओगे, और कोई ढूँढ नहीं पाएगा।' | close up of [munni] serious, half in shadow beside a hidden door
+dread footsteps | पिंकू उसके पीछे भाग गया। हम उसके पीछे दरवाज़े से अंदर गए। / और उधर वही हवेली थी, पर बिल्कुल नई। ताज़ा रंग, जलते दीये, ग्रामोफ़ोन पर गाना। | bright new haveli corridor with oil lamps and fresh paint, an old gramophone playing
+dread none | दीवार पर एक कैलेंडर टँगा था। साल 1945। / '{girl~}चिंटू, यह... यह तो हमारी ही हवेली है। पर कितनी पुरानी।' | [girl] staring at an old wall calendar in a bright haveli corridor, amazed
+dread footsteps | तभी नीचे से एक नौकर लालटेन लेकर आया और हमें देखकर चीख पड़ा। / '{man}भूत! बच्चों के भूत! मालकिन, ऊपर भूत हैं!' | old servant with a lantern on a staircase, shouting in fear
+dread heartbeat | हम पिंकू को खींचकर छोटे दरवाज़े की तरफ़ भागे। पीछे बल्ब टिमटिमाने लगा। / '{child~}जल्दी! बिजली आ रही है!' | [boy] running toward a small glowing door, the light flickering
+shock none | दरवाज़ा पीछे बंद हुआ, और बिजली आ गई। | haveli wall with no door, a bare bulb shining, silence
+## जो लौटा नहीं
+uneasy none | '{girl}चिंटू, यहाँ तो ठोस दीवार है। कोई दरवाज़ा नहीं।' / '{small}भैया, उधर वाली हवेली में मिठाई की ख़ुशबू आ रही थी।' | [small] knocking on an old haveli wall, curious, morning
+uneasy none | '{girl}मुझे पता है। मुन्नी गाँव की कोई बच्ची है, हमें डराने आती है।' / '{boy}और वह दरवाज़ा? और 1945?' | [girl] arguing with folded arms in a sunny courtyard
+uneasy none | '{girl}चलो, रसोइया काका से पूछते हैं। शायद उनकी बेटी है।' / '{man}मेरी कोई बेटी नहीं है, बिटिया। और इस हवेली में कोई मुन्नी नहीं रहती।' | old cook stirring a big pot in a haveli kitchen, shaking his head
+uneasy none | '{mother}ऊपर वाला कमरा? वह तो नानी के बचपन से बंद है। चाबी भी किसी को नहीं पता।' / '{boy}मम्मी, नानी का बचपन कब था?' | [mother] drying dishes, looking at the boy, curious
+uneasy none | '{mother}पैंतालीस-छियालीस में नानी तुम्हारी उम्र की थीं।' / मैंने गुड्डी की तरफ़ देखा। उसका चेहरा सफ़ेद पड़ गया था। | close up of [girl] pale and frightened, kitchen doorway
+dread none | उस रात बिजली गई तो हमने तय किया, कोई नहीं खेलेगा। / पर आधी रात को मेरी नींद खुली। पिंकू का बिस्तर ख़ाली था। | empty small bed with a crumpled sheet in a dark haveli room
+dread whisper | ऊपर से पायल की आवाज़ आई, और पिंकू की हँसी। / '{small~}मुन्नी दीदी, इस बार मुझे कोई नहीं ढूँढ पाएगा!' | dark haveli staircase going up, faint warm light at the top
+dread heartbeat | '{boy}पिंकू! रुक जा! लौट आ!' / तभी बिजली आ गई। बरामदा ख़ाली था, दीवार पर कोई दरवाज़ा नहीं। | [boy] standing alone in a bright empty upper corridor, terrified
+dread none | पूरी रात सबने हवेली छानी। पिंकू कहीं नहीं मिला। / '{mother}पिंकू! पिंकू! बेटा, कहाँ हो तुम?' | [mother] searching a dark courtyard with a torch, crying
+dread none | दीवार के पास पिंकू की एक हरी चप्पल पड़ी थी। / '{girl~}चिंटू, वह उधर रह गया। 1945 में।' | close up of a small green rubber slipper beside an old haveli wall, torchlight
+uneasy none | मैंने नानी को सब बता दिया। मुन्नी, दरवाज़ा, 1945। / '{old_woman}तुमने उसे मुन्नी कहा? ठीक-ठीक बताओ, वह कैसी दिखती थी?' | close up of [nani] gripping a walking stick, shocked, lamp light
+uneasy none | '{boy}नारंगी घाघरा, लंबी चोटी, पैरों में पायल।' / नानी बहुत देर चुप रहीं। फिर धीरे से उठीं। | [nani] slowly standing up in a dim room, her face hidden
+shock whisper | '{small~}मम्मी! मम्मी, मुझे घर जाना है!' | old haveli wall at night, faint crying behind it, nobody in sight
+## नानी का संदूक
+dread none | '{old_woman}बिजली मैं ख़ुद बंद करूँगी। तुम दोनों जाओ, और उसे ले आओ।' / नानी ने मेन स्विच नीचे कर दिया। | [nani] pulling down an old electric main switch in the dark, determined
+dread creak | '{girl~}चिंटू, देख! दरवाज़ा फिर आ गया।' / उधर रात थी, 1945 की रात। सारी हवेली सो रही थी। | [boy] stepping through a small door into a dark old haveli at night
+dread whisper | एक कमरे से किसी बच्ची की धीमी आवाज़ आई। / '{child~}चुप हो जा, बुद्धू। रोएगा तो नौकर सुन लेंगे।' | dim old bedroom with a big iron trunk and a small oil lamp, night
+uneasy none | कमरे में मुन्नी बैठी थी, और उसका बड़ा लोहे का संदूक खुला था। / अंदर, रज़ाइयों के बीच, पिंकू सो रहा था। | close up of a small boy asleep inside an open iron trunk among quilts, lamp light
+uneasy none | '{child}यह सारी रात रोता रहा। मैंने इसे छिपा दिया, और अपना लड्डू भी दे दिया।' / '{girl}मुन्नी, तुमने इसे बचा लिया।' | [munni] sitting beside an open trunk, proud and sleepy, oil lamp
+quiet none | '{boy~}पिंकू, उठ। घर चल।' / '{small}भैया! मुन्नी दीदी बहुत अच्छी है। पर इनकी मम्मी मुझे भूत बोलती हैं।' | [small] waking up sleepy in an old bedroom, smiling, lamp light
+quiet none | '{child}तुम लोग कल फिर आओगे?' / '{boy}नहीं मुन्नी। हम बहुत दूर से आए हैं। बहुत, बहुत दूर से।' | close up of [munni] sad, holding the edge of the trunk, lamp light
+quiet none | मुन्नी ने अपनी पायल का एक घुँघरू तोड़कर गुड्डी को दे दिया। / '{child}तो इसे रख लो। ताकि मैं तुम्हें पहचान लूँ।' | close up of a tiny silver anklet bell on an open palm in lamp light
+dread heartbeat | तभी दूर से बल्ब के जलने की भनभनाहट आई। / '{girl}चिंटू, भाग! नानी स्विच ऊपर कर रही हैं!' | [girl] running down a dark corridor toward a small glowing door
+quiet none | हम दरवाज़े से निकले, और बिजली आ गई। मेन स्विच के पास नानी खड़ी थीं, रोती हुई। / '{old_woman}मिल गया? मेरा पिंकू मिल गया?' | [nani] crying with joy by an old main switch, bulb light
+quiet none | '{girl}नानी, एक बच्ची ने इसे अपने संदूक में छिपा रखा था।' / '{old_woman}मुन्नी ने। मुन्नी मैं थी, बेटा।' | close up of [nani] smiling through tears, bulb light
+quiet none | '{old_woman}1945 में कुछ रातें हवेली में तीन अजीब बच्चे आते थे। सब उन्हें भूत कहते थे।' / '{old_woman}एक रात एक छोटा भूत रोता हुआ आया, और मैंने उसे संदूक में छिपा लिया।' | [nani] sitting on a bed telling a story to children, lamp light
+quiet none | नानी ने अपना बड़ा संदूक खोला। सबसे नीचे एक पुरानी पायल थी, जिसका एक घुँघरू कम था। / '{old_woman}सारी ज़िंदगी सोचा, वो भूत कौन थे। मेरे ही बच्चों के बच्चे थे।' | close up of an old silver anklet with one bell missing inside an open trunk
+uneasy none | सुबह पिंकू की जेब में आधा लड्डू मिला, अब भी गरम। / '{old_woman}यह लड्डू... यह मेरी माँ के हाथ का है।' | close up of half a round sweet laddoo on an old wooden table, morning light
