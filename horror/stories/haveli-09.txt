@@ -1,0 +1,66 @@
+title: 1992 का सूखा: हवेली के बंद कमरे में रोज़ बारिश क्यों?
+title_en: Champa Ka Kamra
+narrator: male
+thumb: खिड़की मत खोलना
+look: indian boy, 12, maroon t-shirt, khaki shorts
+look_boy: indian boy age 12 in maroon t-shirt and khaki shorts
+look_girl: indian girl age 10 in sky blue frock with a ponytail
+look_small: small indian boy age 6 in yellow vest and blue shorts
+look_dadi: old grandmother in maroon saree with white hair and spectacles
+look_father: indian father with moustache in a white banyan and lungi
+look_champa: young woman in a wet green saree with jasmine flowers in her long hair
+thumb_pic: frightened indian boy in maroon t-shirt close up on the right peeping through a keyhole in a dark haveli, rain falling inside a locked room behind the door, a woman in green at the window
+core: In the drought of 1992 it rains every night inside one locked room of Dadi's haveli. It belonged to Dadi's elder sister Champa, who loved rain and was married off to a desert town in a dry year; she died there and wrote that she was sending the rain home. Her grieving mother nailed the window shut, so for thirty-five years the rain stayed inside the room while the village went dry; when Dadi opens it, the rain goes out to the fields.
+hook: 1992 की गर्मी में गाँव का तालाब सूख चुका था, कुएँ ख़ाली थे। फिर भी दादी की हवेली के एक बंद कमरे में हर रात बारिश होती थी, और दरवाज़े के नीचे से काग़ज़ की नाव तैरकर बाहर आती थी।
+teaser: 30
+## सूखी गर्मी, जून 1992
+uneasy rain | हवेली के एक बंद कमरे में हर रात बारिश होती थी, छत के नीचे। / '{small~}भैया, दरवाज़े के नीचे से पानी आ रहा है। और एक काग़ज़ की नाव।' | water seeping under an old locked haveli door at night, a small paper boat floating out
+quiet none | साल 1992, जून। तीन साल से बारिश नहीं हुई थी। दादी के गाँव का तालाब फट चुका था। / '{girl}भैया, देख, तालाब में मछली की जगह दरारें हैं।' | [girl] standing at the edge of a dry cracked village pond, hot afternoon
+quiet none | '{old_woman}आ गए मेरे बच्चे! पानी की एक-एक बूँद बचाना, समझे? टैंकर दो दिन में एक बार आता है।' / '{small}दादी, तो मैं नहाऊँगा भी नहीं? वाह!' | [dadi] laughing and pinching a small boy's cheek in a haveli courtyard
+quiet none | '{father}पूरा गाँव प्यासा है। लोग खेत छोड़कर शहर जा रहे हैं।' / '{boy}पापा, बादल आते क्यों नहीं?' | [father] looking up at an empty white hot sky from a haveli roof
+quiet none | ऊपर की मंज़िल पर एक कमरा था, जिस पर पुराना पीतल का ताला लगा था। / '{girl}दादी, उस कमरे में क्या है?' | old locked wooden door with a big brass lock in a haveli corridor
+uneasy none | '{old_woman}चंपा का कमरा है। उसे कभी मत खोलना। और उसकी खिड़की की तरफ़ तो देखना भी मत।' / दादी ने बात बदल दी, पर उनकी आवाज़ काँप रही थी। | close up of [dadi] turning away, hand on the wall, worried
+uneasy none | रात को बिजली चली गई। इतनी गर्मी थी कि नींद नहीं आ रही थी। / '{small}भैया, पंखा भी गया। मैं पिघल जाऊँगा।' | [small] lying sweaty on a mat in a dark haveli room, fanning himself
+dread rain | तभी ऊपर से बारिश की आवाज़ आई। टप, टप, फिर झमाझम। / '{girl}बारिश! भैया, बारिश हो रही है!' | [girl] sitting up in bed in the dark, listening, eyes wide
+dread none | हम आँगन में भागे। आसमान में तारे थे। एक भी बादल नहीं। / '{boy}बाहर तो सूखा है। आवाज़ ऊपर से आ रही है। चंपा के कमरे से।' | dry moonlit haveli courtyard under a clear starry sky, night
+dread rain | हम चुपके से ऊपर गए। बंद दरवाज़े के पीछे सचमुच बारिश हो रही थी। / '{small~}भैया, दरवाज़े के नीचे से पानी आ रहा है। ठंडा पानी।' | close up of cool water spreading under a locked door onto a stone floor
+dread none | पानी के साथ एक काग़ज़ की नाव तैरकर बाहर आई। / '{girl~}यह नाव किसने बनाई? अंदर तो कोई रहता ही नहीं।' | close up of a small paper boat on a wet stone floor, moonlight
+shock whisper | अंदर कोई धीरे से हँसा। | dark locked haveli door with water under it, moonlight
+## चंपा का कमरा
+uneasy none | सुबह फ़र्श सूखा था। पर वह नाव मेरी जेब में थी, अब भी गीली। / '{girl}भैया, इस पर कुछ लिखा है। बहुत पुरानी लिखावट।' | close up of a damp paper boat with faded old ink, morning light
+uneasy none | मैंने चाबी के छेद से अंदर झाँका। अंदर दीवारों पर काई थी, फ़र्श पर पानी, और कोने में एक झूला। / '{boy~}गुड़िया, अंदर तो सावन चल रहा है। सब हरा है।' | green mossy old room with puddles and a swing, seen through a keyhole
+uneasy none | '{old_woman}वहाँ से हटो! मैंने मना किया था ना!' / दादी पीछे खड़ी थीं। मैंने उन्हें पहली बार इतने ग़ुस्से में देखा। | [dadi] standing angry at the end of a haveli corridor, morning light
+uneasy none | फिर दादी सीढ़ी पर बैठ गईं, और उनका ग़ुस्सा आँसुओं में बदल गया। / '{old_woman}चंपा मेरी बड़ी बहन थी। उसे बारिश से बहुत प्यार था।' | [dadi] sitting on a staircase wiping her eyes with her saree, morning
+uneasy none | '{old_woman}पहली बूँद गिरती, तो वह छत पर नाचने लगती। काग़ज़ की नावें बनाकर पूरे आँगन में तैराती।' / '{girl}बिल्कुल वैसी नाव, जैसी रात को आई?' | [champa] dancing barefoot in the rain on a haveli roof, joyful, faded memory
+uneasy none | '{old_woman}1957 में भी ऐसा ही सूखा पड़ा था। उसी साल उसकी शादी रेगिस्तान के एक शहर में कर दी गई।' / '{old_woman}वह हर चिट्ठी में लिखती थी, यहाँ बारिश नहीं होती, छोटी।' | close up of old letters tied with a faded red thread, dim light
+uneasy none | '{boy}फिर क्या हुआ, दादी?' / '{old_woman}वहीं बीमार पड़ी, और लौटी नहीं। आख़िरी चिट्ठी में लिखा था, मैं बारिश घर भेज रही हूँ।' | close up of [dadi] with tears behind her spectacles, morning
+uneasy none | '{old_woman}उसी रात से उसके कमरे में बारिश होने लगी। माँ यह देख नहीं पाईं।' / '{old_woman}उन्होंने दरवाज़े पर ताला डाला, और खिड़की कीलों से बंद करवा दी।' | old haveli window nailed shut with wooden planks, dusty light
+uneasy none | पापा ने सुना तो बोले, ऊपर की पानी की टंकी से रिसाव होता होगा। / '{father}पुराना घर है। पाइप फटा होगा। बस।' | [father] tapping an old water pipe on a haveli wall, sure of himself
+dread none | हम छत पर टंकी देखने गए। टंकी बिल्कुल सूखी थी, अंदर धूल जमी थी। / '{girl}पापा, इसमें तो एक बूँद भी नहीं। तो वह पानी कहाँ से आता है?' | [girl] looking into a dry dusty water tank on a sunny rooftop
+dread none | उस रात फिर बारिश की आवाज़ आई। इस बार साथ में कोई गा भी रहा था, धीरे-धीरे। / '{small~}भैया, कोई बुला रहा है। आओ, नाव चलाएँ।' | [small] standing at a dark staircase, looking up, sleepy and curious
+shock rain | '{female~}छोटी? छोटी, तू आई?' | old locked door in a dark corridor, water and moonlight under it
+## कमरे के अंदर
+dread none | अगली रात बंटी बिस्तर पर नहीं था। / '{girl}भैया! ऊपर का रोशनदान टूटा है। बंटी उसमें से अंदर चला गया!' | broken small ventilator window high above a locked haveli door, night
+dread rain | अंदर से बंटी की आवाज़ आई, डरी हुई। / '{small}भैया! पानी बढ़ रहा है! घुटनों तक आ गया!' | close up of water pouring faster under a locked door, torchlight
+dread none | '{father}चाबी! चाबी कहाँ है माँ?' / '{old_woman}पैंतीस साल से किसी ने उस ताले को हाथ नहीं लगाया।' | [father] pulling hard at a brass lock with a torch in his mouth, night
+dread none | मुझे याद आया, दादी के संदूक में चिट्ठियों के साथ एक चाबी बँधी थी। / '{boy}गुड़िया, संदूक! लाल धागे वाली चिट्ठियाँ!' | close up of an old brass key tied with red thread among old letters
+dread creak | ताला खुला। दरवाज़ा खुलते ही ठंडी, गीली हवा का झोंका आया। / '{girl}भैया... अंदर सचमुच बादल है। छत के नीचे।' | small dark rain cloud under a haveli ceiling, rain pouring into a room
+dread rain | कमरे में कमर तक पानी था। खिड़की के पास एक औरत खड़ी थी, हरी साड़ी में, भीगी हुई। / उसने बंटी को गोद में उठा रखा था, पानी से ऊपर। | [champa] standing by a nailed window in waist deep water, holding a small boy up
+dread none | '{female}डरो मत। मैं इसे डूबने नहीं दूँगी।' / '{female}मैं तो बस इंतज़ार कर रही थी कि कोई यह खिड़की खोले।' | close up of [champa] with gentle sad eyes, rain on her face, torchlight
+dread none | '{boy}आप... चंपा दादी हो?' / '{female}पैंतीस साल से बारिश लिए खड़ी हूँ। घर तक भेजी थी, पर किसी ने खिड़की नहीं खोली।' | close up of a nailed window streaming with water from the inside
+dread none | '{female}बाहर मेरा गाँव प्यासा है। और मैं यहाँ बंद हूँ, अपने ही बादल के साथ।' / '{girl}पर दादी कहती हैं, खिड़की खोलना मना है।' | [girl] standing in water in a rainy room, holding a torch, frightened
+uneasy none | '{female}वह नियम मेरी माँ का था। अपने आँसू छिपाने के लिए।' / '{female}अब बस वही इसे तोड़ सकती है, जिसने कीलें ठोकी थीं।' | [champa] looking toward the open door, rain falling around her
+shock none | '{old_woman}दीदी?' | [dadi] standing in a dark doorway with a lantern, shocked, rain inside
+## खिड़की
+quiet none | दादी पानी में उतर गईं, और अपनी बहन के सामने जाकर खड़ी हो गईं। / '{old_woman}वो कीलें मैंने ठोकी थीं, दीदी। माँ के कहने पर। मैं चौदह साल की थी।' | close up of [dadi] crying in a rainy room, lantern light on her face
+quiet none | '{female}मुझे पता है, छोटी। मैं नाराज़ नहीं हूँ।' / '{female}अब खोल दे। बहुत हो गया।' | [champa] smiling gently with rain on her face, lantern light
+quiet creak | दादी ने और पापा ने मिलकर लकड़ी के तख़्ते उखाड़े। खिड़की चरमराकर खुल गई। / '{small}दादी! देखो! बादल बाहर जा रहा है!' | old haveli window bursting open, a rain cloud flowing out into the night
+quiet thunder | कमरे का सारा पानी, सारी बारिश, खिड़की से बाहर आसमान में उड़ गई। / और ऊपर, गाँव के ऊपर, तीन साल बाद बादल गरजा। | dark rain clouds gathering fast over a dry village at night, lightning
+quiet rain | फिर बारिश हुई। पूरे गाँव पर, खेतों पर, सूखे तालाब पर। / '{girl}बारिश! पूरे गाँव में बारिश!' | heavy rain falling on a dry cracked village pond at night, lightning
+quiet none | लोग घरों से निकलकर गलियों में नाचने लगे। बूढ़े, बच्चे, सब। / '{father}माँ, तीन साल बाद! तीन साल बाद!' | villagers dancing in the rain in a muddy lane at night, joyful
+quiet rain | चंपा दादी खिड़की पर खड़ी मुस्कुरा रही थीं। / '{female}चल, छोटी। एक बार। पहले की तरह।' | [champa] standing at an open window laughing as rain falls outside
+quiet rain | और दादी, सत्तर साल की दादी, छत पर बारिश में नाचीं। / '{old_woman}दीदी! देख, मुझे अब भी याद है!' | [dadi] dancing in the rain on a haveli roof at night, laughing
+quiet none | '{small}भैया, चंपा दादी कहाँ गईं? खिड़की पर तो कोई नहीं।' / '{old_woman}बारिश में, बेटा। जहाँ वो हमेशा जाना चाहती थी।' | empty open window with rain falling outside, jasmine flowers on the sill
+quiet none | सुबह कमरा सूखा था। धूप अंदर आ रही थी। झूला हल्के-हल्के हिल रहा था। / '{girl}दादी, पैंतीस साल बाद इस कमरे में धूप आई है।' | sunlit old haveli room with an open window and a gently moving swing
+quiet none | उस गर्मी तालाब भर गया। गाँव वाले खेतों में लौट आए। / '{father}लोग कहते हैं, ऐसी बारिश सौ साल में नहीं हुई।' | full green village pond with children playing at its edge, morning
+uneasy rain | अब हर साल मानसून की पहली बूँद पूरे गाँव में सबसे पहले दादी की उसी खिड़की पर गिरती है। / '{small}दादी, देखो! खिड़की पर फिर एक काग़ज़ की नाव रखी है। गीली।' | close up of a wet paper boat on an old haveli window sill in the first rain

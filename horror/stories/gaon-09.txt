@@ -1,0 +1,65 @@
+title: 1993: गाँव के बंद स्कूल में रात 12 बजे किसकी हाज़िरी?
+title_en: Raat Ki Haaziri
+narrator: male
+thumb: हाज़िर बोलो
+look: indian boy, 11, checked brown shirt, navy shorts
+look_boy: indian boy age 11 in checked brown shirt and navy shorts
+look_girl: indian girl age 9 in red frock with two plaits
+look_small: small indian boy age 6 in orange t-shirt
+look_father: indian father with thin moustache in a cream kurta and spectacles
+look_masterji: old village teacher in white dhoti, black coat, round glasses, holding a cane
+thumb_pic: frightened indian boy in checked brown shirt close up on the right at a broken village school window at night, an old teacher with round glasses at a lantern lit desk inside behind him
+core: In a 1993 village an old school closed since 1980 rings its bell at midnight, and the voice of the dead headmaster calls the roll; every night one name gets no answer: the children's father, who left school at ten to plough for his sick father. The teacher keeps the youngest child after school until the father comes; he finally answers present, and learns the books he used to find on the field ridge as a boy were left there by the teacher.
+hook: गाँव का पुराना स्कूल तेरह साल से बंद था। फिर भी हर रात बारह बजे उसकी घंटी बजती थी, और अंदर कोई हाज़िरी लेता था। हर रात एक ही नाम पर कोई जवाब नहीं देता था: हमारे पापा का नाम।
+teaser: 22
+## पुराना स्कूल, मई 1993
+uneasy bell | गाँव के बंद स्कूल में हर रात हाज़िरी लगती थी, आधी रात को। / '{old_man~}सुरेश कुमार? ...सुरेश आज भी नहीं आया।' | old closed village school at night, one window glowing with lantern light
+quiet none | साल 1993, मई। छुट्टियों में हम पापा के साथ दादी के गाँव आए थे। / '{small}दादी! आपके गाँव में तो आम ही आम हैं!' | [small] running under mango trees in a sunny village, laughing
+quiet none | रास्ते में एक पुराना स्कूल पड़ा। टूटी खिड़कियाँ, जंग लगा घंटा। / '{father}यहीं पढ़ता था मैं। चौथी तक।' | [father] standing before an old village school with broken windows, smiling
+quiet none | '{girl}बस चौथी तक? फिर आप इतना सब कैसे जानते हो, पापा?' / '{father}खेत की मेंड़ पर किताबें मिल जाती थीं। पता नहीं कौन छोड़ जाता था। मैंने वहीं से पढ़ा।' | old school books lying on a field ridge in morning light, faded memory
+quiet none | '{boy}किताबें अपने आप? पापा, आप फिर कहानी बना रहे हो।' / '{father}सच कह रहा हूँ। हर हफ़्ते एक नई किताब। अगली कक्षा की।' | [father] laughing and ruffling a boy's hair on a village path
+uneasy none | '{old_woman}वह स्कूल 1980 से बंद है। बड़े मास्टरजी के जाने के बाद।' / '{old_woman}रात को उधर मत जाना। बस।' | old grandmother sitting on a charpai with a hand fan, serious
+uneasy bell | आधी रात को घंटे की आवाज़ आई। टन... टन... टन। / '{girl~}भैया, स्कूल का घंटा! पर वह तो जंग खा चुका है।' | rusty old school bell hanging on a post, swinging alone, moonlight
+dread footsteps | हम तीनों चुपके से स्कूल तक गए। एक खिड़की में लालटेन की रोशनी थी। / '{small~}भैया, अंदर कोई पढ़ा रहा है।' | [small] hiding behind a tree near a glowing school window, night
+dread whisper | '{old_man~}रामदीन?' / '{child~}हाज़िर, मास्टरजी।' | dusty classroom with empty benches in lantern light, no one visible
+dread none | '{girl~}भैया, बेंचें तो ख़ाली हैं। फिर हाज़िर कौन बोल रहा है?' / नाम पर नाम पुकारे गए, और हर नाम पर एक हाज़िर। | [girl] peeping through a broken school window at night, frightened
+dread none | '{old_man~}सुरेश कुमार, पुत्र रामलाल?' / कोई जवाब नहीं आया। मेरे पैर ठंडे पड़ गए। वह पापा का नाम था। | close up of an old attendance register open on a desk, lantern light
+shock bell | '{old_man~}सुरेश आज भी नहीं आया।' | old teacher's desk in an empty classroom, a cane lying across it, lantern
+## बड़े मास्टरजी
+uneasy none | सुबह मैंने पापा को सब बताया। पापा का चेहरा उतर गया। / '{father}किसने बताया तुम्हें मेरे बाबूजी का नाम? रामलाल?' | close up of [father] pale, holding a glass of tea, morning
+uneasy none | '{man}वह बड़े मास्टरजी हैं, बेटा। चालीस साल इस गाँव को पढ़ाया।' / '{man}1981 में उसी स्कूल में, अपनी मेज़ पर, सोते-सोते चले गए।' | old village elder with a white beard sitting under a peepal tree, morning
+uneasy none | '{man}बहुत सख़्त थे। पर एक भी बच्चा स्कूल छोड़ता, तो उसके घर तक जाते।' / '{girl}पापा ने स्कूल क्यों छोड़ा था?' | [masterji] walking a dusty village lane with a cane, faded memory
+uneasy none | घर लौटे तो आँगन में तीन स्लेटें रखी थीं। हम कोई स्लेट लेकर नहीं आए थे। / '{small}भैया, इस पर कोई लिख गया है। क से कबूतर, ख से खरगोश।' | close up of three old slates with chalk letters in a courtyard, morning
+uneasy none | '{boy}और तीसरी पर कुछ और लिखा है। सुरेश, कल आना।' / पापा ने वह स्लेट देखी और चुपचाप अंदर चले गए। | close up of an old slate with faded chalk words, sunlight
+uneasy none | '{old_woman}बच्चे ख़ुद लिखकर डरा रहे हैं। भूत-वूत कुछ नहीं होता।' / '{girl}दादी, हममें से किसी की लिखावट इतनी सुंदर नहीं है।' | old grandmother waving a hand dismissively on a charpai, afternoon
+dread bell | उस रात फिर घंटा बजा। बंटी हमें बिना बताए अकेला स्कूल चला गया। / '{small}मैं भी हाज़िर बोलूँगा! मज़ा आएगा!' | [small] running alone toward a dark school in moonlight, giggling
+dread whisper | '{old_man~}गोपाल?' / '{small}हाज़िर, मास्टरजी!' | [small] standing in a lantern lit classroom doorway, grinning
+dread creak | दरवाज़ा उसके पीछे धड़ाम से बंद हो गया। / '{old_man}झूठी हाज़िरी? छुट्टी के बाद रुकोगे।' | old classroom door slamming shut, lantern flame shaking
+dread none | हम भागकर पहुँचे। दरवाज़ा नहीं खुला। खिड़की से देखा, बंटी एक बेंच पर बैठा रो रहा था। / '{small}भैया! मैं उठ नहीं पा रहा! बेंच मुझे छोड़ ही नहीं रही!' | [small] crying on an old wooden bench in a lantern lit classroom
+dread none | ब्लैकबोर्ड पर चॉक अपने आप चल रहा था। सौ बार, एक ही वाक्य। / '{girl~}भैया, लिख रहा है, झूठ नहीं बोलूँगा।' | blackboard with chalk writing appearing by itself, lantern light
+dread whisper | '{old_man}इसकी छुट्टी तब होगी, जब सुरेश आएगा।' / '{old_man}जाओ। उसे बुलाकर लाओ।' | [masterji] sitting at a desk in lantern light, face in shadow, seen from afar
+shock none | '{old_man}बाईस साल से इंतज़ार कर रहा हूँ।' | close up of round glasses lying on an old register, lantern light
+## सुरेश कुमार
+dread none | हम घर भागे। पापा जाग रहे थे, जैसे उन्हें पहले से पता हो। / '{boy}पापा, बंटी स्कूल में बंद है! मास्टरजी कहते हैं, आप आओगे तभी छोड़ेंगे।' | [boy] shaking his father's arm in a dark room, out of breath
+uneasy none | '{father}मैं नहीं जा सकता। वो मुझसे नाराज़ होंगे।' / '{father}मैंने स्कूल बिना बताए छोड़ा था।' | close up of [father] sitting on a bed with his head in his hands, lamp light
+uneasy none | '{father}1971 में बाबूजी बीमार पड़ गए। खेत में हल चलाने वाला कोई नहीं था।' / '{father}मैं दस साल का था। मैंने बस्ता रखा और खेत चला गया।' | small boy pulling a plough with a bullock in a dry field, faded memory
+uneasy none | '{father}मास्टरजी तीन बार खेत तक आए मुझे लेने। मैं हर बार गन्ने में छिप गया।' / '{father}शर्म आती थी। मैं उनके सामने कभी नहीं गया।' | old teacher standing at the edge of a sugarcane field calling, faded memory
+uneasy none | '{girl}पापा, वो अब भी आपको बुला रहे हैं। बाईस साल से।' / '{father}चलो। मेरे बेटे को कोई सज़ा नहीं मिलेगी, मेरी वजह से।' | [girl] holding her father's hand, tears in her eyes, lamp light
+dread footsteps | '{boy~}पापा, ये सब कौन हैं? सारी बेंचें भरी हैं।' / '{father~}ये वो सब हैं, जो कभी यहाँ पढ़े।' | lantern lit classroom full of faint transparent children on benches, night
+dread none | सबसे आगे मेज़ पर बड़े मास्टरजी बैठे थे। गोल चश्मा, काला कोट, हाथ में छड़ी। / '{old_man}सुरेश कुमार, पुत्र रामलाल?' | [masterji] at a lantern lit desk holding an attendance register, stern
+dread heartbeat | पापा दरवाज़े पर खड़े रहे। उनके हाथ काँप रहे थे। / '{girl~}पापा, बोलो।' | close up of [father] trembling at a classroom door, lantern light
+silence none | पापा अंदर गए, सिर झुकाया, और बच्चों की तरह बोले। / '{father}हाज़िर, मास्टरजी।' | [father] standing with bowed head before a teacher's desk, lantern light
+shock none | '{old_man}बाईस साल देर से।' | [masterji] slowly looking up over his round glasses, lantern light
+## आख़िरी घंटी
+quiet none | मास्टरजी ने छड़ी मेज़ पर रख दी। फिर वह मुस्कुराए। / '{old_man}पर आया तो सही। बैठ, सुरेश।' | close up of [masterji] smiling gently, round glasses, lantern light
+quiet none | उन्होंने रजिस्टर से एक पुराना, पीला काग़ज़ निकाला। / '{old_man}चौथी का नतीजा। कक्षा में पहला। तुझे देना था, पर तू कभी आया ही नहीं।' | close up of an old yellowed report card on a wooden desk, lantern light
+quiet none | '{father}मास्टरजी... मुझे माफ़ कर दो। मैं पढ़ाई छोड़कर भाग गया था।' / '{old_man}छोड़ी कहाँ थी, पगले? तू तो खेत में भी पढ़ता रहा।' | close up of [father] crying with an old report card in his hands
+quiet none | '{old_man}हर हफ़्ते मेंड़ पर एक किताब कौन रख जाता था, कभी सोचा?' / पापा ने मास्टरजी की तरफ़ देखा, और सब समझ गए। | old teacher placing a book on a field ridge at dawn, faded memory
+quiet none | '{father}वो किताबें... आप रखते थे?' / '{old_man}अगली कक्षा की, हर साल। तू मेरा सबसे अच्छा विद्यार्थी था।' | close up of a worn old schoolbook with a bent corner, lantern light
+quiet bell | मास्टरजी ने बंटी की तरफ़ देखा और छड़ी से मेज़ थपथपाई। / '{old_man}और तू, झूठे हाज़िर। जा, तेरी भी छुट्टी।' | [small] jumping up from a bench free, smiling, lantern light
+quiet bell | फिर बाहर का घंटा अपने आप ज़ोर से बजा। आख़िरी घंटी। / '{old_man}छुट्टी!' | rusty school bell ringing on its post under the moon
+quiet none | सारे धुँधले बच्चे हँसते हुए बेंचों से उठे और दरवाज़े से बाहर भाग गए। / '{small}भैया, देखो! सब घर जा रहे हैं!' | faint children running happily out of a school door into moonlight
+quiet none | मास्टरजी ने रजिस्टर बंद किया, लालटेन उठाई। / '{old_man}अब मैं भी घर जाता हूँ। हाज़िरी पूरी हो गई।' | [masterji] walking out of the school door with a lantern into the night
+quiet none | लालटेन की रोशनी पगडंडी पर दूर तक गई, और फिर बुझ गई। / '{father}नमस्ते, मास्टरजी।' | lantern light fading far away on a moonlit village path
+quiet none | '{girl}पापा, इसका नाम क्या रखोगे?' / '{father}बड़े मास्टरजी का पुस्तकालय।' | repaired village school building with children reading outside, sunny day
+uneasy none | पहले दिन जब पापा ने दरवाज़ा खोला, ब्लैकबोर्ड पर ताज़ा चॉक से कुछ लिखा था। / '{boy}पापा, लिखा है, शाबाश सुरेश। और नीचे आज की तारीख़।' | close up of a blackboard with fresh white chalk marks, morning light
