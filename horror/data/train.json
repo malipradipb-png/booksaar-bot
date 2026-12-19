@@ -13,7 +13,7 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-19T16:51+00:00"
+   "when": "2026-12-19T17:26+00:00"
   },
   "listed": true,
   "seo": 4
@@ -35,7 +35,7 @@
    "views": 1,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-19T16:51+00:00"
+   "when": "2026-12-19T17:26+00:00"
   }
  },
  {
@@ -52,10 +52,10 @@
   "listed": true,
   "seo": 4,
   "seen": {
-   "views": 12,
+   "views": 13,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-19T16:51+00:00"
+   "when": "2026-12-19T17:26+00:00"
   }
  },
  {
@@ -68,9 +68,15 @@
   "thumb": true,
   "look": 4,
   "seo": 4,
-  "state": "private until 2026-12-19T17:00:00Z",
+  "state": "public",
   "up": "2026-12-17T08:59:17+00:00",
-  "listed": true
+  "listed": true,
+  "seen": {
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "when": "2026-12-19T17:26+00:00"
+  }
  },
  {
   "title": "1996 की ट्रेन में चाय वाला हर बार 5 कप क्यों देता था?",
