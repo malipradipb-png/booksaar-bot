@@ -1,0 +1,55 @@
+title: The Night Bus Had 12 Stops. Every Night, It Made 13
+title_en:
+narrator: female
+thumb: DON'T TAKE THE FARE
+look: woman, 31, dark ponytail, navy transit jacket
+thumb_pic: grainy dashcam still from inside an old city bus at night, door open to a foggy marsh road, a line of pale workers with lunch pails waiting to board, vhs
+core: A 1989 night bus driver finds an unmarked 13th stop on the marsh road where silent workers board, under a logbook's rules: open the door, never speak, never take the fare. They are the 1958 cannery night shift, still riding to a shift that never ended because nobody punched them out after the fire. She punches all 31 cards, they finally go home, and one card is left over with her own name on it in 1958 ink.
+hook: Route 9 had twelve stops. I drove it every night for a month before I noticed the bus always stopped thirteen times, and that the thirteenth stop was on a road that had been underwater since 1958.
+## Route 9
+uneasy static | The dashcam tape shows my bus stopping on an empty marsh road at 2:13 AM. / Twelve people get on. None of them shows up on the passenger count. | grainy dashcam view of a bus door opening onto a foggy marsh road at night
+quiet hum P | In October 1989 I took the night route nobody wanted. Route 9, Blackfen depot to the county line. / Twelve stops, two hours, mostly empty seats. | woman in a navy transit jacket behind the wheel of an old city bus, night
+quiet none | The old driver who trained me rode with me the first night. Forty years on Route 9. / '{old_man}Easy route,' he said. '{old_man}Just read the book before you drive it alone.' | old bus driver with a grey beard sitting on the front seat of a bus, night
+uneasy none P | The book was a green logbook wedged under the driver's seat. Most of it was fuel and mileage. / On the last page someone had written four rules in pencil. | close up of an old green logbook open on a bus dashboard, dim light
+uneasy none | One. At the thirteenth stop, open the door. Two. Do not speak to them. / Three. Do not take the fare. Four. After the cannery, do not look in the mirror. | close up of faded pencil handwriting on a yellowed page, dashboard glow
+uneasy none P | 'There are twelve stops,' I said. 'I counted them on the map.' / '{old_man}On the map, sure,' he said, and got off at the depot, and retired the next morning. | old man stepping off a bus into a foggy depot, not looking back
+quiet hum P | The first week, nothing. Night nurses, a dishwasher, a kid with a guitar. / By stop twelve the bus was always empty. Then two miles of marsh road to the county line. | empty old bus interior under flickering lights, night
+uneasy static P | On the eighth night the bus slowed down by itself on the marsh road. / The brakes hissed. The door folded open. There was no stop there. No sign, no bench. | old bus door opening by itself onto black marsh and reeds, fog
+dread none | Out in the fog stood a line of men and women in work clothes. Lunch pails. Hairnets. Rubber boots. / Nobody moved for a long time. Then the first one climbed on. | line of pale workers with lunch pails standing in fog beside a bus, night
+dread footsteps | They came on one by one and walked past me to the back. Their boots left water on the steps. / Every one of them held out a dime. | close up of wet rubber boots on bus steps, a puddle of marsh water
+dread none P | I kept my eyes on the windshield. Rule three. I didn't take a single coin. / I counted them in the mirror. Thirty-one. | woman gripping a bus steering wheel, staring ahead, pale passengers behind
+dread hum | At the county line there is an old brick building with no roof. The Blackfen cannery. / The bus stopped there by itself, and the door opened, and when I looked back, every seat was empty. | ruined brick cannery with no roof beside a marsh road, bus headlights on it
+## The cannery shift
+uneasy none P | In the morning I checked the bus. The back seats were wet. The floor smelled of fish and river mud. / Under one seat lay a punch card. Blackfen Packing Co. Night Shift. October 14, 1958. | close up of an old paper time card lying on a wet bus floor, morning light
+uneasy none P | The library had the Ledger from that week. The cannery burned on the night of October 14. / The night shift was thirty-one people. The story said none of them came out. | old microfilm reader glowing in a dark library, newspaper headline blurred
+uneasy none | And there was a photo of the road. In 1958 the marsh road was dry land with a bus shelter. / The county flooded it in 1960 and moved the road. The old road is under six feet of water. | old photograph of a bus shelter on a country road beside a cannery, faded
+dread none P | So I drove a road that wasn't there to a stop that wasn't there. / And I kept driving it, because if I quit, someone else would get the logbook. | woman looking out a bus windshield at a fog covered marsh road, night
+dread static | Every night at 2:13, the door opened. Thirty-one dimes held out. Thirty-one wet boots. / Nobody spoke. They sat in the same seats, like they always had. | grainy dashcam, pale workers sitting silently in rows on a bus, night
+dread none P | One woman always sat behind me. Grey hairnet, a lunch pail with a dent. / On the tenth night she leaned forward and put her dime on the dashboard. | close up of an old silver dime lying on a bus dashboard, green glow
+dread heartbeat P | I didn't touch it. In the morning it was still there. / I put it in my pocket so the day driver wouldn't find it. That was the mistake. | woman holding an old dime between two fingers in grey morning light
+dread none | The next night, the woman behind me spoke. / '{old_woman}You took the fare, honey. Now you have to take us all the way.' | pale old woman in a hairnet sitting behind the bus driver, face in shadow
+dread none P | 'All the way where?' I said. I broke rule two without thinking. / The whole bus turned its head at once and looked at me. | rows of pale passengers on a bus all turning to look forward, dim light
+dread hum | '{male}Clock out,' said a man in the back. '{male}We can't go home till we clock out.' / '{male}The clock's at the cannery. Nobody ever punched us out.' | pale man in a work apron standing in the aisle of a bus, flickering light
+dread none P | At the county line the bus didn't stop at the ruin. It drove past it, through it, and down. / The headlights went under the water and the windows went black and green. | bus headlights shining through dark green underwater marsh, reeds floating
+shock static | And then I looked in the mirror. | close up of a bus rear view mirror showing only dark water, static
+## Rule four
+dread none P | In the mirror the bus was full of smoke. Orange light behind the seats. / The passengers were coughing without a sound, and banging on windows that wouldn't open. | bus rear view mirror showing smoke and orange glow behind silent passengers
+dread none P | When I looked over my shoulder, they were just sitting there, quiet and wet. / Only in the mirror. Only after the cannery. That was rule four. | woman looking back over her shoulder at quiet passengers, dim bus light
+dread heartbeat P | I slammed on the brakes. The bus kept rolling, slow, along a road on the bottom of the marsh. / Old fence posts. A drowned bus shelter. The cannery, whole again, with every light on. | underwater road with old fence posts and a bus shelter in green murk, headlights
+dread none | '{old_woman}It wants a driver,' the woman behind me said. '{old_woman}The last one took the fare too.' / '{old_woman}He drove us forty years, and then he found you.' | close up of the pale old woman in a hairnet, eyes kind and tired
+dread none P | The old man. Forty years on Route 9. The way he said read the book, and never looked back. / I wasn't being trained. I was being replaced. | woman gripping the wheel with wide eyes, underwater light on her face
+dread footsteps P | The bus stopped at the cannery gate. Inside, a time clock on the wall, and a rack of thirty-one cards. / '{male}Ain't nobody punched us out in thirty-one years,' said the man in the apron. | old factory time clock on a brick wall with a rack of paper cards
+dread none P | I don't know why I did it. I got up from the driver's seat and walked into the cannery. / Water up to my knees. Smoke I could smell but not breathe. | woman wading through knee deep water into a dark old factory, smoke
+dread heartbeat P | I took the first card out of the rack and put it in the clock. Ka-chunk. / Behind me, somebody let out a long breath, like after a long, long shift. | close up of a paper time card being stamped in an old time clock
+dread none P | I punched them all. One by one. Thirty-one times. / With every card, one seat on the bus went empty, and someone outside said good night. | woman stamping cards at a factory time clock, cards piled beside her
+silence none | Ka-chunk. | old time clock on a brick wall, one card sticking out, silence
+## Clocked out
+quiet none | The old woman was the last one on the bus. She stood at the door and smiled at me. / '{old_woman}Home by six, for once. Thank you, honey.' | pale old woman in a hairnet standing at an open bus door, warm light
+quiet hum P | Then I was sitting behind the wheel at the depot, engine running, dawn coming up. / The bus was dry. The floor was dry. My jeans were soaked to the knee. | woman sitting in a parked bus at a depot at dawn, exhausted
+quiet none P | In my jacket pocket I had a stack of thirty-one punch cards. / Every one of them stamped out at 6:00 AM, October 15, 1958. | close up of a stack of old stamped time cards on a bus seat, morning
+uneasy none P | I drove Route 9 for the rest of that winter. Twelve stops. / The bus never slowed down on the marsh road again. | old bus driving a foggy marsh road in early morning light
+uneasy none P | I went to see the old driver. His landlady said he'd left the morning after my first night. / On his kitchen table he'd left a dime. | close up of a single old dime on an empty kitchen table, window light
+dread none P | Then, in the spring, I counted the cards again. There were thirty-two. / I had punched thirty-one. | woman counting old paper cards at a kitchen table, worried, lamp light
+dread none P | The thirty-second card had never been punched. The ink was the same faded blue as the others. / Night shift, October 14, 1958. And the name on it was mine. | close up of an old unpunched time card with a smudged name, lamp light
+dread static | I don't drive buses anymore. I gave the logbook back to the depot. / Last night, a bus I didn't call stopped outside my house at 2:13 AM. | grainy porch camera view of an old bus stopped on a dark street, door open
+silence static | It waited with the door open for a long time. / The dashcam footage the depot sent me shows the driver's seat. There's nobody in it. | grainy dashcam view of an empty driver's seat, the door open to a dark street

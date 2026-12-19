@@ -1,6 +1,7 @@
 # Thumbnail pictures to try. One line per story: <story file without .txt> | picture. Push to main: the workflow
 # "Horror thumbnail pictures" draws 8 pictures for each line on the branch horror-thumbs-<channel>. Save the best one as horror/thumbs/<story>.jpg
-haveli-07 | close up of a frightened indian boy in yellow shirt at a dark haveli window, right side of the frame, a big red kite flying against a full moon behind him, still night
-gaon-07 | close up of a frightened indian boy in orange shirt hiding behind a field ridge at night, right side of the frame, two glowing white bullocks pulling a plough with nobody behind it under the moon
-highway-07 | close up of a frightened indian girl in a pink scarf at a night bus window, right side of the frame, pale silent people standing outside in the dark under one dim bulb, staring
-blackfen-07 | close up of a pale frightened young woman in a red bowling shirt staring at the camera, right side of the frame, dark bowling alley behind her, one lit lane with pins, vhs grain
+haveli-08 | close up of a frightened indian boy in blue shirt in a dark haveli corridor, right side of the frame, a small girl in an old orange ghaghra peeping from a hidden door in the wall behind him, lantern light
+gaon-08 | close up of a frightened indian boy in sky blue shirt at a village window at night, right side of the frame, a ghostly wedding procession with lanterns and a white horse in the misty lane behind him
+highway-08 | close up of a frightened indian boy in green t-shirt in a car back seat at night, right side of the frame, a glowing white dog with a brass bell running in the headlights on a dark mountain road behind him
+train-07 | close up of a frightened indian girl in mustard sweater on a dark train berth, right side of the frame, an old green tin trunk glowing under the berth behind her and an old porter in red at the window
+blackfen-08 | close up of a pale frightened woman in a navy transit jacket at the wheel of an old bus at night, right side of the frame, a line of pale silent workers with lunch pails boarding through the open door in fog behind her, vhs grain
