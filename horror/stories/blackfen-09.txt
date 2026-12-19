@@ -1,0 +1,58 @@
+title: Every Snowman in Town Turned to Face One House
+title_en:
+narrator: female
+thumb: HE HAS TO COME OUT
+look: woman, 24, red knit hat, puffy green coat
+thumb_pic: grainy news camera still of a small dark house at night in deep snow, dozens of snowmen standing in a ring around it, all facing the lit window, vhs
+core: After the first snow of 1993 every snowman in Blackfen turns overnight to face old Walt Hollis's house, and each night they stand closer, leaving tracks. His late wife built a snowman facing his window every winter and asked him every year to come out and build one with her; he always said next year. Now every snowman in town is her asking. On Christmas Eve he comes out and builds it; in the morning he is gone, and two snowmen hold hands in his yard.
+hook: The morning after the first snow, every snowman in Blackfen had turned around in the night. All of them. They were all looking at the same small house on Cutter Lane.
+## First snow
+uneasy static | The news tape shows forty snowmen standing in a ring around one small house. / They were built in forty different yards. Nobody moved them. | grainy news camera footage of snowmen in a ring around a small house at night
+quiet none P | In December 1993 I was the night camera operator at Channel Six. A weather van, a cold coffee, and me. / The first snow came on the eleventh. Eight inches by morning. | young woman in a red knit hat loading a camera into a news van, snowy night
+quiet none P | My boss wanted the usual piece. Kids, sleds, snowmen. Ten seconds of warm and fuzzy. / '{man}Smile at them,' he said. '{man}Ask what they named it.' | young woman filming children building a snowman in a white front yard, morning
+uneasy none P | The next morning a mother called the station. Her kids' snowman had turned around. / It had faced the street. Now it faced north, toward the edge of town. | snowman in a front yard facing away from the street, morning, footprints around
+uneasy none | Then another call. And another. By noon, forty-one calls. / Every snowman in Blackfen had turned in the night, and every one pointed the same way. | close up of an old station phone with many lit lines, office light
+uneasy none P | I drove north with a compass and a map. All the lines met at one house. / Number nine, Cutter Lane. A small grey house with a workshop in the back. | small grey wooden house with a workshop in deep snow at the end of a lane
+uneasy none | The mailbox said Hollis. Old Walt Hollis lived there alone. / His wife June had died in April. | close up of a snow covered metal mailbox at the end of a driveway
+uneasy none P | I knocked. Nobody came. The curtains moved, just a little. / '{old_man}Go away,' a voice said through the door. '{old_man}I know what they're doing. Go away.' | young woman knocking on a grey wooden door, breath steaming, snow falling
+dread static P | That night I parked across the street with the camera running. / At 3:10 AM, the first one came up the lane. | grainy night footage of an empty snowy lane under one streetlight
+dread none | It didn't walk. You never saw it move. / You looked at the lane, and it was a little closer every time you looked back. | snowman standing alone in the middle of a dark snowy lane, streetlight
+dread static | By dawn there were nineteen of them on the Hollis lawn, all facing the front window. / Their tracks went back down the lane, round and deep, all the way into town. | grainy footage of many snowmen on a front lawn facing a dark window, dawn
+shock none | One of them was standing inside my van. | snowman sitting in the passenger seat of a news van, snow on the dashboard
+## June's snowmen
+uneasy none P | The station ran my tape at six. People laughed. Somebody called it the best Christmas prank in years. / Nobody laughed on Cutter Lane. | young woman watching her footage on a small studio monitor, unsmiling
+uneasy none P | I found June Hollis in the Blackfen Ledger. Forty-one winters of the same picture. / Every first snow, June built a snowman in the front yard, facing the workshop window. | old newspaper photos of a smiling woman beside a snowman, pinned on a board
+uneasy none | Same red scarf every year. Same carrot nose. A little sign around its neck. / The sign said: Come out, Walt. | close up of a faded photo of a snowman wearing a red scarf, old newsprint
+uneasy none P | The neighbor across the lane had known them forever. / '{old_woman}She asked him every year. Come build one with me. And every year he said, next year, June. Too much work.' | old woman in a quilted coat talking on her snowy porch, serious
+uneasy none | '{old_woman}He was always in that workshop. Clocks, radios, anything broken.' / '{old_woman}He fixed everything in this town except that.' | dark workshop window with a lamp glowing behind it, snowy evening
+dread none P | That night there were thirty-two snowmen on the lawn. Closer to the house. / The front ones had their faces pressed almost to the glass. | young woman standing in deep snow among many snowmen, all facing a window
+dread static | Walt Hollis stood behind the window looking out at them. He looked a hundred years old. / He didn't look scared. He looked ashamed. | grainy footage of an old man's silhouette behind a frosted window, snowmen outside
+dread none P | I knocked again. This time the door opened a crack. / '{old_man}You can see them too,' he said. '{old_man}Good. I thought I'd lost my mind.' | old man with white stubble peering through a door chain, lamp light
+dread none P | His kitchen was full of broken clocks. All of them stopped at 3:10. / '{old_man}That's when she went,' he said. '{old_man}April the ninth. 3:10 in the morning.' | kitchen table covered with old stopped clocks, lamp light, snowy window
+dread none | '{old_man}They want me to come out. Every one of them is June asking.' / '{old_man}I haven't gone past that door since the funeral.' | close up of an old man's tired face lit by a table lamp
+dread whisper P | Outside, something tapped the window. A soft, cold tap. / '{female~}Walt.' | frosted window with a snowman's coal eyes pressed against the glass
+shock none | Every snowman on the lawn said it at once. | dozens of snowmen in a ring around a house under a dark sky, silence
+## Next year
+dread none P | The town council met the next day. They passed a rule. No more snowmen. / Kids were told to knock them down. They knocked down a hundred and twelve. | small town council room with folding chairs and a flag, worried people
+dread static | By morning, there were a hundred and twelve on Cutter Lane. / Lumpy, broken, with their heads put back on wrong. They had come anyway. | grainy footage of a lane packed with lumpy broken snowmen, dawn
+dread none P | They filled the lawn and the lane and the neighbor's yard. / They were starting to stand on the porch. | snowmen crowded on a small porch around a front door, morning light
+dread none P | The snow was getting deeper around the house. Higher on the walls every night. / '{old_woman}If he doesn't go out,' the neighbor said, '{old_woman}she'll come in.' | snow piled high against the walls of a small house, windows half buried
+dread none P | On the twenty-third I brought Walt a coffee and sat with him in the kitchen. / 'Why not just go out?' I asked. 'One snowman. That's all she ever wanted.' | young woman and old man sitting at a kitchen table, cups of coffee, lamp light
+dread none | '{old_man}Because then it's done,' he said. '{old_man}Then there's no next year.' / '{old_man}As long as I don't go out, she's still out there asking.' | close up of an old man holding a coffee cup with both hands, eyes wet
+silence none P | I didn't have an answer to that. I don't think there is one. / Outside, a hundred and forty snowmen waited in the dark. | young woman looking out a frosted window at a crowd of snowmen at night
+dread static | On Christmas Eve the power went out on Cutter Lane. / The last thing my camera caught before the battery died was the front door opening. | grainy night footage of a dark house, its front door slowly opening
+shock none | Walt Hollis stepped out into the snow. | old man in a coat stepping out of a doorway into deep snow, night
+## Come out, Walt
+quiet none | He stood on the porch a long time. The snowmen didn't move. / '{old_man}All right, June,' he said. '{old_man}All right. This year.' | old man standing on a snowy porch among silent snowmen, moonlight
+quiet none P | He went down the steps, knelt in the snow, and started rolling a ball. / Slowly. His hands were shaking. I went out and helped him. | old man kneeling in the snow rolling a snowball, moonlight on the yard
+quiet none P | We built it in the middle of the yard, facing the workshop window. / He put his own scarf around its neck, and a carrot from his kitchen. | old man tying a scarf around a fresh snowman, moonlight
+quiet none | When it was done, Walt stepped back and laughed, a short surprised laugh. / '{old_man}Forty-one years,' he said. '{old_man}It took me twenty minutes.' | old man laughing beside a snowman in a moonlit yard
+quiet wind P | Then the wind came up the lane, soft, and every snowman in the yard turned around. / A hundred and forty of them, all at once, facing away from the house. | crowd of snowmen turned away from a house toward a moonlit lane
+quiet none P | And they started to go. You never saw them move. / You looked away, and the lane was a little emptier every time you looked back. | moonlit snowy lane with only a few snowmen left far away
+quiet none P | By midnight the yard was empty except for ours. / Walt sat on the porch steps beside it. '{old_man}Go on home, kid,' he said. '{old_man}I'll sit with her a while.' | old man sitting on porch steps beside a single snowman, moonlight
+uneasy none P | I came back on Christmas morning. The door was open. The kitchen clocks were all ticking. / Walt was gone. | open front door of a small house on a bright snowy morning
+uneasy none P | No footprints left the house. Not one. The snow was perfect. / In the middle of the yard stood two snowmen now, side by side. | two snowmen side by side in a sunny snowy yard, untouched snow
+uneasy none | The tall one wore Walt's scarf and his old work cap. / The other one wore a red scarf I had seen in forty-one photographs. | close up of a snowman wearing a faded red scarf, bright morning
+uneasy none P | The sheriff called it a wandering case. An old man, grief, a cold night. / They looked in the marsh until New Year's. | sheriff's car parked on a snowy lane, deputies looking at the yard
+dread static | I never aired the last tape. It runs from the porch camera I left on the railing. / At 3:10 AM on Christmas night, the two snowmen are gone from the yard. | grainy porch camera footage of an empty snowy yard at night
+silence static | Down at the end of Cutter Lane, under the last streetlight, two shapes are walking away. / You never see them move. And they are holding hands. | grainy footage of two snowmen far away under a streetlight, side by side

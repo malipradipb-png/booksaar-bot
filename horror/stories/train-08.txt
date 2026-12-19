@@ -1,0 +1,65 @@
+title: 1996: ट्रेन का रेडियो बोला आउट, और यात्री ग़ायब!
+title_en: Aakhri Over
+narrator: female
+thumb: सोना मत
+look: indian girl, 11, red sweater, short hair
+look_girl: indian girl age 11 in red sweater and jeans with short hair
+look_small: small indian boy age 8 in a blue jacket and a white cricket cap
+look_father: indian father with spectacles in a grey sweater
+look_mother: indian mother in purple saree with a brown shawl
+look_kaka: old man in a brown coat and woollen muffler with a thin moustache, holding a transistor radio
+thumb_pic: frightened indian girl in red sweater close up on the right on a dark train berth, an old transistor radio glowing on an empty berth behind her, faint old man reflected in the window
+core: In 1996 an old transistor radio on an unbooked berth switches itself on at midnight and gives cricket commentary of the sleeper coach itself; whenever it shouts "out", a sleeping passenger vanishes and is found safe at the last station. It belongs to an old radio commentator who died on that berth in 1983 when his batteries ran out in the last over; he replays the night and puts out whoever sleeps through it. The children buy him new batteries, he hears the final ball at last and leaves.
+hook: 1996 की उस रात हमारे डिब्बे की एक ख़ाली बर्थ पर पुराना रेडियो रखा था। आधी रात को वह अपने आप चालू हुआ, और उस पर क्रिकेट की कमेंट्री आने लगी, हमारे ही डिब्बे की।
+teaser: 11
+## बर्थ नंबर तैंतीस, दिसंबर 1996
+uneasy hum | रेडियो ने कहा, आउट, और सोता हुआ यात्री बर्थ से ग़ायब हो गया। / '{male~}और यह गया! बर्थ इक्कीस वाले साहब सोते-सोते आउट! क्या नज़ारा है!' | empty train berth with a crumpled blanket, an old transistor radio glowing nearby, night
+quiet train | साल 1996, दिसंबर। हम मामा की शादी में जा रहे थे, दो रात के सफ़र पर। / '{small}दीदी, मैं सारी रात जागूँगा और खिड़की से बाहर देखूँगा!' | [small] in a cricket cap pressing his face to a train window, excited, dusk
+quiet none | मेरे भाई को क्रिकेट के सिवा कुछ नहीं सूझता था। वह टोपी पहनकर ही सोता था। / '{small}और यह बल्लेबाज़ सीधा छक्का मारता है! दर्शक खड़े हो गए!' | [small] pretending to bat with a rolled newspaper in a sleeper coach
+quiet none | '{mother}बस कर, कमेंट्री वाले। चल, खाना खा।' / '{father}बेटा, तेरी आवाज़ पूरा डिब्बा सुन रहा है।' | [mother] laughing and opening a steel tiffin box in a sleeper coach
+uneasy none | हमारे सामने की ऊपर वाली बर्थ, नंबर तैंतीस, ख़ाली थी। उस पर बस एक पुराना ट्रांज़िस्टर रेडियो रखा था। / '{girl}टीटी अंकल, यह रेडियो किसका है?' | close up of an old leather cased transistor radio on an empty upper berth
+uneasy none | '{man}उसे छूना मत, बिटिया। वह बर्थ हर साल इसी तारीख़ को ख़ाली रहती है।' / '{man}और रात को सोते वक़्त, उसकी तरफ़ पीठ मत करना।' | old ticket checker in a black coat looking up at an empty berth, serious
+uneasy none | '{father}क्या बकवास है। भाई साहब, कोई भूल गया होगा।' / टीटी कुछ नहीं बोले, बस आगे बढ़ गए। | [father] shaking his head, smiling, in a dim sleeper coach
+dread static | ठीक बारह बजे रेडियो अपने आप चालू हो गया। सर्र... फिर एक बूढ़ी, उत्साही आवाज़। / '{male}नमस्कार! आज की रात का आख़िरी मैच, डिब्बा नंबर एस-सात से!' | old transistor radio glowing on an empty berth, its dial lit, night
+dread none | '{male}पिच पर अँधेरा है, हवा ठंडी है, और बर्थ उन्नीस वाली आंटी करवट ले रही हैं।' / मैंने देखा। बर्थ उन्नीस पर एक आंटी सच में करवट ले रही थीं। | [girl] sitting up on her berth, staring at the radio, wide eyed
+dread none | '{small~}दीदी! यह हमारे डिब्बे की कमेंट्री कर रहा है!' / '{male}और हमारे नन्हे दर्शक जाग गए हैं, टोपी वाले! शाबाश!' | [small] clutching his cricket cap, half scared, half thrilled
+dread static | '{male}बर्थ इक्कीस वाले साहब ज़ोर-ज़ोर से खर्राटे मार रहे हैं। बड़ा ख़तरनाक शॉट!' / '{male}और यह गया! सोते-सोते आउट!' | sleeping man snoring under a blanket on a dim train berth
+shock none | बर्थ इक्कीस अचानक ख़ाली थी। | empty train berth with a warm crumpled blanket, dim blue light
+## कमेंट्री वाले काका
+dread none | कंबल अब भी गरम था। उनका जूता नीचे पड़ा था। पर साहब कहीं नहीं थे। / '{girl~}पापा! पापा, उठो! बर्थ इक्कीस वाले ग़ायब हो गए!' | close up of a pair of shoes under an empty berth, dim light
+dread none | पापा उठे, बड़बड़ाए, और गलियारे तक गए। / '{father}बाथरूम गए होंगे। सो जाओ।' | [father] yawning in a dark train corridor with a torch
+dread static | '{male}और अब बर्थ सत्रह के अंकल बल्लेबाज़ी को आए हैं। आँखें भारी हो रही हैं...' / '{girl}भैया, देख, वो अंकल सोने वाले हैं!' | old man dozing off on a train berth, head drooping, dim light
+dread none | '{old_man}अरे! क्या हुआ? कौन?' / '{male}बचा लिया! क्या फ़ील्डिंग है, लाल स्वेटर वाली दीदी की!' | [girl] shaking a sleepy old man awake on a train berth, urgent
+dread none | '{small~}दीदी, जो सोता है, वो आउट होता है।' / '{girl~}तो किसी को सोने मत देना। किसी को भी नहीं।' | [small] and his sister whispering in a dark sleeper coach
+dread none | मैंने मम्मी को जगाया और सब बताया। मम्मी ने रेडियो की तरफ़ देखा, फिर खिड़की की तरफ़। / '{mother~}वहाँ... शीशे में देख।' | [mother] staring at a dark train window with her shawl clutched tight
+dread whisper | खिड़की के काँच में, बर्थ तैंतीस पर, एक बूढ़ा आदमी बैठा दिख रहा था। भूरा कोट, मफ़लर, कान से रेडियो लगाए। / पर बर्थ पर कोई नहीं था। | faint reflection in a train window of [kaka] holding a radio to his ear
+dread static | '{male}और यह रहा बर्थ चालीस का खिलाड़ी! वह बर्थ बारह की अटैची उठा रहा है! कोई देखो!' / मैंने मुड़कर देखा। एक आदमी चुपके से किसी की अटैची लेकर दरवाज़े की तरफ़ जा रहा था। | shady man in a dark jacket sneaking along a train corridor with a suitcase
+dread none | '{girl}चोर! चोर! पापा, वो अटैची ले जा रहा है!' / पापा और दो और लोग दौड़े, और चोर दरवाज़े पर ही पकड़ा गया। | [father] grabbing a running man's arm at a train door, people waking
+dread none | '{male}रन आउट! शानदार रन आउट! क्या टीम वर्क है, एस-सात!' / सारा डिब्बा जाग गया था, और सब चुपचाप रेडियो को देख रहे थे। | sleepy passengers sitting up in their berths staring at a glowing radio
+uneasy none | टीटी लौटे, चोर को ले गए। फिर धीरे से बोले। / '{man}यह कमेंट्री वाले काका हैं। हर साल इसी रात आते हैं।' | old ticket checker standing in the corridor looking at the radio, sad
+shock static | '{male}अगली गेंद... आख़िरी ओवर।' | old radio dial glowing in the dark, the needle trembling
+## आख़िरी ओवर
+uneasy none | '{man}वह रेडियो पर कमेंट्री करते थे। हर साल इसी गाड़ी से मैच बताने जाते थे।' / '{man}1983 में इसी बर्थ पर, रेडियो पर एक मैच सुनते-सुनते, उनकी साँस रुक गई।' | [kaka] smiling with a radio pressed to his ear on a train berth, faded memory
+uneasy none | '{man}आख़िरी ओवर चल रहा था। आख़िरी गेंद से पहले रेडियो की बैटरी ख़त्म हो गई।' / '{girl}तो उन्हें कभी पता नहीं चला कि मैच कौन जीता?' | close up of an old transistor radio with its dial going dark, faded memory
+uneasy none | '{man}नहीं। तब से हर साल वह रात दोबारा सुनते हैं। और जो आख़िरी ओवर में सो जाए...' / '{small}वो आउट! कोई सच्चा दर्शक आख़िरी ओवर में नहीं सोता!' | [small] nodding seriously in his cricket cap, dim coach light
+uneasy none | '{mother}और जो ग़ायब हुए, वो कहाँ गए?' / '{man}पिछले स्टेशन पर। हर साल मिल जाते हैं, बेंच पर सोते हुए। कहते हैं, नींद में उतर गए।' | man asleep on a platform bench at night under a single lamp
+dread static | रेडियो की आवाज़ धीमी पड़ने लगी, खरखराने लगी। / '{male}आख़िरी गेंद... छह रन चाहिए... गेंदबाज़ दौड़ा... और...' | close up of the radio dial flickering, sound breaking up, night
+dread none | फिर सन्नाटा। रेडियो का बल्ब बुझ गया। / '{small}नहीं! फिर बैटरी ख़त्म! काका को फिर पता नहीं चलेगा!' | old radio lying dark and silent on an empty berth, dim light
+dread whisper | खिड़की के शीशे में काका ने रेडियो हिलाया, थपथपाया। उनकी आँखों में आँसू थे। / '{old_man~}बस एक गेंद। तेरह साल से बस एक गेंद।' | reflection of [kaka] shaking a dead radio in a dark train window, crying
+dread none | '{girl}पापा, अगले स्टेशन पर बैटरी मिल सकती है?' / '{father}रात के तीन बजे? पागल हो गई है?' | [girl] pleading with her father in a dim sleeper coach
+uneasy horn | गाड़ी एक छोटे स्टेशन पर रुकी। प्लेटफ़ॉर्म पर एक ही दुकान खुली थी। / '{small}पापा, वो देखो! बैटरी, टॉर्च, सब है!' | small station stall with a lamp at night, batteries and torches on display
+dread heartbeat | पापा दौड़े। गाड़ी ने सीटी दी। पापा ने दो बड़े सेल पकड़े और चलती गाड़ी में कूद गए। / '{father}ले! ले जल्दी! दो सेल, पुराने वाले!' | [father] jumping into a moving train door holding two batteries, night
+dread none | मैंने काँपते हाथों से रेडियो का ढक्कन खोला और सेल डाल दिए। / कुछ नहीं हुआ। एक पल। दो पल। | close up of old batteries fitted into a transistor radio, torchlight
+shock static | फिर रेडियो का बल्ब जल उठा। | old transistor radio dial suddenly glowing bright in a dark coach
+## छक्का
+quiet static | '{male}...और गेंदबाज़ दौड़ा... गेंद फेंकी... बल्लेबाज़ ने उठाकर मारा...' / सारा डिब्बा साँस रोके बैठा था। | passengers leaning toward a glowing radio in a dim sleeper coach, tense
+quiet none | '{male}और यह गई गेंद... ऊपर... और ऊपर... और यह छक्का! छक्का! मैच जीत लिया!' / '{small}छक्का! काका, छक्का! हम जीत गए!' | [small] jumping on a berth throwing his cricket cap in the air
+quiet none | सारा डिब्बा तालियाँ बजाने लगा। अनजान लोग एक-दूसरे को गले लगा रहे थे। / '{mother}इतनी रात को, एक पुराने मैच के लिए!' | passengers clapping and laughing together in a sleeper coach at night
+quiet none | खिड़की के शीशे में काका खड़े थे, दोनों हाथ ऊपर उठाए, हँसते हुए। / '{old_man}जीत गए! तेरह साल बाद पता चला! जीत गए!' | reflection of [kaka] cheering with both arms raised in a train window
+quiet none | फिर उन्होंने मेरी तरफ़ देखा, और मेरे भाई की तरफ़। / '{old_man}शुक्रिया, बच्चो। आज नींद आएगी।' | close up of [kaka] smiling gently, muffler around his neck, dim light
+quiet none | '{small}काका, आप फिर आओगे? अगले साल?' / '{old_man}नहीं, बेटा। मैच ख़त्म। अब कमेंट्री तुम करना।' | [small] looking up at an empty upper berth with a radio on it
+quiet train | शीशे में काका बर्थ पर लेट गए, रेडियो सीने पर रखा, और आँखें बंद कर लीं। / और फिर शीशे में बस अँधेरा था। | dark train window reflecting only an empty berth, dawn coming
+quiet none | सुबह पिछले स्टेशन से ख़बर आई। बर्थ इक्कीस वाले साहब वहाँ एक बेंच पर सोते मिले थे। / '{man}कहते हैं, सपने में किसी ने छक्का मारा, और वो जाग गए।' | old ticket checker laughing in the morning light of a train corridor
+quiet none | रेडियो बर्थ तैंतीस पर पड़ा था, ठंडा और चुप। / '{man}बिटिया, इसे तुम रख लो। काका यही चाहते।' | close up of an old transistor radio on a berth in morning light
+quiet none | मेरा भाई उस दिन के बाद बड़ा होकर कमेंटेटर बनना चाहता है। रोज़ अभ्यास करता है। / '{small}और यह गेंद, सीधी सीमा के पार!' | [small] commentating into a hairbrush in a sunny room, cricket cap on
+uneasy static | वह रेडियो आज भी मेरे पास है, बिना बैटरी के। पिछले हफ़्ते आधी रात को वह अपने आप चालू हुआ। / '{male}नमस्कार! आज की रात का मैच, इस घर से!' | old transistor radio glowing alone on a dark bedside table at night
