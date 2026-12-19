@@ -1,0 +1,66 @@
+title: 1999: रात 2 बजे हाईवे पर लिफ़्ट माँगने वाले 1966 से आए थे
+title_en: Janam Ki Raat
+narrator: male
+thumb: इन्हें मत छोड़ना
+look: indian boy, 11, black t-shirt, red cap
+look_boy: indian boy age 11 in black t-shirt and red cap
+look_girl: indian girl age 9 in white frock with a purple scarf
+look_father: indian father with moustache in a brown leather jacket
+look_mother: indian mother in pink salwar suit with a grey shawl
+look_dada: young indian man in white shirt and dhoti with oiled hair, old fashioned
+look_dadi: young indian woman in a red cotton saree wrapped in a grey shawl
+thumb_pic: frightened indian boy in red cap close up on the right in a car at night, a young couple in old fashioned clothes standing in thick fog under one street lamp behind him, waving
+core: In 1999 a family driving to Dadi's for the father's birthday finds the night highway turning into the road of 1966, where a young man begs a lift for his wife in labour. They take the couple to a hospital that is a ruin in their time, and the road will not let them leave until the baby cries. The couple are the father's own parents on the night he was born; the stranger family Dadi always thanked was them, and the name the children joked about in the car is the father's.
+hook: पापा के जन्मदिन पर हम रात में दादी के घर जा रहे थे। रात दो बजे धुंध में एक आदमी ने हाथ देकर गाड़ी रोकी। उसकी घड़ी में तारीख़ थी, 19 दिसंबर 1966।
+teaser: 24
+## पापा का जन्मदिन, दिसंबर 1999
+uneasy none | रात दो बजे लिफ़्ट माँगने वाले दोनों तैंतीस साल पीछे से आए थे। / '{man}भैया, रुकिए! मेरी घरवाली को अस्पताल ले चलिए! भगवान के लिए!' | young man in a white shirt waving desperately in thick fog on a dark highway
+quiet none | साल 1999, दिसंबर। पापा के जन्मदिन पर हम रात में ही दादी के घर निकल पड़े थे। / '{girl}पापा, कल आप तैंतीस के हो जाओगे! बूढ़े!' | [girl] laughing in a car back seat at night, purple scarf around her neck
+quiet none | '{father}बूढ़ा किसको बोला? दादी हर साल मेरे जन्मदिन पर वही कहानी सुनाती है, देखना।' / '{mother}कौन सी कहानी?' | [father] driving at night and smiling, dashboard glow
+quiet none | '{father}कि मेरे जन्म की रात एक अनजान परिवार उन्हें अस्पताल छोड़ गया था। उसके बाद कभी नहीं मिला।' / '{boy}पापा, आपका नाम किसने रखा था?' | [father] glancing at the rear view mirror with a smile, night
+quiet none | '{father}पता नहीं। माँ कहती है, उसी रात तय हुआ था।' / '{girl}अगर मैं रखती, तो अजय रखती। अजय, हीरो वाला नाम।' | [girl] striking a hero pose in a car back seat, laughing
+uneasy none | '{mother}तेरे पापा का नाम अजय ही तो है, बुद्धू।' / '{girl}अरे हाँ! मैं तो भूल ही गई!' | [mother] laughing and turning to the back seat in a dark car
+uneasy wind | रात दो बजे घनी धुंध छा गई। पापा ने गाड़ी धीमी की। / '{boy}पापा, सड़क पर बत्तियाँ नहीं हैं। और रिफ़्लेक्टर भी नहीं।' | car headlights in thick fog on a narrow old highway with no markings, night
+uneasy none | किनारे पर पत्थर का एक पुराना मील का पत्थर था, जो पीछे कहीं नहीं दिखा था। / '{mother}ये सड़क इतनी पतली कब हो गई? आते वक़्त तो चार लेन थीं।' | old stone milestone at the edge of a narrow foggy road, headlights
+dread none | धुंध में, एक अकेले खंभे के नीचे, एक आदमी हाथ हिला रहा था। सफ़ेद कमीज़, धोती, तेल लगे बाल। / '{man}भैया, रुकिए! मेरी घरवाली को अस्पताल ले चलिए!' | [dada] waving under a single street lamp in thick fog, desperate
+dread none | उसके पीछे सड़क किनारे एक जवान औरत बैठी थी, शॉल में लिपटी, दर्द से कराहती हुई। / '{woman}आह... जल्दी... बच्चा...' | [dadi] sitting by a foggy road wrapped in a shawl, in pain, lamp light
+dread none | '{mother}रुको जी! उसे बच्चा होने वाला है!' / '{father}इतनी रात, इतनी धुंध, यहाँ अचानक ये लोग कहाँ से आ गए?' | close up of [father] gripping the steering wheel, unsure, fog outside
+dread heartbeat | पापा ने गाड़ी रोकी। आदमी दौड़कर आया और शीशा थपथपाया। उसकी कलाई पर पुरानी घड़ी थी। / '{boy~}पापा... उसकी घड़ी में तारीख़ है, उन्नीस दिसंबर उन्नीस सौ छियासठ।' | close up of an old wrist watch with a date window, foggy car window
+## धुंध वाले लोग
+dread none | '{mother}जो भी हो, वह औरत दर्द में है। दरवाज़ा खोलो।' / हमने पीछे जगह बनाई। औरत मेरी बहन के बगल में आ बैठी, काँपती हुई। | [dadi] sitting in a car back seat, sweating and shivering, dim light
+dread none | '{man}यहाँ से सात कोस पर सरकारी अस्पताल है, भैया। हमारी बस बीच रास्ते ख़राब हो गई।' / '{father}सरकारी अस्पताल? वह तो बीस साल से बंद है।' | [dada] in the front seat pointing ahead into the fog, anxious
+dread none | '{man}बंद? कल ही तो डॉक्टर साहब से मिलकर आए थे।' / पापा ने मम्मी की तरफ़ देखा। मम्मी ने इशारा किया, चुप रहो, चलाओ। | close up of [mother] holding a stranger woman's hand in a car, worried
+dread hum | रेडियो अपने आप चालू हो गया। उस पर कोई बहुत पुराना गाना बज रहा था। / '{girl~}भैया, यह रेडियो तो ख़राब था। पापा ने कब ठीक कराया?' | close up of a car radio glowing by itself, dashboard, night
+dread none | '{woman}तुम्हारा नाम क्या है, बिटिया?' / '{girl}गुड़िया। और आपके बेबी का नाम क्या होगा?' | [dadi] smiling weakly through pain at a little girl beside her
+uneasy none | '{woman}अभी सोचा नहीं। लड़का हुआ, तो तुम ही बताना।' / '{girl}अजय! अजय रखना। हीरो वाला नाम।' | [girl] grinning shyly, taking off her purple scarf, dim car light
+uneasy none | औरत को ठंड लग रही थी। गुड़िया ने अपना बैंगनी दुपट्टा उसके गले में लपेट दिया। / '{woman}भगवान तुम्हें ख़ुश रखे। इसे मैं संभालकर रखूँगी।' | close up of a purple scarf wrapped around a young woman's shoulders, dim light
+dread none | आगे धुंध में एक इमारत चमक रही थी। पुराना अस्पताल, हर खिड़की में रोशनी। / '{father~}यह इमारत तो खंडहर है। मैं हर बार यहाँ से गुज़रता हूँ।' | old two storey hospital glowing with light in thick fog at night
+dread footsteps | अंदर सब पुराना था। लकड़ी के बेंच, लालटेन, दीवार पर पुराना कैलेंडर। / '{female}स्ट्रेचर लाओ! जल्दी! डॉक्टर साहब को बुलाओ!' | old fashioned nurse in a white saree in a lantern lit hospital corridor
+dread none | आदमी अपनी पत्नी के साथ अंदर चला गया। हम बाहर गाड़ी में बैठे रहे। / '{mother}अब चलो जी। जल्दी। मुझे यहाँ अच्छा नहीं लग रहा।' | small car parked outside a glowing old hospital in the fog, night
+dread wind | पापा ने गाड़ी मोड़ी, और धुंध में चल पड़े। दस मिनट बाद वही इमारत फिर सामने थी। / '{boy}पापा, हम घूमकर फिर यहीं आ गए!' | car headlights hitting the same glowing hospital again in the fog
+dread heartbeat | पापा ने दूसरा रास्ता लिया। फिर वही अस्पताल। तीसरी बार भी। / '{father}यह सड़क हमें जाने नहीं दे रही।' | close up of [father] sweating at the steering wheel, glowing building ahead
+shock none | '{girl~}शायद बच्चा होने तक।' | old hospital in thick fog, one window on the top floor glowing brighter
+## पहली आवाज़
+dread none | हम गाड़ी से उतरे और अस्पताल के बरामदे में बैठ गए। ठंड, धुंध, सन्नाटा। / '{mother}अगर ये लोग भूत हैं, तो हम भी अब भूतों के अस्पताल में बैठे हैं।' | [mother] sitting on an old wooden bench in a dim hospital veranda
+dread footsteps | वह आदमी गलियारे में इधर से उधर टहल रहा था, बार-बार घड़ी देखता हुआ। / '{man}पहला बच्चा है, भैया। डर लग रहा है।' | [dada] pacing an old lantern lit hospital corridor, nervous
+uneasy none | पापा उसके बगल में बैठ गए। पता नहीं क्यों, उनकी आवाज़ बदल गई थी। / '{father}सब ठीक होगा। तुम्हारा नाम क्या है?' | [father] sitting beside a young man on a wooden bench, gentle
+uneasy none | '{man}रामकिशन। गाँव में सब किशन बुलाते हैं।' / पापा अचानक चुप हो गए। उनके हाथ काँपने लगे। | close up of [father] staring, shocked, lantern light on his face
+uneasy none | '{boy~}पापा, क्या हुआ?' / '{father~}मेरे बाबूजी का नाम रामकिशन था।' | [boy] looking up at his father in a dim corridor, worried
+uneasy none | मैंने उस आदमी का चेहरा ग़ौर से देखा। माथे का तिल, मुस्कान। / दादी के घर की दीवार पर टँगी फ़ोटो वाला चेहरा। बस बहुत जवान। | close up of [dada] smiling nervously, a small mole on his forehead
+dread none | '{mother~}तो अंदर जो है...' / '{father~}माँ। और जो पैदा होने वाला है, वो मैं हूँ।' | close up of [mother] with her hand over her mouth, lantern light
+dread none | '{girl}पापा, तो मैंने अपने ही पापा का नाम रख दिया?' / '{father}तूने नहीं, बुद्धू। शायद हमेशा से तूने ही रखा था।' | [girl] wide eyed on a hospital bench, purple scarf gone from her neck
+dread heartbeat | अंदर से एक चीख़ आई, फिर सन्नाटा। लंबा, डरावना सन्नाटा। / '{man}क्या हुआ? डॉक्टर साहब?' | [dada] standing frozen before a closed hospital door, lantern light
+shock none | तभी एक बच्चे के रोने की आवाज़ आई। | old hospital door with warm light glowing under it, silence before dawn
+## अजय
+quiet none | नर्स बाहर आई, मुस्कुराती हुई। / '{female}बधाई हो! बेटा हुआ है। माँ और बच्चा दोनों ठीक हैं।' | old fashioned nurse in a white saree smiling at a hospital door
+quiet none | रामकिशन ख़ुशी से रो पड़ा और पापा के गले लग गया। / '{man}भैया, आप न होते तो...' | [dada] laughing and crying in a lantern lit corridor, overjoyed
+quiet none | पापा ने अपने ही पिता को कसकर पकड़ लिया, और बहुत देर तक नहीं छोड़ा। / '{father~}बाबूजी।' | [father] hugging a young man tightly in a corridor, eyes closed
+quiet none | '{man}आपका यह एहसान कैसे चुकाऊँगा?' / '{father}बस इस बच्चे को अच्छे से पढ़ाना। और उसके सारे जन्मदिनों पर घर आना।' | close up of [dada] smiling with wet eyes, lantern light
+quiet none | '{man}बच्चे का नाम आपकी बिटिया ने रखा है। अजय।' / '{girl}हीरो वाला नाम!' | [girl] beaming in a lantern lit hospital corridor
+quiet none | नर्स ने हमें एक पल के लिए अंदर झाँकने दिया। बिस्तर पर वह जवान औरत, गोद में बच्चा, गले में बैंगनी दुपट्टा। / '{woman}बिटिया, तुम्हारा दुपट्टा। मैं इसे हमेशा रखूँगी।' | [dadi] smiling on an old hospital bed, purple scarf around her neck
+quiet wind | हम बाहर आए। धुंध छँट रही थी। पौ फट रही थी। / '{mother}देखो, सड़क खुल गई।' | foggy old highway clearing at dawn, a small car waiting
+quiet none | मैंने पीछे मुड़कर देखा। अस्पताल फिर खंडहर था। टूटी खिड़कियाँ, बेलें, सन्नाटा। / '{boy}पापा... सब चले गए।' | ruined old hospital with broken windows and creepers at dawn
+quiet none | सुबह हम दादी के घर पहुँचे। दादी दरवाज़े पर खड़ी थीं, आँखें भरी हुई। / '{old_woman}आ गया मेरा अजय! तैंतीस साल का!' | old grandmother in a white saree at a village doorway at dawn, smiling
+quiet none | '{old_woman}तुझे पता है, तेरे जन्म की रात एक परिवार हमें अस्पताल छोड़ गया था। एक छोटी सी बच्ची थी।' / '{father}पता है, माँ। बहुत अच्छे से पता है।' | close up of the old grandmother holding her son's face, morning light
+quiet none | दादी अपना पुराना संदूक खोलकर कुछ लाईं। तह किया हुआ एक बैंगनी दुपट्टा। / '{old_woman}उस बच्ची ने यह मुझे ओढ़ाया था। तैंतीस साल से संभाल रखा है।' | close up of an old folded purple scarf in wrinkled hands, morning light
+uneasy none | गुड़िया ने दुपट्टा देखा, फिर अपनी गर्दन छुई, फिर मेरी तरफ़ देखा। / '{girl~}भैया, यह बिल्कुल मेरा वाला है। उसी जगह पर वही छोटा सा छेद है।' | [girl] holding an old faded purple scarf, amazed, morning light
