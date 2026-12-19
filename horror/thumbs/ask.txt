@@ -1,7 +1,7 @@
 # Thumbnail pictures to try. One line per story: <story file without .txt> | picture. Push to main: the workflow
 # "Horror thumbnail pictures" draws 8 pictures for each line on the branch horror-thumbs-<channel>. Save the best one as horror/thumbs/<story>.jpg
-haveli-08 | close up of a frightened indian boy in blue shirt in a dark haveli corridor, right side of the frame, a small girl in an old orange ghaghra peeping from a hidden door in the wall behind him, lantern light
-gaon-08 | close up of a frightened indian boy in sky blue shirt at a village window at night, right side of the frame, a ghostly wedding procession with lanterns and a white horse in the misty lane behind him
-highway-08 | close up of a frightened indian boy in green t-shirt in a car back seat at night, right side of the frame, a glowing white dog with a brass bell running in the headlights on a dark mountain road behind him
-train-07 | close up of a frightened indian girl in mustard sweater on a dark train berth, right side of the frame, an old green tin trunk glowing under the berth behind her and an old porter in red at the window
-blackfen-08 | close up of a pale frightened woman in a navy transit jacket at the wheel of an old bus at night, right side of the frame, a line of pale silent workers with lunch pails boarding through the open door in fog behind her, vhs grain
+haveli-09 | close up of a frightened indian boy in maroon t-shirt peeping through a keyhole in a dark haveli corridor, right side of the frame, heavy rain falling inside a locked room behind the door and a young woman in a wet green saree at the window
+gaon-09 | close up of a frightened indian boy in checked brown shirt at a broken village school window at night, right side of the frame, an old teacher with round glasses and a cane at a lantern lit desk inside behind him
+highway-09 | close up of a frightened indian boy in a red cap in a car at night, right side of the frame, a young couple in old fashioned clothes standing in thick fog under one street lamp behind him, the man waving
+train-08 | close up of a frightened indian girl in red sweater on a dark train berth, right side of the frame, an old transistor radio glowing on an empty berth behind her and a faint old man in a muffler reflected in the window
+blackfen-09 | close up of a pale frightened young woman in a red knit hat in deep snow at night, right side of the frame, dozens of snowmen standing in a ring around a small dark house behind her, all facing its lit window, vhs grain
