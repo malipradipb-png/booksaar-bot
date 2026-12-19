@@ -13,7 +13,7 @@
    "views": 18,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-19T13:47+00:00"
+   "when": "2026-12-19T15:38+00:00"
   },
   "listed": true,
   "seo": 4
@@ -35,7 +35,7 @@
    "views": 2,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-19T13:47+00:00"
+   "when": "2026-12-19T15:38+00:00"
   }
  },
  {
@@ -55,7 +55,7 @@
    "views": 6,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-19T13:47+00:00"
+   "when": "2026-12-19T15:38+00:00"
   }
  },
  {
@@ -68,9 +68,15 @@
   "thumb": true,
   "look": 4,
   "seo": 4,
-  "state": "private until 2026-12-19T15:30:00Z",
+  "state": "public",
   "up": "2026-12-17T07:13:48+00:00",
-  "listed": true
+  "listed": true,
+  "seen": {
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "when": "2026-12-19T15:38+00:00"
+  }
  },
  {
   "title": "रात को रास्ता पूछे, तो गाँव मत बताना",
