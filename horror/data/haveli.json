@@ -63,7 +63,7 @@
   "core": "A postman delivers a letter a day to a haveli locked since 1931. Each envelope holds a piece of its master, who mailed himself to escape death; the last one makes the postman's own house his new address.",
   "id": "mmUfat97UfY",
   "at": "2026-12-19T20:30:00+05:30",
-  "file": "haveli-04.txt",
+  "file": "haveli-04.txt#hidden",
   "auto": true,
   "thumb": true,
   "look": 4,
@@ -76,7 +76,8 @@
    "likes": 0,
    "comments": 0,
    "when": "2026-12-20T02:12+00:00"
-  }
+  },
+  "note": "unlisted 17 Dec, 0 impressions; hidden 20 Dec and made again"
  },
  {
   "title": "उन्होंने पूरी रात एक भी ताली नहीं बजाई",

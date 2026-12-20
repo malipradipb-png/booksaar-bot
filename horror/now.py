@@ -29,6 +29,10 @@ if todo:
                 st = yt.set_time(vid, st, None, "unlisted")
             print(f"::notice::{key} {vid} {st['privacyStatus']}, was planned for {at}")
             continue
+        if when == "hide":  # back to private for good (the film is made again as a new upload)
+            st = yt.set_time(vid, st, None)
+            print(f"::notice::{key} {vid} now {st['privacyStatus']}")
+            continue
         if st["privacyStatus"] == "public":
             print(f"::warning::{vid} is already {st['privacyStatus']}, left alone")
             continue
