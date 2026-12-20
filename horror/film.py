@@ -252,9 +252,9 @@ class Film:
         return fr
 
 
-CARD = dict(hi=dict(sub="हेडफ़ोन लगाइए। बत्ती बुझाइए।", part=["पहला भाग", "दूसरा भाग", "तीसरा भाग", "आख़िरी भाग"], end="कल रात फिर मिलेंगे।",
+CARD = dict(hi=dict(sub="हेडफ़ोन लगाइए। बत्ती बुझाइए।", part=["पहला भाग", "दूसरा भाग", "तीसरा भाग", "आख़िरी भाग"], end="रोज़ रात नई कहानी के लिए सब्सक्राइब करें।",
                     end2="आप होते तो क्या करते? कमेंट में लिखिए।", fic="यह कहानी काल्पनिक है।"),
-            en=dict(sub="Headphones on. Lights off.", part=["TAPE 1", "TAPE 2", "TAPE 3", "LAST TAPE"], end="The next tape plays tomorrow night.",
+            en=dict(sub="Headphones on. Lights off.", part=["TAPE 1", "TAPE 2", "TAPE 3", "LAST TAPE"], end="Subscribe. A new tape plays every night.",
                     end2="What would you have done? Tell us below.", fic="This story is fiction."))
 
 
