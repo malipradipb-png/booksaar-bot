@@ -77,3 +77,5 @@ The film with 3.7 million views was taken apart on 17 Dec 2026. How it is built 
 - blackfen keeps its own form (first-person tapes) and always has `teaser:` (19 Dec: viewers left the school-play tape after 29 s; the first tape with a strong start kept them 1:57).
 - Small things that carry the story (a cup, a ticket, footprints) need their own picture that begins with "close up of ...", otherwise the model draws only the train or the house.
 - `python3 horror/check_stories.py` finds pictures with two described people.
+
+- Never make a scheduled film unlisted to show it to Pradip (horror/now.txt "show"). The four films unlisted on 17 Dec got 0 impressions after going public on 19 Dec, while the films before them got 100-450 in the same hours. Send a copy from horror/copy.txt instead.
