@@ -121,6 +121,9 @@ def arrange(c, past):
         try:
             s = requests.get(API + "channels", params={"part": "statistics", "mine": "true"}, headers=h, timeout=60).json()["items"][0]["statistics"]
             print(f"::notice::{c['handle']} channel: {s.get('subscriberCount')} subscribers, {s.get('viewCount')} views")
+            json.dump(dict(subscribers=int(s.get("subscriberCount", 0)), views=int(s.get("viewCount", 0)),
+                           when=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes")),
+                      open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", f"channel-{c['handle']}.json"), "w"))
         except Exception as e:
             print("channel numbers not read:", e)
     for x in recent:

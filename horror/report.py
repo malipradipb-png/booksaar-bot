@@ -43,4 +43,19 @@ for key, c in CHANNELS.items():
     for x in json.load(open(path, encoding="utf-8")) if os.path.exists(path) else []:
         if n := x.get("seen"):
             print(f"   {key:9} {n['views']:>7} views {n['likes']:>4} likes {n['comments']:>3} comments  {x['title']}  (counted {datetime.datetime.fromisoformat(n['when']).astimezone(IST):%d %b %H:%M})")
+t = json.load(open(os.path.join(HERE, "targets.json"), encoding="utf-8"))
+views = subs = best = 0
+per = {}
+for key, c in CHANNELS.items():
+    path = os.path.join(HERE, "data", key + ".json")
+    films = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else []
+    v = [x["seen"]["views"] for x in films if x.get("seen")]
+    per[key] = sum(v); views += sum(v); best = max([best] + v)
+    cp = os.path.join(HERE, "data", f"channel-{c['handle']}.json")
+    if os.path.exists(cp):
+        subs += json.load(open(cp))["subscribers"]
+g = t["goal"]
+print(f"\nTARGET ({t['name']}, {t['from']} to {t['until']}):")
+print(f"   views {views}/{g['views']} | subscribers {subs}/{g['subscribers']} | best film {best}/{g['best_video_views']} | channels with 50+ views {sum(x >= 50 for x in per.values())}/{g['channels_with_50_views']}")
+print("   per channel: " + ", ".join(f"{k} {n}" for k, n in per.items()))
 print(f"\nWENT PUBLIC: {live} of {len(CHANNELS)} | CHANNELS WITH TOO FEW WAITING: {low}")
