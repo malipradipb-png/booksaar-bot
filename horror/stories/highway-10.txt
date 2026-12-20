@@ -1,0 +1,65 @@
+title: 1994: रात 3 बजे हाईवे पर किसकी दुकान खुली थी?
+title_en: Ho Gaya
+narrator: male
+thumb: स्टार्ट मत करना
+look: indian boy, 12, yellow t-shirt, blue jeans
+look_boy: indian boy age 12 in yellow t-shirt and blue jeans
+look_girl: indian girl age 8 in an orange frock with short hair
+look_father: indian father with spectacles in a white shirt and grey trousers
+look_mother: indian mother in a green salwar suit with a red dupatta
+look_mistri: thin old mechanic in grease stained blue overalls with grey stubble and a pencil behind his ear
+thumb_pic: frightened indian boy in yellow t-shirt close up on the right on a dark highway, a lantern lit roadside repair shack behind him with a thin old mechanic standing in its doorway
+core: In 1994 a family's car breaks down at 3 AM beside a repair shack that should not be open, where an old mechanic says no one may leave before he says "done"; when the father drives off early, the road loops back. In a corner stands the father's own scooter, left there for repair in 1979 on the way to his first job interview; ashamed of not having twelve rupees, he never came back, and the mechanic kept it shining until he died and after. The father returns for it; the mechanic says "done" at last and is gone.
+hook: अक्टूबर 1994 की रात हमारी गाड़ी सुनसान हाईवे पर बिगड़ गई। मोड़ पर एक छोटी सी मरम्मत की दुकान खुली थी, जिसके कैलेंडर पर 1979 लिखा था, और बूढ़ा मिस्त्री पापा को उनके नाम से जानता था।
+teaser: 21
+## रात का सफ़र, अक्टूबर 1994
+uneasy none | रात तीन बजे सुनसान हाईवे पर एक दुकान खुली थी, जिसके कैलेंडर पर साल 1979 था। / '{girl~}भैया, देखो, कैलेंडर पंद्रह साल पुराना है। और तारीख़ आज की।' | close up of an old wall calendar showing 1979 in a dim roadside repair shack, lantern light
+quiet none | अक्टूबर 1994। दिवाली की छुट्टियों में हम अपनी नई गाड़ी से बुआ की शादी में जा रहे थे। / '{girl}पापा, गाना लगाओ! वह वाला, जो मम्मी को पसंद है!' | [girl] bouncing on the back seat of a small white car, happy, evening
+quiet none | '{mother}रात को मत चलाओ, मैंने कहा था। कहीं रुक जाते।' / '{father}अरे, सुबह तक पहुँच जाएँगे। ख़ाली सड़क पर गाड़ी उड़ती है।' | [father] smiling at the wheel of a car on a night highway
+quiet none | पापा गुनगुना रहे थे। मम्मी ऊँघ रही थीं। मैं खिड़की से चाँद देख रहा था। / '{boy}पापा, आप पहले भी इस रास्ते से गए हो?' | [boy] looking out of a car window at a full moon over empty fields
+uneasy none | '{father}बहुत पहले। एक बार। अपनी पहली नौकरी के इंटरव्यू के लिए।' / पापा ने गाना बंद कर दिया, और आगे कुछ नहीं बोले। | close up of [father] suddenly quiet at the wheel, dashboard glow
+uneasy none | पौने तीन बजे ज़ोर का धमाका हुआ। गाड़ी डगमगाई और सड़क किनारे रुक गई। / '{father}टायर गया। कोई बात नहीं, स्टेपनी है।' | small white car stopped at the edge of a dark highway, hazard lights blinking
+uneasy none | पर स्टेपनी भी पिचकी हुई थी। चारों तरफ़ खेत, और घुप्प अँधेरा। / '{mother}मैंने कहा था ना! अब क्या करेंगे, इस वीराने में?' | [mother] standing by an open car door in the dark, arms crossed, worried
+dread crickets | तभी आगे, मोड़ के पास, एक पीली रोशनी दिखी। एक छोटी सी दुकान। / '{girl}वहाँ कोई है! पंचर वाली दुकान!' | small roadside puncture repair shack glowing yellow at a bend of a dark highway
+dread none | दुकान पर एक दुबला बूढ़ा मिस्त्री बैठा था, नीली वर्दी में, कान पर पेंसिल। / '{old_man}आओ, बाबूजी। गाड़ी ले आओ। यहाँ हर चीज़ ठीक होती है।' | [mistri] sitting on a stool in a lantern lit repair shack, smiling
+dread none | '{boy}दादा, इतनी रात को दुकान कैसे खुली है?' / '{old_man}मैं दुकान बंद नहीं करता, बेटा। किसी का सामान रखा हो, तो कैसे करूँ?' | close up of [mistri] wiping a spanner with a rag, lantern light
+uneasy none | टायर खोलते हुए उसने कहा, एक बात याद रखना। / '{old_man}जब तक मैं हो गया न बोलूँ, गाड़ी स्टार्ट मत करना। कभी नहीं।' | close up of [mistri] looking up from a car tyre, serious eyes
+shock none | '{old_man}आप लौट आए, रवि बाबू।' | [mistri] staring out from the dark shack, lantern beside him
+## पुरानी दुकान
+uneasy none | '{mother~}रवि? इसे तुम्हारा नाम कैसे पता? हमने तो बताया ही नहीं।' / '{father}आप मुझे जानते हो? मैं तो यहाँ कभी नहीं रुका।' | close up of [father] stunned in lantern light, spectacles glinting
+uneasy none | '{old_man}सब यही कहते हैं। बैठो, चाय पियो। काम में वक़्त लगता है।' / उसने अँगीठी पर रखी केतली से चाय डाली। | close up of an old kettle pouring tea into small glasses on a coal stove
+uneasy none | दुकान में पुराना रेडियो बज रहा था, और दीवार पर पेट्रोल का दाम लिखा था। / '{girl~}भैया, पेट्रोल ढाई रुपये लीटर? और रेडियो पर समाचार 1979 के आ रहे हैं।' | close up of an old valve radio glowing on a wooden shelf, lantern light
+uneasy none | कोने में एक स्कूटर खड़ा था, तिरपाल से ढका। तिरपाल पर ज़रा भी धूल नहीं थी। / '{boy}दादा, यह स्कूटर किसका है?' | old scooter under a clean tarpaulin in a corner of a repair shack
+uneasy none | '{old_man}एक लड़के का। कहकर गया था, सुबह आऊँगा। मैंने रात भर बैठकर ठीक किया।' / '{old_man}पंद्रह साल हो गए। रोज़ चमकाता हूँ। वह आता ही नहीं।' | close up of [mistri] gently patting a tarpaulin, sad smile
+uneasy none | '{girl~}मम्मी, मुझे यहाँ अच्छा नहीं लग रहा।' / '{mother}चलो यहाँ से। कुछ ठीक नहीं है। यह आदमी बहुत अजीब है।' | close up of [mother] whispering, frightened eyes, lantern light
+uneasy none | '{father}बेचारा सठिया गया है, बस। टायर लग गया है, हम चलते हैं।' / पापा ने चाबी घुमा दी। मिस्त्री ने अभी हो गया नहीं कहा था। | close up of a car key turning in an ignition, dashboard light
+dread horn | गाड़ी स्टार्ट हुई, और हम तेज़ी से निकल गए। पीछे मिस्त्री कुछ चिल्ला रहा था। / '{girl}पापा, वह कुछ बोल रहे थे! रुको!' | [girl] looking back through the rear window at a glowing shack, night
+dread none | दस मिनट चले। फिर बीस। फिर एक मोड़ आया, और वही पीली रोशनी। वही दुकान। / '{boy}पापा... यह तो वही दुकान है।' | the same small glowing repair shack at a dark highway bend, car headlights
+dread none | पापा ने गाड़ी घुमाई, उल्टी दिशा में चलाई। आधे घंटे बाद फिर वही मोड़, वही दुकान। / '{father}यह कैसे हो सकता है? सड़क तो एकदम सीधी है!' | close up of [father] gripping the steering wheel, sweating, headlights
+dread none | मिस्त्री दुकान के बाहर खड़ा था, लालटेन उठाए। / '{old_man}मैंने कहा था, बाबूजी। मेरी दुकान से कोई अधूरा काम लेकर नहीं जाता।' | [mistri] standing outside the shack holding up a lantern, headlights on him
+shock none | पीछे का टायर फिर पिचका हुआ था। | close up of a flat car tyre on a dark road, lantern light
+## पापा का राज़
+dread none | हम चुपचाप दुकान में लौटे। मिस्त्री ने फिर टायर खोला, जैसे कुछ हुआ ही न हो। / '{old_man}बैठो। आज रात कोई जल्दी नहीं। आज सबका हिसाब होगा।' | [mistri] kneeling beside a car wheel in lantern light, calm
+uneasy none | मैं स्कूटर के पास गया और तिरपाल थोड़ा उठाया। हैंडल पर पीतल का एक टोकन लटका था। / '{boy}पापा, इस पर लिखा है: रवि। बारह रुपये।' | close up of a small brass token tag hanging from an old scooter handle
+uneasy none | पापा का चेहरा सफ़ेद पड़ गया। उन्होंने काँपते हुए तिरपाल हटाया। / '{father}यह... यह मेरा स्कूटर है। हरा वाला। बाऊजी ने दिलाया था।' | [father] pulling a tarpaulin off a shiny green old scooter, shocked
+uneasy none | '{mother}तुम्हारा? तुमने कभी बताया नहीं कि तुम्हारा स्कूटर खो गया था।' / '{father}खोया नहीं था। मैं उसे यहीं छोड़कर चला गया था।' | close up of [mother] staring in disbelief, lantern light
+uneasy none | '{father}बैठ जाओ, सब। मुझे कुछ बताना है।' / '{father}1979 में इंटरव्यू के लिए जा रहा था। यहीं स्कूटर बिगड़ा। जेब में बस किराए के पैसे थे।' | [father] sitting on a stool with his head down, lantern light
+uneasy none | '{father}मिस्त्री ने कहा, सुबह तक ठीक कर दूँगा, पैसे बाद में दे देना। रात को एक ट्रक मिला, मैं उसमें बैठकर चला गया।' / '{boy}फिर आप लौटे क्यों नहीं, पापा?' | old truck on a night highway, faded memory
+uneasy none | '{father}नौकरी मिल गई। फिर शर्म आती रही। बारह रुपये भी नहीं थे देने को। फिर... भूल गया।' / '{father}सोचा, किसी और को बेच दिया होगा।' | close up of [father] with tears behind his spectacles
+dread none | मिस्त्री पीठ फेरकर टायर में हवा भर रहा था। उसने सब सुना। / '{old_man}बेचता कैसे, बाबूजी? किसी की अमानत थी। आपने कहा था, सुबह आऊँगा।' | [mistri] pumping air into a tyre, his back turned, lantern light
+uneasy none | '{girl}दादा, आप यहाँ पंद्रह साल से हो?' / '{old_man}अट्ठासी में तबीयत बिगड़ी थी, बिटिया। उसके बाद का याद नहीं। बस इतना याद है कि वह आएगा।' | close up of [mistri] looking toward the dark road, waiting eyes
+dread none | मैं बाहर गया और दुकान को पीछे से देखा। पीछे की दीवार टूटी थी, छत पर पीपल उग आया था। / '{boy~}यह दुकान तो खंडहर है। आगे से रोशनी, पीछे से कुछ भी नहीं।' | [boy] standing behind a ruined roofless shack with a tree growing on it, moonlight
+dread none | अंदर लौटा, तो मिस्त्री ने आख़िरी पेंच कसा, और खड़ा हो गया। / '{old_man}आपकी गाड़ी भी तैयार। और आपका स्कूटर भी। पंद्रह साल से तैयार।' | close up of [mistri] tightening a nut on a car wheel with a spanner
+shock none | '{old_man}अब बोलूँ, बाबूजी? हो गया?' | [mistri] standing very still in lantern light, waiting
+## हो गया
+quiet none | पापा ने जेब से बटुआ निकाला, और नोट गिने। / '{father}बारह रुपये, दादा। और पंद्रह साल का ब्याज, जो आप कहो।' | close up of [father] holding out folded rupee notes, lantern light
+quiet none | मिस्त्री ने नोट नहीं लिए। बस हँसता रहा, बहुत देर तक। / '{old_man}ब्याज? बाबूजी, आप लौट आए, यही बहुत है। मेरा काम अधूरा नहीं रहा, बस।' | close up of [mistri] laughing with wet eyes, lantern light
+quiet none | फिर उसने कान से पेंसिल उतारी, और पुराने रजिस्टर में एक लाइन पर निशान लगाया। / '{old_man}रवि बाबू। स्कूटर। सौंप दिया।' | close up of a pencil ticking a line in an old greasy register, lantern light
+quiet none | '{girl}दादा, अब आप कहाँ जाओगे?' / '{old_man}घर, बिटिया। बहुत दिनों से दुकान से उठा नहीं हूँ।' | [mistri] untying his apron and folding it neatly, gentle smile
+quiet none | पापा ने झुककर मिस्त्री के पैर छुए। मिस्त्री ने उनके सिर पर हाथ रखा। / '{old_man}अच्छे से जाना, रवि बाबू। और इस बार पीछे मुड़कर देख लेना।' | [father] bending down respectfully in a lantern lit shack, emotional
+quiet none | फिर मिस्त्री ने लालटेन उठाई और ज़ोर से बोला: हो गया! / उसी पल लालटेन बुझ गई। | close up of a lantern flame going out in a dark shack
+quiet none | मम्मी ने टॉर्च जलाई। सामने बस टूटी दीवारें थीं, जाले, और पीपल की जड़ें। / '{mother}वह... वह कहाँ गए? अभी तो यहीं थे।' | [mother] holding a torch inside a ruined roofless shack, stunned, night
+quiet none | पर बीच में हमारी गाड़ी खड़ी थी, नए टायर के साथ। और पास में पापा का हरा स्कूटर, चमचमाता हुआ। / '{boy}पापा, स्कूटर असली है। देखो, इसकी चाबी भी लगी है।' | shiny green old scooter standing in a ruined shack in torchlight
+quiet none | पापा ने स्कूटर को किक मारी। पंद्रह साल बाद भी वह पहली किक में स्टार्ट हो गया। / '{father}दादा ने सच में रात भर बैठकर ठीक किया था।' | close up of [father] laughing with tears beside a running scooter, dawn
+quiet none | सुबह तक पापा स्कूटर चलाते रहे, और हम गाड़ी में उनके पीछे। सूरज निकला, और सड़क सीधी हो गई। / '{girl}पापा, अब वह मोड़ नहीं आया। दुकान भी नहीं।' | [girl] waving from a car window at sunrise on an open highway
+uneasy none | बुआ के घर पहुँचकर मैंने स्कूटर की डिक्की खोली। उसमें ग्रीस से सनी एक पर्ची रखी थी। / '{boy}पापा, इस पर लिखा है: मरम्मत पूरी। बाक़ी कुछ नहीं। और तारीख़... आज की।' | close up of a grease stained repair slip in an old scooter box, morning light

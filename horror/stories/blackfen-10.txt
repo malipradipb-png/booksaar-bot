@@ -1,0 +1,57 @@
+title: He Counted to One Million Out Loud. The Tape Has Two Voices
+title_en:
+narrator: female
+thumb: WHO IS AHEAD OF HIM
+look: woman, 23, brown cardigan, big round glasses
+thumb_pic: grainy lab camera still of a tired man in a plaid shirt in a small padded booth at a microphone, a faint second figure standing behind him in the glass, vhs
+core: In 1989 a college study pays a laid-off cannery worker to count aloud to one million; past 400,000 the tapes catch a second voice that moves ahead of him by one number. The building once ran a 1962 civil defense counting study whose subject vanished from a locked booth at 999,999 and kept counting for 27 years, waiting for someone to catch up; Dale says the last number with him and vanishes the same way. The assistant who logged the tapes finds she has been counting under her breath, one number behind.
+hook: In 1989 Blackfen Community College paid a man a dollar for every thousand numbers he counted out loud. Around four hundred thousand, the tapes began to pick up a second voice. By six hundred thousand, it was one number ahead of him.
+teaser: 21
+## Subject Four
+uneasy static | Tape 212. Dale Pruitt says six hundred thousand and twelve. / A second voice says six hundred thousand and thirteen before he does. | grainy video of a man in a small padded booth speaking into a microphone, timecode
+quiet none P | In the fall of 1989 I was a graduate assistant at Blackfen Community College, psychology department. / My job was changing the tapes and writing down numbers. | young woman with big glasses loading a vhs tape into a recorder, lab at night
+quiet none | Dr. Ilse Varga ran the study. Long attention, she called it. / '{woman}How long can one mind do one simple thing,' she said. '{woman}That's all we want to know.' | middle aged woman in a grey suit writing on a chalkboard, fluorescent light
+quiet none | The subject was Dale Pruitt, thirty-four. The cannery had closed in June. / He needed the money. A dollar for every thousand numbers. | tired man in a plaid flannel shirt sitting in a small padded booth
+quiet none P | The rules were on a card taped to the booth glass. / Count out loud. Never skip. Never count in your sleep. Stop when told. | close up of a typed rule card taped to a booth window
+quiet none | Dale was good at it. Ten hours a day, steady as a clock. / '{man}Beats gutting fish,' he told me. '{man}Numbers don't smell.' | man in a flannel shirt grinning tiredly through booth glass
+uneasy none P | At night I listened back at double speed, checking for skips. / In September there were none. In October, the tapes started to sound crowded. | young woman wearing headphones beside a reel recorder, desk lamp
+uneasy static P | Around four hundred thousand I heard a faint echo, a breath after each number. / I thought it was the room. Dr. Varga had them put more foam on the walls. | young woman pointing at a waveform on an old monitor, frowning
+uneasy none | The echo didn't go away. It got earlier. / By five hundred thousand it was speaking with him. Same number, same moment. | close up of two overlapping sound waves on an old green monitor
+dread static | By six hundred thousand it was ahead of him. One number. Every time. / And it was not his voice. It was older, hoarse, and very patient. | grainy footage of the empty booth, microphone light glowing red
+dread none P | I played it for Dale. I expected him to be scared. He only nodded. / '{man}I know,' he said. '{man}I've been following it for weeks. It's easier when somebody's ahead.' | man in a flannel shirt listening to headphones, calm, booth light
+shock static | All night, the empty booth kept counting. | grainy night footage of an empty booth, tape reels turning
+## The Night Tapes
+uneasy static P | The night tape was eight hours long. One voice, counting, in the dark. / It picked up exactly where Dale had stopped at six o'clock. | young woman sitting alone listening in a dark lab, tape reels turning
+uneasy none P | I told Dr. Varga. She told me to lock the booth and keep the key. / '{woman}Somebody is playing a joke on you,' she said. '{woman}Or on me. Find out who.' | middle aged woman in a grey suit holding out a key, stern
+uneasy static | I locked it. I kept the key in my sock. / The next night tape picked up exactly where Dale stopped, again. | close up of a brass key on a lab desk beside a vhs tape
+uneasy none P | I went looking for the history of the room. The building had been the county civil defense office. / In the basement archive there was a box marked Counting Study, 1962. | young woman opening a dusty cardboard box in a dim basement archive
+uneasy none | It was the same experiment. The same rules card, gone yellow. / Count out loud. Never skip. Never count in your sleep. Stop when told. | close up of a yellowed typed rule card in an old file folder
+uneasy none | The subject in 1962 was a night watchman, Harold Teague, fifty-one. / The government wanted to know how long a man in a fallout shelter could keep his mind. | old black and white photo of a stern man in a watchman's cap, file folder
+dread none P | Harold counted for eleven months. The log stops on a Tuesday. / The last entry says nine hundred ninety-nine thousand, nine hundred ninety-nine. Subject not in booth. | close up of a handwritten log page ending mid column, typewriter beside it
+dread none | A note from the night guard was clipped to the log. / Booth empty. Door locked from outside. Counting still audible. Did not open. | close up of a clipped handwritten note on old yellow paper
+dread static P | I played the 1962 reel on our machine. Harold's voice. Hoarse. Patient. / It was the voice on our tapes, one number ahead of Dale. | young woman in headphones covering her mouth, a reel turning beside her
+dread none P | He had never stopped. He had been counting for twenty-seven years, waiting for somebody to catch up. / And Dale had almost caught up. | young woman staring at a lit booth across a dark lab
+dread none | That night I couldn't sleep. In the dark I heard someone counting. / It was me. Under my breath. Six hundred eighty-one thousand and four. | dark bedroom, a young woman sitting up in bed, streetlight through blinds
+shock none | I had never counted past ten. | close up of a dark bedroom window with blinds, streetlight
+## Catching Up
+uneasy none P | In the morning I told Dr. Varga to stop the study. I showed her the 1962 box. / She read every page. Then she put it back in the box and closed the lid. | middle aged woman in a grey suit reading an old file at a desk, morning
+uneasy none | '{woman}An interesting coincidence,' she said. / '{woman}We are three hundred thousand from the end of the data. We do not stop now.' | close up of a middle aged woman's calm face, fluorescent light
+uneasy none P | So I went to Dale. I told him everything. Harold, the guard's note, the locked booth. / '{man}So when I get to the end,' he said, '{man}I go where Harold went.' | man in a flannel shirt sitting very still in the booth, listening
+dread none | '{man}Maybe. Or maybe Harold finally gets to stop.' / He looked at the microphone the way you look at an old friend. | close up of an old booth microphone with a red light on
+dread none P | I tried the rules. Stop when told. I told him to stop. / He stopped. The voice didn't. It went on alone, one number, then another, waiting for him. | young woman shouting into a booth intercom, desperate
+dread static | That night I cut the power to the whole floor. / The night tape ran anyway. With no power. Four hours of counting. | grainy footage of a dark lab, one tape recorder glowing by itself
+dread none P | I took the reels out and burned them behind the building. / The next morning they were back in the machine. Rewound. Labeled in my handwriting. | young woman staring at tape reels in a recorder, morning light
+dread none | Dale went back to counting. Faster now, like a man running for a bus. / '{man}Eight hundred fifty thousand... he's slowing down for me. He's tired.' | man in a flannel shirt counting fast in a booth, sweat on his face
+dread static | By nine hundred thousand there was no gap at all. They were one voice. / I couldn't tell anymore which one was Dale. | grainy footage of a man in a booth, his reflection in the glass behind him
+uneasy none | On the last day Dr. Varga set up three cameras. She wore her good suit. / '{woman}History,' she said. '{woman}Whatever happens.' | middle aged woman in a grey suit adjusting a camera on a tripod
+dread none P | Dale called me to the glass. / '{man}You've been counting too, haven't you, kid? Don't. Whatever you do, stop at mine.' | man leaning close to booth glass, gentle and tired, looking out
+shock static | Nine hundred ninety-nine thousand, nine hundred ninety-nine. | close up of a red recording light in a dark booth
+## One Million
+silence static | The tape shows Dale take a breath. Somewhere in the room, a second breath. / Then two voices together, very softly: one million. | grainy video of a man in a booth leaning toward a microphone
+silence static | The booth camera shows the booth. Then the booth is empty. / There is no cut. There is no flash. The chair is still turning. | grainy footage of an empty booth, a swivel chair slowly turning
+uneasy none P | The door was locked from outside. I had the key. In my sock. / Dr. Varga sat down on the lab floor and didn't say a word for an hour. | middle aged woman sitting on a lab floor beside a tripod, stunned
+uneasy none | They searched the marsh and the old cannery. The sheriff called it a walk-off. / A tired man, a strange job, a man who didn't want to be found. | deputies with flashlights at the edge of a foggy marsh at night
+uneasy none | The study was closed. The tapes went to the basement, next to the 1962 box. / Same shelf. Same kind of label. Counting Study. | dusty basement shelf with two cardboard boxes side by side
+uneasy static P | I took one tape home. The last one. I still don't know why. / After one million, it keeps going. A man's voice. One million and one. | young woman in a dark apartment watching a static filled tv
+uneasy static | It is Dale's voice. He sounds rested. Almost happy. / Behind him, very faint, Harold is laughing. | grainy video of an empty booth, microphone light glowing
+silence static | I digitised it this year. The file keeps counting past the end of the tape. / And under Dale, very soft, one number behind him, there is a woman's voice. It is mine. | reflection of a woman in a dark computer screen showing an audio waveform

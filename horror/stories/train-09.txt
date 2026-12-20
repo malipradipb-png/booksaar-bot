@@ -1,0 +1,65 @@
+title: 1998: ट्रेन की सीट 41 बीस साल से माँ के नाम क्यों थी?
+title_en: Seat Iktalis
+narrator: female
+thumb: टिकट दिखाओ
+look: indian girl, 12, navy blue sweater, ponytail
+look_girl: indian girl age 12 in navy blue sweater with a ponytail
+look_small: small indian boy age 8 in a green monkey cap and red jacket
+look_mother: indian mother age 42 in a yellow saree with a black cardigan
+look_father: indian father with a short beard in a checked shirt and sleeveless sweater
+look_tt: old ticket checker in a black coat with a white beard and round spectacles, old fashioned
+thumb_pic: frightened indian girl in navy blue sweater close up on the right in a dim train corridor, an old ticket checker in a black coat with a white beard behind her holding up a brass punch
+core: In 1998 the chart of a night train shows seat 41 booked for the mother, aged 22, and at midnight an old ticket checker walks the coach calling for her; the train passes the same station again and again. In 1978 her father, a ticket checker on this line, pulled her off this train on her way to college in Delhi and tore her ticket; since his death he has kept her seat empty every night. She finally sits in it, he punches her ticket and lets her go, and at 42 she goes to college.
+hook: जनवरी 1998 की उस रात ट्रेन के चार्ट में सीट 41 पर मम्मी का नाम था, उम्र बाईस साल। आधी रात को काले कोट में एक बूढ़ा टीटी डिब्बे में आया, और हर बर्थ पर धीरे से पूछने लगा, सीट इकतालीस की सवारी आ गई क्या?
+teaser: 23
+## सर्दी की ट्रेन, जनवरी 1998
+uneasy train | ट्रेन के चार्ट में सीट 41 पर मम्मी का नाम था, और उम्र बाईस साल, जबकि वह बयालीस की थीं। / '{small~}दीदी, देखो। राधा, बाईस। यह तो मम्मी का नाम है।' | close up of a reservation chart pasted on a train coach door at night, platform light
+quiet none | जनवरी 1998। हम मामा की शादी में दिल्ली जा रहे थे, रात की ट्रेन से। / '{small}मैं ऊपर वाली बर्थ लूँगा! सबसे ऊपर! वहाँ से सब दिखता है!' | [small] climbing up to a top train berth, excited, coach lights
+quiet none | '{mother}पहले खाना खा लो, फिर बंदर बनना। पूरियाँ ठंडी हो जाएँगी।' / मम्मी ने टिफ़िन खोला। आलू की सब्ज़ी की ख़ुशबू पूरे डिब्बे में फैल गई। | [mother] opening a steel tiffin on a train berth, smiling
+quiet none | '{father}तुम्हारी मम्मी कॉलेज में सबसे तेज़ थीं, पता है? पूरे ज़िले में अव्वल।' / '{girl}सच, मम्मी? आपने तो कभी बताया ही नहीं।' | [father] teasing with a grin, sitting by a train window at night
+uneasy none | मम्मी मुस्कुराईं, पर कुछ नहीं बोलीं। खिड़की से बाहर देखने लगीं। / '{mother}पुरानी बात है। खाना खाओ।' | close up of [mother] looking out of a dark train window, quiet
+uneasy none | मैंने पापा को चार्ट वाली बात बताई। / '{girl}पापा, आपने मम्मी के लिए अलग सीट क्यों ली? और उम्र भी ग़लत लिखी है।' | [girl] standing in a train corridor pointing back toward the door
+uneasy none | '{father}मैंने तो चारों सीटें साथ ली थीं। 41 तो इस डिब्बे के दूसरे कोने में है।' / सीट 41 ख़ाली थी। उस पर किसी ने एक पुराना सफ़ेद रूमाल बिछा रखा था। | empty train berth at the far end of a dim coach, a white handkerchief on it
+uneasy none | '{girl}अंकल, सीट 41 पर कौन जा रहा है?' / '{man}41? उस पर कोई बुकिंग नहीं है, बेटा। मेरे चार्ट में ख़ाली है।' | ticket checker in a black blazer reading a clipboard in a train corridor
+dread train | रात बारह बजे डिब्बे की बत्तियाँ टिमटिमाईं। गलियारे में एक और टीटी आया। / काला पुराना कोट, सफ़ेद दाढ़ी, गोल चश्मा, और हाथ में पीतल का पंच। | [tt] walking slowly down a dim train corridor, flickering lights
+dread none | वह हर बर्थ के पास रुकता, और धीरे से पूछता। / '{old_man}सीट इकतालीस की सवारी? इकतालीस? आ गई क्या?' | close up of [tt] looking down at sleeping passengers, round spectacles
+dread none | मैंने मम्मी को हिलाया। मम्मी ने वह आवाज़ सुनी, और कंबल में दुबक गईं। / '{mother~}तनु, उसे मत बताना कि मैं यहाँ हूँ। कुछ मत बोलना।' | close up of [mother] hiding under a blanket, eyes wide and frightened
+shock none | '{old_man}राधा? आ जा, बेटी। गाड़ी छूट रही है।' | [tt] standing at the end of a dark coach, reaching out
+## सीट इकतालीस
+uneasy none | '{small}पापा, सुबह हो गई? बाहर तो अब भी अँधेरा है।' / '{father}सात बज गए। सूरज क्यों नहीं निकला? और ट्रेन कहीं रुकी क्यों नहीं?' | close up of [father] staring at his wristwatch, dark window behind
+uneasy none | हर स्टेशन पर ट्रेन धीमी होती, और बिना रुके निकल जाती। हर बोर्ड पर एक ही नाम। / '{small}दीदी, फिर से रामपुर! यह चौथी बार रामपुर आया है!' | [small] pressing his face to a train window, a platform sign passing
+uneasy none | असली टीटी भी परेशान था। ड्राइवर से उसकी बात ही नहीं हो पा रही थी। / '{man}ऐसा कभी नहीं हुआ। सिग्नल हरे हैं, पर गाड़ी कहीं पहुँच ही नहीं रही।' | ticket checker shaking a walkie talkie in a train doorway, dark outside
+uneasy none | चिंटू सीट 41 के नीचे अपना गिरा हुआ कंचा ढूँढ रहा था। / '{small}दीदी, यहाँ एक टिकट पड़ा है। बहुत पुराना, गत्ते वाला।' | [small] crouching to look under a train berth with a torch
+uneasy none | छोटा भूरा गत्ते का टिकट। चौदह जुलाई 1978। एक सवारी, दिल्ली। राधा, उम्र बाईस। / '{girl}मम्मी, इस पर आपका नाम है।' | close up of a small brown cardboard train ticket from 1978, torchlight
+uneasy none | मम्मी ने टिकट देखा, और उनके हाथ से चाय का गिलास छूट गया। / '{mother}यह मेरा टिकट है। पर यह तो फाड़ दिया गया था। बीस साल पहले। मेरे सामने।' | close up of [mother] staring in shock, spilled tea on the berth
+uneasy none | '{father}राधा, यह सब क्या है? किसने फाड़ा था?' / '{mother}बाऊजी ने।' | close up of [father] confused and worried, morning gloom
+uneasy none | फिर मम्मी ने वह बात बताई, जो उन्होंने पापा को भी कभी नहीं बताई थी। / '{mother}दिल्ली के कॉलेज में मेरा दाख़िला हुआ था। हॉस्टल, वज़ीफ़ा, सब। मैं इसी ट्रेन में बैठी थी।' | old admission letter with a college seal on a wooden table, faded memory
+uneasy none | '{mother}बाऊजी इसी लाइन पर टीटी थे। गाड़ी चलने वाली थी, कि वह डिब्बे में चढ़े और मुझे उतार लिया।' / '{mother}बोले, लड़की अकेली शहर नहीं जाएगी। और सबके सामने टिकट फाड़ दिया।' | young woman in a yellow saree on a crowded old platform, a train leaving
+uneasy none | '{girl}फिर आप कभी नहीं गईं?' / '{mother}दो महीने में शादी हो गई। फिर तुम आ गईं। बाऊजी से फिर कभी ठीक से बात ही नहीं की। नब्बे में वह चले गए।' | close up of [mother] wiping her eyes with the end of her saree
+dread none | मैं गलियारे में खड़ी थी, जब वह बूढ़ा टीटी फिर आया। इस बार ठीक मेरे सामने रुका। / '{old_man}बिटिया, सीट इकतालीस की सवारी को जानती हो? गाड़ी उसके बिना आगे नहीं जाएगी।' | close up of [tt] bending down kindly, flickering light
+shock none | उसके कोट पर नाना जी का नाम लिखा था। | close up of a brass name badge on an old black coat
+## बाऊजी
+dread none | '{girl}मम्मी! मम्मी, उठो!' / '{girl}मम्मी, वह नाना जी हैं! उनके कोट पर नाना जी का नाम है!' | [girl] running down a dark train corridor, breathless
+dread none | मम्मी काँप रही थीं। पर उनकी आवाज़ में डर नहीं, ग़ुस्सा था। / '{mother}तो अब आए हैं? बीस साल बाद? अब क्या बचा है, बयालीस की उम्र में?' | close up of [mother] angry and crying at the same time, dim light
+dread none | '{father}राधा, गाड़ी कहीं पहुँच नहीं रही। पूरे डिब्बे के लोग डरे हुए हैं।' / '{mother}तो मैं क्या करूँ? उस सीट पर जाकर बैठ जाऊँ, जैसे कुछ हुआ ही नहीं?' | [father] standing in a crowded corridor, worried passengers behind him
+dread none | मम्मी ने टिकट खिड़की से बाहर फेंक दिया। / '{mother}बस। अब ख़त्म।' | close up of a small brown ticket flying out of a train window into darkness
+dread train | ट्रेन और तेज़ हो गई। बत्तियाँ बुझने लगीं। बाहर का अँधेरा और गहरा हो गया। / '{small}दीदी, मुझे डर लग रहा है। गाड़ी रुक क्यों नहीं रही?' | [small] hugging his knees on a dark berth, coach lights going out
+dread none | मैंने अपनी जेब में हाथ डाला। वहाँ वही टिकट था। भूरा, गत्ते का, बिना एक भी सिलवट के। / '{girl~}मम्मी, यह फिर आ गया। यह जाने वाला नहीं।' | close up of the same small brown ticket lying on a navy blue sweater, torchlight
+dread footsteps | पापा ने हिम्मत की, और सीट 41 के पास गए। बूढ़ा टीटी वहीं खड़ा था, रूमाल ठीक करता हुआ। / '{father}बाऊजी... आप चाहते क्या हैं?' | [father] standing hesitantly in a dark corridor, torch in hand
+dread none | '{old_man}बस इतना, कि वह अपनी सीट पर बैठ जाए। मैंने उसकी सीट छीनी थी। अब मैं ही उसे ख़ाली रखता हूँ।' / '{old_man}नब्बे से हर रात यह गाड़ी चलती है। हर रात आवाज़ लगाता हूँ। वह कभी नहीं आती।' | close up of [tt] smoothing a white handkerchief on an empty berth, tearful
+uneasy none | मैं मम्मी की बाँह पकड़कर उन्हें गलियारे में ले आई। / '{girl}मम्मी, नाना जी माफ़ी माँगने आए हैं। आठ साल से। एक बार सुन लो।' | [girl] gently leading someone by the arm down a train corridor
+uneasy none | मम्मी सीट 41 के सामने रुकीं। बूढ़ा टीटी उन्हें देखता रह गया। / '{old_man}राधा... तू तो बिल्कुल वैसी ही है।' | close up of [tt] with trembling lips, staring, round spectacles
+uneasy none | '{mother}आपने मुझे क्यों उतारा था, बाऊजी? मैं बस पढ़ना चाहती थी।' / '{old_man}डर गया था, बेटी। शहर से। तुझे खोने से। और अपनी ज़िद में तेरा सब कुछ छीन लिया।' | [mother] standing in a dark train corridor, tears streaming
+shock none | '{old_man}टिकट, राधा। टिकट दिखाओ।' | close up of [tt] holding up an old brass ticket punch
+## आख़िरी स्टेशन
+quiet none | मैंने टिकट मम्मी को दिया। मम्मी उसे देर तक देखती रहीं। / '{mother}बयालीस साल की औरत अब कॉलेज जाएगी, बाऊजी?' | close up of [mother] looking down at an old ticket, soft light
+quiet none | '{old_man}सीट तेरी है, बेटी। टिकट पर उम्र नहीं देखी जाती। बस नाम देखा जाता है।' / मम्मी धीरे से सीट 41 पर बैठ गईं। रूमाल के ऊपर। | [mother] sitting down slowly on a train berth by the window, dawn light
+quiet bell | नाना जी ने पीतल का पंच उठाया, और टिकट पर ठक से छेद कर दिया। / '{old_man}जाँच हो गई। अब जाओ, राधा। मैंने रोका था, अब मैं ही भेजता हूँ।' | close up of an old brass punch making a hole in a cardboard ticket
+quiet none | '{mother}बाऊजी, आप भी चलो ना। दिल्ली तक।' / '{old_man}मेरी ड्यूटी ख़त्म, बेटी। आज आठ साल बाद छुट्टी मिली है।' | close up of [tt] smiling with tears, first sunlight on his face
+quiet none | उन्होंने मेरे सिर पर हाथ रखा, फिर चिंटू की टोपी ठीक की। / '{old_man}अपनी माँ को कभी मत रोकना, बच्चों। कभी भी।' | [tt] smiling down kindly in a sunlit train corridor
+quiet train | खिड़की से सूरज की पहली किरण आई, और गलियारा ख़ाली था। / '{small}दीदी, नाना जी कहाँ गए? अभी तो यहीं थे।' | empty sunlit train corridor, a white handkerchief folded on a berth
+quiet horn | ट्रेन ने लंबी सीटी दी, और धीमी होने लगी। बाहर बोर्ड पर लिखा था: नई दिल्ली। / '{man}पहुँच गए! शुक्र है, आख़िर पहुँच गए!' | train arriving at a big busy station platform in morning light
+quiet none | मामा की शादी में मम्मी ख़ूब हँसीं। मैंने उन्हें इतना हँसते कभी नहीं देखा था। / '{father}राधा, बात करें? उस कॉलेज की?' | [mother] laughing at a wedding with marigold decorations, morning
+quiet none | उसी साल जुलाई में मम्मी ने शाम वाले कॉलेज में दाख़िला लिया। बयालीस साल की उम्र में। / '{girl}मम्मी, टिफ़िन ले लिया? और पेन? आज पहला दिन है!' | [mother] holding books at a college gate, nervous and smiling
+quiet none | तीन साल बाद मम्मी को डिग्री मिली। तालियों में सबसे ज़ोर से चिंटू चिल्लाया। / '{small}वह मेरी मम्मी हैं! मेरी!' | [small] standing on a chair clapping in a crowded hall, joyful
+uneasy none | मम्मी वह टिकट आज भी अपने बटुए में रखती हैं। उस पर अब दो छेद हैं। / '{girl}मम्मी, एक छेद नाना जी ने किया था। तो यह दूसरा, डिग्री वाले दिन, किसने किया?' | close up of an old brown ticket with two punched holes, warm light

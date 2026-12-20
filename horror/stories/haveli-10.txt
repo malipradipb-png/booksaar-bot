@@ -1,0 +1,68 @@
+title: 1994: हवेली में रात 2 बजे अकेले कैरम कौन खेलता था?
+title_en: Aakhri Board
+narrator: female
+thumb: तेरी बारी
+look: indian girl, 12, yellow frock, two plaits
+look_girl: indian girl age 12 in yellow frock with two plaits
+look_boy: indian boy age 14 in a blue striped t-shirt and grey shorts
+look_small: small indian boy age 7 in a red vest and black shorts
+look_mother: indian mother in an orange cotton saree with a bindi
+look_nana: old grandfather in white kurta pyjama with thick black spectacles and a white moustache
+look_nani: old grandmother in a light green saree with grey hair in a bun
+look_mohan: young indian man age 20 in a white kurta with oiled hair, old fashioned, pale
+thumb_pic: frightened indian girl in yellow frock close up on the right peeping through a door crack, a pale young man in white kurta sitting at a carrom board in moonlight behind her
+core: In 1994 cousins at Nani's haveli hear carrom being played at 2 AM in a baithak locked for forty years. It is Nana's younger brother Mohan, accused by Nana of hiding the red queen to spoil the 1954 town final; they quarrelled, Mohan left and died three years later, and he still waits for his brother's turn. The children find the queen stuck in a crack of the board's leg; Nana comes, apologises, finishes the board and lets his little brother win.
+hook: 1994 की गर्मी की छुट्टियों में नानी की हवेली की बंद बैठक से हर रात दो बजे कैरम की आवाज़ आती थी। ताला बाहर से बंद था, और अंदर से कोई धीरे से कहता था, तेरी बारी, भैया।
+teaser: 29
+## नानी की हवेली, मई 1994
+uneasy knock | रात दो बजे बंद बैठक से कैरम की गोटियों की आवाज़ आती थी, जबकि अंदर कोई नहीं था। / '{small~}दीदी, सुनो। टक... टक... कोई स्ट्राइकर मार रहा है।' | close up of an old carrom board in a dark locked room, a striker moving alone, moonlight
+quiet none | मई 1994, गर्मी की छुट्टियाँ। हम तीनों पहली बार पूरा महीना नानी की हवेली में रहने आए थे। / '{boy}मिन्नी, देख! आँगन में अमरूद का पेड़! सबसे ऊपर वाला अमरूद मेरा।' | [boy] pointing up at a guava tree in a sunny haveli courtyard, excited
+quiet none | '{old_woman}आ गए मेरे शैतान! हाथ-मुँह धो लो, आम का पना ठंडा रखा है।' / '{small}नानी, मुझे दो गिलास! भैया को कम!' | [nani] laughing with a tray of glasses on a haveli verandah
+quiet none | नाना जी बरामदे में बैठे अख़बार पढ़ रहे थे। वह बहुत कम बोलते थे। / '{old_man}शाम को सब छत पर सोएँगे। आज बिजली फिर जाएगी।' | [nana] reading a newspaper in a cane chair on a haveli verandah
+quiet none | '{girl}नाना जी, यहाँ कैरम है? हम घर पर रोज़ खेलते हैं।' / नाना जी का अख़बार एक पल को रुक गया। | close up of [nana] lowering his newspaper, eyes suddenly still
+uneasy none | '{old_man}इस घर में कैरम नहीं खेला जाता।' / इतना कहकर वह उठे और अंदर चले गए। | empty cane chair and a folded newspaper on a haveli verandah, afternoon
+uneasy none | '{boy}नाना जी को क्या हुआ? कैरम से कौन नाराज़ होता है?' / '{mother}चुप रहो। नाना जी की बात मत काटना। बस।' | [mother] whispering firmly in a haveli corridor, finger on her lips
+uneasy none | रात को बिजली चली गई। हम तीनों छत पर चटाई बिछाकर लेटे। / '{small}दीदी, तारे गिनें? मैं सौ तक गिन सकता हूँ।' | [small] lying on a mat on a moonlit haveli roof, counting stars
+dread knock | दो बजे नीचे से आवाज़ आई। टक। फिर गोटी के गिरने की, खट। / '{boy}यह तो कैरम है। पक्का। स्ट्राइकर की आवाज़ मैं पहचानता हूँ।' | [boy] sitting up on a dark roof, listening, frowning
+dread none | हम दबे पाँव नीचे उतरे। आवाज़ बैठक से आ रही थी, जिस पर बड़ा ताला लगा था। / '{girl~}ताला तो बाहर से बंद है। तो अंदर कौन खेल रहा है?' | old wooden baithak door with a big rusty lock, lantern light
+dread none | मैंने दरवाज़े की दरार से झाँका। चाँदनी में एक पुराना कैरम बोर्ड दिखा। / स्ट्राइकर अपने आप सरका, और एक काली गोटी पॉकेट में चली गई। | close up of a striker sliding by itself on a dusty carrom board, moonlight
+shock none | '{male~}तेरी बारी, भैया।' | dark empty baithak with a carrom board in moonlight
+## बैठक का कैरम
+uneasy none | सुबह मैंने नानी को सब बताया। नानी ने सब्ज़ी काटना रोक दिया। / '{old_woman}किसी ने तेरी बारी कहा? सच बोल रही है, मिन्नी?' | [nani] holding a knife over vegetables, staring, kitchen morning light
+uneasy none | '{old_woman}वह आवाज़ मोहन की होगी। तुम्हारे नाना का छोटा भाई।' / '{boy}नाना जी का भाई भी था? हमें तो कभी किसी ने नहीं बताया।' | close up of [nani] with worried eyes, steam from a pot behind her
+uneasy none | नानी हमें अपने कमरे में ले गईं, और संदूक से एक पुरानी फ़ोटो निकाली। / '{old_woman}यह देखो। दोनों भाई, कैरम के दोनों तरफ़। हँसते हुए।' | close up of an old black and white photo of a carrom board on a wooden table
+uneasy none | '{old_woman}दोनों दिन-रात कैरम खेलते थे। पूरे शहर में इनसे अच्छा कोई नहीं खेलता था।' / '{old_woman}1954 में शहर में बड़ा मुक़ाबला हुआ। फ़ाइनल में दोनों भाई आमने-सामने।' | [mohan] grinning over a carrom board in a crowded hall, faded memory
+uneasy none | '{old_woman}आख़िरी बोर्ड पर रानी ग़ायब हो गई। लाल गोटी। कहीं नहीं मिली।' / '{old_woman}तुम्हारे नाना ने मोहन पर इल्ज़ाम लगाया कि उसने छिपाई है, ताकि हार न हो।' | close up of an empty red circle at the centre of an old carrom board
+uneasy none | '{girl}फिर क्या हुआ, नानी?' / '{old_woman}बहुत लड़ाई हुई। तुम्हारे नाना ने कहा, अब इस घर में मत आना।' | [nani] looking out of a window, sad, afternoon light
+uneasy none | '{old_woman}मोहन उसी रात शहर छोड़कर चला गया। फिर कभी नहीं लौटा।' / '{old_woman}तीन साल बाद ख़बर आई, बाढ़ में लोगों को बचाते हुए वह नहीं रहा।' | old railway station at night in heavy rain, faded memory
+uneasy none | '{small}तो वह रात को किसके साथ खेलता है?' / '{old_woman}अकेला। अपने भैया की बारी आने का इंतज़ार करता है।' | [small] hugging his knees on a bed, listening wide eyed
+uneasy none | भैया ने पापा को फ़ोन पर बताया, तो पापा हँसने लगे। / '{boy}पापा कह रहे हैं, पुराने घर में चूहे गोटियाँ गिराते हैं। बस।' | [boy] holding an old black telephone receiver in a haveli hall, unconvinced
+dread none | उस रात भैया ने बैठक के बाहर आटा बिखेर दिया, ताकि चूहे के निशान दिखें। / '{boy}सुबह पता चल जाएगा। चूहा होगा तो पंजों के निशान मिलेंगे।' | close up of white flour spread on a dark stone floor before a door
+dread none | सुबह आटे पर निशान थे। पर चूहे के नहीं। नंगे पैरों के, जो दरवाज़े के अंदर जाते थे। / '{girl}भैया, ये तो किसी आदमी के पैर हैं। पर बाहर आने वाले निशान कहाँ हैं?' | close up of bare footprints in white flour leading under a locked door
+shock none | '{male~}भैया को बुलाओ ना।' | dark crack of an old door, moonlight inside
+## खोई हुई रानी
+dread none | हमने हिम्मत करके नाना जी को बताया। वह बहुत देर तक चुप रहे। / '{old_man}वह झूठा था। रानी उसी ने छिपाई थी। मैं नहीं खेलूँगा।' | [nana] gripping the arms of his cane chair, jaw tight, evening
+dread none | '{girl}नाना जी, अगर उन्होंने नहीं छिपाई हो तो?' / '{old_man}चालीस साल हो गए, बेटा। अब क्या फ़र्क़ पड़ता है।' | close up of [nana] with wet eyes looking away, lamp light
+dread none | उस रात मैं और भैया रोशनदान से बैठक के अंदर कूदे। चिंटू को बाहर पहरे पर छोड़ा। / '{small}दीदी, जल्दी आना। मुझे अकेले डर लगता है।' | [small] standing alone in a dark corridor holding a torch
+dread none | अंदर धूल की मोटी परत थी। बोर्ड पर गोटियाँ वैसे ही रखी थीं, खेल बीच में रुका हुआ। / '{boy~}मिन्नी, देख। सब वैसा ही है जैसा चालीस साल पहले छोड़ा था।' | close up of a dusty carrom board with coins frozen mid game, torchlight
+dread none | तभी सामने वाली कुर्सी पर कोई बैठा दिखा। सफ़ेद कुर्ता, बीस साल का, मुस्कुराता हुआ। / '{male}आ गए? भैया नहीं आया? चलो, तुम ही खेल लो।' | [mohan] smiling on a wooden chair across a carrom board, faint and pale
+dread none | '{girl}आप मोहन नाना हो?' / '{male}नाना? हा! मैं तो अभी बीस का हूँ। बस यह बोर्ड ख़त्म होना है।' | close up of [mohan] laughing softly, torchlight on his face
+dread none | '{boy}आपने रानी छिपाई थी?' / उसकी हँसी रुक गई। | close up of [mohan] suddenly serious, shadows on his face
+dread none | '{male}नहीं। क़सम से नहीं। मुझे भी नहीं पता वह कहाँ गई।' / '{male}भैया ने एक बार मेरी बात सुनी होती। बस एक बार।' | [mohan] looking down at the empty centre of the carrom board
+dread none | मैं टॉर्च लेकर बोर्ड के नीचे झुकी। एक टाँग में छोटी सी दरार थी। / '{girl}भैया, यहाँ कुछ फँसा है। कुछ लाल।' | close up of a crack in an old wooden carrom board leg, torchlight
+dread none | उसमें से लाल रानी निकली। चालीस साल पुरानी, धूल में लिपटी। / '{boy}यह तो नीचे गिरकर दरार में चली गई थी! किसी ने नहीं छिपाई!' | close up of a dusty red carrom queen coin on a dark wooden floor, torchlight
+dread footsteps | तभी दरवाज़े का ताला खुलने की आवाज़ आई। / '{small}दीदी! मैं नाना जी को ले आया! चाबी भी!' | [small] standing in an open doorway holding a torch, determined
+shock none | '{old_man}मोहन?' | [nana] standing frozen in a dark doorway with a lantern
+## आख़िरी बोर्ड
+quiet none | नाना जी काँपते हुए अंदर आए। मैंने लाल रानी उन्हें दे दी। / '{girl}नाना जी, यह बोर्ड की टाँग में फँसी थी। चालीस साल से।' | close up of [nana] staring down at a small red coin, lantern light
+quiet none | नाना जी कुर्सी पर बैठ गए, ठीक मोहन के सामने। / '{old_man}मुझे माफ़ कर दे, मोहन। मैंने तेरी एक बात नहीं सुनी।' | [nana] sitting at a carrom board, tears on his face, lantern light
+quiet none | '{male}भैया, रो बाद में लेना। पहले बोर्ड ख़त्म करो।' / '{male}तुम्हारी बारी है। चालीस साल से।' | close up of [mohan] smiling gently with wet eyes, lantern light
+quiet none | नाना जी ने रानी बीच में रखी, और स्ट्राइकर उठाया। / '{small~}नानी, देखो, नाना जी खेल रहे हैं!' | [nani] standing in the doorway with her hand on her mouth, moved
+quiet knock | खट, खट। बीस साल का भाई और सत्तर साल का भाई। एक-एक गोटी। / '{boy~}मिन्नी, नाना जी तो अब भी कमाल खेलते हैं।' | close up of a striker hitting coins on a carrom board, coins scattering, lantern light
+quiet none | आख़िर में बस रानी बची। नाना जी का निशाना पक्का था। / पर उन्होंने स्ट्राइकर जानबूझकर थोड़ा टेढ़ा मारा। | close up of a striker missing the red queen by a little, lantern light
+quiet none | '{male}भैया! तुमने जानबूझकर छोड़ा!' / '{old_man}छोटे भाई से हारने में भी मज़ा है, पगले। ले, तू जीत।' | [mohan] laughing with tears, pointing across the board, lantern light
+quiet none | मोहन ने रानी डाली, और इतनी ज़ोर से हँसा कि पूरी हवेली गूँज गई। / '{male}भैया, अगली छुट्टियों में फिर खेलेंगे।' | close up of [mohan] laughing joyfully, fading into soft light
+quiet none | फिर कुर्सी ख़ाली थी। बस धूल, और खिड़की से आती सुबह की रोशनी। / '{small}नाना जी, मोहन नाना कहाँ गए?' | empty wooden chair beside a carrom board, morning light from a window
+quiet none | '{old_man}घर गए, बेटा। बहुत देर से रुके थे।' / '{old_man}खोल दो खिड़कियाँ। इस बैठक में भी धूप आनी चाहिए।' | [nana] smiling and opening the shutters of a sunlit baithak
+quiet none | पूरी छुट्टियाँ हम नाना जी के साथ उसी बोर्ड पर खेले। वह हर बार हार जाते। / '{boy}नाना जी, आप जानबूझकर हारते हो ना?' | [nana] laughing at a carrom board in a sunny room, afternoon
+uneasy knock | आख़िरी दिन बोर्ड के किनारे पर पेंसिल से स्कोर लिखा मिला। हममें से किसी की लिखावट नहीं थी। / '{girl}नाना जी, देखो। लिखा है: मोहन, एक। भैया, अगली बार।' | close up of faded pencil score writing on the wooden edge of a carrom board

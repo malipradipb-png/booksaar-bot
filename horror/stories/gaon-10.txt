@@ -1,0 +1,67 @@
+title: 1995 की सर्दी: अलाव पर रोज़ रात अनजान बूढ़ा कौन था?
+title_en: Alaav Wale Baba
+narrator: male
+thumb: पैरों के निशान नहीं
+look: indian boy, 11, green sweater, woollen cap
+look_boy: indian boy age 11 in green sweater and a grey woollen cap
+look_girl: indian girl age 9 in a pink sweater with two plaits
+look_father: indian father with moustache in a brown shawl
+look_mother: indian mother in a blue saree with a grey shawl
+look_dadi: old grandmother in white saree with a grey shawl
+look_sarpanch: indian village headman in a white kurta and black waistcoat with a big moustache
+look_baba: very old thin man with a long white beard in a brown blanket, barefoot
+thumb_pic: frightened indian boy in green sweater close up on the right by a village bonfire at night, a very old barefoot man in a brown blanket standing among hanging banyan roots in fog behind him
+core: In the winter of 1995 a barefoot old man joins the village bonfire every night, leaves no footprints in the frost, and tells everyone forgotten stories of their own families. He is the 300-year-old banyan at the village entrance, under which the bonfire burned for a century, now marked for felling for a road; he does not ask to be saved, only to give back what he heard. The children light the fire under the tree again, and the road officer hears his own childhood story and bends the road.
+hook: दिसंबर 1995 में हर रात हमारे गाँव के अलाव पर एक बहुत बूढ़ा आदमी आकर बैठता था। वह सबको नाम से बुलाता था, सबके दादा-परदादा की बातें जानता था, और ओस पर उसके पैरों के निशान कभी नहीं बनते थे।
+teaser: 23
+## पौष की रात, दिसंबर 1995
+uneasy crickets | अलाव पर हर रात एक बूढ़ा आता था, जिसके पैरों के निशान ओस पर कभी नहीं बनते थे। / '{girl~}भैया, देख। सबके पैरों के निशान हैं, बस उनके नहीं।' | close up of frosty ground near a village bonfire, many footprints and one clean empty patch
+quiet none | दिसंबर 1995। उस साल इतनी ठंड पड़ी कि तालाब के किनारे पानी जम गया। / '{boy}गुड़िया, चल! चौपाल पर अलाव जल गया!' | [boy] running down a foggy village lane at dusk, breath steaming
+quiet none | '{girl}भैया, आज मूँगफली भी है! और गुड़ भी!' / '{man}अरे बिट्टू, इतने पास मत बैठ, स्वेटर जल जाएगा!' | [sarpanch] laughing by a village bonfire, eating peanuts, evening fog
+quiet none | '{old_woman}बच्चों, मूँगफली के छिलके आग में डालो, ज़मीन पर नहीं।' / '{girl}दादी, एक कहानी सुनाओ ना। भूत वाली।' | [dadi] sitting wrapped in a shawl by a bonfire, smiling
+uneasy none | तभी अँधेरे से एक बहुत बूढ़ा आदमी आया। नंगे पाँव, भूरे कंबल में, लंबी सफ़ेद दाढ़ी। / '{old_man}थोड़ी जगह दोगे, बेटा? हड्डियाँ जम गई हैं।' | [baba] stepping out of fog toward a bonfire, barefoot, wrapped in a blanket
+uneasy none | किसी ने उसे पहले कभी नहीं देखा था। फिर भी वह सबको नाम से बुलाता था। / '{old_man}सुखिया, तेरी बकरी ठीक हो गई? और रामू, तेरे बाप ने आख़िर कुआँ खुदवाया?' | close up of [baba] warming himself, firelight on his wrinkled face
+uneasy none | '{man}बाबा, आप किस गाँव से हो?' / '{old_man}इसी गाँव से। तुम सबसे बहुत पहले से।' | [sarpanch] frowning across the bonfire, suspicious
+uneasy none | फिर उसने 1960 की बाढ़ की कहानी सुनाई, जब पूरा गाँव रात भर एक ही जगह बैठा रहा था। / '{old_woman}यह तो मेरी शादी के साल की बात है। इन्हें कैसे पता?' | [dadi] staring at someone across the fire, a peanut frozen in front of her mouth
+uneasy none | मैंने देखा, अलाव की लपटें उसकी तरफ़ नहीं झुकती थीं। उससे दूर हटती थीं। / '{girl~}भैया, आग उनसे दूर क्यों भाग रही है?' | close up of bonfire flames bending away from one side, foggy night
+uneasy none | मुर्गे की पहली बाँग से ठीक पहले वह उठा। / '{old_man}कल फिर आऊँगा। जिस रात अलाव न जले, उस रात मुझे मत ढूँढना।' | [baba] walking away into dark fog, blanket over his head
+dread none | मैं उसके पीछे भागा, पर ओस पर कोई निशान नहीं था। जहाँ वह बैठा था, वहाँ सूखे पत्तों का ढेर था। / '{boy}गुड़िया, दिसंबर में इतने पत्ते कहाँ से आए? चौपाल पर तो कोई पेड़ भी नहीं।' | close up of a small heap of dry brown leaves on frosty ground by a bonfire
+shock none | पत्तों के नीचे की मिट्टी गीली थी, और गरम। | close up of dark damp earth under dry leaves, steam rising
+## बूढ़े की कहानियाँ
+uneasy none | बूढ़ा हर रात आता। हर रात एक नई कहानी, किसी ऐसे दिन की जिसे सब भूल चुके थे। / '{old_man}सरपंच, तेरा बाप आठ साल का था, तब पतंग लूटते हुए यहीं गिरा था। रोया नहीं था।' | [baba] pointing toward the dark edge of the village while talking, firelight
+uneasy none | '{girl~}भैया, सरपंच जी का चेहरा देखो। हँसी ग़ायब हो गई।' / '{man}यह बात तो बस बाबूजी जानते थे। और वह बीस साल पहले चले गए।' | close up of [sarpanch] with his smile fading, firelight
+uneasy none | पापा को लगा, कोई चालाक भिखारी है, जो लोगों की बातें सुनकर याद रखता है। / '{father}पड़ोस के गाँव का होगा। कल पूछताछ करता हूँ।' | [father] tying his shawl tightly, frowning, foggy morning
+uneasy none | पापा ने आसपास के पाँचों गाँवों में पूछा। किसी ने ऐसा बूढ़ा नहीं देखा था। / '{father}कोई नहीं जानता। और उस उम्र का आदमी नंगे पाँव पाँच कोस कैसे चलेगा?' | [father] standing at a foggy village crossroads with a bicycle, puzzled
+uneasy none | उसी हफ़्ते गाँव के बाहर वाले बड़े बरगद पर लाल रंग से एक क्रॉस बना दिया गया। / '{man}सड़क चौड़ी हो रही है। एक जनवरी को यह पेड़ कटेगा। सरकारी हुक्म है।' | close up of a big red paint cross on the thick trunk of an old banyan tree
+uneasy none | '{girl}दादी, यह पेड़ कितना पुराना है?' / '{old_woman}मेरी दादी कहती थीं, उनकी दादी ने भी इसे इतना ही बड़ा देखा था।' | huge old banyan tree with hanging roots at a village entrance, foggy morning
+dread none | उस रात बूढ़ा देर से आया। वह खाँस रहा था, और बहुत थका हुआ लग रहा था। / '{girl}बाबा, आपके कंबल पर लाल रंग लगा है। कंधे पर।' | close up of a red painted cross on the shoulder of a brown blanket, firelight
+dread none | '{old_man}कोई बात नहीं, बिटिया। किसी ने निशान लगा दिया है। अब जल्दी करनी है।' / '{boy}किस बात की जल्दी, बाबा?' | close up of [baba] coughing, tired eyes in the firelight
+dread none | '{old_man}अभी बहुत कहानियाँ बाक़ी हैं। सब लौटानी हैं, इससे पहले कि मैं जाऊँ।' / उसने आग की तरफ़ बाँहें फैलाईं। उसकी उँगलियाँ टहनियों जैसी पतली थीं। | [baba] holding out thin arms toward a bonfire, wrists thin as twigs
+dread none | उस रात मैंने तय किया, आज देखूँगा कि यह कहाँ जाता है। / '{girl}भैया, मैं भी चलूँगी। अकेले मत जाना।' | [girl] tying her shawl under her chin, determined, dark lane
+dread wind | बूढ़ा धुंध में चलता गया, सीधा गाँव के बाहर, बड़े बरगद की तरफ़। / '{boy~}गुड़िया, वह तो पेड़ की तरफ़ जा रहा है।' | [baba] walking toward a huge banyan tree in thick night fog, seen from behind
+shock none | वह जड़ों में घुसा, और ग़ायब हो गया। | hanging banyan roots swaying in fog, nobody there
+## बरगद
+dread none | हमने जड़ों के बीच टॉर्च घुमाई। कोई नहीं था। बस तने पर लाल क्रॉस, और नीचे वही सूखे पत्ते। / '{girl~}भैया, पेड़ साँस ले रहा है। सुनो।' | [girl] holding a torch among hanging banyan roots at night, frightened
+dread none | सुबह मैंने दादी को बताया। दादी देर तक चुप रहीं, फिर धीरे से बोलीं। / '{old_woman}पहले चौपाल यहाँ नहीं थी, बेटा। सौ साल तक अलाव उसी बरगद के नीचे जलता था।' | close up of [dadi] remembering, morning light through a window
+dread none | '{old_woman}शादियाँ, झगड़े, पंचायत, कहानियाँ, सब उसी के नीचे होती थीं।' / '{old_woman}1975 में पक्का चबूतरा बना, तो सब इधर आ गए। बरगद अकेला रह गया।' | old banyan tree with an empty ring of stones beneath it, faded memory
+uneasy none | '{boy}दादी, अगर वह बूढ़ा बरगद है, तो वह कहानियाँ क्यों सुनाता है?' / '{old_woman}जो सुनता है, वही तो सुना सकता है। तीन सौ साल उसने सब कुछ सुना है।' | [boy] sitting cross legged on a cot, thinking hard, morning
+dread none | उस रात मैंने बूढ़े से सीधा पूछ लिया। / '{boy}बाबा, आप बरगद हो ना?' | close up of [boy] looking up seriously in the firelight
+dread none | '{old_woman}चुप! सब चुप रहो। बाबा को बोलने दो।' / '{old_man}मैं वह हूँ, जिसके नीचे तुम्हारे दादा-परदादा बैठते थे। अब लोग नहीं आते, तो मैं आ जाता हूँ।' | close up of [baba] smiling softly, firelight, dry leaves in his beard
+dread none | '{girl}तो आप पेड़ बचाने को कहने आए हो?' / '{old_man}नहीं, बिटिया। पेड़ तो कटते हैं। बस मेरी सुनी हुई बातें मेरे साथ न कटें।' | [baba] looking into the fire, calm and sad, night fog
+dread none | '{man}तुम सब पागल हो गए हो? पेड़ आदमी बनकर अलाव तापता है?' / सरपंच जी उठकर चले गए। पर उनकी आवाज़ काँप रही थी। | [sarpanch] walking away angrily from the bonfire, fog around him
+uneasy none | आख़िरी दिसंबर की रात बूढ़ा नहीं आया। अलाव जलता रहा, पर उसकी जगह ख़ाली थी। / '{girl}भैया, बाबा क्यों नहीं आए? कल तो एक जनवरी है।' | empty spot beside a bonfire with a few dry leaves, foggy night
+dread none | मुझे उनकी बात याद आई। जिस रात अलाव न जले, उस रात मुझे मत ढूँढना। / '{boy}गुड़िया, उनके नीचे अलाव नहीं जला, इसलिए वह नहीं आ सकते। चल, हम वहाँ जलाते हैं।' | [boy] lifting a burning stick out of a bonfire, determined
+dread none | हम दोनों लकड़ियाँ लेकर बरगद के नीचे पहुँचे, और पुराने पत्थरों के बीच आग जलाई। / '{girl}बाबा! हम आ गए! आपका अलाव जल गया!' | [girl] kneeling by a small new fire under a huge banyan tree at night
+shock none | '{old_man}आ गए? बड़ी देर कर दी।' | [baba] sitting among banyan roots by a small fire, smiling
+## आख़िरी रात
+quiet none | '{father}अरे, यह आग किसने जलाई? बिट्टू, गुड़िया, तुम दोनों यहाँ?' / '{old_woman}पचास साल बाद इस बरगद के नीचे अलाव जला है।' | [dadi] walking toward a fire under a banyan with a lantern, foggy night
+quiet none | बूढ़े ने सबको उनकी कहानी सुनाई। किसी की शादी की, किसी के पहले क़दम की, किसी की पहली शरारत की। / '{mother}मेरी माँ यहीं गाती थीं, मेरी बिदाई पर। बाबा को वह गीत भी याद है।' | close up of [mother] crying and smiling by a fire under a banyan
+quiet footsteps | आधी रात को सरपंच जी आए, और साथ में सड़क वाला अफ़सर, जो सुबह पेड़ कटवाने वाला था। / '{man}साहब, बस एक बार इनकी बात सुन लीजिए। फिर जो आपका हुक्म।' | [sarpanch] standing in fog beside a man in a city coat, uncertain
+quiet none | बूढ़े ने अफ़सर को देखा, और हँस पड़ा। / '{old_man}अरे, विनोद! तू तो बड़ा हो गया। चार साल का था, जब इसी जड़ पर झूलते हुए गिरा था।' | close up of [baba] laughing warmly, firelight, roots behind him
+quiet none | अफ़सर का चेहरा सफ़ेद पड़ गया। / '{male}मेरी माँ इसी गाँव की थीं... मैं बचपन में यहाँ आता था। यह बात तो यहाँ किसी को नहीं पता।' | close up of a man in a city coat looking shocked, firelight
+quiet none | '{old_man}मुझे पता है। तेरी माँ ने तुझे इसी तने के पास बैठाकर पहली बार गिनती सिखाई थी।' / अफ़सर बरगद के तने पर माथा टिकाकर देर तक खड़ा रहा। | man in a city coat standing with his forehead on a banyan trunk, firelight
+quiet none | सुबह जब मशीनें आईं, अफ़सर ने नक़्शे पर लाल पेन से नई लाइन खींची। / '{male}सड़क बरगद के पीछे से घूमकर जाएगी। फ़ाइल मैं ख़ुद देख लूँगा।' | close up of a red pen line curving around a tree on a road map
+quiet none | '{girl}बाबा! पेड़ नहीं कटेगा! बाबा?' / बरगद के नीचे बस सूखे पत्ते थे, और ठंडी राख। | [girl] standing among banyan roots in morning fog, looking around
+quiet wind | तभी ऊपर पत्ते सरसराए, जैसे कोई धीरे से हँसा हो। / '{boy}गुड़िया, वह यहीं हैं। बस अब उन्हें चलकर आने की ज़रूरत नहीं।' | huge banyan tree rustling in morning wind, sunlight through fog
+quiet none | उस सर्दी से गाँव का अलाव फिर बरगद के नीचे जलता है। हर रात, हर साल। / '{old_woman}अब पेड़ को अकेला मत छोड़ना। जो सबकी सुनता है, उसे भी कोई चाहिए।' | villagers sitting around a bonfire under a huge banyan at night, warm
+uneasy none | और पुरानी चौपाल पर, ठीक जहाँ बूढ़ा बैठता था, पत्थर फाड़कर एक छोटा पौधा निकल आया है। / '{girl}भैया, देखो। बरगद का पौधा। और इसके पास फिर सूखे पत्तों का ढेर।' | close up of a tiny banyan sapling growing out of a cracked stone platform, frost
