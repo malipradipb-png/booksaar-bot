@@ -202,7 +202,8 @@ def ready(c, key, past):
             s["pic"] = re.sub(r"\[(\w+)\]", lambda m: p.get("look_" + m.group(1), m.group(1)), n)
             s["long"] = s["pic"] != n
         if str(p.get("teaser", "")).isdigit():  # the most frightening moment, shown first for a few seconds
-            p["scenes"].insert(0, {**p["scenes"][int(p["teaser"]) - 1], "part": 0})
+            t = int(p["teaser"])  # two scenes, so the viewer understands what is happening, not one short line
+            p["scenes"][:0] = [{**x, "part": 0} for x in p["scenes"][t - 1:t + 1]]
         return p
     return None
 

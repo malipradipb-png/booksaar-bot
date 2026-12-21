@@ -4,7 +4,8 @@ import cv2, numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS = 1920, 1080, 24
-TITLE = 3.4  # seconds
+PART = 2.5
+TITLE = 1.8  # seconds (21 Dec: viewers of the 2D films left within 3-20 s; keep the cards short)
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONTS = os.environ.get("HORROR_FONTS", os.path.join(HERE, "..", "fonts"))
 
@@ -18,7 +19,7 @@ def timing(scenes):
     at = 0.0  # the story starts in the first second; the title card comes after the first scene
     for i, s in enumerate(scenes):
         if i and s["part"] != scenes[i - 1]["part"]:
-            at += 4.0  # part card
+            at += PART  # part card
         elif i == 1:
             at += TITLE
         s["start"] = at
@@ -286,7 +287,7 @@ def render(c, p, total, wav, out, seed, only=None):
             u = (tt - (s["start"] - TITLE)) / TITLE
             fr = F.card(p["title"], T["sub"], u, tt, n, F.camera(img, u, 0, s, tt))
         elif tt < s["start"]:
-            u = (tt - (s["start"] - 4)) / 4
+            u = (tt - (s["start"] - PART)) / PART
             fr = F.card(p["parts"][s["part"]]["name"], T["part"][s["part"]], u, tt, n)
         elif tt >= last_end:
             u = (tt - last_end) / (total - last_end)

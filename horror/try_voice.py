@@ -11,7 +11,7 @@ from channels import CHANNELS
 key, name, out = sys.argv[1:4]
 c = CHANNELS[key]
 p = story.ready(c, key, [dict(file=f) for f in os.listdir(os.path.join(HERE, "stories")) if f != name])
-scenes = p["scenes"][1:9]  # skip the teaser copy
+scenes = p["scenes"][2:10] if str(p.get("teaser", "")).isdigit() else p["scenes"][:8]  # skip the teaser copies
 os.makedirs(out, exist_ok=True)
 stats = {}
 for tag in ("a", "b"):
