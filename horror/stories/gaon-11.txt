@@ -1,0 +1,70 @@
+title: 1992: सूखा कुआँ हर रात गाँव का एक राज़ क्यों बोलता था?
+title_en: Kuan Sab Jaanta Hai
+narrator: male
+thumb: किसी से मत कहना
+look: indian boy, 12, sky blue shirt, khaki shorts
+look_boy: indian boy age 12 in a sky blue shirt and khaki shorts
+look_girl: indian girl age 9 in a red frock with short curly hair
+look_father: indian father with moustache in a white dhoti kurta and green towel on shoulder
+look_mother: indian mother in an orange saree
+look_dadi: old grandmother in a white saree with a wooden walking stick
+look_sarpanch: fat indian village headman in white kurta and yellow turban
+look_hari: thin old farmer in a grey kurta and white cap
+thumb_pic: frightened indian girl in red frock with short curly hair close up on the right leaning over an old round stone well at night, faint glowing mist rising from the dark well behind her
+core: In the drought of 1992 a dry village well speaks one old secret every midnight in the voice of the person who once whispered it there; without water it can no longer hold them. The secrets come out in the order of years, and the father is terrified of 1983, the night he told the well that his little girl was found in a basket on its edge. When it is spoken before everyone, the next voice is the girl's own: she has always known and asked the well not to tell him. Emptied of secrets, the well fills with water.
+hook: 1992 के सूखे में हमारे गाँव का कुआँ सूख गया। उसके बाद हर रात बारह बजे उसमें से किसी गाँव वाले की आवाज़ आती थी, और वह अपना सबसे पुराना राज़ बोल देती थी। पापा को पता था कि अगली बारी किसकी है।
+teaser: 24
+## सूखा कुआँ, मई 1992
+uneasy whisper | हमारा सूखा कुआँ हर रात गाँव का एक राज़ बोलता था। / '{girl~}भैया, सुनो। अंदर कोई बात कर रहा है।' | close up of an old round stone well at night, faint mist rising, moonlight
+quiet none | मई 1992। बड़ा कुआँ पहली बार पूरा सूख गया था। / '{girl}भैया, पत्थर फेंको! देखो, पानी की आवाज़ नहीं आती!' | [girl] dropping a pebble into a dry stone well, sunny village
+quiet none | '{boy}मुनिया, पीछे हट! गिर गई तो पापा मुझे कुएँ में लटका देंगे।' / '{girl}तो मैं रस्सी पकड़ूँगी। कसकर!' | [boy] pulling someone back from a well, scolding with a smile, sunny day
+quiet none | '{mother}पूरे दिन के लिए बस आधा घड़ा पानी है। सुन लो सब।' / '{mother}आज सब एक ही थाली में खाओ। बर्तन कम धुलेंगे।' | [mother] serving food on one big plate in a mud house, warm light
+quiet none | '{father}मुनिया का कौर सबसे बड़ा होगा। यह घर की रानी है।' / '{boy}और मैं?' '{father}तू रानी का घोड़ा है।' | [father] laughing with a morsel in his hand, lantern light
+uneasy crickets | उस रात गर्मी के मारे पूरा गाँव कुएँ के पास वाले मैदान में सोया था। / ठीक बारह बजे कुएँ के अंदर से एक आवाज़ आई। | many cots in an open village ground at night, a stone well in the middle
+uneasy whisper | '{man~}मेरे तराज़ू के नीचे चुंबक लगा है। हर सेर में एक छटाँक कम देता हूँ।' / '{boy}अरे! यह तो दुकान वाले लच्छू चाचा की आवाज़ है!' | dark mouth of an old stone well, faint mist, moonlight
+uneasy none | पर लच्छू चाचा तो अपनी खाट पर खड़े काँप रहे थे, मुँह बंद। / '{man}यह... यह मैंने नहीं बोला! मतलब अभी नहीं बोला!' | nervous shopkeeper in a striped vest standing on a cot at night, sweating
+quiet none | '{man}माफ़ कर दो, भाइयों! सबको एक-एक सेर गुड़ मुफ़्त!' / '{old_woman}चालीस साल का हिसाब बाक़ी है, लच्छू! एक सेर से काम नहीं चलेगा!' | [dadi] shaking her walking stick outside a village shop, laughing
+uneasy whisper | दूसरी रात बारह बजे फिर आवाज़ आई। इस बार सरपंच जी की, पर बहुत जवान। / '{man~}मुझे पढ़ना नहीं आता। मैं अख़बार बस हाथ में पकड़ता हूँ।' | [sarpanch] frozen beside a well at night, mouth covered with his hand
+dread none | इस बार कोई नहीं हँसा। सरपंच जी सिर झुकाकर घर चले गए। / '{old_woman}कुआँ झूठ नहीं बोलता। अब सब सँभलकर रहना।' | close up of [dadi] looking into a dark well, worried, moonlight
+shock none | '{father~}अब यह सबका राज़ बोलेगा।' | close up of [father] pale and sweating at night, moonlight
+## कुएँ का क़र्ज़
+uneasy none | '{boy}दादी, कुएँ को सबकी बातें कैसे पता हैं?' / '{old_woman}क्योंकि सबने ख़ुद बताई हैं, बेटा।' | [dadi] sitting on a cot in a mud courtyard, serious, morning
+uneasy none | '{old_woman}पुराने ज़माने में जिसके मन पर बोझ होता, वह रात को कुएँ में बोल आता था।' / '{old_woman}पानी बात को दबा लेता था। मन हल्का हो जाता था।' | a lone figure leaning over a full village well at night, old memory
+uneasy none | '{girl}और अब पानी नहीं है, तो बातें बाहर आ रही हैं?' / '{old_woman}हाँ। जब तक आख़िरी बात बाहर नहीं आएगी, यह चुप नहीं होगा।' | [girl] listening wide eyed, chin on her knees, mud courtyard
+uneasy none | मैंने कॉपी में लिखना शुरू किया। हर राज़ किस साल का है। / '{boy}पहला 1951 का, दूसरा 1958 का। मुनिया, ये साल के हिसाब से आ रहे हैं!' | [boy] writing in a notebook on a cot, thinking hard, lantern light
+dread whisper | तीसरी रात हरि काका की आवाज़ आई। साल 1960। / '{old_man~}खेत की मेड़ मैंने खिसकाई थी। भाई की ज़मीन दबा ली मैंने।' | close up of a stone well mouth with mist curling out, moonlight
+dread none | हरि काका का छोटा भाई वहीं खड़ा था। बत्तीस साल से दोनों में बोलचाल बंद थी। / '{man}तो मैं झूठा नहीं था! पूरे गाँव के सामने तुमने मुझे झूठा कहा था!' | angry middle aged farmer shouting at night, villagers behind him
+dread none | लाठियाँ निकल आईं। दादी बीच में खड़ी हो गईं, तब जाकर सब रुके। / '{old_woman}कुआँ सच बोल रहा है, और तुम लोग लाठी उठा रहे हो?' | [dadi] standing with raised hand between villagers at night, brave
+uneasy none | '{boy}चौथी रात 1967। पाँचवीं रात 1974। अब कोई किसी से बात भी नहीं करता।' / '{girl}भैया, सब लोग एक दूसरे से डरने लगे हैं।' | empty village lane at noon with all doors closed, dusty heat
+uneasy none | '{mother}तीन दिन से तुमने कुछ नहीं खाया। हुआ क्या है?' / '{father}सूरज, आज कौन सा साल था? सच बता, कौन सा साल?' | close up of [father] with tired red eyes, gripping a doorway, evening
+dread none | पापा ने कुएँ को लकड़ी के पटरों से ढक दिया, और ऊपर पत्थर रख दिए। / '{father}बस। अब कोई आवाज़ नहीं आएगी।' | [father] putting heavy stones on a covered well at dusk, sweating
+dread none | उस रात बारह बजे मैदान में सन्नाटा था। पापा ने चैन की साँस ली। / फिर हमारे अपने घर के अंदर, पानी का घड़ा हिला। | close up of a clay water pot in a dark mud house, trembling, moonlight
+shock whisper | आवाज़ घड़े में से आ रही थी। | dark mud room with one clay pot glowing faintly in moonlight
+## साल 1983 का राज़
+dread whisper | '{woman~}1979। मेरे भाई ने पैसे चुराए थे, और मैंने नौकर का नाम ले दिया।' / '{mother}यह तो पड़ोस वाली कमला है! हर घर के घड़े से आ रही है!' | row of clay water pots in a dark house, faint mist rising from them
+dread none | '{girl~}भैया, कल 1983 आएगा क्या?' / मैंने कॉपी बंद कर दी। मुझे 1983 का राज़ पता था। | [girl] whispering with frightened eyes under a blanket, moonlight
+dread none | दो साल पहले मैंने पापा को रात में दादी से बात करते सुन लिया था। / '{father~}सूरज को कभी मत बताना, माँ। और मुनिया को तो बिल्कुल नहीं।' | [father] whispering by a lantern in a dark room, seen through a door crack
+dread none | तब से मैं वह बात अकेले दबाए बैठा था। मुनिया मेरी सगी बहन नहीं थी। / '{girl}भैया, तुम रो क्यों रहे हो?' '{boy}धूल चली गई आँख में।' | close up of [boy] wiping his eyes and turning away, morning light
+uneasy none | अगली दोपहर पंचायत बैठी। सब डरे हुए थे, और सब ग़ुस्से में थे। / '{man}कल सुबह कुआँ मिट्टी से भर देंगे। हमेशा के लिए। मंज़ूर?' | [sarpanch] speaking to villagers under a tree, tense faces behind him
+uneasy none | '{old_woman}कुआँ भर दोगे, तो बारिश में पानी कहाँ उतरेगा? पीढ़ियाँ प्यासी मरेंगी!' / '{man}पानी बाद में देखेंगे। पहले इसकी आवाज़ बंद करो!' | [dadi] pleading with raised hands under a big tree, afternoon
+dread footsteps | उस शाम पापा फावड़ा उठाकर अकेले निकल गए। / '{mother}रुक जाओ! किसी को पता चल भी गया, तो क्या हो जाएगा?' | [mother] running after someone from a mud house door at dusk, crying
+dread none | '{father}तुम समझती नहीं। वह सुनेगी, तो मुझे पापा नहीं बुलाएगी।' / '{girl~}भैया, पापा किसकी बात कर रहे हैं?' | close up of [father] holding a shovel, tears in his eyes, dusk
+dread none | पापा पागलों की तरह मिट्टी डालते रहे। पर मिट्टी गिरने की आवाज़ ही नहीं आई। / '{boy}पापा, बस करो! कुआँ मिट्टी नहीं ले रहा!' | [father] shovelling earth into a well at night, desperate, moonlight
+dread none | शोर सुनकर पूरा गाँव आ गया। लालटेनें कुएँ के चारों तरफ़ खड़ी हो गईं। / '{man}रमेश, तुम भी? तुम्हारा भी कोई राज़ है इसमें?' | ring of villagers holding lanterns around an old well at night
+dread none | पापा कुएँ की मुँडेर पर लेट गए, जैसे अपने हाथों से उसका मुँह बंद कर देंगे। / '{father}नहीं! आज नहीं! मेरी बच्ची के सामने नहीं!' | [father] lying across the mouth of a stone well at night, arms spread
+shock whisper | '{father~}मुनिया मेरी बेटी नहीं है।' | close up of [girl] standing still in lantern light, eyes wide
+## मुनिया की बात
+silence whisper | कुआँ बोलता रहा। नौ साल पुराने पापा, जवान और डरे हुए। / '{father~}आज सुबह यहीं मुँडेर पर मिली, टोकरी में। हँस रही थी। मैं इसे किसी को नहीं दूँगा।' | small baby basket on the edge of a stone well at dawn, soft mist
+silence none | पूरा गाँव चुप था। पापा ज़मीन पर बैठ गए। उन्होंने सिर नहीं उठाया। / '{father}मुझे माफ़ कर दे, मुनिया। मैं तुझे खोना नहीं चाहता था।' | [father] sitting on the ground with bowed head beside a well, lanterns behind
+quiet none | मुनिया धीरे-धीरे उनके पास गई, और उनके गमछे से उनकी आँखें पोंछीं। / '{girl}पापा, एक मिनट रुको। अभी मेरी बारी है।' | [girl] gently wiping someone's face with a green towel, lantern light
+quiet whisper | और तभी कुएँ से आवाज़ आई। छोटी सी, पिछले साल की। / '{girl~}कुएँ, मुझे पता है मैं टोकरी में मिली थी। पर पापा को मत बताना कि मुझे पता है। वह रोएँगे।' | dark stone well with warm golden mist rising, lantern light
+quiet none | '{father}तुझे पता था? कब से?' / '{girl}जब से दादी नींद में बोलती हैं! और पापा तो आप ही हो। इसमें राज़ क्या है?' | close up of [girl] smiling through tears, lantern light
+quiet none | दादी ने मुँह पर पल्लू रख लिया। पहले किसी एक की हँसी छूटी, फिर पूरे गाँव की। / '{old_woman}हाय राम, मैं नींद में बोलती हूँ?' | [dadi] embarrassed with her hand on her cheek, lantern light
+quiet none | हरि काका अपने भाई के सामने जाकर खड़े हो गए, हाथ जोड़े हुए। / '{old_man}मेड़ कल वापस खिसका दूँगा। बत्तीस साल की फ़सल कैसे लौटाऊँ, यह तू बता।' | [hari] standing with folded hands in lantern light, ashamed
+quiet none | '{man}फ़सल छोड़ो, भैया। बस शाम की चाय साथ पी लिया करो।' / और सरपंच जी ने धीरे से मुझसे पूछा। '{man~}सूरज, तू मुझे पढ़ना सिखाएगा?' | [sarpanch] bending down shyly with a newspaper in his hand, lantern light
+quiet bell | तभी नीचे, बहुत नीचे, कुछ गुड़गुड़ाया। / '{girl}भैया, पत्थर फेंको!' | [girl] leaning over a stone well holding a small pebble, excited, lantern light
+quiet none | '{boy}छपाक! मुनिया, सुना? छपाक!' / '{mother}पानी! कुएँ में पानी आ गया!' | close up of dark water rising and rippling inside an old stone well, lantern reflections
+quiet rain | सुबह तक कुआँ आधा भर गया। तीन दिन बाद बारिश भी आ गई। / '{old_woman}मन ख़ाली हो, तभी कुछ भरता है। चाहे कुआँ हो, चाहे आदमी।' | [dadi] standing happily in the first rain near a full well
+quiet none | उस साल के बाद किसी ने कुएँ में राज़ नहीं बोला। सब सीधे एक दूसरे से बोल देते थे। / '{father}सूरज, सच-सच बता, मेरी चप्पल किसने तोड़ी?' | [father] holding up a broken slipper, laughing, sunny courtyard
+uneasy none | मुनिया के दसवें जन्मदिन की सुबह वह कुएँ से पानी भरने गई, और दौड़ती हुई लौटी। / '{girl}भैया, अंदर से एक औरत की आवाज़ आई। मैं उसे नहीं जानती।' | [girl] running with an empty bucket on a village path at dawn, breathless
+uneasy whisper | पूरे गाँव में वह आवाज़ किसी की नहीं थी। उसने बस एक बात कही थी। / '{woman~}बड़ी हो गई, मेरी मुनिया?' | close up of still well water at dawn with one marigold flower floating

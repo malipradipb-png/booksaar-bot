@@ -1,0 +1,61 @@
+title: They Lowered a Microphone 2 Miles Down. It Heard Our Town
+title_en:
+narrator: female
+thumb: DON'T ANSWER IT
+look: woman, 26, red wool scarf, brown work jacket, headphones
+thumb_pic: close up of a frightened young woman in a red wool scarf wearing big headphones at night, a drilling rig with one light behind her in marsh fog, vhs grain
+core: In 1991 a drilling crew lowers a microphone two miles under the Blackfen marsh and hears the same town below, with the sound engineer's missing brother alive in it. When she speaks to him, the town below goes silent and he says a cable is hanging out of their sky. The microphone comes back up with her own red scarf tied to it and a warning to cut the line. Then she finds a cable hanging from her own sky, with her brother's voice in it, calling for the sister he lost.
+hook: In October 1991 a survey crew lowered a microphone into a hole two miles deep under the Blackfen marsh. They expected to hear rock. They heard a church bell, traffic, and somebody ordering eggs.
+teaser: 24
+## The Hole
+uneasy bell | Two miles under the marsh, our microphone picked up a church bell. / Then a truck. Then a screen door. Then somebody laughing. | grainy video of a drilling rig at night in marsh fog, one lamp, timecode
+quiet none P | October 1991. I was the sound engineer on a salt survey outside Blackfen. / You lower a microphone, you listen to the rock settle, you go home. | young woman in a red scarf and headphones beside recording equipment in a trailer
+quiet none | Gus Harlan ran the drill. Thirty years of holes in the ground. / '{man}Rock talks,' he told me. '{man}Mostly it says leave me alone.' | big bearded man in a hard hat grinning beside a drilling rig, daylight
+quiet none | Dr. Maren Oakes ran the money. She had a rule card on the trailer door. / No radios at the wellhead. No shouting. Never speak into the hole. | stern woman in a grey raincoat standing at a trailer door, overcast day
+quiet none P | '{female}Why would anybody speak into a hole?' I asked. She just looked at me. / '{woman}You'd be surprised,' she said. | close up of a stern woman's face, grey daylight, trailer window
+uneasy hum | On the ninth night we passed ten thousand feet. The hiss of the rock got thinner. / At ten thousand five hundred and sixty it stopped, like a door had opened. | close up of an old audio meter with a needle dropping to zero
+uneasy bell P | And then the bell. I knew that bell. It has a crack in it. / It's the one on our own church, on Second Street. | young woman pressing headphones to her ears, startled, trailer light
+uneasy none | Gus shrugged. '{man}Sound runs down the pipe,' he said. '{man}You're hearing the town through the steel.' / It made sense. For about a day. | bearded man pointing up at a steel pipe, night, work lamp
+uneasy none P | So we tested it. At noon the fire house agreed not to sound its siren. / Up here, noon was quiet. Down there, the siren went off right on time. | small town fire house with closed red doors, silent street, noon
+dread none | Dr. Oakes didn't look surprised. She opened a new box of tape and wrote the date on it. / '{woman}Same town,' she said. '{woman}Now find me the difference.' | stern woman in a grey raincoat writing on a tape box, desk lamp
+dread static P | I found it at 7:10 the next morning. A diner. Plates. A man ordering eggs. / I took the headphones off. Then I put them back on. | young woman staring into nothing, headphones in her hands, dawn light
+shock none | It was my brother's voice. | close up of old headphones lying on a trailer desk, dawn
+## The Difference
+uneasy none P | Cal walked out to his truck on a March morning in 1985. He was twenty-eight. / They found the truck. They never found Cal. | empty pickup truck beside a marsh road at dawn, door open, mist
+uneasy static | '{male}Two over easy, Jean, and burn the toast.' / He always said it like that. Like it was a secret between him and the toast. | grainy view of an old diner counter with a plate of eggs, morning
+uneasy none P | I listened to him all day. He paid. He whistled. He started a truck that needed a new belt. / I knew every sound. Six years, and I knew every sound. | young woman smiling and crying with headphones on, trailer window
+uneasy static P | Then a woman's voice asked him for a ride to work. / '{male}Get in, Nora,' he said. Nora is my name. | close up of tape reels turning beside a red recording light
+dread none P | Down there I had a brother, and I was late for work. / We had the same argument about the radio we used to have. I let it run all night. | young woman asleep at a desk beside turning tape reels, lamp light
+uneasy none | Gus found me there in the morning. He listened for one minute. / '{man}That's not him, kid,' he said. '{man}That's just somewhere he didn't go.' | bearded man taking off headphones slowly, sad eyes, morning light
+uneasy none | Dr. Oakes had known from the first day. This was her fourth hole. / '{woman}There is always a town,' she told me. '{woman}It is always the same one.' | stern woman in front of a wall map with four pins, trailer light
+dread none P | I asked what happened to the other three. / '{woman}Somebody spoke,' she said. | close up of a stern woman's eyes, fluorescent light
+dread none | She went to bed at eleven. Gus went to check the generator. / The talkback switch was eight inches from my hand. | close up of a red switch on an old audio panel, dim light
+dread static P | I only wanted to say one word. I had not said it out loud in six years. / I pressed the switch. '{female}Cal?' | young woman leaning toward a small microphone, trembling, dark trailer
+dread none | The whole town stopped. The traffic, the bell, the dogs. / Two miles down, four thousand people held their breath. | old audio meter with all needles lying flat, dim green light
+shock static | '{male~}Nora, did you hear that?' | grainy dark drilling hole seen from above, one lamp swinging
+## The Cable
+dread static | Then doors. Dozens of doors. People were coming out into the street down there. / '{male}It came from up there,' somebody said. '{male}Over the marsh.' | grainy view of a dark small town street with people looking up
+dread none P | I pulled my hand off the switch, but the line stayed open. / I could hear them walking. All of them. Boots on wet grass, getting closer to the microphone. | young woman backing away from a glowing audio panel, scared
+dread wind | Then Cal's voice, very near, almost gentle. / '{male}There's a cable. It's just hanging there. It's coming out of the sky.' | thin black cable hanging down from low night clouds over a marsh
+dread none | Gus ran in. He looked at the winch gauge and swore. / '{man}We've got two hundred extra pounds on the line. Something's holding on.' | bearded man in a hard hat staring at a dial, alarmed, red light
+dread none | '{woman}Bring it up,' said Dr. Oakes from the doorway. She was in her nightgown and her raincoat. / '{woman}The others I cut. This time I want to see.' | stern woman in a raincoat over a nightgown standing in a trailer doorway, night
+dread hum P | Two miles of cable takes three hours. The weight stayed on it for the first two. / I listened the whole way. I could hear breathing. | steel cable winding onto a big winch drum at night, work lamp
+dread static P | Halfway up, he started talking. Not to them. To me. / '{male}Whoever you are,' he said, '{male}you sound just like my sister.' | close up of young woman crying with headphones on, red light
+dread none P | I told him my name. I told him about the truck by the road, and the eggs. / He was quiet a long time. '{male}I'm sorry he left you,' he said. '{male}I wouldn't have.' | young woman talking softly into a small microphone, tears, dark trailer
+dread none | Behind him a woman was shouting. She sounded angry, and very scared. / She sounded like me. | grainy dark figures around a hanging cable in marsh fog, seen from afar
+dread static | '{female}Cal, let go of it! It's how the last one started! Let go!' / The gauge dropped two hundred pounds in one second. | close up of a dial needle swinging back to zero, red light
+dread none P | At four in the morning the microphone came out of the ground. / Something was tied around it. Gus took off his hard hat. | muddy old microphone hanging from a winch at night, red cloth tied around it
+shock none | It was my red scarf. | close up of a muddy red wool scarf tied around a steel cable
+## Look Up
+uneasy none P | I was still wearing mine. Same moth hole. Same stitch my mother put in it. / There was a note pinned inside, in my handwriting. | close up of a wet folded note pinned to a red wool scarf, lamp light
+uneasy none | It said: They get heavier every time you listen. We cut ours tonight. Cut yours. / Under that, smaller: He's fine. I look after him. | close up of a crumpled paper in muddy light on a trailer desk
+quiet none P | Gus handed me the bolt cutter. He didn't say anything. / Dr. Oakes said, '{woman}Think about what you are throwing away.' I was. I did it anyway. | young woman holding a large bolt cutter beside a drilling rig, dawn
+quiet none | They filled the hole with concrete. Dr. Oakes left for a fifth one, out west. / Gus retired to a houseboat. He said he wanted something soft under him. | concrete truck beside a marsh at sunrise, workers far away
+uneasy none P | I should have stopped there. But I kept thinking about one line in that note. / We cut ours. Not yours. Ours. | young woman sitting on a truck bed at dusk, thinking, marsh behind
+dread none P | They had a cable too. They had been listening to a town under theirs. / So I thought about it the other way. And I drove out to the marsh, and I looked up. | young woman standing in marsh grass at night, looking straight up
+dread wind | It was hanging out of the clouds. Thin, black, perfectly still. / On the end of it, ten feet above the water, was a small round microphone. | thin black cable with a small microphone hanging from night clouds over dark water
+silence static P | I stood under it for a long time. Then it clicked, the way ours used to click. / '{male~}Nora?' it said. | close up of young woman's face looking up in moonlight, tears
+silence none P | It was Cal's voice. Older, and so tired. A man who hadn't said that name out loud in six years. / Up there, I was the one who never came home. | small round microphone hanging in fog against a dark cloudy sky
+silence none P | I wanted to tell him everything. I know exactly what one word would cost him. / So I climbed on the truck, took off my scarf, and tied it on. | young woman standing on a truck roof reaching up toward a hanging cable
+uneasy none P | I pinned a note inside. You can guess what it says. / The last line says: She's fine. I look after her. | red wool scarf tied to a cable, rising into dark clouds
+uneasy static P | I digitised these tapes this spring. Last night I drove out to the marsh again. / There are four cables now. | several thin black cables hanging from grey clouds over a wide marsh at dusk

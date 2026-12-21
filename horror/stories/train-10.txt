@@ -1,0 +1,70 @@
+title: 1995: ट्रेन में 72 लोगों ने एक ही सपना क्यों देखा?
+title_en: Bahattar Sapne
+narrator: female
+thumb: सब एक साथ जागे
+look: indian girl, 12, red sweater, two plaits
+look_girl: indian girl age 12 in a red sweater with two plaits
+look_small: small indian boy age 7 in a blue jacket and yellow woollen cap
+look_mother: indian mother in a pink saree with a white shawl
+look_father: indian father with spectacles in a brown sweater
+look_baba: old man with a white muffler and long grey coat, kind wrinkled face
+look_tt: indian ticket checker in a black blazer with a thin moustache
+look_gangman: thin railway trackman age 40 in a dark blue uniform and khaki cap
+thumb_pic: frightened indian girl in red sweater close up on the right in a dark sleeper coach, many passengers sitting up on their berths behind her all staring with open eyes
+core: In January 1995 all the passengers of one sleeper coach wake at 2:20 from the same dream, each remembering a different piece of it. The children collect the pieces berth by berth: a trackman with a lantern, a cracked rail, a trapped foot, a kilometre stone. The adults decide it is the ghost of an old accident, but it is happening now, 20 km ahead: a living man has passed out beside the broken rail and is dreaming at the train. They stop in time. The coach had 71 passengers; the old man on berth 72 who guided the children was the trackman's dead father.
+hook: जनवरी 1995 की रात दो बजकर बीस मिनट पर हमारे डिब्बे के सारे यात्री एक साथ जागे। सबने एक ही सपना देखा था, पर हर किसी को उसका एक अलग टुकड़ा याद था। और उस सपने में एक ट्रेन थी, जो हमारी थी।
+teaser: 34
+## डिब्बा नंबर पाँच, जनवरी 1995
+uneasy train | रात 2:20 पर हमारे डिब्बे के सारे यात्री एक साथ चीख़कर जागे। / '{small~}दीदी, क्या सबने मेरा वाला सपना देखा?' | dark sleeper train coach, many passengers sitting up on berths, wide open eyes
+quiet none | उसी शाम हम पटना से दिल्ली की गाड़ी में चढ़े थे। जनवरी 1995, और बाहर घना कोहरा। / '{small}मेरी बर्थ सबसे ऊपर! मैं पहाड़ का राजा हूँ!' | [small] sitting on a top train berth with arms raised, happy
+quiet none | '{mother}राजा जी, पहले स्वेटर पहनो। फिर राज करना।' / '{father}नेहा, गिनकर बता, सामान के कितने नग हैं?' | [mother] pulling a sweater from a bag on a train berth, smiling
+quiet none | '{girl}पाँच नग, और एक टिंकू। कुल छह।' / सामने वाली बर्थ पर बैठे बाबा हँस पड़े। सफ़ेद मफ़लर, लंबा कोट। | [baba] laughing warmly on a train berth, dim yellow light
+quiet none | '{old_man}गिनती अच्छी है तेरी, बिटिया। संभालकर रखना। आज रात काम आएगी।' / '{girl}रात को क्या गिनना है, बाबा?' | close up of [girl] curious, holding a school notebook, train window behind
+quiet train | बाबा ने जवाब नहीं दिया। बस खिड़की से बाहर, पटरी की तरफ़ देखते रहे। / '{mother}चलो, अब बत्ती बंद। सब सो जाओ।' | [baba] looking out of a foggy train window at night, thoughtful
+uneasy none | मुझे सपना आया। चारों तरफ़ कोहरा, और एक लालटेन ज़मीन पर गिरकर बुझ गई। / फिर किसी ने मेरे कान में कहा, जल्दी करो। | close up of an old lantern lying on railway stones in fog, flame dying
+uneasy none | मेरी आँख खुली। और उसी पल पूरे डिब्बे में लोग हड़बड़ाकर उठ बैठे। / '{mother}नेहा, तू भी जागी? मैंने बहुत अजीब सपना देखा।' | [mother] sitting up suddenly on a train berth, hand on her chest, dark
+uneasy none | '{small}मैंने एक अंकल देखे। लालटेन लेकर पटरी पर चल रहे थे।' / '{girl}लालटेन? टिंकू, मैंने वही लालटेन गिरते हुए देखी!' | [small] leaning down from a top berth, sleepy and scared
+dread none | बगल वाली बर्थ से एक फ़ौजी अंकल की आवाज़ आई। / '{man}कोहरा था? और पटरी? बेटा, मैंने भी वही जगह देखी है।' | tall soldier in olive sweater sitting on a train berth, serious, dim light
+dread none | एक-एक करके सब बोलने लगे। हर कोई उसी कोहरे में था, उसी पटरी पर। / '{girl~}टिंकू, यह एक ही सपना है। बस सबके पास अलग टुकड़ा है।' | frightened passengers talking across berths in a dark train coach
+shock none | '{old_man}तो टुकड़े जोड़ो, बिटिया। जल्दी।' | close up of [baba] with serious eyes, dim blue train light
+## टुकड़े
+uneasy none | '{girl}टिंकू, टॉर्च पकड़। मैं सबके सपने कॉपी में लिखूँगी।' / '{small}हम जासूस हैं! आप सबके सपने लिखवाओ! लाइन से!' | [small] holding a torch proudly in a dark train corridor
+uneasy none | '{girl}फ़ौजी अंकल, आपने क्या देखा?' / '{man}देखा नहीं, सुना। लोहा चटकने की आवाज़। जैसे ठंड में बंदूक की नली चटकती है।' | close up of a notebook with a pencil, torchlight, train berth
+uneasy none | कोने वाली दादी अब तक अपने घुटने मल रही थीं। / '{old_woman}मेरा पैर दबा हुआ था, बेटी। पत्थर के नीचे। अभी तक दुख रहा है।' | old woman in a brown shawl rubbing her ankle on a train berth
+uneasy none | एक कॉलेज वाले भैया ने बताया कि उन्हें खजूर के तीन पेड़ दिखे थे, एक दूसरे पर झुके हुए। / '{male}और ठंड। इतनी ठंड कि उँगलियाँ नहीं हिल रही थीं।' | three date palm trees leaning together in thick night fog
+uneasy none | '{mother}मैंने एक सीटी देखी। मुँह में थी, पर साँस नहीं निकल रही थी।' / '{girl}आप सीटी बजाना चाहती थीं?' '{mother}मैं नहीं। वह। मैं वह आदमी थी।' | close up of [mother] confused and frightened, torchlight on her face
+dread none | सबने यही कहा। सपने में वे ख़ुद वह आदमी थे। / बस पापा चुप थे। | [father] sitting silently on a berth, looking away, dim light
+uneasy none | '{small}पापा, आपने क्या देखा?' / '{father}कुछ नहीं। मुझे कोई सपना नहीं आया। जाओ, सो जाओ।' | close up of [father] avoiding eyes, spectacles reflecting torchlight
+uneasy none | शोर सुनकर टीटी साहब आ गए। / '{man}रसोई वाले खाने में कुछ गड़बड़ होगी। गैस चढ़ जाए, तो सबको बुरे सपने आते हैं।' | [tt] standing in a train corridor holding a torch, annoyed
+uneasy none | '{girl}पर अंकल, मैंने तो घर की पूरियाँ खाई थीं!' / '{small}और मैंने चार खाई थीं!' | [girl] standing with a notebook in a train corridor, stubborn
+dread none | तब ऊपर की बर्थ से एक बूढ़े यात्री बोले, जो कभी रेलवे में थे। / '{male}इसी लाइन पर 1969 में गाड़ी उतरी थी। कोहरे की रात थी। यह उसी का भूत है।' | elderly passenger in a monkey cap speaking from an upper train berth, shadows
+dread none | डिब्बे में सन्नाटा छा गया। फिर सबने राहत की साँस ली। पुरानी बात थी, बीत चुकी थी। / '{man}तो डरना क्या। जो होना था, हो चुका। सो जाइए सब।' | [tt] waving everyone back to their berths, relieved, dark coach
+dread none | लोग लेटने लगे। पर बाबा अपनी बर्थ पर सीधे बैठे थे, और उनका हाथ काँप रहा था। / '{old_man}हो नहीं चुका, बिटिया। अपनी कॉपी फिर से पढ़।' | [baba] pointing at a notebook with a trembling hand, dim light
+shock none | पूरा डिब्बा दोबारा चीख़ा। | many terrified passengers sitting up together in a dark train coach
+## आख़िरी टुकड़ा
+dread none | आँख बस एक पल को लगी थी, और सपना फिर आया। पर इस बार उसमें कुछ नया था। / '{old_woman}पैर अब सुन्न हो गया है। वह हिल नहीं पा रहा।' | old woman in a brown shawl crying on a train berth, torchlight
+dread none | '{male}मैंने पटरी के पास एक पत्थर देखा। उस पर नंबर था। 318।' / '{girl}318? यह क्या होता है?' | close up of a white railway kilometre stone in fog, faint lantern light
+dread none | '{old_man}किलोमीटर का पत्थर, बिटिया। हर किलोमीटर पर होता है। बाहर देख, अभी कौन सा है।' / मैंने शीशे से कोहरा पोंछा, और टॉर्च बाहर डाली। | [girl] pressing her face to a foggy train window with a torch
+dread none | एक सफ़ेद पत्थर पीछे भागा। फिर एक और। / '{small}297! दीदी, 298! नंबर बढ़ रहे हैं!' | white kilometre stones flashing past in fog beside a moving train
+dread none | मेरे हाथ ठंडे हो गए। 1969 में तो यह सब हो चुका था। फिर आज की गाड़ी वहाँ क्यों जा रही थी? / '{girl}टीटी अंकल, 318 यहाँ से कितनी दूर है?' | close up of [girl] terrified, torch under her chin, dark coach
+dread none | '{man}बीस किलोमीटर। पंद्रह-सोलह मिनट। पर बेटा, सपने के भरोसे गाड़ी नहीं रुकती। मेरी नौकरी चली जाएगी।' / '{girl}और अगर सपना सच हुआ तो?' | [tt] wiping sweat from his forehead in a train corridor
+dread none | '{small}दीदी, पापा ने अभी तक अपना टुकड़ा नहीं दिया।' / '{girl}पापा, आपने भी देखा था ना? सच बताओ। एक टुकड़ा कम है।' | [girl] standing with a notebook, tears in her eyes, dark train coach
+dread none | पापा ने चश्मा उतारा। उनके होंठ काँप रहे थे। / '{father}मैं डर गया था, नेहा। इसलिए नहीं बताया। मैंने एक रोशनी देखी। बहुत तेज़।' | close up of [father] without spectacles, crying, torchlight
+dread none | '{father}मैं पटरी के पास पड़ा था। लोहा टूटा हुआ था। और ट्रेन मेरी तरफ़ आ रही थी।' / '{girl}कौन सी ट्रेन, पापा?' | blinding train headlight coming through thick fog over a railway track
+shock horn | '{father}हमारी वाली।' | huge train engine headlight in fog at night, very close
+dread bell | फ़ौजी अंकल ने लपककर ज़ंजीर खींची। कुछ नहीं हुआ। ठंड से ज़ंजीर जम गई थी। / '{small}310! दीदी, 311!' | close up of a red emergency chain handle in a train coach, frosty
+dread none | '{old_man}एक आदमी से नहीं होगा। सब मिलकर खींचो!' / पापा, फ़ौजी अंकल, टीटी साहब, सब एक साथ लटक गए। | several men pulling together on an emergency chain in a dark train coach
+dread train | '{man}खींचो! और ज़ोर से!' / '{small}316! 317!' | [small] shouting at a train window, fog and lights outside
+## पत्थर नंबर 318
+silence none | पहिए चीख़े। सामान बर्थों से गिरा। फिर सब कुछ रुक गया। / बाहर बस कोहरा था, और सन्नाटा। | train standing still in thick night fog, dim windows glowing
+uneasy footsteps | पापा और फ़ौजी अंकल टॉर्च लेकर उतरे। मैं भी पीछे-पीछे कूद गई। / '{father}नेहा, मेरा हाथ मत छोड़ना!' | [father] walking beside a train track in fog with a torch
+uneasy none | इंजन से सौ क़दम आगे खजूर के तीन पेड़ थे, एक दूसरे पर झुके हुए। / और उनके नीचे पटरी चटकी हुई थी। पूरी हथेली जितनी चौड़ी दरार। | close up of a broken steel rail with a wide gap, torchlight, fog
+quiet none | '{girl}पापा! वहाँ कोई है!' / वह ज़मीन पर पड़ा था, नीली वर्दी में। बुझी लालटेन पास में, पैर पत्थर के नीचे। | [gangman] lying beside a railway track in fog, dark lantern near him
+dread none | फ़ौजी अंकल ने उसकी नब्ज़ देखी। हम सबकी साँस रुकी हुई थी। / '{man}ज़िंदा है! यह ज़िंदा है! कंबल लाओ, जल्दी!' | soldier in olive sweater kneeling in fog, shouting with relief, torchlight
+quiet none | मम्मी ने उसके मुँह में गरम चाय डाली। उसने धीरे से आँखें खोलीं, और सामने खड़ी ट्रेन देखी। / '{man}रुक गई? गाड़ी रुक गई?' | close up of [gangman] weak and amazed, warm torchlight, blanket around him
+quiet none | '{man}रात की गश्त पर था। पटरी टूटी मिली। दौड़ा, तो पैर फँस गया, लालटेन बुझ गई, सीटी में दम नहीं बचा।' / '{girl}फिर आपने हमें कैसे बुलाया?' | [gangman] sitting wrapped in a blanket beside a train, speaking softly
+quiet none | '{man}पता नहीं, बिटिया। मेरी आँख लग गई थी। सपने में मैं डिब्बे में घूम रहा था, एक-एक को जगा रहा था।' / वह भूत नहीं था। बस एक आदमी था, जो हार नहीं मानना चाहता था। | blue railway lantern being lit again in fog, warm glow
+quiet none | सुबह तक पटरी ठीक हो गई। पूरा डिब्बा बारी-बारी से उससे हाथ मिलाने आया। / '{small}अंकल, आपका सपना बहुत डरावना था। पर अच्छा था।' | [small] shaking hands with someone and smiling, sunrise fog, train behind
+uneasy none | मैंने कॉपी में टुकड़े गिने। बहत्तर बर्थ, बहत्तर टुकड़े। / '{man}बहत्तर? नहीं, बेटा। चार्ट में तो इकहत्तर यात्री हैं। बर्थ 72 पटना से ही ख़ाली है।' | [tt] checking a paper chart in morning light, puzzled
+uneasy none | मैं दौड़कर बाबा की बर्थ पर गई। वहाँ बस एक सफ़ेद मफ़लर रखा था, तह किया हुआ। / '{girl}पर वह यहीं थे! उन्हीं ने कहा था, टुकड़े जोड़ो!' | white woollen muffler folded on an empty train berth, morning sunlight
+uneasy none | मफ़लर देखकर वह आदमी रो पड़ा। / '{man}यह मेरे बाबा का है। तीस साल इसी पटरी पर गश्त की थी उन्होंने। इसी मफ़लर में हमने उन्हें विदा किया था।' | close up of [gangman] holding a white muffler to his face, crying, sunrise

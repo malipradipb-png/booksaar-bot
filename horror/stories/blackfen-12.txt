@@ -1,0 +1,60 @@
+title: The Power Was Out for 11 Minutes. The Camera Filmed 3 Days
+title_en:
+narrator: female
+thumb: WHO IS HE
+look: woman, 31, dark hair in a bun, pale green nurse uniform
+thumb_pic: close up of a frightened nurse in a pale green uniform lit by a small tv screen, behind her in the dark doorway a tall man in a yellow raincoat, face hidden, vhs grain
+core: In 1990 the power fails in Blackfen for eleven minutes, but a clinic camera on a generator filmed three days that nobody remembers. The whole town walked out and built a wall across the marsh road against something that finds people through being remembered. A stranger in a yellow raincoat is beside the nurse in every shot; he sealed the wall from the outside, and he was her husband, forgotten so that it could not follow the memory back. The more she watches, the more she remembers, and the wall starts to fall.
+hook: On June 9, 1990, the lights in Blackfen went out at 9:03 at night and came back at 9:14. Eleven minutes. The clinic had one camera on its own generator, and that camera had filmed three whole days.
+teaser: 35
+## Eleven Minutes
+uneasy static | The town clock says the lights were out for eleven minutes. / The clinic camera says it was three days. | grainy security camera view of a dark small town street at night, timecode
+quiet none P | June 1990. I was the night nurse at the Blackfen clinic. Quiet work. Sprained ankles, bee stings. / At 9:03 the lights went out. I remember reaching for a flashlight. | nurse in a pale green uniform reaching into a drawer in a dark clinic
+quiet hum P | Then the lights came on. 9:14 by the wall clock. I was standing in the same spot. / But I was so tired I had to sit down on the floor. | nurse sitting on a clinic floor under bright lights, exhausted
+uneasy none P | My hands were covered in blisters. There was mud up to my knees. / The flowers on the desk had been fresh at nine. Now they were brown. | close up of dead brown flowers in a vase on a clinic desk
+uneasy none | People started coming in. All of them had blisters. All of the men needed a shave. / '{man}I shaved at supper,' the sheriff said. He kept touching his chin. | tired sheriff in a tan uniform with a short beard, touching his chin
+uneasy none | The milk had turned in every kitchen in town. Dogs drank like they'd never seen water. / By morning, everybody had a reason for it. The heat. The storm. Bad milk. | old kitchen with an open refrigerator and spilled milk, morning light
+uneasy none P | I found something under the mud on my arm. Letters, in my own handwriting, almost washed off. / They said: do not watch the tape. | nurse at a bathroom sink staring at faded ink marks on her muddy arm
+uneasy none P | I had never owned a tape. Then I remembered the camera over the clinic door. / It ran on the generator. It was the only thing in Blackfen that had stayed on. | old security camera above a clinic door at night, small red light
+dread static | The recorder said it was full. It holds seventy-two hours. / I had changed the cassette at eight o'clock that evening. | close up of an old video recorder with a glowing red light, dark room
+dread none P | I locked the door. I sat down. I looked at my arm for a while. / Then I pressed play. | nurse in a dark room lit by a small tv screen, hesitating
+shock static | At 9:04, every door in town opened. | grainy night street with many front doors standing open, people in doorways
+## Seventy-Two Hours
+uneasy static | They walk out. Four hundred people, in slippers, in bathrobes, one with a fork in his hand. / Nobody talks. They all turn and look toward the marsh. | grainy view of a crowd in nightclothes standing still in a dark street
+uneasy none P | I see myself come out of the clinic. I look calm. I look like I know what to do. / I'm giving orders. Me. I can't get a cat to come inside. | grainy view of a nurse pointing down a dark street, people around her
+dread static | They take the old cannery apart. Brick by brick, hand to hand, a line half a mile long. / All night. When the sun comes up, nobody stops. | grainy long line of people passing bricks along a road at dawn
+uneasy none | They're building a wall. It goes straight across the marsh road, eight feet high. / There is no wall on the marsh road. I drove down it that morning. | half built brick wall across a road at the edge of a foggy marsh
+uneasy none P | So I drove back. I walked where the wall should be, with my hands out in front of me. / I touched brick. I still couldn't see it. | nurse reaching out with both hands into empty fog on a marsh road
+uneasy static | On the second day the tape has sound. Something on the far side is calling people. / It uses voices they know. '{old_woman~}Raymond, supper's getting cold.' | brick wall in thick fog, dark shape of reeds behind it, grainy
+dread none P | The sheriff's name is Raymond. His mother died in 1971. On the tape he covers his ears and keeps laying bricks. / Everybody does. | sheriff laying bricks with cotton in his ears, grainy daylight footage
+dread none P | I watched the crowd for a face I didn't know. It didn't take long. / There is a tall man in a yellow raincoat. He's in every shot. He's always next to me. | grainy footage of a tall man in a yellow raincoat among a crowd, face turned away
+uneasy none | I showed the sheriff a photograph of the screen. He looked at it for a long time. / '{man}Never seen him,' he said. '{man}So why do I feel like I owe him money?' | sheriff holding a blurry photo under a desk lamp, frowning
+dread none P | On the tape, the man hands me water. He ties my hair back when it falls in my eyes. / He does it like he's done it a thousand times. | grainy footage of a yellow raincoat sleeve near a nurse's tied hair
+shock none | I went home and counted the toothbrushes. | close up of two toothbrushes in one glass, bathroom light
+## The Man in the Raincoat
+dread none P | Two toothbrushes. Size twelve boots by my back door. A chair at my table worn smooth. / I live alone. I have always lived alone. | pair of large muddy boots beside a kitchen door, evening light
+dread none P | In my photo album there were gaps. Me at the lake, laughing at nobody. / Me in a white dress, holding the arm of an empty space. | old photo of a woman in a white dress standing alone, arm bent, smiling
+dread none P | There was a pale line on my finger where a ring had been. / I sat on the kitchen floor and tried to be sad. I couldn't find who to be sad about. | nurse sitting alone on a kitchen floor, lost expression, evening light
+uneasy static P | The third day of tape. The wall is almost done. One gap left, as wide as a man. / Everyone is standing in the road arguing. It's the first time they talk. | grainy view of a brick wall with one narrow gap, crowd in front
+dread static | '{man}It gets in through remembering,' the sheriff says on the tape. / '{man}If one of us knows it's there, it can follow that home.' | sheriff speaking to a crowd at dusk, grainy footage, brick wall behind
+dread none | So that was the plan. Build it, close it, and forget it. The whole town, all three days. / But the last brick had to go in from the other side. | close up of a single brick lying on a muddy road at dusk
+dread static | '{male}Then whoever stays out there has to be forgotten too,' says the man in the raincoat. / He says it like he's offering to get the car. | tall man in a yellow raincoat standing by a brick wall, seen from behind
+dread none P | On the tape I'm holding on to his coat with both hands. It takes three people to pull me off. / I watched that part eleven times. | grainy footage of people holding back a nurse in the rain
+dread hum P | The eleventh time, the lights in my kitchen went dim. / Far off, toward the marsh, I heard a brick fall. | dark kitchen with one dim bulb, woman looking at a window
+dread none P | I had started to remember. His laugh. Coffee and rain. The first letter of his name. / Every piece I got back, another brick came down. | bricks tumbling from a wall into dark marsh water, moonlight
+dread static | Then he walks up to the clinic camera, very close. He wipes the lens with his sleeve. / He's looking straight at me. | grainy close view of a yellow raincoat hood near a camera lens, rain
+dread static | '{male}You read your arm, and you watched it anyway,' he says. He's smiling. / '{male}I told them you would.' | wet camera lens view of a man's smile under a yellow hood, eyes in shadow
+shock static | '{male~}Ellen. Stop before you know my name.' | grainy close view of a yellow hood in heavy rain, static lines
+## The Last Brick
+silence static | He goes through the gap. He doesn't turn around. The bricks go in one by one, from the far side. / Before the last one, a hand comes out and waves. | brick wall with one small dark opening, dusk rain, grainy
+silence static | Then four hundred people sit down in the road and close their eyes. / Somebody counts backward from a hundred. At one, they stand up and walk home. | large crowd sitting on a wet road with closed eyes, dusk
+dread none P | I had the rest of it in my mouth. One more second and I'd have had his name. / And then somebody knocked on my back door. | dark back door with a small curtained window, night, porch light
+dread knock | '{male~}Ellen? It's me. You can let me in now. You remembered.' / It was his voice. It was perfect. | silhouette behind a curtained back door window at night
+dread none P | It sounded just like him. That's how I knew. / He had just spent three days making sure I would never open that door. | close up of a frightened nurse standing in a dark kitchen, tears
+dread knock | '{male~}Say my name, Ellen. Just say it once, and we'll be done.' / The door handle was turning, very slowly. | close up of an old brass door handle in moonlight
+silence none P | I put the tape in the kitchen sink and lit a match. / I looked at him one last time in my head. Then I counted backward from a hundred. | small fire burning in a kitchen sink, orange light on a dark wall
+silence none P | At fifty I lost his laugh. At thirty, the coffee and the rain. / At one, the knocking stopped. | woman with closed eyes standing by a dark window, orange glow fading
+quiet none P | I know all this because I wrote it down first, the way you'd write about a stranger. / I've read it many times. It doesn't feel like mine. | woman reading a handwritten notebook at a kitchen table, morning light
+quiet none P | But I still set two plates. I buy coffee, and I don't drink coffee. / Every June I put a brick on the marsh road. I couldn't tell you why. | single brick with a small wildflower on it beside a marsh road, sunrise
+uneasy none P | Last night the lights went out again. The clock says two minutes. / This morning there was mud on my shoes, and my hair was tied back. | close up of muddy white shoes on a kitchen floor, morning light
+uneasy none P | I live alone. I have always lived alone. / There's a yellow raincoat hanging on my door, and it's still wet. | wet yellow raincoat hanging on the inside of a kitchen door, water dripping

@@ -1,0 +1,70 @@
+title: 1993: चौखट पर मुन्नू की लंबाई 14 जून के बाद क्यों नहीं?
+title_en: Chaukhat
+narrator: female
+thumb: आख़िरी नाप
+look: indian girl, 12, mustard yellow salwar suit, one long plait
+look_girl: indian girl age 12 in mustard yellow salwar suit with one long plait
+look_boy: indian boy age 14 in a green checked shirt
+look_small: small indian boy age 6 in a white vest and red shorts
+look_mother: indian mother in a purple cotton saree
+look_mausi: young indian woman age 25 in a pink saree with bangles
+look_nana: old grandfather in cream kurta and brown waistcoat with a walking stick
+look_nani: old grandmother in a white saree with blue border and round spectacles
+thumb_pic: frightened small indian boy in white vest close up on the right standing against an old carved wooden door frame at night, a long shadow of a hand above his head
+core: In 1993 children visiting Nana's haveli find little Munnu's height already carved on an old door frame for every year of his life, though he was never there, and the marks stop at 14 June. The family thinks the house wants him, until the whitewash falls and everyone's marks stop on the same date: the old haveli has measured its children for generations and is warning them that it will fall that night. It holds up until the last one is out; the frame goes to the new house, where it carves the name of a child not yet born.
+hook: जून 1993 में हम पहली बार मुन्नू को नाना जी की हवेली ले गए। वहाँ एक पुरानी चौखट पर उसकी लंबाई के निशान पहले से बने थे, हर साल के। और आख़िरी निशान पर पाँच दिन बाद की तारीख़ लिखी थी।
+teaser: 25
+## नाना जी की हवेली, जून 1993
+uneasy creak | मुन्नू इस हवेली में पहली बार आया था, पर उसकी लंबाई चौखट पर पहले से खुदी थी। / '{small}दीदी, यह मेरा नाम है ना? म से मुन्नू।' | close up of an old carved wooden door frame with many short scratched lines, lantern light
+quiet none | 9 जून 1993। छह साल बाद हम सब नाना जी की हवेली आए थे, गर्मी की छुट्टियों में। / '{boy}पूजा, देख! इतना बड़ा दरवाज़ा! इसमें से तो हाथी निकल जाए!' | [boy] looking up amazed at a huge old haveli gate, sunny day
+quiet none | '{old_woman}अरे मेरा मुन्नू! फ़ोटो में तो इतना सा था!' / '{small}नानी, मैं इतना सा नहीं हूँ। मैं छह साल का हूँ!' | [nani] opening her arms with a big smile in a haveli courtyard
+quiet none | '{old_man}आओ, आओ। पूरी हवेली तुम लोगों का रास्ता देख रही थी।' / '{mother}बाऊजी, दीवारें कितनी झुक गई हैं। मरम्मत क्यों नहीं कराते?' | [nana] standing proudly under an old stone arch, leaning on his stick
+quiet none | '{old_man}दो सौ साल से खड़ी है। मुझसे पहले नहीं गिरेगी।' / '{woman}बाऊजी की बातें बाद में। पहले सब आम खाओ!' | [mausi] cutting ripe mangoes on a haveli verandah, laughing
+uneasy none | शाम को मुन्नू रसोई के पास वाली पुरानी चौखट से सटकर खड़ा था। / '{small}दीदी, देखो! यह लाइन ठीक मेरे सिर पर है!' | [small] standing straight against an old carved wooden door frame, proud
+uneasy none | लाइन के पास बारीक अक्षरों में खुदा था: मुन्नू, 9 जून 1993। यानी आज। / '{girl}भैया, यह तुमने लिखा है? सच बताओ।' | [girl] leaning close to an old wooden door frame, puzzled, evening light
+uneasy none | '{boy}मैंने? मैं तो अभी नहाकर आया हूँ। और नीचे देख, और भी लाइनें हैं।' / नीचे पाँच निशान थे। हर एक पर मुन्नू का नाम, और उसके हर जन्मदिन की तारीख़। | close up of six short scratched lines one above another on old dark wood
+uneasy none | '{girl}पर मुन्नू तो यहाँ कभी आया ही नहीं! तो इसे हर साल किसने नापा?' / '{small}कोई छुपकर मेरे घर आता था क्या?' | [small] looking up worried, biting his finger, evening haveli corridor
+dread none | भैया ने टॉर्च ऊपर उठाई। आज वाली लाइन के ऊपर दो लाइनें और थीं। / '{boy~}मुन्नू, 12 जून। मुन्नू, 14 जून। पूजा, ये दिन तो अभी आए ही नहीं।' | [boy] pointing a torch upward, mouth open, dark corridor
+dread none | 14 जून के ऊपर लकड़ी बिल्कुल कोरी थी। / '{girl~}भैया, इसके बाद मुन्नू बड़ा नहीं होगा क्या?' | close up of [girl] with frightened eyes in torchlight, dark corridor
+shock creak | रात को चौखट से खुरचने की आवाज़ आई। | dark haveli corridor at night, an old carved door frame in moonlight
+## 14 जून
+uneasy none | सुबह हमने सबको चौखट दिखाई। नानी का चेहरा उतर गया। / '{old_woman}यह चौखट इस घर के हर बच्चे को नापती है। तेरे नाना को भी नापा था।' | close up of [nani] touching her spectacles, shaken, morning light
+uneasy none | '{mother}माँ, बच्चों को डराओ मत। आपने ही किसी से लिखवाया होगा।' / '{old_woman}मैंने नहीं, बेटी। किसी ने नहीं। निशान रात को अपने आप बनते हैं।' | [mother] standing with folded arms in a haveli kitchen, annoyed
+uneasy none | '{girl}नानी, किसी और के निशान भी ऐसे रुके थे?' / नानी बहुत देर तक चुप रहीं। | close up of [nani] looking down silently, steam rising from a pot
+dread none | '{old_woman}मेरे देवर थे, केशव। उनका निशान 3 मार्च 1944 पर रुका था।' / '{old_woman}उसी दिन वह घर से निकले, और इस हवेली में फिर कभी नहीं लौटे।' | young man walking away through a haveli gate at dawn, seen from behind
+dread none | मम्मी ने उसी पल मुन्नू को गोद में उठा लिया। / '{mother}बस। हम कल सुबह ही यहाँ से जा रहे हैं।' | [mother] holding a child tightly against her shoulder, scared, haveli courtyard
+uneasy rain | पर उसी रात बारिश शुरू हो गई। इतनी तेज़ कि नदी का पुल पानी में डूब गया। / '{old_man}जीप आगे नहीं जाएगी। दो-तीन दिन रुकना ही पड़ेगा।' | jeep stopped before a flooded river bridge in heavy rain, grey morning
+uneasy none | 12 जून को मुन्नू फिर चौखट के पास मिला। उसका सिर ठीक दूसरी लाइन पर था। / '{boy}तीन दिन में एक उँगली बढ़ गया? आम ज़्यादा खा लिए क्या?' | [boy] measuring with his palm against a door frame, trying to smile
+uneasy none | '{small}रात को बड़ी अम्मा आती हैं ना, मुझे नापने। वह कहती हैं, सीधे खड़े रहो।' / '{girl}कौन बड़ी अम्मा, मुन्नू? यहाँ तो ऐसा कोई नहीं है।' | [small] talking innocently on a cot, holding a wooden toy horse
+dread none | '{small}वह दीवार में रहती हैं। उनके हाथ बहुत ठंडे हैं। पर वह अच्छी हैं।' / '{woman}दीदी, यह बच्चा किसकी बात कर रहा है?' | close up of [mausi] frozen in shock, spilled milk on a stone floor
+dread none | '{mother}13 की रात से मुन्नू एक पल भी अकेला नहीं रहेगा। सुना सबने?' / मैंने अपनी चुन्नी से मुन्नू की कलाई और अपनी कलाई बाँध ली। | close up of a yellow dupatta tied around two small wrists, lamp light
+dread none | आधी रात को मेरी आँख खुली। चुन्नी मेरी कलाई पर थी। दूसरा सिरा ख़ाली था। / '{girl}मुन्नू! मम्मी, मुन्नू नहीं है!' | [girl] sitting up in bed holding an empty dupatta, terrified, night
+dread none | वह गलियारे में था। चौखट से सटा, आँखें बंद, बिल्कुल सीधा खड़ा। / उसके सिर के ऊपर लकड़ी पर एक लाइन अपने आप खुद रही थी। | [small] standing asleep against an old door frame, moonlight, wood dust falling
+shock none | '{old_woman~}सीधा खड़ा रह, मुन्नू। आख़िरी बार नाप लूँ।' | long shadow of a hand above an old carved door frame in moonlight
+## दीवार के पीछे
+dread none | मैंने मुन्नू को खींच लिया। खुरचने की आवाज़ रुक गई। 14 जून शुरू हो चुका था। / '{small}दीदी, बड़ी अम्मा रो रही हैं।' | [small] waking up sleepily in a dark corridor, a tear on his cheek
+dread none | '{mother}आज का दिन। बस आज का दिन निकल जाए।' / हम सब मुन्नू को बीच में बैठाकर बड़े कमरे में बैठ गए। | [mother] sitting on the floor of a big old hall, watching the door
+uneasy none | '{small}मम्मी, मुझे सू-सू जाना है।' / '{boy}चलो, पूरी बारात साथ चलेगी!' | [boy] holding a lantern and an umbrella, grinning, haveli corridor
+uneasy rain | सब हँस पड़े। दोपहर निकल गई, शाम निकल गई। मुन्नू बिल्कुल ठीक था। / '{old_man}देखा? लकड़ी के निशान से डर गए सब। चलो, खाना लगाओ।' | [nana] laughing at a dinner spread on the floor, lantern light
+uneasy none | पर मुन्नू ने रोटी नहीं छुई। वह छत को देख रहा था। / '{small}बड़ी अम्मा कह रही हैं, हाथ दुख रहे हैं। अब और नहीं पकड़ सकती।' | [small] staring up at an old cracked ceiling, lantern light
+dread none | '{girl}क्या नहीं पकड़ सकतीं, मुन्नू?' / '{small}पता नहीं। बहुत भारी है, कहती हैं।' | close up of an old haveli ceiling with a thin dark crack, lantern light
+dread creak | मैं भागकर चौखट के पास गई। बारिश की नमी से दूसरी तरफ़ का चूना उखड़ रहा था। / '{girl}भैया! जल्दी आओ! इसके नीचे भी निशान हैं!' | [girl] scraping wet whitewash off a door frame with a spoon, lantern light
+dread none | हम दोनों चम्मच से चूना खुरचते गए। नीचे नाम ही नाम थे। / '{boy}यह मैं हूँ! यह तू! यह मम्मी, जब वह छोटी थीं!' | [boy] scraping an old wall fast with a spoon, dust on his hair
+dread none | मेरा आख़िरी निशान, 14 जून। भैया का, 14 जून। मम्मी का, मौसी का, नाना जी का, 14 जून। / '{boy~}सिर्फ़ मुन्नू का नहीं। सबका।' | close up of many scratched lines all ending at one same height, lantern light
+dread none | तब मुझे नानी के देवर याद आए। केशव मरे नहीं थे। वह घर से गए थे। / '{girl}निशान तब रुकता है, जब चौखट हमें फिर कभी नहीं देखेगी!' | close up of [girl] with wide eyes, sudden understanding, lantern light
+dread none | '{boy}पर हम सब तो यहीं हैं। चौखट हमें क्यों नहीं देखेगी?' / '{girl}क्योंकि कल चौखट ही नहीं रहेगी, भैया! हवेली गिरने वाली है!' | [boy] turning pale in a dark corridor, dust falling around him
+shock thunder | ऊपर से पहला पत्थर गिरा। | large stone fallen on a cracked haveli floor, dust cloud, lantern light
+## बड़ी अम्मा
+dread thunder | '{girl}सब बाहर निकलो! अभी! हवेली गिर रही है!' / '{mother}मुन्नू को पकड़ो! मौसी को साथ लो! भागो!' | [mother] running through a dusty haveli corridor carrying a child, lantern light
+dread rain | हम सब बारिश में आँगन के पार, नीम के नीचे पहुँच गए। / '{old_woman}पूजा, तेरे नाना कहाँ हैं?' | [nani] standing in heavy rain under a neem tree, looking back, terrified
+dread none | नाना जी दरवाज़े पर खड़े थे, एक हाथ दीवार पर रखे हुए। / '{old_man}मैं यहीं पैदा हुआ था। मैं इसे अकेला कैसे छोड़ दूँ?' | [nana] standing in an old doorway in the rain, hand on the wall
+dread creak | दीवारें चरमरा रही थीं, पर रुकी हुई थीं। जैसे किसी ने पूरी छत कंधों पर उठा रखी हो। / '{small}नाना जी, बड़ी अम्मा कह रही हैं, पहले तू निकल, बिरजू!' | [small] shouting in the rain, hands cupped around his mouth
+quiet none | नाना जी काँप गए। बिरजू उन्हें बस उनकी माँ बुलाती थीं। / '{old_man}अम्मा? इतने साल से... तुम थीं?' | close up of [nana] with rain and tears on his face, lightning light
+quiet none | उन्होंने चौखट को माथे से लगाया, और धीरे-धीरे बाहर आ गए। / '{old_man}चलता हूँ। अब तुम भी आराम करो।' | [nana] walking out of an old haveli in the rain, head bowed
+quiet thunder | उनका आख़िरी क़दम आँगन से बाहर पड़ा, और हवेली बैठ गई। / धीरे से, जैसे कोई बूढ़ी औरत थककर ज़मीन पर बैठती है। | old haveli collapsing in a cloud of dust at night, rain, seen from afar
+quiet none | '{boy}वह हमारे निकलने तक रुकी रही। उसने सबको गिन लिया था।' / '{mother}और मैं समझ रही थी, वह मेरे बच्चे को छीनना चाहती है।' | close up of [mother] crying quietly in the rain, dust in the air
+quiet none | सुबह मलबे के बीच बस एक चीज़ खड़ी थी। वही चौखट, बिना एक भी खरोंच के। / '{small}बड़ी अम्मा, आप ठीक हो?' | an old carved door frame standing alone among ruins, golden morning light
+quiet none | नाना जी शहर में हमारे पास आ गए। साथ में चौखट भी आई, बैलगाड़ी पर लदकर। / '{old_man}ध्यान से! यह लकड़ी नहीं है, घर की सबसे बड़ी बुज़ुर्ग है।' | [nana] guiding a bullock cart loaded with an old door frame, sunny street
+quiet none | हमने उसे नए घर के दरवाज़े में लगाया। अगली सुबह उस पर नए निशान थे। / '{small}दीदी, देखो! 15 जुलाई! मैं फिर बढ़ रहा हूँ!' | [small] jumping with joy beside an old carved door frame in a bright house
+uneasy none | सबसे नीचे, घुटनों से भी नीचे, एक और निशान था। नाम लिखा था: तारा। / '{girl}तारा कौन है? हमारे घर में तो कोई तारा नहीं है।' | close up of a tiny new scratched line low on an old wooden door frame, morning light
+uneasy none | मौसी का चेहरा लाल हो गया। उन्होंने धीरे से अपने पेट पर हाथ रखा। / '{woman}यह नाम... यह तो मैंने अभी तक किसी को बताया ही नहीं।' | close up of [mausi] with a shy amazed smile, soft morning light

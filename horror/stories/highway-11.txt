@@ -1,0 +1,68 @@
+title: 1997: आगे वाले ट्रक पर लिखा था, पापा को सोने मत दो
+title_en: Papa Ko Sone Mat Do
+narrator: female
+thumb: पीछे मत देखना
+look: indian girl, 10, yellow frock, red hairband
+look_girl: indian girl age 10 in a yellow frock with a red hairband
+look_boy: indian boy age 13 in a maroon sweater
+look_father: indian father with thick moustache in a light grey shirt, tired eyes
+look_mother: indian mother in a green saree with a brown shawl
+look_driver: indian woman age 37 in a denim shirt with a red bandana, truck driver
+thumb_pic: frightened indian girl in yellow frock with red hairband close up on the right looking out of a car window at night, another old blue car close beside with a pale sleeping family inside
+core: In 1997 the glowing sign on the back of a truck keeps giving a family orders on a night highway: do not let papa sleep. Behind them drives their own car, same number, with the four of them inside, eyes closed; it comes closer whenever the father nods off, because it is the other ending of that night. The girl keeps him awake till dawn. Twenty-seven years later she is a truck driver with a voice-controlled sign board and sees an old blue car swerving in her mirror; and another truck ahead of her is giving orders too.
+hook: दिसंबर 1997 की रात हाईवे पर हमारे आगे एक ट्रक चल रहा था। उसके पीछे चमकते अक्षरों में लिखा था, पापा को सोने मत दो। और हमारे पीछे जो गाड़ी आ रही थी, उसका नंबर हमारी ही गाड़ी का था।
+teaser: 37
+## रात का हाईवे, दिसंबर 1997
+uneasy hum | आगे वाले ट्रक के पीछे लिखा था, पापा को सोने मत दो। / '{girl~}भैया, यह ट्रक हमसे बात कर रहा है।' | back of a large orange truck at night with a glowing panel, dark highway fog
+quiet none | दिसंबर 1997। हम मामा के घर से लौट रहे थे, अपनी नीली गाड़ी में, रात के ग्यारह बजे। / '{boy}पिंकी, तेरी गुड़िया मेरी सीट पर है। किराया दे।' | [boy] holding up a small cloth doll in a car back seat, teasing
+quiet none | '{girl}रानी को छोड़ो! यह सो रही है!' / '{mother}लड़ो मत। पापा गाड़ी चला रहे हैं।' | [girl] hugging a small cloth doll in a car back seat, pouting
+quiet none | '{father}दो रात से नींद नहीं हुई। शादी में काम ही इतना था।' / '{mother}कहीं रुक जाते हैं ना। तुम्हारी आँखें लाल हैं।' | close up of [father] driving at night with red tired eyes, dashboard light
+quiet none | '{father}कल सुबह दफ़्तर है। चार घंटे की तो बात है।' / '{girl}पापा, मैं आपको जगाकर रखूँगी। पक्का वादा।' | [girl] leaning forward between car seats, smiling, night
+uneasy none | बारह बजे के बाद सड़क ख़ाली हो गई। बस हमारे आगे एक नारंगी ट्रक था। / '{girl}भैया, इसके अक्षर तो जुगनुओं की तरह चमक रहे हैं!' | orange truck on an empty foggy highway at night, glowing dots on its back
+uneasy none | '{boy}लिखा है, धीरे चलो, घर पर कोई इंतज़ार कर रहा है। वाह, क्या शायरी है!' / '{father}आजकल ट्रक वाले भी क्या-क्या लगवा लेते हैं।' | [boy] leaning on a car window, grinning, pale light on his face
+uneasy none | मैंने एक पल को आँख झपकी। जब खोली, तो अक्षर बदल चुके थे। / '{girl}भैया, अब लिखा है, पापा को सोने मत दो!' | close up of [girl] with wide eyes, orange glow on her face, car at night
+dread horn | '{girl~}भैया... पापा की आँखें बंद हैं।' / '{girl}पापा! पापा, उठो!' | [father] asleep at the steering wheel, headlights on fog ahead
+dread none | गाड़ी सड़क से आधी उतर चुकी थी। पापा ने झटके से स्टेयरिंग घुमाया। / '{mother}हे भगवान! बस, अब कहीं रुको! सुन रहे हो?' | blue old car swerving at the edge of a foggy highway at night
+dread none | '{girl}भैया, तुम पीछे क्या देख रहे हो?' / '{boy}पापा, पीछे एक गाड़ी है। अभी तक तो नहीं थी।' | two dim yellow headlights in fog seen through a car's rear window
+shock none | '{boy~}उस पर हमारी गाड़ी का नंबर है।' | old blue car behind in fog at night, headlights glowing
+## पीछे वाली गाड़ी
+dread none | '{girl}रंग भी वही है, नीला। और उसकी भी बाईं बत्ती टूटी है।' / '{boy}पापा, हमारी बत्ती भी तो पिछले महीने टूटी थी।' | close up of a broken left headlight on an old blue car in fog
+dread none | '{father}कोई नक़ली नंबर वाला होगा। चोर होते हैं ऐसे।' / '{boy}आप तेज़ चलाओ या धीरे, वह उतनी ही दूर रहती है।' | [father] looking into the rear view mirror, worried, dashboard light
+uneasy none | ट्रक पर नए अक्षर चमके। भैया ने ज़ोर से पढ़े। / '{boy}लिखा है, गाना गाओ। ज़ोर से। सब मिलकर।' | orange truck ahead in fog with a glowing panel, seen through a windscreen
+quiet none | '{mother}ठीक है, अंताक्षरी! कोई सोएगा नहीं!' / '{father}म से... मम्मी बहुत अच्छी है!' '{mother}यह कोई गाना है?' | [mother] laughing despite her worry in a car front seat at night
+uneasy none | '{boy}अरे, वह गाड़ी तो दूर चली गई!' / '{girl}भैया, जब पापा जागे रहते हैं, तब वह पीछे रह जाती है!' | tiny far headlights in fog on a long dark highway
+dread none | हमने देखने के लिए गाना बंद किया। पाँच मिनट में पापा की पलकें झुकने लगीं। / '{boy~}वह फिर पास आ गई। पिंकी, उसके अंदर चार लोग हैं।' | old blue car close behind in fog, four dark figures inside
+dread none | '{mother}यह ट्रक और वह गाड़ी, दोनों मिले हुए हैं। लुटेरे हैं। ट्रक से आगे निकलो!' / '{father}पकड़कर बैठो। मैं इसे पार कर रहा हूँ।' | [mother] pointing ahead nervously in a car at night
+dread none | '{girl}मम्मी, ट्रक के शीशे पर बस धुंध है। चलाने वाला दिखता ही नहीं।' / '{boy}चलो, पीछे छूट गया। अब आगे कोई नहीं।' | high truck cabin window covered with fog at night, seen from below
+dread none | हम एक मोड़ से घूमे। आगे वही नारंगी ट्रक चल रहा था। / '{girl}लिखा है, मुझे पार मत करो। मैं तुम्हारे लिए ही चल रही हूँ।' | orange truck again on a foggy curve ahead, glowing panel
+uneasy none | फिर उसने ऐसी बात लिखी, जो इस दुनिया में बस मुझे पता थी। / '{girl}भैया... लिखा है, रानी की जेब में टॉफ़ी है। पापा को खिला दो।' | close up of a toffee being taken from a cloth doll's little pocket
+dread none | '{girl}यह बात तो मैंने किसी को नहीं बताई थी!' / '{father}यह ट्रक वाला आख़िर है कौन?' | [father] chewing slowly, staring ahead in fear, orange light on his face
+shock none | '{boy}ढाबा! पर लिखा है, यहाँ मत रुकना।' | bright lonely dhaba on a foggy highway at night, no people
+## चार ठंडी चाय
+dread none | '{girl}पापा, मत रुको! ट्रक ने मना किया है!' / '{father}दस मिनट। बस एक चाय। नहीं तो मैं सच में गिर जाऊँगा।' | [father] rubbing his face with both hands, parked car, dhaba light
+dread none | ढाबे की सारी बत्तियाँ जल रही थीं। पर न कोई मालिक था, न कोई आवाज़। / '{boy}भैया जी? चार चाय मिलेगी?' | [boy] standing in an empty bright dhaba, looking around, night
+dread none | एक मेज़ पर चार चाय पहले से रखी थीं। आधी पी हुई, बर्फ़ जैसी ठंडी। / '{girl}मम्मी, यहाँ मेरी गुड़िया जैसी एक गुड़िया पड़ी है।' | four half empty tea glasses and a cloth doll on a wooden dhaba table
+dread none | '{mother}इस गिलास पर मेरी लिपस्टिक का निशान है।' / '{mother}गाड़ी में बैठो। सब। अभी।' | close up of [mother] holding a tea glass, horrified, bright bulb light
+dread none | तभी वह नीली गाड़ी बिना आवाज़ के ढाबे में मुड़ी, और हमारी गाड़ी के ठीक बगल में रुक गई। / '{boy~}पापा... अंदर देखो।' | two identical old blue cars parked side by side in fog, dhaba light
+dread none | अंदर चार लोग थे। भूरी शॉल, मैरून स्वेटर, पीला फ़्रॉक। हम चारों। / '{girl~}मम्मी, वे सब सो रहे हैं।' | pale family sleeping inside an old blue car behind foggy glass
+dread none | '{boy}पापा, वे हमारे पीछे आ रहे हैं!' / '{father}वह हम नहीं हैं! सुना तुमने? वह हम नहीं हैं!' | old blue car speeding out of a dhaba into fog, tyres throwing dust
+uneasy none | '{boy}देखो, ट्रक हमारे लिए रुका हुआ है!' / '{girl}लिखा है, वह वही रात है जिसमें पापा सो गए थे। सुबह तक उससे आगे रहो।' | orange truck waiting on a foggy road, glowing panel, red tail lights
+dread none | तीन बजे रेडियो अपने आप चल पड़ा। एक बहुत धीमी, बहुत मीठी लोरी। / '{mother}इसे बंद करो... कितना... अच्छा...' मम्मी का सिर एक तरफ़ लुढ़क गया। | close up of an old car radio glowing in the dark
+dread none | फिर भैया सो गए। फिर पापा की पलकें झुकने लगीं। मैं अकेली जाग रही थी। / '{girl}भैया! मम्मी! कोई तो उठो!' | [girl] shaking a sleeping boy's shoulder in a dark car, desperate
+dread none | नीली गाड़ी अब पीछे नहीं थी। वह बगल में थी। हाथ भर दूर। / उसके शीशे के पीछे एक लड़की ने आँखें खोलीं। पीला फ़्रॉक, लाल हेयरबैंड। | pale girl in yellow frock behind foggy car glass, staring, night
+dread knock | '{girl}कौन हो तुम? तुम मेरे जैसी क्यों हो?' / '{girl~}दरवाज़ा खोल दे। तू भी थक गई है ना?' | close up of a pale small face near foggy car glass, moonlight
+shock none | '{girl~}आ जा। यहाँ सब सो रहे हैं।' | pale girl in yellow frock smiling behind car glass, night fog
+## सुबह तक
+dread none | मेरा हाथ कुंडी पर था। तभी ट्रक के अक्षर दिन जैसे तेज़ चमक उठे। / '{girl~}लिखा है, पिंकी, तूने पापा से वादा किया था।' | blinding orange glow from a truck ahead filling a foggy highway
+dread horn | मैं सीटों के बीच से कूदी, और दोनों हाथों से हॉर्न दबा दिया। / '{girl}पापा! उठो! मैंने वादा किया था! उठो!' | [girl] pressing a car horn with both hands, crying, orange light
+quiet none | पापा की आँखें खुल गईं। इस बार पूरी। उन्होंने मेरा हाथ कसकर पकड़ लिया। / '{father}जाग गया, बेटा। अब नहीं सोऊँगा। तू बोलती रह।' | close up of [father] fully awake with tears, gripping the wheel, orange light
+quiet none | मैं बोलती रही। स्कूल की बातें, गुड़िया की बातें, पहाड़े। / '{girl}सत्रह छक्के... पापा, सत्रह छक्के कितने होते हैं?' '{father}यह तो मुझे भी नहीं आता!' | [girl] talking excitedly beside the driver's seat, faint blue dawn outside
+quiet none | फिर धुंध गुलाबी होने लगी। सूरज की पहली किरण पीछे वाली गाड़ी पर पड़ी। / '{girl}पापा! वह चली गई! सड़क ख़ाली है!' | empty highway behind at sunrise, last wisps of golden fog
+quiet none | '{girl}भैया, ट्रक पर अब क्या लिखा है?' / '{boy}लिखा है, सुबह हो गई। अब सो जाओ।' | [boy] yawning and smiling at a car window, golden sunrise light
+quiet none | चाय की दुकान पर वही ट्रक खड़ा मिला। मैं शुक्रिया बोलने दौड़ी, पर केबिन ख़ाली था। / '{girl}भैया, अंदर मेरी रानी जैसी गुड़िया है। बस बहुत पुरानी।' | old faded cloth doll on a truck dashboard in morning sunlight
+quiet none | यह सत्ताईस साल पुरानी बात है। पापा आज भी रोज़ सुबह मुझे फ़ोन करते हैं। / '{father}पिंकी, रात को ट्रक चलाती है, तो नींद पूरी किया कर।' | [driver] smiling with a phone at her ear beside a big orange truck
+uneasy none | हाँ, मैं ट्रक चलाती हूँ। नारंगी रंग का। उसके पीछे एक स्क्रीन लगी है, मैं जो बोलूँ, वह लिख देती है। / '{woman}धीरे चलो, घर पर कोई इंतज़ार कर रहा है।' | [driver] talking while driving a truck at night, old cloth doll on the dashboard
+uneasy hum | पिछले दिसंबर की एक रात, धुंध में, मेरे शीशे में एक पुरानी नीली गाड़ी दिखी। वह डगमगा रही थी। / '{woman~}पीछे पीला फ़्रॉक पहने एक बच्ची है... यह तो मैं हूँ।' | truck side mirror showing a small old blue car in fog at night
+quiet none | मैं समझ गई कि उस रात वह ट्रक कौन चला रहा था। मुझे हर लाइन याद थी। / '{woman}पापा को सोने मत दो।' | close up of [driver] with tears in her eyes, speaking, orange dashboard light
+uneasy none | सुबह वे चारों घर पहुँच गए। मैंने गाड़ी को धुंध में ओझल होते देखा, और मेरी अपनी पलकें भारी हो गईं। / '{woman}यह आगे वाला ट्रक कहाँ से आया? अभी तक तो नहीं था।' | another truck ahead in thin dawn fog with a softly glowing panel
+uneasy none | उसके पीछे अक्षर चमक रहे थे। / '{woman}पिंकी, अब तुम भी मत सोना। अभी एक गाड़ी तुम्हारे पीछे है।' | truck side mirror at dawn showing two dim headlights in fog
