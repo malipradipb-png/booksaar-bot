@@ -1,4 +1,3 @@
 # Thumbnail pictures to try. One line per story: <story file without .txt> | picture. Push to main: the workflow
 # "Horror thumbnail pictures" draws 8 pictures for each line on the branch horror-thumbs-<channel>. Save the best one as horror/thumbs/<story>.jpg
-gaon-11 | close up of a scary pale ghost face with glowing white eyes rising out of the dark round opening of an old stone water well, whispering mouth open, right side of the frame, mist, moonlight, village night
-blackfen-12 | close up of a tall man in a bright yellow raincoat, hood up, face completely hidden in black shadow except a faint smile, standing in a dark doorway in heavy rain, right side of the frame, looking at the camera, vhs grain
+gaon-11 | extreme close up of a terrified indian girl age 9 with short curly black hair and red frock, eyes wide open with fear, mouth open, right side of the frame, face lit from below by eerie blue light, black night behind her with a pale ghost hand reaching toward her shoulder
