@@ -146,5 +146,18 @@
   "state": "private until 2026-12-23T16:15:00Z",
   "up": "2026-12-20T17:08:00+00:00",
   "listed": true
+ },
+ {
+  "title": "1996: रात भर हमारी कार के आगे कौन सा कुत्ता दौड़ा?",
+  "core": "In 1996 a family driving a night ghat road is led by a white dog that runs ahead of the car at full speed, never tires, leaves no footprints, and stops them before every danger, including a stranger in fog on a road that ends at a cliff. It is the father's childhood dog, left behind in 1975 when the family moved to the city in a truck; it chased the truck down this road and never stopped running. The father finally opens the door and takes him home.",
+  "id": "nlwQ8W1Fhxk",
+  "at": "2026-12-24T21:45:00+05:30",
+  "file": "highway-08.txt",
+  "auto": true,
+  "thumb": true,
+  "look": 4,
+  "seo": 4,
+  "state": "scheduled",
+  "up": "2026-12-21T20:22:49+00:00"
  }
 ]
