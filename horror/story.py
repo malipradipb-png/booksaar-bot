@@ -203,7 +203,7 @@ def ready(c, key, past):
             s["long"] = s["pic"] != n
         if str(p.get("teaser", "")).isdigit():  # the most frightening moment, shown first for a few seconds
             t = int(p["teaser"])  # two scenes, so the viewer understands what is happening, not one short line
-            p["scenes"][:0] = [{**x, "part": 0} for x in p["scenes"][t - 1:t + 1]]
+            p["scenes"][:0] = [{**x, "part": 0, "tz": True} for x in p["scenes"][t - 1:t + 1]]
         return p
     return None
 

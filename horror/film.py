@@ -16,11 +16,12 @@ def font(name, size):
 
 def timing(scenes):
     """Reading time decides the length of every line. Adds start/end and per-line times."""
-    at = 0.0  # the story starts in the first second; the title card comes after the first scene
+    at = 0.0  # the story starts in the first second; the title card comes after the teaser (or the first scene)
+    first = max(1, sum(1 for s in scenes if s.get("tz")))
     for i, s in enumerate(scenes):
         if i and s["part"] != scenes[i - 1]["part"]:
             at += PART  # part card
-        elif i == 1:
+        elif i == first:
             at += TITLE
         s["start"] = at
         s["black"] = 1.3 if s["mood"] == "shock" else 0
@@ -283,7 +284,7 @@ def render(c, p, total, wav, out, seed, only=None):
         if cur != idx:
             img, cur = F.base(s["file"]), idx
             F.layers = {k: v for k, v in F.layers.items() if not (isinstance(k, tuple) and isinstance(k[0], int) and k[0] < idx)}
-        if tt < s["start"] and idx == 1 and s["part"] == sc[0]["part"]:
+        if tt < s["start"] and idx == max(1, sum(1 for x in sc if x.get("tz"))) and s["part"] == sc[0]["part"]:
             u = (tt - (s["start"] - TITLE)) / TITLE
             fr = F.card(p["title"], T["sub"], u, tt, n, F.camera(img, u, 0, s, tt))
         elif tt < s["start"]:
