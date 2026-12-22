@@ -79,3 +79,5 @@ The film with 3.7 million views was taken apart on 17 Dec 2026. How it is built 
 - `python3 horror/check_stories.py` finds pictures with two described people.
 
 - Never make a scheduled film unlisted to show it to Pradip (horror/now.txt "show"). The four films unlisted on 17 Dec got 0 impressions after going public on 19 Dec, while the films before them got 100-450 in the same hours. Send a copy from horror/copy.txt instead.
+
+- 22 Dec, Blackfen: the 3 films with a counting title (4 of us / 22 kids, 23 on tape / 10 rules, 11 tonight) got 460-2,100 impressions; the 3 without a number got 0-3. Every Blackfen title states a count and the one extra.
