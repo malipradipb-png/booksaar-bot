@@ -37,7 +37,7 @@ EDGE = dict(
             old_woman=("en-US-MichelleNeural", -10, -12), woman=("en-US-MichelleNeural", 0, -2), child=("en-US-AnaNeural", 0, 0), man=("en-US-EricNeural", 0, 0),
             boy=("en-US-AnaNeural", -6, 2), girl=("en-US-AnaNeural", 4, 2), small=("en-US-AnaNeural", 10, 0), father=("en-US-SteffanNeural", 0, 0), mother=("en-US-AriaNeural", 0, 0)))
 ENGINE = "kokoro"  # "edge" = Microsoft voices for every language; kokoro stays as the fallback
-EDGE_LANGS = ("hi",)  # languages that always use the Microsoft voices (Hindi films); Blackfen (English) stays on Kokoro
+EDGE_LANGS = ("hi", "en")  # languages that use the Microsoft voices. English: the owner chose Jenny (female narrator) on 22 Dec 2026
 
 
 def edge(text, lang, who, pace):

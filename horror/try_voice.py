@@ -21,6 +21,7 @@ def counted(*a):
 voice.edge = counted
 for tag in ("a", "b", "c"):  # a = Kokoro, b = Microsoft, the story's narrator, c = Microsoft, a man tells it
     voice.ENGINE = "kokoro" if tag == "a" else "edge"
+    voice.EDGE_LANGS = ()
     miss[0] = 0
     rng = np.random.default_rng(4)
     narr = str(p.get("narrator") or c["narrator"]).lower()
