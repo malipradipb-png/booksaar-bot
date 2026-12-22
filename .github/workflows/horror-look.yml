@@ -1,0 +1,35 @@
+name: Horror look test
+
+on:
+  push:
+    branches: [main]
+    paths: ["horror/look_try.txt"]   # nothing is uploaded to YouTube
+
+permissions:
+  contents: write
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {n: old, m: old}
+          - {n: absolute, m: Lykon/absolute-reality-1.81}
+          - {n: rv51, m: SG161222/Realistic_Vision_V5.1_noVAE}
+          - {n: ds8, m: Lykon/dreamshaper-8}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: bash horror/setup.sh
+      - run: python horror/try_look.py "${{ matrix.m }}" /tmp/look
+      - run: |
+          git config user.name "horror-bot"
+          git config user.email "booksaar-bot@users.noreply.github.com"
+          git checkout -q --orphan "horror-look-${{ matrix.n }}"
+          git rm -rqf . && cp /tmp/look/sheet.jpg . && git add sheet.jpg && git commit -qm "Look ${{ github.sha }}"
+          git push -qf origin "horror-look-${{ matrix.n }}"

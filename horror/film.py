@@ -89,7 +89,7 @@ def curve(gain, gamma, lift=0):
 
 
 # colour grade per look: B, G, R curves, saturation
-GRADE = dict(vhs=((.80, 1.15, .03), (.88, 1.1, .03), (.82, 1.2, .02), .55), haveli=((.55, 1.45, 0), (.80, 1.25, 0), (1.05, 1.1, .01), .75),
+GRADE = dict(vhs=((.90, 1.04, .03), (1.0, 1.0, .03), (.95, 1.06, .03), .72), haveli=((.55, 1.45, 0), (.80, 1.25, 0), (1.05, 1.1, .01), .75),
              gaon=((.86, 1.3, .02), (.86, 1.3, .02), (.90, 1.28, .02), .12), highway=((1.05, 1.1, .02), (.78, 1.25, .01), (.60, 1.4, 0), .7),
              train=((.72, 1.3, .01), (.95, 1.15, .015), (.72, 1.35, 0), .65))
 
@@ -107,14 +107,14 @@ class Film:
         self.sat = g[3]
         yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
         d = np.sqrt(((xx - W / 2) / (W * .62)) ** 2 + ((yy - H / 2) / (H * .66)) ** 2)
-        v = np.clip(1.12 - d ** 2.4 * (.4 if self.toon else dict(haveli=.95, gaon=.8).get(self.look, .7)), .04, 1)
+        v = np.clip(1.12 - d ** 2.4 * (.4 if self.toon else dict(haveli=.95, gaon=.8, vhs=.5).get(self.look, .7)), .04, 1)
         v *= 1 - .45 * np.clip((yy - H * .66) / (H * .34), 0, 1)  # darker floor for the captions
         if self.look == "vhs":
-            v[::3] *= .84
+            v[::3] *= .93
         self.vig = cv2.merge([(v * 255).astype(np.uint8)] * 3)
         n = self.rng.normal(0, 1, (H + 64, W + 64)).astype(np.float32)
         n = cv2.GaussianBlur(n, (0, 0), .8)
-        amt = dict(vhs=16, gaon=14, haveli=8, highway=8, train=10)[self.look] * (.3 if self.toon else 1)
+        amt = dict(vhs=9, gaon=14, haveli=8, highway=8, train=10)[self.look] * (.3 if self.toon else 1)
         n = np.clip(n / n.std() * amt, -90, 90)
         self.gp, self.gm = [cv2.merge([np.clip(s * n, 0, 255).astype(np.uint8)] * 3) for s in (1, -1)]
         fog = np.zeros((270, 960), np.float32)
@@ -125,7 +125,7 @@ class Film:
         fog = (fog - fog.min()) / (fog.max() - fog.min())
         fog = np.clip(fog - .42, 0, 1) * np.linspace(.35, 1.25, 270)[:, None]
         tint = dict(vhs=(40, 46, 42), haveli=(18, 34, 58), gaon=(90, 90, 90), highway=(74, 56, 40), train=(44, 62, 46))[self.look]
-        self.fog = np.clip(np.hstack([fog, fog])[..., None] * np.array(tint, np.float32) * (.6 if self.toon else 1.5), 0, 255).astype(np.uint8)
+        self.fog = np.clip(np.hstack([fog, fog])[..., None] * np.array(tint, np.float32) * (.6 if self.toon else .6 if self.look == "vhs" else 1.5), 0, 255).astype(np.uint8)
         self.dust = self.rng.random((70, 5))
         self.layers = {}
 

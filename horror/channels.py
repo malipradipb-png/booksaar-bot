@@ -16,7 +16,7 @@ CHANNELS = {
     "blackfen": dict(
         narrator="female",
         name="Blackfen Tapes", handle="BlackfenTapes", lang="en", tz="America/New_York", slot="20:00",
-        look="vhs", font="VT323-Regular.ttf", size=82, accent=(120, 255, 140),
+        look="vhs", font="VT323-Regular.ttf", size=100, accent=(120, 255, 140),
         art="1990s home video camcorder still, dim flash, night, grainy, washed out colors",
         world="Blackfen, an invented marsh town in the American Midwest, 1987-1999. Every video is one recovered tape "
               "(home video, security camera, school project, weather station log, hunting trip).",
