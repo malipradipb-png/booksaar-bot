@@ -14,17 +14,18 @@ p = story.ready(c, key, [dict(file=f) for f in os.listdir(os.path.join(HERE, "st
 scenes = p["scenes"][2:10] if str(p.get("teaser", "")).isdigit() else p["scenes"][:8]  # skip the teaser copies
 os.makedirs(out, exist_ok=True)
 stats = {}
-for tag in ("a", "b"):
-    if tag == "b":  # Microsoft voices (as Book Saar), the same pauses
-        voice.ENGINE = "edge"
-    if False:
-        voice.PACE.update(quiet=1.08, uneasy=1.05, dread=.97, shock=.95, silence=.95)
-        voice.REST.update(quiet=.18, uneasy=.24, dread=.40, shock=.55, silence=.5)
-        for lang in voice.CAST.values():
-            for k, (e, v, pi, ra) in list(lang.items()):
-                lang[k] = (e, v, 1 + (pi - 1) * .6, ra)
+_edge, miss = voice.edge, [0]
+def counted(*a):
+    y = _edge(*a); miss[0] += y is None
+    return y
+voice.edge = counted
+for tag in ("a", "b", "c"):  # a = Kokoro, b = Microsoft, the story's narrator, c = Microsoft, a man tells it
+    voice.ENGINE = "kokoro" if tag == "a" else "edge"
+    miss[0] = 0
     rng = np.random.default_rng(4)
     narr = str(p.get("narrator") or c["narrator"]).lower()
+    if tag == "c":
+        narr = "male"
     if narr == "male" and c.get("deep"):
         narr = "deep"
     parts, words = [], 0
@@ -36,6 +37,6 @@ for tag in ("a", "b"):
                 words += len(x.split())
     y = np.concatenate(parts)
     wavfile.write(f"{out}/{tag}.wav", voice.SR, (np.clip(y, -1, 1) * 32000).astype(np.int16))
-    stats[tag] = dict(seconds=round(len(y) / voice.SR, 1), words=words, words_per_min=round(words / (len(y) / voice.SR) * 60))
+    stats[tag] = dict(kokoro_fallback=miss[0], seconds=round(len(y) / voice.SR, 1), words=words, words_per_min=round(words / (len(y) / voice.SR) * 60))
 json.dump(stats, open(f"{out}/stats.json", "w"), indent=1)
 print(stats)

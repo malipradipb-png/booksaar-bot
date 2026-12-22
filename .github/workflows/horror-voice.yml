@@ -26,11 +26,11 @@ jobs:
         run: |
           read -r ch st < horror/voice_try.txt
           python horror/try_voice.py "$ch" "$st" /tmp/v
-          for t in a b; do ffmpeg -v error -y -i /tmp/v/$t.wav -c:a libmp3lame -b:a 96k /tmp/v/$t.mp3; done
+          for t in a b c; do ffmpeg -v error -y -i /tmp/v/$t.wav -c:a libmp3lame -b:a 96k /tmp/v/$t.mp3; done
       - name: Keep it on its own branch
         run: |
           git config user.name "horror-bot"
           git config user.email "booksaar-bot@users.noreply.github.com"
           git checkout -q --orphan horror-voice
-          git rm -rqf . && cp /tmp/v/a.mp3 /tmp/v/b.mp3 /tmp/v/stats.json . && git add a.mp3 b.mp3 stats.json && git commit -qm "Voice ${{ github.sha }}"
+          git rm -rqf . && cp /tmp/v/a.mp3 /tmp/v/b.mp3 /tmp/v/c.mp3 /tmp/v/stats.json . && git add a.mp3 b.mp3 c.mp3 stats.json && git commit -qm "Voice ${{ github.sha }}"
           git push -qf origin horror-voice
