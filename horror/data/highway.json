@@ -137,28 +137,30 @@
   "title": "पंप पर हर बारह मिनट में वही कार आती है",
   "core": "On his first night shift a pump attendant serves the same car every twelve minutes, and its little girl is years older each time. One night there is a lifetime outside, and he can only leave when the next boy arrives.",
   "id": "VD7bQUoQ3cI",
-  "at": "2026-12-23T21:45:00+05:30",
-  "file": "highway-04.txt",
+  "at": "2026-12-15T00:00:00+05:30",
+  "file": "highway-04.txt#hidden",
   "auto": true,
   "thumb": true,
   "look": 4,
   "seo": 4,
   "state": "private until 2026-12-23T16:15:00Z",
   "up": "2026-12-20T17:08:00+00:00",
-  "listed": true
+  "listed": true,
+  "note": "old voice, hidden 22 Dec, remade with Microsoft voice"
  },
  {
   "title": "1996: रात भर हमारी कार के आगे कौन सा कुत्ता दौड़ा?",
   "core": "In 1996 a family driving a night ghat road is led by a white dog that runs ahead of the car at full speed, never tires, leaves no footprints, and stops them before every danger, including a stranger in fog on a road that ends at a cliff. It is the father's childhood dog, left behind in 1975 when the family moved to the city in a truck; it chased the truck down this road and never stopped running. The father finally opens the door and takes him home.",
   "id": "nlwQ8W1Fhxk",
-  "at": "2026-12-24T21:45:00+05:30",
-  "file": "highway-08.txt",
+  "at": "2026-12-15T00:00:00+05:30",
+  "file": "highway-08.txt#hidden",
   "auto": true,
   "thumb": true,
   "look": 4,
   "seo": 4,
   "state": "private until 2026-12-24T16:15:00Z",
   "up": "2026-12-21T20:22:49+00:00",
-  "listed": true
+  "listed": true,
+  "note": "old voice, hidden 22 Dec, remade with Microsoft voice"
  }
 ]

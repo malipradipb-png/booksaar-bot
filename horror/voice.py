@@ -36,7 +36,8 @@ EDGE = dict(
     en=dict(male=("en-US-ChristopherNeural", -2, -4), deep=("en-US-GuyNeural", -6, -6), female=("en-US-JennyNeural", 0, 0), old_man=("en-US-RogerNeural", -8, -10),
             old_woman=("en-US-MichelleNeural", -10, -12), woman=("en-US-MichelleNeural", 0, -2), child=("en-US-AnaNeural", 0, 0), man=("en-US-EricNeural", 0, 0),
             boy=("en-US-AnaNeural", -6, 2), girl=("en-US-AnaNeural", 4, 2), small=("en-US-AnaNeural", 10, 0), father=("en-US-SteffanNeural", 0, 0), mother=("en-US-AriaNeural", 0, 0)))
-ENGINE = "kokoro"  # "edge" = Microsoft voices; kokoro stays as the fallback
+ENGINE = "kokoro"  # "edge" = Microsoft voices for every language; kokoro stays as the fallback
+EDGE_LANGS = ("hi",)  # languages that always use the Microsoft voices (Hindi films); Blackfen (English) stays on Kokoro
 
 
 def edge(text, lang, who, pace):
@@ -64,7 +65,7 @@ _pipes = {}
 def synth(text, lang, who, pace):
     """One sentence by one member of the cast -> samples at 44.1 kHz."""
     eng, v, pitch, rate = CAST[lang][who]
-    y = edge(text, lang, who, pace) if ENGINE == "edge" else None
+    y = edge(text, lang, who, pace) if (ENGINE == "edge" or lang in EDGE_LANGS) else None
     if y is not None:
         return trim(y)
     from kokoro import KPipeline
