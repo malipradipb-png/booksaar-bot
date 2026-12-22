@@ -13,7 +13,7 @@
    "views": 49,
    "likes": 2,
    "comments": 0,
-   "when": "2026-12-22T07:49+00:00"
+   "when": "2026-12-22T11:11+00:00"
   },
   "seo": 4,
   "listed": true
@@ -35,7 +35,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-22T07:49+00:00"
+   "when": "2026-12-22T11:11+00:00"
   }
  },
  {
@@ -52,10 +52,10 @@
   "listed": true,
   "seo": 4,
   "seen": {
-   "views": 130,
+   "views": 132,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-22T07:49+00:00"
+   "when": "2026-12-22T11:11+00:00"
   }
  },
  {
@@ -75,7 +75,7 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-22T07:49+00:00"
+   "when": "2026-12-22T11:11+00:00"
   }
  },
  {
@@ -92,10 +92,10 @@
   "up": "2026-12-18T02:18:50+00:00",
   "listed": true,
   "seen": {
-   "views": 30,
-   "likes": 0,
+   "views": 32,
+   "likes": 1,
    "comments": 0,
-   "when": "2026-12-22T07:49+00:00"
+   "when": "2026-12-22T11:11+00:00"
   }
  },
  {
@@ -115,11 +115,11 @@
    "views": 0,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-22T07:49+00:00"
+   "when": "2026-12-22T11:11+00:00"
   }
  },
  {
-  "title": "Every Night at 3 AM, a Team From 1971 Bowls on Lane 7",
+  "title": "The 1971 Team Photo Shows 3 Bowlers. Tonight the Score Screen Shows 4",
   "core": "A closed bowling alley's security tape shows a team bowling on lane 7 every night at 3 AM; they drowned in the marsh on the way to the 1971 league final and still need a fourth. The owner's daughter learns the missing fourth was her father, who stayed home that night. He bowls the final frame, they win, and he leaves with them into the fog; now four names come up.",
   "id": "akycOJyx1o0",
   "at": "2026-12-22T20:00:00-05:00",
@@ -127,7 +127,7 @@
   "auto": true,
   "thumb": true,
   "look": 4,
-  "seo": 3,
+  "seo": 4,
   "state": "private until 2026-12-23T01:00:00Z",
   "up": "2026-12-20T02:12:13+00:00",
   "listed": true
