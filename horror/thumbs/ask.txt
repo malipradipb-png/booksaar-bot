@@ -1,7 +1,3 @@
 # Thumbnail pictures to try. One line per story: <story file without .txt> | picture. Push to main: the workflow
 # "Horror thumbnail pictures" draws 8 pictures for each line on the branch horror-thumbs-<channel>. Save the best one as horror/thumbs/<story>.jpg
-haveli-12 | close up of a frightened indian boy age 12 in a blue sweater on the right side of the frame, eyes wide, behind him in a dark haveli room an old carved wooden baby cradle rocking by itself in cold moonlight
-gaon-12 | close up of a terrified indian girl age 11 in a yellow sweater with two plaits on the right side of the frame, at a village door at night, behind her in fog a tall faceless figure covered in white flour carrying a sack
-highway-12 | close up of a frightened indian girl age 12 with a blue hairband on the right side of the frame in a car back seat at night, beside her in the dark a pale old village woman in a green saree hugging a clay pickle jar, staring straight ahead
-train-11 | close up of a scared indian boy age 12 in a green t-shirt on an upper train berth at night on the right side of the frame, holding an old blue letter, behind him in the dark corridor a soldier in olive uniform with his face in shadow
-blackfen-13 | close up of a frightened young woman with short brown hair and headphones on the right side of the frame lit by an old monitor, on the screen a very long dark concrete room with a small chair under a lamp at the far end, vhs grain
+gaon-06 | close up of a terrified indian boy age 11 in green shirt on the right side of the frame at night, eyes wide, mouth open, holding an old black telephone receiver to his ear, its cut wire hanging loose in his other hand, dark village room lit by one oil lamp

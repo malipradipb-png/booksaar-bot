@@ -1,7 +1,7 @@
 title: 1991: गाँव के कटे फ़ोन पर रात 11 बजे किसका कॉल आता था?
 title_en: Kata Hua Phone
 narrator: male
-thumb: बस से मत आना
+thumb: रात 11 बजे कटा फ़ोन बजा
 look: indian boy, 11, green shirt, short black hair
 look_boy: indian boy age 11 in green shirt
 look_girl: indian girl age 9 in red frock, one long braid
@@ -9,7 +9,7 @@ look_dada: old indian grandfather, white moustache, white kurta, walking stick
 look_amma: very old indian woman in white saree, cloudy weak eyes, oil lamp
 look_dakbabu: thin indian postmaster in grey safari suit and spectacles
 look_shambhu: indian man in brown shirt, short hair, kind eyes
-thumb_pic: frightened indian boy in green shirt close up on the right holding an old black telephone receiver, dark village post office, pale old woman with an oil lamp in the doorway behind
+thumb_pic: close up of a terrified indian boy age 11 in green shirt on the right side of the frame at night, eyes wide, holding an old black telephone receiver to his ear, its cut wire hanging loose, dark village post office lit by one oil lamp
 core: In 1991 the cut telephone of a village post office rings at 11 every night. It is Shambhu calling from the night of 7 August 1971, before the bus he died on. The children bring his old mother to the phone; she tells him to walk instead, and the next morning Shambhu is alive and fifty, and only the children remember the other past.
 hook: गाँव के डाकख़ाने का फ़ोन महीने भर से कटा पड़ा था। फिर भी वह हर रात ठीक ग्यारह बजे बजता था।
 teaser: 19
