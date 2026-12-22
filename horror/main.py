@@ -3,7 +3,7 @@ import datetime, hashlib, json, os, shutil, subprocess, sys, time, traceback
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.join(HERE, "..", "bot")]
 import film, pics, sound, story, voice
-from channels import CHANNELS, PRIVATE_ONLY, WAITING
+from channels import ACTIVE, CHANNELS, PRIVATE_ONLY, WAITING
 
 LOOK = 4  # thumbnail design; one higher = the older thumbnails are drawn again
 
@@ -53,6 +53,9 @@ def missing_thumbs(key, c, past):
 
 def run(key):
     import yt
+    if key not in ACTIVE:
+        print(f"::notice::{key} is paused (ACTIVE in channels.py), nothing made")
+        return
     c = CHANNELS[key]
     test = os.environ.get("HORROR_TEST") == "1"
     book = os.path.join(HERE, "data", key + ".json")

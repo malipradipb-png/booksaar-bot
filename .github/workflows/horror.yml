@@ -2,11 +2,11 @@ name: Horror channels (daily)
 
 on:
   schedule:
-    - cron: "23 7 * * *"    # 12:53 IST -> the four Hindi films, public the same evening (20:30, 21:00, 21:45, 22:30 IST)
+    # paused 22 Dec 2026: - cron: "23 7 * * *"    # 12:53 IST -> the four Hindi films, public the same evening (20:30, 21:00, 21:45, 22:30 IST)
     - cron: "41 16 * * *"   # 11:41 New York (winter) -> Blackfen Tapes, public at 20:00 New York
     # Second and third tries. A channel that already has enough films waiting makes nothing.
-    - cron: "47 10 * * *"   # 16:17 IST, Hindi
-    - cron: "53 12 * * *"   # 18:23 IST, Hindi
+    # paused 22 Dec 2026: - cron: "47 10 * * *"   # 16:17 IST, Hindi
+    # paused 22 Dec 2026: - cron: "53 12 * * *"   # 18:23 IST, Hindi
     - cron: "41 19 * * *"   # 01:11 IST, Blackfen
     - cron: "37 22 * * *"   # 04:07 IST, Blackfen
   push:                     # start at once: channel names, one per line, in horror/retry.txt

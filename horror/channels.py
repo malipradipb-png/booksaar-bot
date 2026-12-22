@@ -4,6 +4,8 @@
 PRIVATE_ONLY = False
 # How many finished films should be waiting on YouTube: the next one plus two spare days.
 WAITING = 3
+# Owner, 22 Dec 2026: from now on only Blackfen Tapes gets new films. The other channels are paused, nothing is deleted. Add a key here to restart one.
+ACTIVE = ["blackfen"]
 # No film goes public before this moment.
 START = "2026-12-16T12:00:00+05:30"
 

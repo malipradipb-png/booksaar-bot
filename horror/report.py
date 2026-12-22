@@ -2,7 +2,7 @@
 import datetime, json, os, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from channels import CHANNELS, PRIVATE_ONLY, WAITING
+from channels import ACTIVE, CHANNELS, PRIVATE_ONLY, WAITING
 
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 now = datetime.datetime.now(IST)
@@ -18,16 +18,18 @@ def uploaded(x, path):
 
 
 print(f"{since:%d %b %H:%M} to {now:%d %b %H:%M} IST | PRIVATE_ONLY = {PRIVATE_ONLY} | state = what YouTube said at the bot's last check")
-live = low = 0
+live = low = live_due = 0
 for key, c in CHANNELS.items():
     path = os.path.join(HERE, "data", key + ".json")
     films = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else []
     at = lambda x: datetime.datetime.fromisoformat(x["at"]).astimezone(IST)
     out = [x for x in films if x.get("auto") and since <= at(x) <= now]
     wait = [x for x in films if x.get("auto") and at(x) > now]
-    live += any(x.get("state") == "public" for x in out)
-    low += len(wait) < WAITING - 1
-    print(f"\n{key}: {c['name']} | all films {len(films)} | waiting {len(wait)}" + ("  <-- TOO FEW WAITING" if len(wait) < WAITING - 1 else ""))
+    live += key in ACTIVE and any(x.get("state") == "public" for x in out)
+    few = key in ACTIVE and len(wait) < WAITING - 1
+    low += few
+    live_due = live_due + (key in ACTIVE)
+    print(f"\n{key}: {c['name']} | all films {len(films)} | waiting {len(wait)}" + ("  <-- TOO FEW WAITING" if few else "" if key in ACTIVE else "  (PAUSED by the owner, no new films)"))
     for x in out:
         print(f"   PUBLIC TIME PASSED {at(x):%d %b %H:%M}  {x['title']}  https://youtu.be/{x['id']}  state: {x.get('state')}" + ("" if x.get("state") == "public" else "  <-- CHECK"))
     for x in films:
@@ -58,4 +60,4 @@ g = t["goal"]
 print(f"\nTARGET ({t['name']}, {t['from']} to {t['until']}):")
 print(f"   views {views}/{g['views']} | subscribers {subs}/{g['subscribers']} | best film {best}/{g['best_video_views']} | channels with 50+ views {sum(x >= 50 for x in per.values())}/{g['channels_with_50_views']}")
 print("   per channel: " + ", ".join(f"{k} {n}" for k, n in per.items()))
-print(f"\nWENT PUBLIC: {live} of {len(CHANNELS)} | CHANNELS WITH TOO FEW WAITING: {low}")
+print(f"\nWENT PUBLIC: {live} of {live_due} | CHANNELS WITH TOO FEW WAITING: {low}")
