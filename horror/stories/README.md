@@ -90,3 +90,14 @@ Every morning, only for blackfen, after `horror/check.txt` has run:
    each film once, never one that is getting views, and never a title Pradip wrote. Note the date and the old numbers here, so the effect can be compared after two days.
 3. In the report add one line: "Settings aur SEO: sab theek" or what was wrong and what was repaired, and one line with subscribers / 1,000 and the distance to the milestones:
    31 Dec 10 subscribers and 300 views on one film, 10 Jan 50 and 1,000, 20 Jan 250 and 5,000, 31 Jan 1,000 subscribers and 4,000 watch hours. Watch hours and impressions are only in YouTube Studio: say so, do not guess.
+
+## Trend looked up on YouTube and the web, 22 Dec 2026 (blackfen: use this first)
+- INSTITUTE 19 (AI made, 32 thousand subscribers, about 22 films in the last six weeks, 8-10 minutes). Views: Boy Who Never Stops Growing 781k; They Tested Every Gas On One Man. He Is Still Standing 465k; Our Doctor Has Six Hands 377k;
+  Stay Behind The Yellow Line 285k; Our Nanny Has A Long Neck 229k; They Dug The Whole Metro With One Man. He Is Still Digging 167k; Spine With A Spring 165k. Weak ones (24-52k): "The ... Incident", "If ..." warnings, workers in general.
+  So: ONE person with a familiar job (doctor, nanny, lifeguard, crossing guard) with ONE impossible thing, and "is still ...". The picture shows the whole strange figure in a plain official room. Copy the manner, never their plots, names or pictures.
+- The "2011 Jupiter Incident" (began on TikTok 21 Nov 2026; explainers and copies 1-8 million) is already four weeks old, uses real streamers' voices and its creatures' name comes from a self-harm phrase: do NOT make one.
+- Next blackfen stories, in this order (files sort by name: 09a, 09b, 09c come before 10):
+  09a Our Lifeguard Went Under in 1988. She Is Still on Duty (written)
+  09b Our Crossing Guard Is 9 Feet Tall. Never Cross When She Waves
+  09c This Boy Has Been 9 Years Old for 41 Years (one in every school photo; no child is hurt)
+  then: Our Night Nurse Has No Shadow. She Has Never Lost a Patient / They Built the Bridge With One Man. He Is Still Holding It

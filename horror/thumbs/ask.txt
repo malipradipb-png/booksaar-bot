@@ -1,3 +1,3 @@
 # Thumbnail pictures to try. One line per story: <story file without .txt> | picture. Push to main: the workflow
 # "Horror thumbnail pictures" draws 8 pictures for each line on the branch horror-thumbs-<channel>. Save the best one as horror/thumbs/<story>.jpg
-gaon-06 | close up of a terrified indian boy age 11 in green shirt on the right side of the frame at night, eyes wide, mouth open, holding an old black telephone receiver to his ear, its cut wire hanging loose in his other hand, dark village room lit by one oil lamp
+blackfen-09a | close up of a pale lifeguard woman in a red swimsuit standing on the bottom of a dark green swimming pool at night, looking straight up at the camera, wide staring eyes, long hair floating, whistle on a cord, murky water, 1980s vhs still
