@@ -28,6 +28,34 @@ CAST = dict(
     en=dict(male=("k", "am_onyx", .96, .92), deep=("k", "am_onyx", .90, .88), female=("k", "af_nicole", .98, 1.0), old_man=("k", "am_fenrir", .88, .85),
             old_woman=("k", "af_bella", .88, .85), woman=("k", "af_bella", .97, .92), child=("k", "af_sky", 1.15, .95), man=("k", "am_michael", .97, .95),
             boy=("k", "af_sky", 1.08, 1.0), girl=("k", "af_bella", 1.14, 1.0), small=("k", "af_sky", 1.25, .95), father=("k", "am_michael", .95, .98), mother=("k", "af_bella", .99, .97)))
+# Microsoft neural voices (the ones Book Saar uses), through edge-tts: (voice, pitch in Hz, rate in %)
+EDGE = dict(
+    hi=dict(male=("hi-IN-MadhurNeural", -2, 0), deep=("hi-IN-MadhurNeural", -8, -4), female=("hi-IN-SwaraNeural", 0, 0), old_man=("hi-IN-MadhurNeural", -12, -12),
+            old_woman=("hi-IN-SwaraNeural", -10, -14), woman=("hi-IN-SwaraNeural", -3, -2), child=("hi-IN-SwaraNeural", 30, 2), man=("hi-IN-MadhurNeural", 3, 0),
+            boy=("hi-IN-SwaraNeural", 18, 4), girl=("hi-IN-SwaraNeural", 28, 4), small=("hi-IN-SwaraNeural", 40, 0), father=("hi-IN-MadhurNeural", 4, 2), mother=("hi-IN-SwaraNeural", 2, 0)),
+    en=dict(male=("en-US-ChristopherNeural", -2, -4), deep=("en-US-GuyNeural", -6, -6), female=("en-US-JennyNeural", 0, 0), old_man=("en-US-RogerNeural", -8, -10),
+            old_woman=("en-US-MichelleNeural", -10, -12), woman=("en-US-MichelleNeural", 0, -2), child=("en-US-AnaNeural", 0, 0), man=("en-US-EricNeural", 0, 0),
+            boy=("en-US-AnaNeural", -6, 2), girl=("en-US-AnaNeural", 4, 2), small=("en-US-AnaNeural", 10, 0), father=("en-US-SteffanNeural", 0, 0), mother=("en-US-AriaNeural", 0, 0)))
+ENGINE = "kokoro"  # "edge" = Microsoft voices; kokoro stays as the fallback
+
+
+def edge(text, lang, who, pace):
+    import asyncio, edge_tts
+    v, hz, r = EDGE[lang][who]
+    rate = int(round((pace - 1) * 100 + r))
+    async def go():
+        await edge_tts.Communicate(text, v, rate=f"{rate:+d}%", pitch=f"{hz:+d}Hz").save("/tmp/_e.mp3")
+    for _ in range(3):
+        try:
+            asyncio.run(go())
+            subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", "/tmp/_e.mp3", "-af", f"aresample={SR}," + POLISH, "-ac", "1", "/tmp/_w.wav"], check=True)
+            return wavfile.read("/tmp/_w.wav")[1].astype(np.float32) / 32768
+        except Exception as e:
+            err = e
+    print("edge voice failed, kokoro speaks this line:", str(err)[:100])
+    return None
+
+
 PACE = dict(quiet=1.0, uneasy=.96, dread=.87, shock=.84, silence=.88)
 REST = dict(quiet=.30, uneasy=.40, dread=.62, shock=.8, silence=.75)  # pause between two sentences
 _pipes = {}
@@ -36,6 +64,9 @@ _pipes = {}
 def synth(text, lang, who, pace):
     """One sentence by one member of the cast -> samples at 44.1 kHz."""
     eng, v, pitch, rate = CAST[lang][who]
+    y = edge(text, lang, who, pace) if ENGINE == "edge" else None
+    if y is not None:
+        return trim(y)
     from kokoro import KPipeline
     code = "h" if lang == "hi" else "a"
     if code not in _pipes:
@@ -44,7 +75,10 @@ def synth(text, lang, who, pace):
     wavfile.write("/tmp/_v.wav", 24000, (np.clip(y, -1, 1) * 32000).astype(np.int16))
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", "/tmp/_v.wav", "-af", f"aresample={SR},asetrate={int(SR * pitch)},aresample={SR}," + POLISH,
                     "-ac", "1", "/tmp/_w.wav"], check=True)
-    y = wavfile.read("/tmp/_w.wav")[1].astype(np.float32) / 32768
+    return trim(wavfile.read("/tmp/_w.wav")[1].astype(np.float32) / 32768)
+
+
+def trim(y):
     on = np.flatnonzero(np.convolve(np.abs(y), np.ones(900) / 900, "same") > .005)
     if not len(on):
         return None

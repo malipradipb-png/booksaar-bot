@@ -15,7 +15,9 @@ scenes = p["scenes"][2:10] if str(p.get("teaser", "")).isdigit() else p["scenes"
 os.makedirs(out, exist_ok=True)
 stats = {}
 for tag in ("a", "b"):
-    if tag == "b":  # livelier: quicker, shorter pauses, less slowing when afraid, characters a bit less pitch-shifted
+    if tag == "b":  # Microsoft voices (as Book Saar), the same pauses
+        voice.ENGINE = "edge"
+    if False:
         voice.PACE.update(quiet=1.08, uneasy=1.05, dread=.97, shock=.95, silence=.95)
         voice.REST.update(quiet=.18, uneasy=.24, dread=.40, shock=.55, silence=.5)
         for lang in voice.CAST.values():
