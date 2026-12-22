@@ -161,5 +161,18 @@
   "up": "2026-12-22T03:02:14+00:00",
   "listed": true,
   "note": "old voice, hidden 22 Dec, remade with Jenny"
+ },
+ {
+  "title": "The Night Bus Had 12 Stops. Every Night, It Made 13",
+  "core": "A 1989 night bus driver finds an unmarked 13th stop on the marsh road where silent workers board, under a logbook's rules: open the door, never speak, never take the fare. They are the 1958 cannery night shift, still riding to a shift that never ended because nobody punched them out after the fire. She punches all 31 cards, they finally go home, and one card is left over with her own name on it in 1958 ink.",
+  "id": "QaaswE0Wusc",
+  "at": "2026-12-23T20:00:00-05:00",
+  "file": "blackfen-08.txt",
+  "auto": true,
+  "thumb": true,
+  "look": 4,
+  "seo": 4,
+  "state": "scheduled",
+  "up": "2026-12-22T14:46:50+00:00"
  }
 ]
