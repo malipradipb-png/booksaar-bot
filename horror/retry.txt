@@ -1,4 +1,4 @@
 # Start at once. Put channel keys below, one per line, and push to main: haveli, gaon, highway, train, blackfen.
 # Each one makes films until enough are waiting (see WAITING in channels.py). Change the date when the names stay the same: 2026-12-16
-# 2026-12-22 19:25: remake the 24 and 25 Dec films with the Jenny voice
+# 2026-12-22 21:50: remake the 24 and 25 Dec films with photo-like pictures
 blackfen
