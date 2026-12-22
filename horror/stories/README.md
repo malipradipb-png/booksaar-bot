@@ -102,3 +102,10 @@ Every morning, only for blackfen, after `horror/check.txt` has run:
   09c This Boy Has Been 9 Years Old for 41 Years (one in every school photo; no child is hurt)
   then: Our Night Nurse Has No Shadow. She Has Never Lost a Patient / They Built the Bridge With One Man. He Is Still Holding It
 - 23 Dec morning run: choose the thumbnail for blackfen-09a (sheet blackfen-09a_sheet.jpg on branch horror-thumbs-blackfen) if horror/thumbs/blackfen-09a.jpg is missing, and write 09b and 09c with thumbnails before the film run at 22:11 IST.
+
+## 3 films a day, 1 public a day (Pradip, 22 Dec 2026) and the new pictures
+- The bot makes up to 3 films in 20 hours until 8 are waiting (WAITING, DAILY in channels.py); each is private with its own date and one goes public a day. So write 3 blackfen stories with thumbnails every morning
+  until 10 unused files are there, then 1-2 a day. If three GOOD ones are not possible, write fewer: a weak film is worse than none. Without a hand-written story nothing is made as long as one film is waiting.
+- Blackfen pictures now come from a photo-like model (pics.py PHOTO_MODEL). Write pictures like photographs: ONE clear subject, whole figure or face, plain place (hallway, pool, street, clinic), daylight or flash, not "dark" or "murky".
+  The strange thing must be plainly visible. Women and men in ordinary work clothes, never swimsuits. The snowman film (25 Dec, old model) looked like a Christmas card: cosy pictures kill the fear.
+- When a film public for a day does clearly better than the rest, put stories of its kind first (file names sort: 09b, 09c ... come before 10).

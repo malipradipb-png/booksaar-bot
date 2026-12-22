@@ -26,7 +26,7 @@ for key, c in CHANNELS.items():
     out = [x for x in films if x.get("auto") and since <= at(x) <= now]
     wait = [x for x in films if x.get("auto") and at(x) > now]
     live += key in ACTIVE and any(x.get("state") == "public" for x in out)
-    few = key in ACTIVE and len(wait) < WAITING - 1
+    few = key in ACTIVE and len(wait) < 2
     low += few
     live_due = live_due + (key in ACTIVE)
     print(f"\n{key}: {c['name']} | all films {len(films)} | waiting {len(wait)}" + ("  <-- TOO FEW WAITING" if few else "" if key in ACTIVE else "  (PAUSED by the owner, no new films)"))

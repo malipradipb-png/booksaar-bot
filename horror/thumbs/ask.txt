@@ -1,3 +1,3 @@
 # Thumbnail pictures to try. One line per story: <story file without .txt> | picture. Push to main: the workflow
 # "Horror thumbnail pictures" draws 8 pictures for each line on the branch horror-thumbs-<channel>. Save the best one as horror/thumbs/<story>.jpg
-blackfen-09a | close up of a pale lifeguard woman in a red swimsuit standing on the bottom of a dark green swimming pool at night, looking straight up at the camera, wide staring eyes, long hair floating, whistle on a cord, murky water, 1980s vhs still
+blackfen-09a | pale lifeguard woman in a red lifeguard jacket standing on the bottom of a deep green swimming pool, underwater, looking straight at the camera, wide staring eyes, long dark hair floating up, whistle on a cord

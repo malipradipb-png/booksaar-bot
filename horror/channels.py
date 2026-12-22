@@ -2,8 +2,10 @@
 # True: every film is uploaded as PRIVATE and stays private until the owner makes it public himself.
 # False: films go public by themselves at the channel's evening slot.
 PRIVATE_ONLY = False
-# How many finished films should be waiting on YouTube: the next one plus two spare days.
-WAITING = 3
+# How many finished films should be waiting on YouTube. Owner, 22 Dec 2026: make 3 a day, only 1 a day goes public, the rest wait as private with their own date.
+WAITING = 8
+# At most this many new films in 20 hours.
+DAILY = 3
 # Owner, 22 Dec 2026: from now on only Blackfen Tapes gets new films. The other channels are paused, nothing is deleted. Add a key here to restart one.
 ACTIVE = ["blackfen"]
 # No film goes public before this moment.
@@ -17,7 +19,7 @@ CHANNELS = {
         narrator="female",
         name="Blackfen Tapes", handle="BlackfenTapes", lang="en", tz="America/New_York", slot="20:00",
         look="vhs", font="VT323-Regular.ttf", size=100, accent=(120, 255, 140),
-        art="1990s home video camcorder still, dim flash, night, grainy, washed out colors",
+        photo=True, art="realistic 1980s color photograph, on-camera flash, eerie, unsettling, sharp focus, muted green and brown colors",
         world="Blackfen, an invented marsh town in the American Midwest, 1987-1999. Every video is one recovered tape "
               "(home video, security camera, school project, weather station log, hunting trip).",
         shape="First person, told as short caption cards from whoever digitised or recorded the tape. Plain, matter-of-fact voice. "

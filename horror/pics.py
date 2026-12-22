@@ -5,16 +5,18 @@ import cv2, numpy as np
 W, H = 768, 432
 MODEL = "SimianLuo/LCM_Dreamshaper_v7"
 TOON_MODEL = "Lykon/dreamshaper-8"  # with the LCM speed-up: clean drawn pictures with Indian faces and places
+PHOTO_MODEL = "SG161222/Realistic_Vision_V5.1_noVAE"  # blackfen from 22 Dec 2026: looks like real photographs
+PHOTO_NEG = "painting, illustration, drawing, cartoon, anime, 3d render, doll, text, watermark, extra fingers, extra limbs, deformed, blurry, lowres, nsfw, pretty, makeup, smiling, picture frame, border"
 NEG = "photo, realistic, 3d render, text, watermark, signature, extra fingers, extra limbs, deformed, blurry, lowres, nsfw, two moons, border, picture frame, angry, woman with moustache, girl with beard"
-TOON = False  # set by use()
+TOON = PHOTO = False  # set by use()
 _pipe = None
 
 
 def use(c):
     """Every channel draws with its own model. Call before the first picture."""
-    global TOON, _pipe
-    if TOON != bool(c.get("toon")):
-        TOON, _pipe = bool(c.get("toon")), None
+    global TOON, PHOTO, _pipe
+    if (TOON, PHOTO) != (bool(c.get("toon")), bool(c.get("photo"))):
+        TOON, PHOTO, _pipe = bool(c.get("toon")), bool(c.get("photo")), None
 
 
 def pipe():
@@ -23,8 +25,8 @@ def pipe():
         import torch
         from diffusers import DiffusionPipeline
         torch.set_num_threads(os.cpu_count() or 4)
-        _pipe = DiffusionPipeline.from_pretrained(TOON_MODEL if TOON else MODEL, torch_dtype=torch.float32)
-        if TOON:
+        _pipe = DiffusionPipeline.from_pretrained(TOON_MODEL if TOON else PHOTO_MODEL if PHOTO else MODEL, torch_dtype=torch.float32)
+        if TOON or PHOTO:
             from diffusers import LCMScheduler
             _pipe.scheduler = LCMScheduler.from_config(_pipe.scheduler.config)
             _pipe.load_lora_weights("latent-consistency/lcm-lora-sdv1-5")
@@ -42,7 +44,7 @@ def make(prompt, seed, out, w=W, h=H, steps=5):
         return out
     import torch
     for k in range(4):
-        kw = dict(num_inference_steps=max(steps, 7), guidance_scale=1.8, negative_prompt=NEG) if TOON else dict(num_inference_steps=steps, guidance_scale=8.0)
+        kw = dict(num_inference_steps=max(steps, 7), guidance_scale=1.8, negative_prompt=NEG if TOON else PHOTO_NEG) if TOON or PHOTO else dict(num_inference_steps=steps, guidance_scale=8.0)
         res = pipe()(prompt=prompt, width=w, height=h, **kw,
                      generator=torch.Generator().manual_seed(seed + 7919 * k))
         bad = getattr(res, "nsfw_content_detected", None)

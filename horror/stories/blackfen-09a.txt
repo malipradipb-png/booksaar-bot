@@ -3,7 +3,7 @@ title_en:
 narrator: female
 thumb: DON'T DRAIN IT
 look: woman, 22, short red hair, grey sweatshirt
-thumb_pic: pale lifeguard woman in a red swimsuit standing on the bottom of a dark green pool at night, looking up, whistle around her neck, vhs
+thumb_pic: pale lifeguard woman in a red lifeguard jacket standing on the bottom of a dark green pool at night, looking up, whistle around her neck, vhs
 core: In 1988 a lifeguard at the Blackfen pool counted thirty swimmers, got twenty-nine out before a storm, and dived for the last one. She never came up, and she still stands on the bottom, counting. The night attendant learns that she herself was the thirtieth: she had climbed the fence without telling anyone. She goes in to be counted, the lifeguard is relieved and leaves, and the drained pool shows what she had really been standing on: the drain, and a count of thirty-one.
 hook: Nobody has drowned at the Blackfen pool in five years. There is a reason for that, and she is standing on the bottom of the deep end.
 teaser: 12
@@ -19,11 +19,11 @@ uneasy none P | On the fourth night I noticed the lifeguard chair was wet. / Jus
 uneasy footsteps P | They only went one way. | close up of wet bare footprints on concrete leading to the edge of a dark pool
 dread hum P | I shone my flashlight down into twelve feet of green water. / Something red was standing on the bottom. | woman kneeling at the edge of a dark pool pointing a flashlight into green water
 dread heartbeat P | I told myself it was a swimsuit somebody lost. / Then it tilted its head back and looked at the light. | pale face looking up from the bottom of dark green water, flashlight beam
-shock static | She lifted one arm, and pointed at me. | pale woman in a red swimsuit on the bottom of a pool pointing upward, murky green water
+shock static | She lifted one arm, and pointed at me. | pale woman in a red lifeguard jacket on the bottom of a pool pointing upward, murky green water
 ## Thirty swimmers
 dread footsteps P | I ran to the office and locked the door. On the monitor, the water was flat and empty. / Then, from under it, very faint, I heard a whistle. | woman pressed against a closed office door at night, terrified, monitor glow
 uneasy none | '{man}So you've met Diane,' Mr. Voss said in the morning. He sat down like his legs had quit. / '{man}Diane Marsh. Best guard we ever had.' | middle aged man sitting on a bench by a pool in morning light, hands on knees
-uneasy thunder | August 6th, 1988. A storm came in fast. She blew the whistle and counted heads, like always. / Thirty in the water. She got twenty-nine out. | young lifeguard woman in a red swimsuit blowing a whistle, black storm clouds over a pool
+uneasy thunder | August 6th, 1988. A storm came in fast. She blew the whistle and counted heads, like always. / Thirty in the water. She got twenty-nine out. | young lifeguard woman in a red lifeguard jacket blowing a whistle, black storm clouds over a pool
 dread thunder | '{man}She said, I'm one short,' he told me. '{man}And she dived. Lightning hit the light pole.' / '{man}We waited for her to come up. We're still waiting.' | lightning striking a light pole beside an outdoor pool, dark storm sky
 uneasy none | They sent divers. They dragged the pool with nets. Twelve feet of clear water, and nobody in it. / Then they looked at night. | two divers in old gear standing beside an outdoor pool at dusk, floodlights
 uneasy none | Nobody could agree on what to do about her. So they typed up the card. / And here is the thing. Nobody ever drowned in that pool again. | empty swimming pool at night, still black water, a lifeguard chair above it
@@ -47,7 +47,7 @@ dread hum P | She'd been down there for five years, looking in every corner, for
 silence none P | I took off my shoes. | woman standing barefoot at the edge of a black pool at night, seen from behind
 ## The count
 dread heartbeat P | The water was so cold it hurt my teeth. I held on to the ladder and let myself down. / Four feet. Eight feet. My ears were screaming. | woman sinking down a pool ladder into dark green water, bubbles around her
-dread none P | She was walking away from me, along the far wall, touching each tile. / Her whistle floated up on its cord, like a little balloon. | pale woman in a red swimsuit walking along a tiled pool wall underwater, hair floating
+dread none P | She was walking away from me, along the far wall, touching each tile. / Her whistle floated up on its cord, like a little balloon. | pale woman in a red lifeguard jacket walking along a tiled pool wall underwater, hair floating
 dread none P | I didn't know how to tell her. So I did what you do at a pool. / I put my hand up. | woman underwater raising one hand high, hair floating, green light from above
 dread heartbeat P | She turned around. She looked at me for a long, long time. / And she lifted her arm, and pointed. '{woman~}Thirty.' | pale face of a lifeguard woman underwater, eyes wide, her arm reaching forward
 silence none | I have never seen anyone look so tired, or so glad. | close up of a pale gentle woman's face underwater, soft light, eyes closing

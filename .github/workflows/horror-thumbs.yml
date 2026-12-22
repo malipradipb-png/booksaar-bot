@@ -29,7 +29,7 @@ jobs:
         if: steps.n.outputs.ok
         with:
           path: ~/.cache/huggingface
-          key: horror-models-2
+          key: horror-models-3
       - name: Draw
         if: steps.n.outputs.ok
         run: |

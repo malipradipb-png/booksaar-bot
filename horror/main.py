@@ -3,7 +3,7 @@ import datetime, hashlib, json, os, shutil, subprocess, sys, time, traceback
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE, os.path.join(HERE, "..", "bot")]
 import film, pics, sound, story, voice
-from channels import ACTIVE, CHANNELS, PRIVATE_ONLY, WAITING
+from channels import ACTIVE, CHANNELS, DAILY, PRIVATE_ONLY, WAITING
 
 LOOK = 4  # thumbnail design; one higher = the older thumbnails are drawn again
 
@@ -86,7 +86,11 @@ def run(key):
         if ahead >= WAITING:
             print(f"{ahead} films are waiting, enough")
             break
-        if ahead >= WAITING - 1 and not story.ready(c, key, past):  # the AI writer is only for emergencies
+        fresh = [x for x in past if x.get("up") and "#hidden" not in str(x.get("file")) and now - datetime.datetime.fromisoformat(x["up"]) < datetime.timedelta(hours=20)]
+        if len(fresh) >= DAILY and ahead >= 2:
+            print(f"{len(fresh)} new films in the last 20 hours, enough for today")
+            break
+        if ahead >= 1 and not story.ready(c, key, past):  # the AI writer is only for emergencies
             print("::warning::no hand-written story left, waiting for one")
             break
         one(key, c, past, taken, book, False)
