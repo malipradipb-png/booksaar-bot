@@ -50,7 +50,7 @@ def tags(key, p):
 def describe(key, c, p, marks, past=(), playlist=None):
     """marks = chapter lines. The first two lines are what people see in the search results."""
     hi = c["lang"] == "hi"
-    more = [x for x in past if x.get("auto") and x.get("state") != "deleted"][-3:]  # older films are public before this one
+    more = [x for x in past if x.get("auto") and x.get("state") != "deleted" and "#hidden" not in str(x.get("file"))][-3:]  # older films are public before this one
     more = ("और कहानियाँ:" if hi else "More stories:") + "".join(f"\n{x['title']}: https://youtu.be/{x['id']}" for x in reversed(more)) if more else ""
     every = (("▶ सारी कहानियाँ एक साथ: " if hi else "▶ All stories in order: ") + f"https://www.youtube.com/playlist?list={playlist}") if playlist else ""
     tail = ("🎧 हेडफ़ोन के साथ सुनें और देखें।\n\nयह कहानी, पात्र और जगहें पूरी तरह काल्पनिक हैं। तस्वीरें और आवाज़ AI से बनी हैं। 13 साल से बड़े दर्शकों के लिए।" if hi else

@@ -81,3 +81,12 @@ The film with 3.7 million views was taken apart on 17 Dec 2026. How it is built 
 - Never make a scheduled film unlisted to show it to Pradip (horror/now.txt "show"). The four films unlisted on 17 Dec got 0 impressions after going public on 19 Dec, while the films before them got 100-450 in the same hours. Send a copy from horror/copy.txt instead.
 
 - 22 Dec, Blackfen: the 3 films with a counting title (4 of us / 22 kids, 23 on tape / 10 rules, 11 tonight) got 460-2,100 impressions; the 3 without a number got 0-3. Every Blackfen title states a count and the one extra.
+
+## Daily settings and SEO check (Pradip asked for it on 22 Dec 2026; goal: monetized by 31 Jan 2027)
+Every morning, only for blackfen, after `horror/check.txt` has run:
+1. Read the "health" annotations of the check run (upload, HD, age limit, blocked countries, made for kids, language, thumbnail, tags, description, chapters, category, comments, private links; channel country,
+   keywords, banner, about). Tags and descriptions are repaired by the check itself; anything else: find the cause and repair it in horror/.
+2. A film public for 24-48 hours with (nearly) no views: give it a better title of the counting kind and a stronger thumbnail (story file, horror/thumbs/<story>.jpg, `seo` of that film to 0). Change one film a day at most,
+   each film once, never one that is getting views, and never a title Pradip wrote. Note the date and the old numbers here, so the effect can be compared after two days.
+3. In the report add one line: "Settings aur SEO: sab theek" or what was wrong and what was repaired, and one line with subscribers / 1,000 and the distance to the milestones:
+   31 Dec 10 subscribers and 300 views on one film, 10 Jan 50 and 1,000, 20 Jan 250 and 5,000, 31 Jan 1,000 subscribers and 4,000 watch hours. Watch hours and impressions are only in YouTube Studio: say so, do not guess.
