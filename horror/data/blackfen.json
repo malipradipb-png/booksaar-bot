@@ -145,5 +145,18 @@
   "state": "private until 2026-12-24T01:00:00Z",
   "up": "2026-12-21T02:09:35+00:00",
   "listed": true
+ },
+ {
+  "title": "Every Snowman in Town Turned to Face One House",
+  "core": "After the first snow of 1993 every snowman in Blackfen turns overnight to face old Walt Hollis's house, and each night they stand closer, leaving tracks. His late wife built a snowman facing his window every winter and asked him every year to come out and build one with her; he always said next year. Now every snowman in town is her asking. On Christmas Eve he comes out and builds it; in the morning he is gone, and two snowmen hold hands in his yard.",
+  "id": "CrEX5eRo67M",
+  "at": "2026-12-24T20:00:00-05:00",
+  "file": "blackfen-09.txt",
+  "auto": true,
+  "thumb": true,
+  "look": 4,
+  "seo": 4,
+  "state": "scheduled",
+  "up": "2026-12-22T03:02:14+00:00"
  }
 ]
