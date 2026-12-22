@@ -101,3 +101,4 @@ Every morning, only for blackfen, after `horror/check.txt` has run:
   09b Our Crossing Guard Is 9 Feet Tall. Never Cross When She Waves
   09c This Boy Has Been 9 Years Old for 41 Years (one in every school photo; no child is hurt)
   then: Our Night Nurse Has No Shadow. She Has Never Lost a Patient / They Built the Bridge With One Man. He Is Still Holding It
+- 23 Dec morning run: choose the thumbnail for blackfen-09a (sheet blackfen-09a_sheet.jpg on branch horror-thumbs-blackfen) if horror/thumbs/blackfen-09a.jpg is missing, and write 09b and 09c with thumbnails before the film run at 22:11 IST.
