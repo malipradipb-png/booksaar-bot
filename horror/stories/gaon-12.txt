@@ -1,0 +1,64 @@
+title: 1990: बंद चक्की रात 3 बजे किसके लिए आटा पीसती थी?
+title_en: Band Chakki
+narrator: female
+thumb: दरवाज़े पर आटा
+look: indian girl, 11, yellow sweater, two plaits with red ribbons
+look_girl: indian girl age 11 in a yellow sweater with two plaits
+look_boy: indian boy age 13 in a brown sweater and a woollen cap
+look_saroj: thin indian girl age 11 in a faded blue frock and grey shawl
+look_dada: old village grandfather with a white moustache in a dhoti and grey blanket
+look_father: indian village father in a white kurta and brown shawl
+look_mother: indian village mother in a maroon saree with a black shawl
+look_chakki: tall thin old man covered head to foot in white flour, face hidden in shadow
+thumb_pic: frightened indian girl in a yellow sweater close up on the right at a village door at night, behind her a tall figure white with flour carrying a sack in fog
+core: In the hungry winter of 1990, after hail ruined the wheat, the village flour mill shut since 1971 starts by itself at 3 AM and a sack of flour appears at one door each night. The village calls it a death omen and shuns the family, until the children learn that the flour goes only to houses that are secretly out of food, and that the omen was Dada's own lie: in 1971 the old miller brought his starving family flour every night, Dada spread the story out of shame and once kept his door shut, and the miller died outside it in the cold. The flour finally comes to Dada's door, and this time he opens it.
+hook: दिसंबर 1990 में हमारे गाँव की चक्की बीस साल से बंद पड़ी थी। फिर एक रात ठीक तीन बजे वह अपने आप चल पड़ी। और सुबह मेरी सबसे पक्की सहेली के दरवाज़े पर आटे की एक बोरी रखी मिली।
+teaser: 19
+## ओले वाला साल
+uneasy hum | बीस साल से बंद चक्की रात तीन बजे अपने आप चल पड़ी। / '{boy~}मीनू, उठ! सुन! चक्की की आवाज़!' | old village flour mill shed at night, faint light inside, fog, seen from afar
+quiet none | दिसंबर 1990। उस साल मार्च में ओले पड़े थे, और पूरे गाँव का गेहूँ खेतों में ही बिछ गया था। / '{father}कोई बात नहीं। अगली फ़सल अच्छी होगी। तब तक जो है, उसी में चलाएँगे।' | [father] looking at a flattened wheat field under a grey sky, hands on his hips
+quiet none | '{child}मीनू! आज स्कूल के बाद गुल्ली-डंडा? मेरी गुल्ली नई है!' / '{girl}पिछली बार भी तूने नई बताई थी, सरोज! वही पुरानी थी!' | [saroj] laughing and holding a small wooden stick on a village lane, winter sun
+quiet none | सरोज मेरी सबसे पक्की सहेली थी। हम दोनों के घर आमने-सामने थे। / '{child}तेरी रोटी में घी ज़्यादा क्यों होता है? चल, आधी मेरी।' | [saroj] sharing a roti on a school verandah, smiling, winter morning
+quiet none | '{girl}सरोज, तू आज फिर टिफ़िन नहीं खोलेगी?' / '{child}मुझे भूख नहीं है। घर से खाकर आई हूँ।' | close up of [saroj] holding a closed steel tiffin box, looking away
+uneasy hum | उसी रात मेरी नींद एक भारी, घिसटती आवाज़ से खुली। घरर... घरर... / '{boy~}यह तो रामसेवक काका की चक्की है! पर वह तो 1971 से बंद पड़ी है!' | [boy] sitting up in a dark room, listening, moonlight through a window
+uneasy none | भैया और मैं छत पर चढ़ गए। धुंध में चक्की के शेड से हल्की रोशनी आ रही थी। / '{girl~}भैया, वहाँ तो बिजली भी नहीं है। फिर वह चल कैसे रही है?' | [girl] peeking over a roof wall at night, fog, a dim shed far away
+dread none | '{boy~}देख! कोई निकला! कंधे पर बोरी है!' / एक लंबी, पतली परछाईं धुंध में चल रही थी। उसके पीछे सफ़ेद धूल उड़ रही थी। | tall thin figure carrying a sack through foggy village lane at night, seen from afar
+uneasy none | '{man}अरे, सरोज के दरवाज़े पर आटे की बोरी! यह किसने रखी?' / '{man}चक्की से यहाँ तक आटे के पैरों के निशान हैं। देखो, नंगे पैर।' | close up of white flour footprints on a dusty village lane, morning light
+dread none | '{girl}दादाजी, आपका चेहरा इतना सफ़ेद क्यों पड़ गया?' / '{old_man}जिसके दरवाज़े चक्की का आटा आए, उस घर से कोई उठ जाता है। यह आटा नदी में फेंको!' | [dada] pointing his stick at a sack of flour, angry and afraid, morning crowd
+uneasy none | '{woman}दादा, मैं इसे नहीं फेंकूँगी।' / सरोज की माँ ने बोरी उठाई और अंदर ले गईं। फिर दरवाज़ा बंद हो गया। | village woman in a green saree carrying a sack into a small mud house, head down
+shock none | गाँव ने सरोज से बात बंद कर दी। | [saroj] standing alone by a village well while other children walk away
+## आटे के निशान
+uneasy none | '{mother}मीनू, उस घर मत जाना। दादाजी नाराज़ होंगे।' / '{girl}पर माँ, सरोज ने क्या किया है? आटा तो उसके दरवाज़े पर अपने आप आया!' | [mother] stopping her daughter at the door, worried face, winter morning
+uneasy none | मैं फिर भी पीछे के रास्ते से सरोज के घर गई। उनकी रसोई से रोटी की ख़ुशबू आ रही थी। / '{child}मीनू, तुझे पता है? आज हम सबने दो-दो रोटी खाईं। पूरे दस दिन बाद।' | [saroj] smiling shyly beside a clay stove with fresh rotis, small dark kitchen
+dread none | '{girl}दस दिन बाद? सरोज, तो तू टिफ़िन इसलिए नहीं खोलती थी?' / '{child}उसमें कुछ होता ही नहीं था। माँ ने कहा था, किसी को बताना मत। इज़्ज़त की बात है।' | close up of [saroj] looking down with tears, holding an empty steel tiffin
+uneasy hum | '{boy}मीनू, रात को चक्की फिर चली। आटा फिर सरोज के दरवाज़े पर है।' / '{man}फिर से? दादा ठीक कहते हैं। इस घर पर कुछ आने वाला है।' | sack of flour at the door of a small mud house in morning fog
+dread none | '{boy}मीनू, आज रात हम उसे पास से देखेंगे। पता तो चले, यह है कौन।' / '{girl}भैया, अगर उसने हमें देख लिया तो?' | [boy] tying a woollen muffler, serious face, lantern light
+dread hum | रात तीन बजे हम भूसे के ढेर के पीछे छुपे थे। चक्की का दरवाज़ा अपने आप खुला। / '{girl~}भैया... वह आ रहा है।' | [girl] hiding behind a haystack at night, fog, eyes wide with fear
+dread footsteps | वह पूरा आटे से ढका था, सिर से पाँव तक। चेहरे की जगह बस अँधेरा था। / हर क़दम पर उसके कंधों से आटा झड़ता था, और वह खाँसता था। | [chakki] walking slowly through fog at night carrying a sack, flour falling
+dread none | वह सरोज के दरवाज़े पर नहीं रुका। वह आगे बढ़ा, सीधा हमारी गली की तरफ़। / '{boy~}मीनू... यह तो हमारे घर की तरफ़ जा रहा है।' | close up of [boy] frozen behind a haystack, breath visible in cold air
+shock knock | उसने हमारे दरवाज़े पर बोरी रख दी। | a sack of flour at a wooden village door in fog, moonlight
+## हमारा दरवाज़ा
+dread none | '{mother}नहीं! हमारे घर नहीं! इसे अभी नदी में फेंको!' / '{father}रुको! शोर मत करो। गाँव को पता चलना चाहिए क्या?' | [mother] crying in a dark courtyard at dawn, a sack of flour at her feet
+uneasy none | पर मैंने देखा, पापा की आँखें बोरी पर टिकी थीं। जैसे कोई भूखा आदमी रोटी को देखता है। / '{girl}पापा, हमारी कोठी में कितना गेहूँ बचा है?' | close up of [father] staring at a sack of flour, ashamed, dawn light
+dread none | पापा ने जवाब नहीं दिया। मैं भागकर कोठी के पास गई और ढक्कन उठाया। / अंदर बस मुट्ठी भर दाने थे। माँ हर दिन आटे में चोकर मिला रही थीं, और हमें पता ही नहीं था। | close up of an almost empty clay grain bin with a few wheat grains, dim light
+uneasy none | '{father}सोचा था, किसी तरह जनवरी निकल जाए। किसी से माँगता तो गाँव क्या कहता?' / '{girl}तो आटा मौत की निशानी नहीं है, पापा। आटा भूखे घर में आता है।' | [father] sitting on a cot with his head in his hands, morning light
+dread none | '{girl}भैया, चल, चक्की के अंदर चलकर देखते हैं। दिन में तो डर नहीं लगेगा।' / '{boy}बीस साल से बंद है, और पत्थर अभी भी गर्म है। हाथ लगाकर देख।' | [boy] touching an old millstone covered in fresh flour, dusty shed, sunbeams
+uneasy none | दीवार की आले में एक पुरानी बही रखी थी। रामसेवक काका का उधार खाता। / '{girl}भैया, यहाँ आधे गाँव के नाम हैं। हर नाम के आगे लिखा है, जब हो तब लौटाना।' | close up of an old cloth-bound ledger with faded handwriting, flour dust
+dread none | आख़िरी पन्ने पर एक ही नाम बार-बार लिखा था। दिसंबर 1971, हर रात। / '{boy~}मीनू... यह तो दादाजी का नाम है।' | close up of an old ledger page with one line written again and again
+dread none | '{girl}दादाजी, रामसेवक काका की बही में आपका नाम हर रात क्यों लिखा है?' / '{old_man}1971 में हमारे घर खाने को कुछ नहीं था। तेरे पापा तब तेरी उम्र के थे।' | close up of [dada] holding an old ledger by an oil lamp, trembling hands
+uneasy none | '{old_man}रामसेवक हर रात चुपचाप हमारे दरवाज़े पर आटा रख जाता था। और मुझे शर्म आती थी।' / '{old_man}तो मैंने गाँव में कह दिया, चक्की का आटा मनहूस होता है। ताकि कोई न पूछे कि हमारे घर क्यों आता है।' | [dada] staring at the fire, deep shame on his face, night
+dread none | '{old_man}एक रात मैंने दरवाज़ा ही नहीं खोला। वह बाहर बोरी लिए खड़ा रहा। बहुत ठंड थी।' / '{old_man}सुबह वह वहीं मिला। हमारी चौखट पर। बोरी गोद में लिए हुए।' | old wooden village door closed on a freezing foggy night, a lantern outside
+shock hum | तभी, दिन ढलते ही, चक्की चल पड़ी। | old flour mill shed glowing in the fog at dusk, flour dust in the air
+## आख़िरी बोरी
+dread hum | उस रात कोई नहीं सोया। तीन बजे गली में वही खाँसी सुनाई दी। / '{girl~}दादाजी, वह आ रहा है। इस बार वह आपके दरवाज़े पर आ रहा है।' | [girl] standing in a dark courtyard holding a lantern, fog over the wall
+dread knock | दरवाज़े पर धीमी दस्तक हुई। तीन बार। बिल्कुल वैसे, जैसे कोई बूढ़ा आदमी करता है। / '{mother~}बाऊजी, मत खोलिए। भगवान के लिए मत खोलिए।' | [mother] holding her children back in a dark courtyard, terrified
+quiet none | दादाजी उठे। उन्होंने कंबल उतारा और सीधे दरवाज़े तक गए। / '{old_man}बीस साल पहले भी मैंने यही सुना था। आज नहीं।' | [dada] walking toward an old wooden door with a lantern, determined
+quiet none | दरवाज़ा खुला। बाहर वह खड़ा था, आटे से ढका, कंधे पर बोरी। / '{old_man}आओ, रामसेवक। अंदर आओ। चाय पीकर जाना।' | [chakki] standing in a doorway in fog holding a sack, lantern light on flour
+quiet none | वह धीरे से अंदर आया और आग के पास बैठ गया। उसकी खाँसी रुक गई। / '{old_man}माफ़ कर दो, भाई। तुम्हारा आटा मनहूस नहीं था। मैं था।' | [dada] kneeling by a small fire with folded hands, night courtyard
+quiet whisper | '{male~}हिसाब पूरा हुआ, भैया। अब किसी पर कुछ बाक़ी नहीं।' / '{girl}दादाजी, देखो! उसके कंधों से आटा नहीं, रोशनी झड़ रही है।' | figure made of drifting white dust beside a small fire, warm glowing light
+quiet none | आग की एक लपट उठी, और वहाँ बस आटे की एक पतली परत रह गई। / '{boy}वह चले गए। बोरी छोड़ गए।' | close up of a sack of flour beside a dying fire, thin white dust on the ground
+quiet none | अगली सुबह दादाजी पूरे गाँव के सामने खड़े हुए। / '{old_man}चक्की का आटा मनहूस नहीं है। यह झूठ मैंने फैलाया था। बीस साल पहले।' | [dada] speaking to a village crowd under a big tree, morning light
+quiet none | '{man}दादा, यह सच है? तो सरोज के घर...' / '{old_man}वहाँ भूख थी। जैसे हमारे घर। जैसे शायद तुम्हारे घर भी।' | [dada] resting a hand on a village elder's shoulder, crowd behind, morning
+quiet none | उस दिन गाँव में किसी ने किसी से कुछ नहीं पूछा। जिसके पास था, उसने चुपचाप दे दिया। / '{child}मीनू, आज मेरे टिफ़िन में पराठा है! आधा तेरा!' | [saroj] opening a steel tiffin with a paratha inside, big smile, school verandah
+quiet none | उस जनवरी गाँव में कोई भूखा नहीं सोया। और चक्की फिर कभी नहीं चली। / '{girl}भैया, अब चक्की कभी नहीं चलेगी ना?' | [girl] walking past a quiet old mill shed in winter sunlight, looking back
+uneasy none | कई साल बाद मैं वह बही देखने चक्की गई। आख़िरी पन्ने पर एक नई लाइन थी, ताज़ी स्याही में। / लिखा था: 1990 का हिसाब पूरा। और उसके नीचे, मेरा नाम। | close up of an old ledger page with a fresh line of dark ink, dusty sunlight

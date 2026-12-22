@@ -1,0 +1,65 @@
+title: 1994: ट्रेन के पंखे में फँसी चिट्ठी में मेरा नाम कैसे?
+title_en: Berth Teis Ki Chitthi
+narrator: male
+thumb: बर्थ 23 वाले को
+look: indian boy, 12, green t-shirt, black hair parted on one side
+look_boy: indian boy age 12 in a green t-shirt
+look_girl: indian girl age 9 in a purple frock with two ponytails
+look_father: indian father with a thick moustache in a white half-sleeve shirt
+look_mother: indian mother in a blue printed saree
+look_tt: old ticket checker age 60 in a black coat with white hair
+look_fauji: young indian soldier in an olive green uniform, face in shadow
+look_lantern: old indian woman in a white saree holding a lantern
+thumb_pic: frightened indian boy in a green t-shirt close up on the right on an upper train berth at night, behind him in the dark corridor a soldier in olive uniform, face hidden
+core: In 1994 a boy on berth 23 of a night train finds letters appearing around the coach, written in 1971 and addressed to him by date and berth, from a young soldier begging him to tell a girl at Belaghat halt that he was coming. The halt closed in 1972, the girl waited there with a lantern for twenty years, and the letters are the ones the old ticket checker never delivered and has kept in his trunk out of guilt. On his last night before retiring, the checker stops the train at the dead halt, the boy hands the bundle to the old woman with the lantern, and the soldier steps off to join her.
+hook: मई 1994 की रात हम नानी के घर जा रहे थे। ऊपर की बर्थ पर पंखे की जाली में एक पुरानी चिट्ठी फँसी थी। उस पर लिखा था: बर्थ 23 पर बैठे बच्चे के नाम। आज की तारीख़। और मुहर 1971 की।
+teaser: 16
+## बर्थ 23
+uneasy none | पंखे में फँसी चिट्ठी पर आज की तारीख़ थी, और मुहर 1971 की। / '{boy}पापा, यह चिट्ठी मेरे लिए है। बर्थ 23 वाले बच्चे के नाम।' | close up of an old yellowed letter stuck in the metal grill of a train fan
+quiet train | '{father}चलो, जल्दी चढ़ो! चौथा डिब्बा। बीस से तेईस तक, चारों सीटें हमारी!' / '{girl}मम्मी, ऊपर वाली मुझे चाहिए! भैया को हमेशा ऊपर वाली मिलती है!' | [father] carrying a big suitcase onto a crowded 1990s train at night
+quiet none | '{mother}पिंकी, तू रात को नीचे गिर जाएगी। ऊपर सोनू सोएगा। बस, फ़ैसला हो गया।' / '{girl}हमेशा भैया! हमेशा भैया! नानी को सब बताऊँगी!' | [mother] laughing while spreading a bedsheet on a train berth
+quiet none | मई 1994। नानी के घर की रात वाली ट्रेन, और ऊपर की बर्थ, नंबर 23। मेरी। / '{boy}पिंकी, ऊपर से पूरा डिब्बा दिखता है। जैसे मैं राजा हूँ।' | [boy] lying on an upper train berth, grinning, a ceiling fan beside him
+uneasy none | ऊपर पंखे की जाली में कुछ फँसा था। एक पीला, मुड़ा हुआ कागज़। / '{boy}यह क्या है? किसी ने चिट्ठी फँसा रखी है।' | [boy] pulling a folded yellow paper out of a train fan grill, curious
+uneasy none | पुराना अंतर्देशीय पत्र था। ऊपर नीली स्याही में लिखा था: बर्थ 23 पर बैठे बच्चे के नाम, 14 मई 1994। / '{girl}भैया, आज 14 मई है ना? किसने लिखी? दिखाओ!' | close up of an old blue inland letter with neat handwriting, dim train light
+uneasy none | '{father}किसी ने मज़ाक किया होगा। लाओ, देखूँ।' / '{father}मुहर तो 1971 की है। पर तारीख़ आज की लिखी है। अजीब मज़ाक है।' | close up of [father] holding an old letter, eyebrows raised, train light
+uneasy none | मैंने चिट्ठी खोली। अंदर लिखा था: बेटा, माफ़ करना, तुम्हें तकलीफ़ दे रहा हूँ। मेरा नाम रघु है। / '{male~}बेलाघाट हॉल्ट पर एक लड़की लालटेन लेकर खड़ी होगी। उससे कहना, मैं आ रहा था।' | close up of [boy] reading a letter on an upper berth, uneasy, night
+uneasy none | '{mother}बेलाघाट? यह कौन सा स्टेशन है? चार्ट में तो है ही नहीं।' / '{father}छोड़ो। सो जाओ सब। सुबह पाँच बजे उतरना है।' | [mother] checking a printed train chart by the door, puzzled
+dread none | बत्तियाँ बुझ गईं। मैं चिट्ठी को तकिये के नीचे रखकर लेटा। तभी पंखा रुक गया। / '{girl~}भैया, पंखा क्यों बंद हुआ? गर्मी लग रही है।' | dark train coach at night, a stopped ceiling fan, blue night lamp
+dread none | डिब्बे के दरवाज़े के पास कोई खड़ा था। हरी वर्दी, कंधे पर थैला, चेहरा अँधेरे में। / '{boy~}पिंकी, सो जा। आँखें मत खोलना।' | [fauji] standing still by a dark train door, face hidden in shadow
+shock none | मेरे तकिये के नीचे दूसरी चिट्ठी थी। | close up of a second old letter under a pillow, blue night lamp
+## रघु की चिट्ठियाँ
+dread none | दूसरी चिट्ठी में लिखा था: तुम्हारी बहन की बालियाँ नीली हैं, तुम्हारे पापा खर्राटे लेते हैं। / '{male~}तुम मुझे देख नहीं पाओगे, बेटा। पर मैं पूरी रात इसी डिब्बे में हूँ।' | close up of [girl] asleep with small blue earrings, blue night lamp
+dread none | मैंने पापा को जगाया। उन्होंने चिट्ठी पढ़ी और सीधे चाय वाले लड़के को पकड़ लिया। / '{father}तू ही है ना! तू ही डाल रहा है ये चिट्ठियाँ! बोल!' | [father] holding a young tea seller by the arm in a dark train corridor, angry
+uneasy none | '{man}बाबूजी, कसम से! मैं तो अभी अगले डिब्बे से आया हूँ! मुझे पढ़ना भी नहीं आता!' / '{mother}छोड़िए उसे। देखिए, वह काँप रहा है।' | young tea seller with a kettle, frightened, shaking his head in a train corridor
+dread none | पापा ने अपनी जेब में हाथ डाला, और उनका चेहरा पीला पड़ गया। / '{father}यह... यह मेरी जेब में कैसे आई? मैंने तो कमीज़ अभी पहनी है।' | close up of [father] pulling an old letter from his shirt pocket, shocked
+dread none | तीसरी चिट्ठी में बस इतना लिखा था: बेलाघाट पर अब गाड़ी नहीं रुकती। उसे रोकना होगा। / '{boy}पापा, हमें बेलाघाट पर गाड़ी रुकवानी है। वह यही कह रहा है।' | close up of a letter with shaky handwriting, a drop of ink, dim light
+uneasy none | '{father}पागल हो गया है? ज़ंजीर खींचोगे? जेल जाना है?' / '{boy}तो टीटी अंकल से पूछ लेते हैं। उन्हें तो सब स्टेशन पता होंगे।' | [boy] climbing down from an upper berth, determined, night
+uneasy none | टीटी अंकल बूढ़े थे, सफ़ेद बाल, काला कोट। अकेले दरवाज़े के पास बैठे चाय पी रहे थे। / '{old_man}अरे बेटा, रात के दो बजे? नींद नहीं आ रही? कल मेरी आख़िरी ड्यूटी है, पता है?' | [tt] sitting alone by a train door with a cup of tea, tired smile
+dread none | '{boy}अंकल, बेलाघाट हॉल्ट कहाँ है?' / उनके हाथ से चाय का कप छूटकर गिर गया। | close up of a tea cup falling and spilling on a train floor, night
+dread none | '{old_man}यह नाम तुम्हें किसने बताया?' / मैंने चिट्ठी उनके आगे कर दी। उन्होंने लिखावट देखी, और उनकी आँखें भर आईं। | close up of [tt] staring at an old letter, eyes filling with tears
+dread none | '{old_man}रघु। यह रघु की लिखावट है। मैं इसे हज़ारों में पहचान लूँगा।' / '{boy}आप जानते हैं उसे?' | [tt] holding a letter with both hands, trembling, dim corridor
+uneasy none | '{old_man}1971 में मैं इसी लाइन पर डाक वाले डिब्बे का बाबू था। रघु फ़ौज से हर हफ़्ते उसे चिट्ठी लिखता था।' / '{old_man}उसका नाम कमला था। बेलाघाट हॉल्ट के बाबू की बेटी।' | young postal clerk sorting letters in an old train mail van, 1971, lamp light
+shock train | '{old_man}आख़िरी चिट्ठियाँ मैंने कभी नहीं दीं।' | close up of an old metal trunk under a train seat, a lock hanging
+## बेलाघाट
+dread none | '{old_man}दिसंबर में रघु की ख़बर आई। लड़ाई में चला गया। उसके बाद भी उसकी पाँच चिट्ठियाँ डाक में आईं।' / '{old_man}मैं वे चिट्ठियाँ उसे देने की हिम्मत नहीं कर पाया। सोचा, कैसे बताऊँगा।' | [tt] sitting on a train berth, head bowed, an old bundle in his lap
+dread none | '{old_man}फिर 1972 में हॉल्ट बंद हो गया। गाड़ी वहाँ रुकनी बंद हो गई।' / '{old_man}पर वह हर रात लालटेन लेकर खड़ी रहती थी। बीस साल। मैं हर रात खिड़की से उसे देखता था।' | old woman with a lantern on a small empty railway platform, a train rushing past
+uneasy none | उन्होंने सीट के नीचे से एक पुराना ट्रंक निकाला। उसमें रस्सी से बँधा चिट्ठियों का एक बंडल था। / '{boy}अंकल, पंखे वाली चिट्ठी भी इसी में से है। देखिए, वही नीली स्याही।' | close up of a bundle of old blue letters tied with string inside a metal trunk
+dread none | '{girl}भैया... बंडल में बस तीन चिट्ठियाँ बची हैं। बाक़ी हमारे पास आ गईं।' / पिंकी की आवाज़ काँप रही थी। वह कब से पीछे खड़ी थी, किसी को पता ही नहीं चला। | [girl] standing in a dark train corridor in her nightdress, scared, holding a doll
+uneasy none | '{mother}भाई साहब, वह लड़की... कमला... वह अब कहाँ है?' / '{old_man}तीन साल पहले गुज़र गई। उसी हॉल्ट पर, उसी बेंच पर। बुढ़ापे में।' | [mother] holding her daughter close, sad face, dim train light
+dread none | '{boy}तो रघु अब तक इसी ट्रेन में है। और वह अब तक उस हॉल्ट पर है।' / '{boy}दोनों इंतज़ार कर रहे हैं, अंकल। और चिट्ठियाँ आपके ट्रंक में हैं।' | close up of [boy] looking up at an old man, serious and brave
+quiet none | टीटी अंकल बहुत देर चुप रहे। फिर उन्होंने अपनी टोपी सीधी की। / '{old_man}कल मेरी आख़िरी ड्यूटी है। बाईस साल का बोझ लेकर घर नहीं जाऊँगा।' | [tt] putting on his cap with a determined face, train corridor
+uneasy none | उन्होंने गार्ड के डिब्बे से ड्राइवर को संदेश भिजवाया। / '{old_man}बेलाघाट के सिग्नल पर दो मिनट। बस दो मिनट। मेरी तरफ़ से आख़िरी गुज़ारिश।' | old guard van with a red lamp at the back of a train, night
+dread wind | रात 2:40 पर गाड़ी धीमी हुई, और एक अँधेरे, टूटे प्लेटफ़ॉर्म के पास रुक गई। / '{girl~}भैया, वहाँ तो कुछ भी नहीं है। बस झाड़ियाँ।' | abandoned small railway halt at night, broken sign, bushes, moonlight
+shock none | प्लेटफ़ॉर्म पर एक लालटेन जल उठी। | single lantern glowing on a dark abandoned platform, mist
+## लालटेन वाली
+dread none | बेंच के पास सफ़ेद साड़ी में एक बूढ़ी औरत खड़ी थी, हाथ में लालटेन। / '{old_woman}रघु की कोई चिट्ठी आई, बाबूजी? आज भी नहीं आई क्या?' | [lantern] standing by an old bench on a dark platform, holding a lantern
+uneasy none | टीटी अंकल काँपते पैरों से नीचे उतरे। मैं उनके पीछे था, बंडल मेरे हाथ में था। / '{old_man}मुझे माफ़ कर दो, कमला बिटिया। चिट्ठियाँ आई थीं। सब आई थीं। मैंने ही नहीं दीं।' | [tt] stepping down onto a dark platform, head bowed, holding his cap
+quiet none | मैंने आगे बढ़कर बंडल उनके हाथ में रख दिया। उनके हाथ बर्फ़ जैसे ठंडे थे। / '{boy}यह आपकी हैं। रघु ने कहा है, वह आ रहा था। सच में आ रहा था।' | [boy] handing a bundle of letters to an old woman with a lantern, night
+quiet none | उन्होंने पहली चिट्ठी खोली, और पढ़ते-पढ़ते मुस्कुराने लगीं। / '{old_woman}पगला। लिखता है, अगली छुट्टी में शादी करेंगे, लाल चूड़ियाँ लाऊँगा।' | close up of [lantern] reading a letter by lantern light, smiling through tears
+quiet footsteps | तभी डिब्बे के दरवाज़े से कोई उतरा। हरी वर्दी, कंधे पर थैला। इस बार उसका चेहरा साफ़ दिखा। / '{male}कमला। देर हो गई। बहुत देर।' | [fauji] stepping down from a train door onto a dark platform, smiling
+quiet none | मैंने मुड़कर देखा। लालटेन वाली अब बूढ़ी नहीं थीं। बीस साल की एक लड़की खड़ी थी, लाल दुपट्टे में। / '{female}तेईस साल, रघु। पर कोई बात नहीं। लालटेन अभी जल रही है।' | young indian woman in a red dupatta holding a lantern on a platform, glowing
+quiet none | दोनों साथ-साथ अँधेरे में चले गए। लालटेन की रोशनी छोटी होती गई, और फिर बुझ गई। / '{girl}भैया, उन्होंने जाते-जाते हाथ हिलाया। देखा तुमने?' | two figures walking away together along an old railway track, a fading lantern
+quiet train | गाड़ी चल पड़ी। टीटी अंकल दरवाज़े पर खड़े रोते रहे, पर मुस्कुरा भी रहे थे। / '{old_man}बाईस साल बाद आज मेरी डाक पूरी हुई, बेटा। अब घर जा सकता हूँ।' | [tt] standing at an open train door at dawn, tears and a smile
+quiet none | '{father}सोनू, मुझे माफ़ कर। मैं समझा था, तू कहानियाँ बना रहा है।' / '{boy}पापा, आप खर्राटे सच में लेते हो। चिट्ठी में वह भी सच लिखा था।' | [father] ruffling his son's hair on a train berth, laughing, morning light
+quiet none | सुबह नानी स्टेशन पर खड़ी थीं। पिंकी दौड़कर उनसे लिपट गई। / '{girl}नानी! रात को ट्रेन में एक फ़ौजी अंकल की शादी हुई!' | [girl] running into the arms of an old grandmother on a sunny platform
+uneasy none | उस दिन नानी के घर नहाते समय मेरी जेब से एक और चिट्ठी निकली। उस पर लिखा था: बर्थ 23 वाले बच्चे को, शुक्रिया। / '{boy}मैंने वह चिट्ठी आज तक नहीं खोली। मुझे डर है, उसमें अगली तारीख़ लिखी होगी।' | close up of a sealed old blue letter on a wooden table, morning light

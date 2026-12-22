@@ -1,0 +1,59 @@
+title: He Spent a Year in One Room. Every Day It Got Longer
+title_en:
+narrator: female
+thumb: WHO IS IN THE CHAIR
+look: woman, 29, short brown hair, grey cardigan, headphones around her neck
+thumb_pic: close up of a frightened young woman with headphones lit by a monitor, on the screen behind her a very long dark room with a chair at the far end, vhs grain
+core: In 1993 a laid-off man agrees to live a year alone in a sealed 20-foot room under the Blackfen mill, and the room grows one foot every day; a chair, a lamp, then a little girl appear at the far end. The night supervisor is his daughter, whom he left at eight, and the room measures how far he has walked away from her. When he finally walks the whole length toward the girl, the far wall opens into the observation booth, and the tape measure they slid in on day 9 is found unrolled to 365 feet in a room 20 feet long.
+hook: In 1993 a man signed up to live alone for one year in a sealed room under the old Blackfen mill. The room was twenty feet long. By the end of the first month, it was fifty.
+teaser: 20
+## Room B
+uneasy hum | The room was twenty feet long on day one. / By day thirty, it was fifty. | grainy security camera view of a long bare concrete room with one bed, timecode
+quiet none P | March 1993. I was the night supervisor on the Blackfen Isolation Study. Basement of the old mill. / One volunteer, one sealed room, one year. I watched the monitor from midnight to eight. | young woman with headphones sitting before old monitors in a dim booth
+quiet none | His name was Ray Dobbins. Fifty-one. Laid off from the cannery. Five hundred dollars a month. / '{man}A whole year of nobody asking me for anything? Where do I sign?' | middle aged man in a flannel shirt smiling at a camera, grainy video
+quiet hum | Room B. Twenty feet by twelve. A bed, a chair, a sink, a speaker in the ceiling. / Food came through a slot in the door. The door had no handle on his side. | grainy wide view of a small concrete room with a bed and a chair
+uneasy none | Day 9, 3:12 AM. He pressed the button. '{man}Hey, booth. Is it me, or is the room longer?' / '{woman}It's the same room, Mr. Dobbins. Isolation does that. Try to sleep.' | grainy view of a man standing in the middle of a room, looking at the far wall
+uneasy none P | I didn't write it down. Then I compared the tape to day one. / The bed was the same size. The far wall was smaller on the screen. | close up of a woman holding two grainy photos side by side under a desk lamp
+uneasy none | We slid a tape measure through the food slot. A long one, the kind surveyors use. / '{man}Twenty-nine feet, booth. Somebody's moving my wall.' | close up of a long metal tape measure stretched across a concrete floor
+uneasy none P | Upstairs, the building was the same. Room B was still twenty feet on the blueprints. / I walked the outside of the wall with a flashlight. Twenty feet. Then the stairwell. | woman with a flashlight walking along an old brick basement wall
+dread hum | Day 30. Fifty feet. A foot a day, every day, while nobody watched. / '{man}The light doesn't reach the end anymore. It just keeps going.' | grainy view of a very long concrete room fading into darkness
+dread none P | The professor in charge read my report and put it in a drawer. / '{male}The rule is simple. He stays in. We record. Nobody touches the door.' | woman standing at an office door, a man's desk lamp beyond her
+dread hum | Day 61. At the far end, where the dark began, there was a second chair. / He had only ever had one. | grainy view of a single wooden chair far away at the end of a dark room
+shock static | On day 62, the chair was turned around. | grainy close view of a distant wooden chair facing the camera, darkness behind
+## The Far End
+dread none | '{man}Booth, you put something down there? You want me to go look?' / '{woman}No. Do not walk to the far end. That's a new rule. Do you understand?' | grainy view of a man holding the tape measure, staring down a long dark room
+uneasy none P | I made that rule up myself, at four in the morning. I don't know why. / I just knew that if he got there, something would be decided. | close up of a woman writing in a logbook by a desk lamp, worried
+dread hum | Day 90. A lamp at the far end. A small one, with a yellow shade. It was on. / '{man}I know that lamp. That was on my kitchen table. On Pine Street.' | grainy view of a tiny yellow lamp glowing far away in a dark room
+dread none | Day 104. Sounds from the end. A ballgame on a radio. A kettle. / '{man}That's my house. That's my house at suppertime. I can smell the coffee.' | grainy view of a man sitting on his bed, covering his face with his hands
+uneasy none P | I pulled his file. Pine Street. Wife died in 1972. One daughter, eight years old. / In 1972 he left the daughter with an aunt and drove west. He never came back. | close up of a woman reading an old file folder, face pale, desk lamp
+uneasy none P | I closed the file. I already knew all of that. / The daughter's name in the file was my name. | close up of a woman staring at a name typed on an old file, frozen
+quiet none P | I took the job under my married name. I wanted to see him. That's all. / I wanted to see what kind of man drives away from an eight-year-old and keeps driving. | woman sitting alone in a dark booth, looking at a monitor, headphones down
+dread static | Day 131, 2:50 AM. The lamp at the far end lit a small figure in the chair. / A little girl. Feet not touching the floor. Facing him. | grainy view of a small child sitting on a distant chair under a yellow lamp
+dread none | '{man}Booth. There's a kid down there. Booth, there's a little girl in my room.' / '{woman}Stay where you are. Don't talk to her. Please.' | grainy view of a man pressed against the near wall, terrified
+dread whisper | '{female~}Are you coming? You said you'd be back by supper.' / He put his hands over his ears and sang. Loud. All night. | grainy view of a man curled on his bed with hands over his ears
+shock static | I said those exact words. In 1972. | close up of a woman's shocked face lit blue by a monitor, dark booth
+## Rules
+uneasy none | Day 150. We tried to stop it. Engineers poured a new wall across the room at twenty feet. / By morning the new wall was forty feet away from him. And it had a door in it. | grainy view of a fresh concrete wall with an open doorway in a long room
+dread none | '{male}Get him out. Today. Open the door, we're shutting this down.' / The door to Room B opened onto a brick wall. There was no room behind it at all. | close up of an open steel door revealing solid old brickwork, flashlight beam
+dread none P | But the camera still showed him. The speaker still worked. / The only way into that room now was the far end. | woman holding a microphone close to her mouth, desperate, dark booth
+dread hum | Day 200. Two hundred and nineteen feet. He stopped eating at the slot. / The food trays piled up in the hallway, untouched, on our side of a brick wall. | close up of untouched food trays stacked by a steel door in a dim hallway
+uneasy none | '{man}Booth. You there? I think the room is how far I am from her.' / '{man}Every day I don't go back, it gets one day farther. That's the rule, isn't it?' | grainy view of a thin bearded man sitting cross legged, talking to the ceiling
+uneasy none P | I didn't answer. I wanted him to say it. I wanted him to sit with it. / Twenty-one years I'd had to sit with it. | close up of a woman with tears on her face, hand over the microphone button
+dread static | Day 260. The little girl stood up for the first time. / She left the chair and took one step toward him. Then the lamp went out. | grainy view of a small dark silhouette standing in a very long dark room
+dread none | '{female~}If you don't come, I'll stop waiting. That's what Aunt June said would happen.' / '{man}No. No, honey, don't. Don't stop. Please don't stop.' | grainy view of a man on his knees in the middle of a long room, pleading
+uneasy none P | The professor put a new note on my desk. Day 300 is the end of the money. / After that the cameras go off, the booth closes, and Room B is just a brick wall. | close up of a typed memo on a cluttered desk under a lamp, coffee cup
+shock static | On day 300, the chair was empty. | grainy view of an empty chair under a dim lamp far away, darkness
+## The Walk
+dread none P | I pressed the button. My hand was shaking. / '{woman}Ray. Go to the far end. That's not a rule. That's me asking.' | woman pressing a microphone button with a shaking hand, monitor light
+uneasy none | He stood up. He took the flashlight from the food slot. / '{man}Three hundred feet. Okay. I walked away from her in a car. I can walk back.' | grainy view of a thin man holding a flashlight, facing a long dark room
+uneasy footsteps | He walked all night. The second camera lost him at sunrise. The third found him at noon. / Every few hours he stopped and said something to the dark. | grainy view of a small flashlight beam far away in a long dark tunnel
+quiet none | '{man}I'm sorry I missed supper.' / '{man}I'm sorry I missed nine birthdays. Ten. Eleven. I counted them in the car.' | grainy close view of a tired man walking with a flashlight, beard, tears
+quiet none P | I hadn't said his name in twenty-one years. / '{woman}Dad.' | close up of a woman leaning toward a microphone, eyes closed, crying
+dread static | He stopped. In the beam of the flashlight, the chair was there. The lamp came on by itself. / On the chair was a cassette, labeled in crayon. FOR WHEN YOU COME BACK. | close up of an old cassette tape on a wooden chair, crayon letters, lamp light
+quiet static | He played it on the little recorder we'd given him for his notes. / '{female}Hi, Daddy. Aunt June says you're on a long trip. I'm saving you a seat at supper.' | grainy view of a man holding a small cassette recorder to his ear
+quiet none P | I made that tape in 1972. I gave it to Aunt June to mail. / She told me she couldn't find where to send it. I never knew she kept it. | close up of a woman covering her mouth with both hands, monitor glow
+quiet creak | Behind the chair the far wall had a door. An ordinary door, with a handle on his side. / '{man}Booth? I'm going through. If you're there, I'm coming through.' | grainy view of a man reaching for a door handle under a yellow lamp
+quiet none P | The door opened, and he stepped into my booth. The camera was behind me. The monitors were behind me. / He was twenty feet from me. He was holding the tape. | thin bearded man standing in the doorway of a dim booth, holding a cassette
+quiet none | '{man}You got tall.' / '{woman}You got old. Sit down, Dad. You missed supper.' | close up of a thin bearded man with tears in his eyes, booth light
+uneasy hum | The next morning Room B was twenty feet long. One bed, one chair, one sink. / The building inspector signed off on it. | grainy view of a small concrete room with one bed and one chair, daylight
+uneasy none P | But on the floor, from the slot to the wall and back and back again, lay our tape measure. / Unrolled. Three hundred and sixty-five feet of it. In a room twenty feet long. | close up of a long metal tape measure lying in many loops on a concrete floor

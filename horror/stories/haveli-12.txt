@@ -1,0 +1,70 @@
+title: 1993: हवेली का ख़ाली पालना रात को कौन झुलाता था?
+title_en: Khaali Paalna
+narrator: male
+thumb: मेरा लल्ला कहाँ?
+look: indian boy, 12, blue sweater, short black hair
+look_boy: indian boy age 12 in a blue sweater
+look_rinki: indian girl age 10 in a red sweater with two braids
+look_small: small indian girl age 4 in a pink woollen frock
+look_father: indian father age 38 with moustache in a grey sweater
+look_mother: indian mother in a green saree with a brown shawl
+look_dadi: old grandmother in a white saree with a cream shawl and round spectacles
+look_bua: indian woman age 35 in an orange salwar suit
+thumb_pic: frightened indian boy in a blue sweater close up on the right, behind him in a dark room an old carved wooden cradle rocking by itself in moonlight
+core: In 1993 an empty carved cradle in a locked room of Dadi's haveli rocks every night to an old lullaby, and each morning a different sleeper is found inside it, first the smallest child, then bigger ones. Great-grandmother had the cradle made for her first great-grandson and died beside it in the cold the night he was born, never having seen him; she is still searching for that baby, and the baby is Papa, now 38. When Papa lies in the cradle and lets her rock him, she rests, and a silver baby bangle lost that night lies in the cradle next morning.
+hook: दिसंबर 1993 में हम दादी का पचहत्तरवाँ जन्मदिन मनाने हवेली गए। वहाँ ऊपर के बंद कमरे में एक पुराना पालना था, जिसमें आज तक कोई बच्चा नहीं सोया था। फिर भी वह हर रात झूलता था।
+teaser: 38
+## दादी की हवेली, दिसंबर 1993
+uneasy creak | हवेली का पालना ख़ाली था, फिर भी हर रात झूलता था। / '{small}भैया, पालने में कोई लोरी गा रहा है।' | close up of an old carved wooden baby cradle rocking by itself in a dark room, moonlight
+quiet none | '{father}सब उतरो! और गुड़िया, दादी के पैर छूना, भूलना मत!' / '{small}पापा, यह तो पूरा क़िला है! इसमें राजा रहता है?' | [father] stepping out of an old white car before a big haveli gate, smiling, winter morning
+quiet none | '{old_woman}आ गया मेरा गोपाल! और यह रही मेरी गुड़िया रानी!' / '{small}दादी, आपके बाल तो पूरे सफ़ेद हैं! बर्फ़ जैसे!' | [dadi] opening her arms and laughing in a sunny haveli courtyard
+quiet none | दादी का पचहत्तरवाँ जन्मदिन था। रिंकी दीदी बुआ के साथ एक दिन पहले आ गई थीं। / '{girl}अंकित, चल ऊपर! तुझे ऐसी चीज़ दिखाऊँ कि रोंगटे खड़े हो जाएँ!' | [rinki] pulling someone by the hand up an old stone staircase, excited
+uneasy none | ऊपर एक बंद कमरे की जाली से अंदर एक पुराना नक्काशी वाला पालना दिखता था। / '{girl}परदादी का कमरा है। दादी कहती हैं, इस पालने में आज तक कोई बच्चा नहीं सोया।' | close up of an old carved wooden cradle seen through a dusty lattice window
+uneasy none | '{boy}तो फिर यह इतना साफ़ क्यों है? धूल तक नहीं है इस पर।' / '{girl}और सुन, रात को यह अपने आप झूलता है। मैंने कल रात ख़ुद सुना।' | [boy] squinting through a lattice window, half laughing, dusty corridor
+quiet none | '{boy}दीदी कह रही हैं, ऊपर वाला पालना रात को अपने आप झूलता है!' / '{woman}रिंकी, फिर से तेरी कहानियाँ? भाई साहब, यह पूरे दिन भूत ढूँढती रहती है।' | [bua] laughing at a dinner spread on the floor, lantern light
+uneasy none | सब हँस पड़े। बस दादी नहीं हँसीं। / '{old_woman}उस कमरे की बात मत करो। और रात को कोई उधर नहीं जाएगा। बस।' | close up of [dadi] putting down her spoon, serious face, lantern light
+uneasy wind | '{father}अम्मा, आप भी? बच्चे और डर जाएँगे।' / उस रात हम तीनों बच्चे बड़े कमरे में ज़मीन पर सोए। गुड़िया मेरे और दीदी के बीच। | [small] lying in a quilt between two pillows, sleepy smile, dim lantern
+dread creak | आधी रात को ऊपर से चरमराहट आई। धीरे-धीरे, एक लय में, जैसे कोई झूला झुला रहा हो। / '{girl~}सुना? मैंने कहा था ना। अब बोल।' | [rinki] sitting up in a dark room, finger on her lips, eyes wide
+dread whisper | साथ में एक बहुत बूढ़ी, बहुत धीमी आवाज़ लोरी गा रही थी। / '{old_woman~}सो जा मेरे लल्ला, सो जा... चंदा आया, सो जा...' | dark haveli staircase at night, faint light from an upper door
+shock none | सुबह गुड़िया अपने बिस्तर में नहीं थी। | an empty small quilt and pillow on a floor, cold morning light
+## पालने वाली
+dread none | '{mother}गुड़िया! गुड़िया, कहाँ है तू? जवाब दे, बेटा!' / '{father}नीचे देखो! आँगन में, कुएँ के पास, सब जगह देखो!' | [mother] running barefoot through a haveli corridor, terrified, morning
+dread none | ऊपर वाले कमरे पर ताला वैसे ही लगा था। मैंने जाली से झाँका। / '{boy}मम्मी! वह अंदर है! पालने में सो रही है!' | close up of [small] asleep inside an old carved cradle, seen through a lattice
+dread none | '{mother}चाबी! अम्मा जी, चाबी कहाँ है?' / '{old_woman}मेरी संदूकची में। जो पचास साल से वहीं रखी है।' | [dadi] opening a small old metal box with trembling hands
+uneasy none | ताला खुला, तो गुड़िया ने आँखें मलीं और मुस्कुराई। / '{small}मम्मी, बड़ी दादी ने रात भर मुझे झुलाया। उनके हाथ बहुत ठंडे थे।' | [small] rubbing her eyes and smiling in an old cradle, dusty room
+uneasy none | '{father}नींद में चलकर आ गई होगी। बचपन में मैं भी चलता था।' / '{boy}पापा, पर ताला तो बाहर से लगा था। और चाबी दादी के पास थी।' | [father] scratching his head beside an old locked door, unsure
+uneasy none | पापा के पास कोई जवाब नहीं था। नीचे दादी माला फेर रही थीं, और उनके हाथ काँप रहे थे। / '{girl}दादी, बड़ी दादी कौन हैं? सच बताइए।' | close up of [dadi] holding prayer beads with trembling hands, courtyard
+uneasy none | '{old_woman}मेरी सास। तेरे पापा की दादी। यह पालना उन्होंने अपने हाथों से बनवाया था।' / '{old_woman}पर वह इसे कभी झुला नहीं पाईं। बस। और कुछ मत पूछो।' | old woman in a white saree polishing a new carved wooden cradle, warm old light
+uneasy none | '{mother}आज रात गुड़िया मेरे और आपके बीच सोएगी।' / '{mother}देखती हूँ, कौन ले जाता है मेरी बच्ची को मेरी गोद से।' | [mother] holding her sleeping daughter tightly in bed, determined
+dread creak | रात को फिर लोरी आई। फिर चरमराहट। पर इस बार मम्मी जाग रही थीं। / '{mother~}सुन रहे हो जी? वह फिर गा रही है।' | [mother] awake in the dark holding a child, staring at the ceiling
+dread none | फिर लोरी रुक गई। बूढ़ी आवाज़ बहुत पास से आई, जैसे दरवाज़े से। / '{old_woman~}यह भी नहीं... यह भी मेरा लल्ला नहीं है...' | dark open doorway of a haveli bedroom, faint cold mist on the floor
+dread footsteps | धीमे क़दम लौट गए। सुबह गुड़िया अपनी जगह पर थी। / '{woman}रिंकी? रिंकी कहाँ है? अभी तो यहीं सोई थी!' | [bua] standing in a doorway in shock, holding an empty shawl, morning
+dread none | दस साल की रिंकी दीदी उस छोटे से पालने में घुटने मोड़कर पड़ी थीं। / '{girl}निकालो मुझे! वह पूछ रही थी, तू मेरा लल्ला है? मैंने कहा, नहीं!' | [rinki] squeezed inside a small old cradle with knees folded, frightened
+shock none | '{old_woman~}तो मेरा लल्ला कहाँ है?' | long dark shadow of an old woman over an empty cradle, moonlight
+## गोपाल
+uneasy none | '{woman}भैया, बस बहुत हुआ। जन्मदिन बाद में मनाएँगे। हम आज ही निकल रहे हैं।' / '{father}ठीक है। सब सामान गाड़ी में रखो।' | [bua] stuffing clothes into a bag in a hurry, scared, haveli room
+uneasy none | पर पापा ने जितनी बार चाबी घुमाई, गाड़ी बस खाँसकर रह गई। / '{father}कल तक तो बिल्कुल ठीक थी! आज क्या हो गया इसे?' | [father] turning a car key, frustrated, cold winter morning
+uneasy none | '{man}बाबूजी, इंजन बर्फ़ जैसा ठंडा है। ऐसे जैसे रात भर पानी में पड़ा हो।' / '{man}आज तो यह नहीं चलेगी। कल देखते हैं।' | village mechanic in a blue vest looking under an open car bonnet, puzzled
+uneasy none | दोपहर को मैं और दीदी चुपके से परदादी के कमरे में गए। / '{boy}कुछ तो मिलेगा। कोई चिट्ठी, कोई फ़ोटो, कुछ भी।' | [boy] opening an old wooden chest in a dusty room, sunlight through a lattice
+uneasy none | संदूक में छोटे-छोटे कपड़े थे, और एक पुरानी कॉपी। / '{girl}देख, आख़िरी पन्ना। सात जनवरी 1955। लल्ला आएगा। उसका नाम गोपाल रखेंगे।' | close up of an old notebook with faded handwriting and a dried flower
+dread none | '{boy}गोपाल? पापा का नाम गोपाल है!' / '{girl}तो वह गुड़िया को नहीं ढूँढ रहीं, मुझे भी नहीं। वह छोटे वाले पापा को ढूँढ रही हैं।' | close up of [rinki] with wide eyes, holding an old notebook
+uneasy none | हमने कॉपी दादी के सामने रख दी। दादी रो पड़ीं। / '{old_woman}सात जनवरी की रात मुझे दर्द उठा। तेरे दादाजी मुझे बैलगाड़ी में शहर के अस्पताल ले गए।' | bullock cart with a lantern on a dark village road, winter night, seen from afar
+uneasy none | '{old_woman}अम्मा जी यहीं रुकीं। बोलीं, लल्ला को सबसे पहले मैं ही झुलाऊँगी।' / '{old_woman}सुबह गोपाल पैदा हुआ। और उसी रात अम्मा जी यहीं, पालने के पास, ठंड में चल बसीं।' | old woman in a white saree sitting beside an empty cradle at night, oil lamp
+uneasy none | '{old_woman}उसके बाद मैंने उस पालने में किसी बच्चे को सुलाया ही नहीं। कमरा बंद कर दिया।' / '{boy}तो वह आज तक राह देख रही हैं, कि उनका लल्ला घर आएगा।' | close up of [dadi] wiping tears with the end of her saree, sunlight
+dread none | '{father}अम्मा, ये सब पुरानी बातें हैं। आज रात मैं ख़ुद उस कमरे के बाहर बैठूँगा।' / '{mother}मैं भी जागूँगी। आज कोई बच्चा उस पालने में नहीं जाएगा।' | [father] sitting on a chair in a dark corridor with a torch, arms crossed
+dread creak | आधी रात हुई, और लोरी फिर शुरू हुई। मैंने अँधेरे में गिना। / '{girl~}अंकित, हम तीनों बच्चे तो यहीं हैं। तो वह किसे झुला रही है?' | [rinki] counting sleeping children in a dark room, worried
+shock creak | बाहर पापा की कुर्सी ख़ाली थी। | an empty chair and a fallen torch in a dark haveli corridor
+## लल्ला घर आया
+dread none | जाली से टॉर्च डाली, तो मेरी साँस रुक गई। / अड़तीस साल के पापा उस छोटे से पालने में सिकुड़कर सोए थे, और पालना झूल रहा था। | [father] curled up asleep inside a small old cradle, torchlight through a lattice
+dread whisper | '{old_woman~}सो जा मेरे लल्ला... आज तू आया... कितना बड़ा हो गया रे...' / '{small}मम्मी, देखो, बड़ी दादी पापा के बाल सहला रही हैं।' | pale mist shaped like a bent old woman over a cradle, moonlight
+dread none | '{mother}छोड़ दीजिए उन्हें! वह मेरे पति हैं! वह अब छोटे नहीं रहे!' / मम्मी दरवाज़ा पीटने लगीं, और पालना और ज़ोर से झूलने लगा। | [mother] banging on an old locked door, crying, night
+uneasy none | तभी दादी धीरे-धीरे सीढ़ियाँ चढ़कर आईं। हाथ में चाबी थी। / '{old_woman}रुक जा, बहू। अड़तीस साल से एक दादी अपने पोते की राह देख रही है। देख लेने दे।' | [dadi] climbing old stone stairs slowly with a key and an oil lamp
+quiet none | दादी ने ताला खोला, और पालने के पास ज़मीन पर बैठ गईं। / '{old_woman}अम्मा जी, यह रहा आपका गोपाल। बहुत देर हो गई। माफ़ कर दो।' | [dadi] sitting on the floor beside a cradle with folded hands, lamp light
+quiet none | पापा की आँखें खुलीं। उन्होंने पालने से उठने की कोशिश नहीं की। / '{father}दादी? मैं... मैं आ गया हूँ, दादी।' | close up of [father] lying in a cradle with tears in his eyes, lamp light
+quiet whisper | '{old_woman~}इतना बड़ा? मूँछें भी आ गईं? चल, कोई बात नहीं। मैंने तुझे झुला लिया।' / '{father}झुलाती रहो, दादी। मैं कहीं नहीं जा रहा।' | soft white mist like a smiling old face above a cradle, warm lamp light
+quiet none | एक आख़िरी बार पालना झूला, और रुक गया। कमरा अचानक गर्म लगने लगा। / '{small}बड़ी दादी जा रही हैं। कह रही हैं, अब सब सो जाओ।' | [small] waving goodbye to an empty corner of a room, sleepy smile
+quiet none | पापा बच्चे की तरह दादी की गोद में सिर रखकर देर तक रोते रहे। / '{father}मुझे किसी ने बताया ही नहीं, अम्मा। कभी नहीं।' | [father] resting his head on an old woman's lap, crying, lamp light
+quiet none | '{woman}भैया, गाड़ी! मिस्त्री कह रहा है, पहली चाबी में चल पड़ी!' / '{man}अरे! ऐसे चल रही है जैसे कल कुछ हुआ ही नहीं।' | old white car with smoke from the exhaust before a haveli gate, sunny morning
+quiet none | '{old_woman}अब जाने की क्या जल्दी है? आज मेरा जन्मदिन है, भूल गए सब?' / उस शाम पूरी हवेली में पचहत्तर दीये जले। | [dadi] laughing while lighting small oil lamps in a haveli courtyard, evening
+uneasy none | जाने से पहले मैं पालना देखने ऊपर गया। उसमें एक छोटा सा चाँदी का कड़ा रखा था। / '{boy}दादी! यह कड़ा कल रात तक यहाँ नहीं था!' | close up of a tiny silver baby bangle lying in an old wooden cradle, morning light
+uneasy none | दादी ने उसे देखा, और उनका हाथ मुँह पर चला गया। / '{old_woman}यह अम्मा जी ने गोपाल के लिए बनवाया था। उसी रात खो गया था। अड़तीस साल पहले।' | close up of [dadi] holding a tiny silver bangle, amazed, morning light

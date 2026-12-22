@@ -1,0 +1,65 @@
+title: 1994: एक रात में एक ही अम्मा को सात बार लिफ़्ट क्यों दी?
+title_en: Achaar Wali Amma
+narrator: female
+thumb: अगले मोड़ पर
+look: indian girl, 12, white t-shirt, short hair with a blue hairband
+look_girl: indian girl age 12 in a white t-shirt with a blue hairband
+look_small: small indian boy age 7 in a striped orange t-shirt
+look_father: indian father with spectacles and moustache in a checked shirt
+look_mother: indian mother in a yellow cotton saree
+look_amma: thin old village woman in a faded green saree holding a clay pickle jar
+look_birju: old truck driver age 60 with a grey stubble in a khaki shirt
+look_dhaba: fat dhaba owner in a white vest with a towel on his shoulder
+thumb_pic: frightened indian girl with a blue hairband close up on the right in a car at night, behind her in the dark rear window an old woman holding a clay jar
+core: In 1994 a family driving through the night gives a lift to an old woman with a clay pickle jar who asks to be dropped at the next bend, and twenty kilometres later she is waiting again, at every bus stop, seven times. Every escape brings them back to her. She has been trying since 1979 to take her son his favourite mango pickle after he left home angry; the bus she took that night never arrived. The family finds the son, now an old truck driver at a highway dhaba, and when he tastes the pickle she can finally rest.
+hook: मई 1994 की उस रात हम मौसी की शादी में जा रहे थे। सुनसान हाईवे पर एक बूढ़ी अम्मा ने हाथ दिया, और मम्मी ने गाड़ी रुकवा दी। बीस किलोमीटर बाद वही अम्मा फिर खड़ी थीं।
+teaser: 16
+## मौसी की शादी, मई 1994
+uneasy none | उस रात हमने एक ही बूढ़ी अम्मा को सात बार लिफ़्ट दी। / '{small}दीदी, वह फिर खड़ी हैं। वही मटकी लेकर।' | lonely night highway bus stop under a single yellow lamp, an old woman waiting
+quiet none | '{father}चलो, चलो! रात भर चलेंगे, सुबह मौसी के घर चाय पिएँगे!' / '{mother}और अचार का डिब्बा रख लिया? मौसी ने ख़ास कहा था, दीदी का आम वाला।' | [father] loading bags into a small white car at night, cheerful
+quiet none | '{small}खिड़की वाली सीट मेरी! दीदी तू बीच में बैठ!' / '{girl}तू सो जाएगा दस मिनट में, फिर सीट किसकी होगी? मेरी!' | [small] pressing his face against a car window, grinning, night
+quiet none | मई 1994। पापा ने कैसेट लगाई, और हम सब पुराने गाने ज़ोर-ज़ोर से गाते रहे। / '{father}मोनू, सुर कहाँ है बेटा? तू गा रहा है या भैंस बुला रहा है?' | [mother] laughing in the front seat of a car, highway lights passing
+uneasy none | रात ग्यारह बजे हाईवे बिल्कुल ख़ाली हो गया। एक अकेले बस स्टॉप पर एक बूढ़ी अम्मा ने हाथ दिया। / '{mother}अरे, रोको जी! इतनी रात को अकेली औरत! कोई बस नहीं आएगी अब।' | [amma] raising her hand at a lonely bus stop at night, holding a clay jar
+uneasy none | '{father}इतनी रात को किसी अजनबी को बैठाना ठीक नहीं।' / '{mother}वह किसी की माँ हैं। सोचो, आपकी अम्मा ऐसे खड़ी होतीं तो?' | [father] slowing the car with a doubtful look, headlights on an empty road
+uneasy none | अम्मा पीछे हम दोनों के बीच बैठ गईं। गोद में मिट्टी की एक मटकी थी। / '{old_woman}बेटा, बस अगले मोड़ तक। वहाँ मेरा बेटा ट्रक लेकर खड़ा होगा।' | close up of [amma] sitting in a car back seat, hugging a clay pickle jar
+uneasy none | पूरी गाड़ी में कच्चे आम और सरसों के तेल की ख़ुशबू भर गई। / '{small}अम्मा, इसमें अचार है? आम वाला? मुझे बहुत पसंद है!' | close up of a round clay pickle jar tied with a red cloth, dim car light
+quiet none | '{old_woman}बिरजू के लिए है। उसे भी बहुत पसंद है। मेरे हाथ का।' / '{old_woman}वह नाराज़ होकर घर से गया है। अचार देखेगा तो मान जाएगा।' | [amma] smiling softly in a dark car, touching the jar's red cloth
+uneasy none | अगले मोड़ पर पापा ने गाड़ी रोकी। वहाँ कोई ट्रक नहीं था, बस अँधेरा था। / '{old_woman}यहीं ठीक है, बेटा। वह आता होगा। जीते रहो।' | [amma] walking away into darkness at a highway bend, holding the jar
+dread none | बीस किलोमीटर बाद एक और बस स्टॉप आया। उस पर वही अम्मा खड़ी थीं। वही हरी साड़ी, वही मटकी। / '{girl}पापा... यह वही हैं।' | [amma] standing under a flickering lamp at another bus stop, raising her hand
+shock none | '{old_woman}बेटा, बस अगले मोड़ तक।' | close up of an old woman's face at a car window at night, calm and pale
+## अगला मोड़
+dread none | '{father}जुड़वाँ बहन होंगी। या किसी ने आगे छोड़ दिया होगा।' / '{mother}बीस मिनट में? इस सुनसान सड़क पर? आपने कोई गाड़ी देखी हमें पार करते?' | [father] gripping the steering wheel, forcing a smile, dark highway
+dread none | पापा ने इस बार गाड़ी नहीं रोकी। पर ठीक अम्मा के सामने इंजन अपने आप बंद हो गया। / '{father}अरे! अरे! अभी तो पेट्रोल भरवाया था!' | small white car stopped dead in front of a lonely bus stop at night
+dread none | अम्मा ने पीछे का दरवाज़ा खोला और फिर हम दोनों के बीच बैठ गईं। / '{old_woman}बिरजू ने देखा क्या? लाल ट्रक है। पीछे लिखा है, माँ का आशीर्वाद।' | [amma] sitting down in a car back seat, holding her jar, unbothered
+dread none | मैंने पीछे देखने वाले शीशे में देखा। शीशे में मोनू था, मैं थी, पर हमारे बीच कोई नहीं था। / '{girl~}मम्मी... शीशे में अम्मा नहीं दिख रहीं।' | close up of a car rear view mirror showing a small boy and an empty seat
+dread none | '{mother~}चुप रह। कुछ मत बोल। अगला मोड़ आने दे।' / मम्मी की आवाज़ काँप रही थी। उन्होंने पीछे मुड़कर नहीं देखा। | close up of [mother] staring straight ahead, pale, gripping her saree
+uneasy none | अगले मोड़ पर अम्मा फिर उतर गईं। इस बार पापा ने गाड़ी घुमा दी। / '{father}शादी गई भाड़ में! हम घर वापस जा रहे हैं। अभी!' | [father] turning the car around sharply on an empty highway at night
+dread none | पर लौटने वाली सड़क पर भी पंद्रह मिनट बाद वही बस स्टॉप आया। वही पीला बल्ब, वही अम्मा। / '{small}पापा, हम तो उल्टा जा रहे थे ना? वह आगे कैसे पहुँच गईं?' | [small] pointing out of a car window at a bus stop, confused and scared
+dread none | '{mother}रुक जाइए। वह कुछ नहीं करेंगी। वह बस कहीं पहुँचना चाहती हैं।' / '{father}तुम्हें कैसे पता?' | [mother] putting her hand on her husband's arm, calm but scared, night
+uneasy none | '{mother}क्योंकि वह हर बार एक ही बात पूछती हैं। जैसे किसी माँ की बस छूट गई हो।' / पाँचवीं बार अम्मा फिर बैठ गईं। इस बार मैंने हिम्मत करके उनसे बात की। | [girl] turning toward an old woman beside her in a dark car, nervous
+dread none | '{girl}अम्मा, बिरजू घर से कब गए थे?' / '{old_woman}परसों। लड़ाई हुई थी। मैंने बहुत कड़वा बोल दिया। सावन से पहले, 1979 में।' | close up of [amma] looking out of the car window into the dark, sad
+shock none | '{small~}दीदी, अम्मा के पैर गीले हैं।' | close up of old bare wet feet on a car floor mat, dim light
+## 1979 की बस
+dread none | अम्मा के पैरों से पानी टपक रहा था, जैसे वह किसी नदी से निकलकर आई हों। / '{old_woman}नदी बहुत चढ़ी थी उस रात। बस वाले ने कहा था, पुल पार हो जाएगा।' | close up of [amma] with water dripping from her saree end, dark car
+uneasy none | छठी बार अम्मा एक ढाबे के पास उतरीं, और अँधेरे में चली गईं। पापा ने गाड़ी वहीं रोक दी। / '{father}बस। अब हम यहीं रुकेंगे। सुबह होने तक।' | roadside dhaba at night with string cots and a glowing tea stove
+uneasy none | '{man}भाई साहब, आपके चेहरे का रंग उड़ा है। अचार वाली अम्मा मिलीं क्या?' / '{father}आप... आप जानते हैं उन्हें?' | [dhaba] pouring tea into glasses at a night dhaba, knowing look
+uneasy none | '{man}इस सड़क पर सब जानते हैं। सावन में पुल टूटा था, एक बस नदी में गई थी। पंद्रह साल हो गए।' / '{man}लोग कहते हैं, वह जिस गाड़ी में बैठती हैं, उसका हादसा होता है।' | old broken bridge over a dark river at night, seen from afar
+dread none | '{girl}यह झूठ है! हमें तो कुछ नहीं हुआ। उन्होंने बस अपने बेटे के बारे में पूछा।' / '{mother}उनके बेटे का नाम बिरजू है। लाल ट्रक। माँ का आशीर्वाद।' | [girl] standing up angrily at a dhaba, fists clenched, lantern light
+uneasy none | ढाबे वाले के हाथ से गिलास गिरते-गिरते बचा। / '{man}बिरजू? बिरजू चाचा? वह तो हर रात यहाँ से गुज़रते हैं। अड्डा नंबर नौ पर रुकते हैं, आगे।' | close up of [dhaba] with wide eyes, a tea glass slipping in his hand
+uneasy none | '{man}पर एक बात सुनो। वह कभी अचार नहीं खाते। पंद्रह साल से नहीं। किसी के हाथ का नहीं।' / '{small}क्योंकि माँ ने भेजा ही नहीं अब तक।' | [small] holding a glass of milk at a dhaba, serious face for a child
+dread none | गाड़ी में अम्मा नहीं थीं, पर मिट्टी की मटकी पीछे की सीट पर रखी थी। सातवीं सवारी। / '{girl}वह मटकी छोड़ गईं, पापा। वह चाहती हैं, हम पहुँचा दें।' | close up of a clay pickle jar alone on a car back seat, dhaba light outside
+dread none | '{father}और अगर वह इसलिए छोड़ गई हों कि हम कभी घर न पहुँचें?' / '{mother}तो सात बार हमारी गाड़ी रुकवाकर भी उन्होंने हमें कुछ क्यों नहीं किया?' | [father] standing beside a car at night, staring at the jar, torn
+uneasy none | पापा बहुत देर तक चुप रहे। फिर उन्होंने चाबी घुमाई। इंजन एक बार में चल पड़ा। / '{father}अड्डा नंबर नौ। चलो। आज यह अचार पहुँचाकर ही दम लेंगे।' | small white car pulling out of a dhaba onto a dark highway, headlights on
+shock horn | आगे अँधेरे में एक ट्रक का हॉर्न बजा। | old red truck parked on a dark highway, headlights glowing in fog
+## माँ का आशीर्वाद
+uneasy none | अड्डा नंबर नौ पर एक पुराना लाल ट्रक खड़ा था। पीछे लिखा था, माँ का आशीर्वाद। / '{small}दीदी, यही है! यही है अम्मा का ट्रक!' | back of an old red truck with colourful painted letters, dhaba lamp light
+uneasy none | ट्रक के पास एक बूढ़ा ड्राइवर अकेला बैठा रोटी खा रहा था, सूखी रोटी। / '{girl}बिरजू चाचा? आप बिरजू चाचा हैं?' | [birju] eating a dry roti alone on a string cot beside a truck, night
+quiet none | '{old_man}हाँ, बिटिया। तुम कौन? इतनी रात को इतने छोटे बच्चे?' / मोनू ने कुछ नहीं कहा। बस मटकी उनके आगे रख दी। | [small] placing a clay pickle jar on a cot before an old man, night
+quiet none | बिरजू चाचा ने लाल कपड़ा देखा, और उनके हाथ रुक गए। / '{old_man}यह गाँठ... ऐसी गाँठ बस अम्मा लगाती थीं। यह तुम्हें कहाँ मिली?' | close up of [birju] touching a red cloth knot on a clay jar, shaking hands
+quiet none | '{mother}वह सारी रात आपको ढूँढ रही थीं, भाई साहब। बोलीं, बिरजू नाराज़ है, अचार देखेगा तो मान जाएगा।' / '{old_man}मैं नाराज़ नहीं था। मैं तो अगले दिन घर लौटने वाला था। वह मुझसे पहले निकल पड़ीं।' | [birju] covering his face with both hands, crying, dhaba lamp light
+quiet none | उन्होंने मटकी खोली। कच्चे आम की वही ख़ुशबू हवा में फैल गई। / '{old_man}पंद्रह साल से मैंने अचार नहीं खाया। सोचता था, उनके हाथ का नहीं, तो किसी का नहीं।' | close up of an open clay jar of mango pickle, lamp light, steam of cold breath
+quiet none | उन्होंने एक टुकड़ा रोटी के साथ खाया, और बच्चे की तरह रो पड़े। / '{old_man}वही है। बिल्कुल वही। अम्मा, मैंने खा लिया। मान गया। सच में मान गया।' | [birju] eating a piece of pickle with roti, tears and a smile, night
+quiet wind | तभी ट्रक के पीछे, पीले बल्ब के नीचे, हरी साड़ी में कोई खड़ा दिखा। / '{old_woman~}जीता रह, बिरजू। अब मुझे अगले मोड़ नहीं जाना।' | [amma] standing under a yellow lamp behind a red truck, smiling, mist rising
+quiet none | एक पल को उनका हाथ बिरजू चाचा के सिर पर रुका। फिर वहाँ बस धुंध थी। / '{small}दीदी, अम्मा ने मुझे देखकर हाथ हिलाया। उनके पैर अब गीले नहीं थे।' | [small] waving at an empty misty spot behind a truck, peaceful face
+quiet none | सुबह हम मौसी के घर पहुँचे, शादी से ठीक पहले। रास्ते में कोई बस स्टॉप पर नहीं था। / '{father}पहली बार इस सड़क पर किसी ने हाथ नहीं दिया। अजीब लगा।' | small white car driving on a sunny morning highway, empty bus stop passing
+uneasy none | उस साल से हर गर्मी में हमारी गाड़ी की डिक्की से कच्चे आम की ख़ुशबू आती है। / '{mother}मैंने उसमें आम कभी नहीं रखे। एक बार भी नहीं।' | close up of an open car boot with a red cloth inside, summer sunlight
