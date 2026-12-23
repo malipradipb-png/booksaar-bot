@@ -13,7 +13,7 @@
    "views": 18,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-22T11:42+00:00"
+   "when": "2026-12-23T02:12+00:00"
   },
   "listed": true,
   "seo": 4
@@ -35,7 +35,7 @@
    "views": 5,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-22T11:42+00:00"
+   "when": "2026-12-23T02:12+00:00"
   }
  },
  {
@@ -55,7 +55,7 @@
    "views": 6,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-22T11:42+00:00"
+   "when": "2026-12-23T02:12+00:00"
   }
  },
  {
@@ -96,7 +96,7 @@
    "views": 2,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-22T11:42+00:00"
+   "when": "2026-12-23T02:12+00:00"
   }
  },
  {
@@ -116,7 +116,7 @@
    "views": 16,
    "likes": 0,
    "comments": 0,
-   "when": "2026-12-22T11:42+00:00"
+   "when": "2026-12-23T02:12+00:00"
   }
  },
  {
@@ -129,9 +129,15 @@
   "thumb": true,
   "look": 4,
   "seo": 4,
-  "state": "private until 2026-12-22T15:30:00Z",
+  "state": "public",
   "up": "2026-12-19T16:41:41+00:00",
-  "listed": true
+  "listed": true,
+  "seen": {
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "when": "2026-12-23T02:12+00:00"
+  }
  },
  {
   "title": "सूरज डूबने के बाद नमक उधार मत देना",
@@ -173,7 +179,7 @@
   "thumb": true,
   "look": 4,
   "seo": 4,
-  "state": "scheduled",
+  "state": "private until 2026-12-23T15:30:00Z",
   "up": "2026-12-22T12:17:40+00:00"
  },
  {
@@ -186,7 +192,7 @@
   "thumb": true,
   "look": 4,
   "seo": 4,
-  "state": "scheduled",
+  "state": "private until 2026-12-24T15:30:00Z",
   "up": "2026-12-22T13:29:13+00:00"
  }
 ]
