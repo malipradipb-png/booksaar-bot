@@ -8,7 +8,7 @@ core: In 1988 a lifeguard at the Blackfen pool counted thirty swimmers, got twen
 hook: Nobody has drowned at the Blackfen pool in five years. There is a reason for that, and she is standing on the bottom of the deep end.
 teaser: 12
 ## The night job
-uneasy hum | The pool camera shows our lifeguard standing on the bottom of the deep end. / She has been down there for five years. | pale lifeguard woman in a red jacket and long trousers standing at the bottom of an empty tiled pool, staring up, security camera view
+uneasy hum | The pool camera shows our lifeguard standing on the bottom of the deep end. / She has been down there for five years. | pale lifeguard woman in a red jacket and long trousers standing in an empty tiled pool, staring up
 quiet hum P | In June 1993 I took the night job at the Blackfen town pool. / Check the pumps, check the chlorine, lock the gate. Four dollars an hour. | woman in a grey sweatshirt unlocking the gate of an outdoor town pool at dusk
 quiet none | The day manager, Mr. Voss, showed me around. He never once walked near the deep end. / '{man}Twelve feet,' he said. '{man}You don't need to go down that side.' | nervous middle aged man in a polo shirt pointing across an empty outdoor pool, evening
 uneasy none | There was a card taped up in the pump room. Four lines, typed. / One. Nobody swims after dark. Two. If you hear the whistle, get out of the water. | close up of a yellowed typed card taped to a pump room wall, dim bulb
