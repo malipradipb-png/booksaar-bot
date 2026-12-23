@@ -6,7 +6,7 @@ W, H = 768, 432
 MODEL = "SimianLuo/LCM_Dreamshaper_v7"
 TOON_MODEL = "Lykon/dreamshaper-8"  # with the LCM speed-up: clean drawn pictures with Indian faces and places
 PHOTO_MODEL = "SG161222/Realistic_Vision_V5.1_noVAE"  # blackfen from 22 Dec 2026: looks like real photographs
-PHOTO_NEG = "nude, naked, topless, shirtless, bare chest, swimsuit, bikini, underwear, bare legs, cleavage, painting, illustration, drawing, cartoon, anime, 3d render, doll, text, watermark, extra fingers, extra limbs, deformed, blurry, lowres, nsfw, pretty, makeup, smiling, picture frame, border"
+PHOTO_NEG = "nude, naked, topless, shirtless, bare chest, swimsuit, bikini, underwear, bare legs, cleavage, painting, illustration, drawing, cartoon, anime, 3d render, doll, text, watermark, extra fingers, extra limbs, deformed, blurry, lowres, nsfw, pretty, makeup, picture frame, border"
 NEG = "photo, realistic, 3d render, text, watermark, signature, extra fingers, extra limbs, deformed, blurry, lowres, nsfw, two moons, border, picture frame, angry, woman with moustache, girl with beard"
 TOON = PHOTO = False  # set by use()
 _pipe = None
