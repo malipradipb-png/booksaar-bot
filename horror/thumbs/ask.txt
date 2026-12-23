@@ -1,5 +1,4 @@
 # Thumbnail pictures to try. One line per story: <story file without .txt> | picture. Push to main: the workflow
 # "Horror thumbnail pictures" draws 8 pictures for each line on the branch horror-thumbs-<channel>. Save the best one as horror/thumbs/<story>.jpg
-blackfen-08 | extreme close up of a pale old woman bus passenger staring straight at the camera, huge unnaturally wide grin with too many teeth, wide round eyes, dark bus window behind her, camera flash
-blackfen-09 | extreme close up of a filthy melting snowman face with deep black empty eye holes and a wide mouth full of human teeth, night, camera flash
-blackfen-09b | extreme close up of a pale gaunt woman in an orange safety vest leaning down over the camera, huge unnaturally wide grin with too many teeth, wide round eyes, foggy road, camera flash
+blackfen-09 | photo of an old dirty snowman standing right outside a dark window at night, looking in, black stone eyes, crooked wide twig mouth, lit by camera flash
+blackfen-09b | photo of a pale gaunt old woman in an orange safety vest, sunken cheeks, wide staring eyes, wide grin, face very close to the camera, foggy road behind her, flash

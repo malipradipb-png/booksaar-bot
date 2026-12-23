@@ -117,3 +117,10 @@ Every morning, only for blackfen, after `horror/check.txt` has run:
 - horror/data/preview/blackfen.jpg holds the pictures of the newest film; older ones: `git log -- horror/data/preview/blackfen.jpg`, `git show <commit>:horror/data/preview/blackfen.jpg`. Every morning open the sheet of EVERY film
   that is still waiting. Undressed or half dressed people, or a child in swimwear: hide the film at once (now.txt `hide`, "#hidden" in the data), correct the picture lines, make it again.
 - No swimming, bathing or sleeping people in picture lines; always name the clothes (coat, uniform, jacket and trousers). The narrator (P) is drawn in too, so do not use P in scenes that show the strange one.
+
+## What the click numbers say (Studio, 23 Dec 2026)
+- 22 Kids: 2,100 impressions, 1.7% clicks, 47% still there at 0:30, 23% watched on average; YouTube stopped showing it. Training Tape (thumbnail: one huge grinning face): 1,200 impressions, 2.7% and rising to 6%, still growing.
+- So every thumbnail = one huge face, eyes to the camera, a grin or stare that is wrong. `horror/uncanny.py` enlarges the eyes and pulls the mouth wider: use it on the chosen picture (look at the result). No pretty girls, no far away scenes.
+- 24 Dec morning run: blackfen-09 (public 25 Dec) still has a weak doll-like thumbnail. New pictures for 09 and 09b are asked for: choose, save as horror/thumbs/<story>.jpg, and for a film already on YouTube set its `look` to 3
+  in horror/data/blackfen.json, then push retry.txt with blackfen; the bot draws and sends the new thumbnail.
+- Openings: 53% leave in the first 30 seconds. The first line must be the impossible thing itself, the second line makes it worse, no weather, no job description before 0:30.
