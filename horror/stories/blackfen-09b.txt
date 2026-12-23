@@ -1,0 +1,61 @@
+title: Our Crossing Guard Was 6 Feet Tall in 1958. Now She Is 9
+title_en:
+narrator: female
+thumb: DON'T WAVE BACK
+look: woman, 38, brown ponytail, orange safety vest over a navy coat
+thumb_pic: extremely tall thin pale woman in an orange crossing guard vest holding a red stop sign, standing on a foggy road, staring at the camera
+core: A new crossing guard learns that the 9-foot guard on the far corner of Marsh Road has stood there since 1958, holding back something that walks out of the marsh every morning, and she grows taller every year because it pushes. When she waves, she is asking the near-side guard to take her place; the narrator crosses to save a boy, and the old guard walks home a normal woman while the narrator's sleeves are an inch too short.
+hook: The job paid four times what crossing guards get. The rules were simple: hold up your sign when she holds up hers, and if she ever waves at you, do not wave back.
+teaser: 25
+## The far corner
+uneasy wind | Our crossing guard is nine feet tall, and she has never once looked at the children. / She only looks down the road, at the marsh. | very tall thin woman in an orange vest holding a stop sign at a foggy country crossroad, morning
+quiet none P | In September 1991 I took the crossing guard job at Blackfen Elementary. / Marsh Road and School Street. Eight to eight thirty. Twenty-two dollars an hour. | woman in an orange safety vest standing at a school crosswalk on a grey morning
+quiet none | '{man}It's four times what the state pays,' said Mr. Brandt, the principal. / '{man}Because you'll be working with Mrs. Hale. She takes the far corner.' | tired middle aged principal in a tie standing in a school hallway, daylight
+uneasy none | He gave me a card. Typed, laminated, soft at the edges from other hands. / '{man}Read it every morning. The last girl didn't.' | close up of a worn laminated card with typed lines, held under a school light
+uneasy none P | One. Raise your sign only when she raises hers. Two. Never step off the curb while her sign is down. / Three. If she ever waves at you, do not cross, and do not wave back. | woman reading a laminated card at a crosswalk, worried frown
+quiet wind P | The first morning there was fog on the marsh. I saw the far corner, and I laughed out loud. / I thought somebody had put a scarecrow there in a vest. | woman at a crosswalk squinting across a foggy road, morning light
+dread wind | Then it lifted the stop sign. Slow, like it weighed a hundred pounds. / It was a woman. Her head was level with the top of the stop light. | very tall pale woman lifting a red stop sign beside a traffic light pole, fog
+uneasy none P | I raised my sign, like the card said. The children crossed between us, laughing, pushing. / Every one of them said 'thank you' to the empty road as they passed. | children with backpacks crossing a road in morning fog, woman with sign watching
+uneasy footsteps P | Not to me. Not to her. To the road. To the left, where it runs out into the marsh. / There was nothing there. No car. Only fog. | close up of a wet empty country road disappearing into fog and reeds
+uneasy none | Her sign faced the marsh. In three weeks I never saw the front of it. / Only the back. Grey metal, and a date scratched in it. 1958. | close up of the grey metal back of a stop sign with scratches, fog behind
+dread wind | At eight thirty the bell rang, and she lowered the sign. / Then she turned her head, all the way round, and looked at me. | very tall pale woman in an orange vest turning her head toward the camera, fog
+shock heartbeat | And she smiled, and she waved. | very tall pale woman smiling and waving one long arm across a foggy road
+## Rule three
+uneasy none P | I didn't wave back. I didn't move. I stood there with my sign until my legs shook. / When the fog went, she was still there. She was always there. | woman standing rigid with a stop sign at an empty crosswalk, frightened
+uneasy none P | I drove past at midnight that Friday, just to see. Headlights on the corner. / She was standing there, holding the sign up at the marsh. In the dark, alone. | car headlights shining on a very tall woman with a stop sign at a roadside
+quiet none | '{man}The last girl waved back,' Mr. Brandt said on Monday. '{man}Just being friendly. She quit the same week.' / '{man}She said Mrs. Hale walked to the middle of the road to meet her.' | middle aged principal sitting behind a desk, looking down at his hands
+uneasy none P | I went to the school library and pulled the old yearbooks. Every year had a picture of the crosswalk. / 1958. The far corner. A tall woman in a vest. Six feet, maybe. | woman turning the pages of an old school yearbook at a library table
+dread none P | 1965. Her head was above the sign. 1974. Above the bus shelter. 1983. Above the stop light. / A little taller every single year. | close up of old yearbook photos of a crosswalk, a tall woman in each
+uneasy none | And on the near corner, from 1959 on, there was always the same small woman. / Edna Rusk. She held my corner for thirty-two years. | close up of an old photo of a small smiling woman in a crossing guard vest
+quiet none P | Edna was at the Marsh View home now. She was eighty and her hands shook. / '{old_woman}You're the new one,' she said. '{old_woman}Did she wave?' | old woman with white hair sitting in a nursing home chair, sharp eyes
+uneasy none | '{old_woman}Don't you cross. Not ever. Not for her, not for a ball, not for a dog.' / '{old_woman}I stood on that corner thirty-two years so I'd never have to.' | close up of an old woman's face, eyes wet, nursing home window behind
+dread none | 'What is she?' I asked. '{old_woman}She's tired, honey. That's all she is.' / '{old_woman}She's been holding it back since 1958. You'd be tired too.' | old woman looking out of a nursing home window at a foggy marsh
+dread wind P | 'Holding what back?' I said. She didn't answer. She only looked out of the window. / Out at the marsh, where Marsh Road goes in and doesn't come out. | woman and the back of an old woman's chair facing a window, fog outside
+## What comes down the road
+uneasy wind P | In November the fog came every day. The children got quiet at the crossing. / Nobody laughed anymore. They said 'thank you' in whispers. | children walking quietly across a road in thick fog, woman with sign
+dread wind | On the ninth, her arm was shaking. The sign was lower than I'd ever seen it. / And in the gap above it, out on the road, I saw them. | very tall woman in an orange vest holding a stop sign low, her arm shaking, fog
+dread footsteps | Tall grey people, in rows, standing in the fog, as far as I could see. / They had no faces. Only the shapes of faces. All of them leaning toward the school. | rows of tall grey faceless figures standing on a foggy country road
+dread heartbeat P | She pushed the sign up again, with both hands. The fog closed. They were gone. / And for the first time I heard her voice. It came from up high, like from a roof. | woman at a crosswalk looking up in terror, fog, a tall shape above her
+shock whisper | '{female~}Not yet. Not yet.' | very tall pale woman looking down from high above, gripping a stop sign
+quiet none P | I went back to Edna that afternoon and I told her what I saw. / She didn't look surprised. She looked sorry for me. | woman sitting beside an old woman in a nursing home lounge, daylight
+uneasy none | '{old_woman}In 1958 there was a different one on the far side,' she said. '{old_woman}Old, bent, taller than a barn.' / '{old_woman}And Margaret Hale had your corner. Margaret was my friend.' | old woman holding a faded photograph in her shaking lap
+dread none | '{old_woman}One morning the old one waved. And Margaret waved back, and crossed to see what she wanted.' / '{old_woman}They stood in the middle of the road, and they traded.' | old photo of two crossing guards standing in the middle of a foggy road
+dread none | '{old_woman}The old one walked off toward town. Just a little old lady. Nobody ever saw her again.' / '{old_woman}And Margaret took the sign. She was five foot ten that morning.' | close up of a faded photo of a young woman in a vest holding a stop sign
+uneasy none P | So that was the job. One on each side. One who holds the road, and one who waits. / And when the one who holds it gets too tired, she waves. | woman standing alone on a crosswalk corner, looking across an empty road
+dread none | '{old_woman}It pushes, honey. Every morning. That's why she grows.' / '{old_woman}She's being stretched, a little every year, between it and those children.' | old woman's thin hands holding a small photograph, light from a window
+silence none P | 'Why didn't you ever cross?' I asked. Edna turned her face to the wall. / '{old_woman}Because I was scared. Thirty-two years, I let my friend stand there.' | old woman turning her face away in a nursing home bed, woman beside her
+uneasy wind P | December 12th. The worst fog I ever saw. I could barely see the far corner. / But I could see her. Nine feet of her. Bent like a willow. | very tall thin woman bent forward holding a stop sign in thick fog
+## Your turn
+dread wind | Her sign was down at her knees. Both her arms were shaking. / Out in the fog, something like a crowd breathing. | very tall woman in an orange vest with a stop sign held low, both arms trembling
+dread heartbeat P | And a boy, Danny Cole, eight years old, dropped his lunchbox, and it rolled into the road. / He let go of my hand and went after it. | close up of a red metal lunchbox lying on a wet road in fog
+dread footsteps P | I grabbed his coat and pulled him back. I held on to him so tight he cried. / And I looked across the road, and she was waving at me. | woman holding a crying boy on a curb, looking across the road in fear
+dread none | Not a friendly wave. Not the wave from the first day. / The way you wave when the boat is going down. | very tall pale woman waving one long arm desperately across a foggy road
+dread wind P | I gave Danny to the bus driver. I put down my sign. I read rule three one more time. / And I waved back. | woman in an orange vest raising her hand to wave at a foggy road
+dread heartbeat P | I walked out into the road. It was so cold my teeth hurt. The fog was full of breathing. / She came down to meet me, step by step, and she bent until her face was next to mine. | woman walking into the middle of a foggy road, a giant thin figure ahead
+dread whisper | Up close, she wasn't frightening. She was the most tired face I've ever seen. / '{female~}Thank you,' she said. '{female~}It's heavier than it looks.' | close up of a pale exhausted woman's face, kind eyes, fog behind her
+dread none P | She put the sign in my hands. It weighed a hundred pounds. / Then something on the other side of it pushed, and I pushed back. | woman in an orange vest holding up a stop sign with both hands, straining
+quiet none | When the fog lifted, there was a little old woman walking down School Street. / Five foot ten, in a 1958 coat. She didn't look back. She was crying and smiling at once. | small old woman in an old fashioned coat walking down a small town street
+quiet none P | Edna Rusk died that night, in her sleep. The nurse said she'd had a visitor. / A tall old lady who said she'd stood on a corner with her once. | empty nursing home bed by a window in morning light, flowers on a table
+uneasy none P | I'm on the far corner now. The new girl has my old corner. I gave her the card. / The children say 'thank you' to me every morning. I can hear them, way down below. | woman in an orange vest holding a stop sign at a crossing, seen from low
+dread wind P | I was five foot four on the first of September. My coat sleeves fit. / This morning they stop an inch above my wrists. | close up of a coat sleeve ending well above a woman's wrist, holding a sign
+silence wind | Don't wave back at me. | woman in an orange vest on a foggy road, slowly raising one hand

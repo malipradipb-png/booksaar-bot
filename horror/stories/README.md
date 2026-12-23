@@ -98,8 +98,8 @@ Every morning, only for blackfen, after `horror/check.txt` has run:
 - The "2011 Jupiter Incident" (began on TikTok 21 Nov 2026; explainers and copies 1-8 million) is already four weeks old, uses real streamers' voices and its creatures' name comes from a self-harm phrase: do NOT make one.
 - Next blackfen stories, in this order (files sort by name: 09a, 09b, 09c come before 10):
   09a Our Lifeguard Went Under in 1988. She Is Still on Duty (written)
-  09b Our Crossing Guard Is 9 Feet Tall. Never Cross When She Waves
-  09c This Boy Has Been 9 Years Old for 41 Years (one in every school photo; no child is hurt)
+  09b Our Crossing Guard Was 6 Feet Tall in 1958. Now She Is 9 (written 23 Dec)
+  09c This Boy Has Been 9 Years Old for 41 Years (written 23 Dec)
   then: Our Night Nurse Has No Shadow. She Has Never Lost a Patient / They Built the Bridge With One Man. He Is Still Holding It
 - 23 Dec morning run: choose the thumbnail for blackfen-09a (sheet blackfen-09a_sheet.jpg on branch horror-thumbs-blackfen) if horror/thumbs/blackfen-09a.jpg is missing, and write 09b and 09c with thumbnails before the film run at 22:11 IST.
 
@@ -109,3 +109,6 @@ Every morning, only for blackfen, after `horror/check.txt` has run:
 - Blackfen pictures now come from a photo-like model (pics.py PHOTO_MODEL). Write pictures like photographs: ONE clear subject, whole figure or face, plain place (hallway, pool, street, clinic), daylight or flash, not "dark" or "murky".
   The strange thing must be plainly visible. Women and men in ordinary work clothes, never swimsuits. The snowman film (25 Dec, old model) looked like a Christmas card: cosy pictures kill the fear.
 - When a film public for a day does clearly better than the rest, put stories of its kind first (file names sort: 09b, 09c ... come before 10).
+
+## SEO changes (compare after two days)
+- 23 Dec 2026: blackfen-06 was public 25 hours with 1 view (0 the day before). Title "He Stayed Awake 40 Days. On Day 31, His Shadow Fell Asleep" -> "3 Shadows Sleep in the Clinic Basement. Tonight There Are 4" (seo 0); new thumbnail asked in thumbs/ask.txt.
