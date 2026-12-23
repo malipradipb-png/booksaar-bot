@@ -1,12 +1,12 @@
 """AI pictures made on the GitHub machine itself (open model, no key, no cost)."""
-import os, time
+import os, re, time
 import cv2, numpy as np
 
 W, H = 768, 432
 MODEL = "SimianLuo/LCM_Dreamshaper_v7"
 TOON_MODEL = "Lykon/dreamshaper-8"  # with the LCM speed-up: clean drawn pictures with Indian faces and places
 PHOTO_MODEL = "SG161222/Realistic_Vision_V5.1_noVAE"  # blackfen from 22 Dec 2026: looks like real photographs
-PHOTO_NEG = "painting, illustration, drawing, cartoon, anime, 3d render, doll, text, watermark, extra fingers, extra limbs, deformed, blurry, lowres, nsfw, pretty, makeup, smiling, picture frame, border"
+PHOTO_NEG = "nude, naked, topless, shirtless, bare chest, swimsuit, bikini, underwear, bare legs, cleavage, painting, illustration, drawing, cartoon, anime, 3d render, doll, text, watermark, extra fingers, extra limbs, deformed, blurry, lowres, nsfw, pretty, makeup, smiling, picture frame, border"
 NEG = "photo, realistic, 3d render, text, watermark, signature, extra fingers, extra limbs, deformed, blurry, lowres, nsfw, two moons, border, picture frame, angry, woman with moustache, girl with beard"
 TOON = PHOTO = False  # set by use()
 _pipe = None
@@ -61,6 +61,9 @@ def prompt(c, p, s):
     who = cut(p["look"], 10) + ", " if s.get("person") else ""
     if c.get("toon") and s.get("person"):  # faces carry these films: come closer, and show the fear
         who = ("close shot, scared face, wide eyes, " if s["mood"] in ("dread", "shock") else "medium shot, ") + who
+    if c.get("photo"):  # 23 Dec: people near water came out half dressed
+        body = re.search(r"\b(woman|man|girl|boy|people|workers|nurse|child|children|lifeguard|guard)\b", s["pic"]) or s.get("person")
+        return f"{'fully clothed, buttoned up, ' if body else ''}{cut(s['pic'], 24)}, {who}{c['art']}"
     if s.get("long"):  # people are described in the picture itself
         return f"{cut(s['pic'], 40)}, {c['art']}"
     return f"{cut(s['pic'], 20)}, {who}{c['art']}"

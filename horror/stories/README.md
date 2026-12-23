@@ -112,3 +112,8 @@ Every morning, only for blackfen, after `horror/check.txt` has run:
 
 ## SEO changes (compare after two days)
 - 23 Dec 2026: blackfen-06 was public 25 hours with 1 view (0 the day before). Title "He Stayed Awake 40 Days. On Day 31, His Shadow Fell Asleep" -> "3 Shadows Sleep in the Clinic Basement. Tonight There Are 4" (seo 0); new thumbnail asked in thumbs/ask.txt.
+
+## Look at the pictures of every new film (rule from 23 Dec 2026)
+- horror/data/preview/blackfen.jpg holds the pictures of the newest film; older ones: `git log -- horror/data/preview/blackfen.jpg`, `git show <commit>:horror/data/preview/blackfen.jpg`. Every morning open the sheet of EVERY film
+  that is still waiting. Undressed or half dressed people, or a child in swimwear: hide the film at once (now.txt `hide`, "#hidden" in the data), correct the picture lines, make it again.
+- No swimming, bathing or sleeping people in picture lines; always name the clothes (coat, uniform, jacket and trousers). The narrator (P) is drawn in too, so do not use P in scenes that show the strange one.
