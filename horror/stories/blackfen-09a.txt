@@ -8,22 +8,22 @@ core: In 1988 a lifeguard at the Blackfen pool counted thirty swimmers, got twen
 hook: Nobody has drowned at the Blackfen pool in five years. There is a reason for that, and she is standing on the bottom of the deep end.
 teaser: 12
 ## The night job
-uneasy hum | The pool camera shows our lifeguard standing on the bottom of the deep end. / She has been down there for five years. | pale lifeguard woman in a red jacket and long trousers standing in an empty tiled pool, staring up
+uneasy hum | The pool camera shows our lifeguard standing on the bottom of the deep end. / She has been down there for five years. | pale woman in a red hooded raincoat zipped to the chin standing in an empty tiled pool, staring up
 quiet hum P | In June 1993 I took the night job at the Blackfen town pool. / Check the pumps, check the chlorine, lock the gate. Four dollars an hour. | woman in a grey sweatshirt unlocking the gate of an outdoor town pool at dusk
 quiet none | The day manager, Mr. Voss, showed me around. He never once walked near the deep end. / '{man}Twelve feet,' he said. '{man}You don't need to go down that side.' | nervous middle aged man in a polo shirt pointing across an empty outdoor pool, evening
 uneasy none | There was a card taped up in the pump room. Four lines, typed. / One. Nobody swims after dark. Two. If you hear the whistle, get out of the water. | close up of a yellowed typed card taped to a pump room wall, dim bulb
 uneasy none P | Three. If the count is wrong, do not correct it. / Four. Never drain the pool. | woman reading a card on a pump room wall, pipes and gauges around her
 uneasy none | '{man}The insurance people love us,' Mr. Voss said. '{man}Five summers, not one accident. Not one.' / He didn't say it like good news. | middle aged man standing by a pump room door, worried face, half in shadow
 quiet crickets P | The first nights were easy. I sat in the office with a radio and a black and white monitor. / One camera, pointed at the water. | woman sitting in a small office watching an old black and white monitor, night
-uneasy none P | On the fourth night I noticed the lifeguard chair was wet. / Just the seat. And a line of wet footprints, going from the chair to the edge of the deep end. | tall white lifeguard chair beside a dark pool at night, wet footprints on concrete
-uneasy footsteps P | They only went one way. | close up of wet bare footprints on concrete leading to the edge of a dark pool
+uneasy none | On the fourth night I noticed the lifeguard chair was wet. / Just the seat. And a line of wet footprints, going from the chair to the edge of the deep end. | tall empty white wooden lifeguard chair on concrete at night, wet seat, nobody there
+uneasy footsteps | They only went one way. | trail of wet shoe prints on dry concrete at night, nobody there
 dread hum P | I shone my flashlight down into twelve feet of green water. / Something red was standing on the bottom. | woman in a coat kneeling on concrete pointing a flashlight down into dark green water
 dread heartbeat | I told myself it was a jacket somebody lost. / Then it tilted its head back and looked at the light. | close up of a pale woman's face behind dark green water, wide open eyes, long dark hair floating
-shock static | She lifted one arm, and pointed at me. | pale lifeguard woman in a red jacket pointing straight at the camera, green tiled wall behind her
+shock static | She lifted one arm, and pointed at me. | pale woman in a red hooded raincoat zipped to the chin pointing straight at the camera, green tiled wall behind her
 ## Thirty swimmers
 dread footsteps P | I ran to the office and locked the door. On the monitor, the water was flat and empty. / Then, from under it, very faint, I heard a whistle. | woman pressed against a closed office door at night, terrified, monitor glow
 uneasy none | '{man}So you've met Diane,' Mr. Voss said in the morning. He sat down like his legs had quit. / '{man}Diane Marsh. Best guard we ever had.' | middle aged man in a shirt and tie sitting on a wooden bench in an office, hands on his knees, morning light
-uneasy thunder | August 6th, 1988. A storm came in fast. She blew the whistle and counted heads, like always. / Thirty in the water. She got twenty-nine out. | lifeguard woman in a red jacket and long trousers blowing a whistle, black storm clouds behind her
+uneasy thunder | August 6th, 1988. A storm came in fast. She blew the whistle and counted heads, like always. / Thirty in the water. She got twenty-nine out. | woman in a red hooded raincoat zipped to the chin shouting, black storm clouds behind her
 dread thunder | '{man}She said, I'm one short,' he told me. '{man}And she dived. Lightning hit the light pole.' / '{man}We waited for her to come up. We're still waiting.' | lightning striking a light pole beside an outdoor pool, dark storm sky
 uneasy none | They sent divers. They dragged the pool with nets. Twelve feet of clear water, and nobody in it. / Then they looked at night. | two divers in old gear standing beside an outdoor pool at dusk, floodlights
 uneasy none | Nobody could agree on what to do about her. So they typed up the card. / And here is the thing. Nobody ever drowned in that pool again. | empty swimming pool at night, still black water, a lifeguard chair above it
@@ -43,13 +43,13 @@ dread heartbeat P | I ran my finger down to the one without a tick. / I read it 
 quiet thunder | I was seventeen. I remember that day. I remember the sky going black. / I was supposed to be at work, and I saw my mother's car pull up out front. | red haired girl in a yellow raincoat looking at a parked 1980s car, dark sky
 uneasy thunder | So I climbed out at the deep end and went over the back fence, laughing. / I never told anyone. I never signed out. | chain link fence with a yellow raincoat caught on it, black storm clouds
 dread none P | I heard about the lifeguard a week later. I thought, how sad. / I never once asked who she had gone in for. | woman sitting on an office floor among old boxes, crying, flashlight beside her
-dread hum | She'd been down there for five years, looking in every corner, for a girl who had gone home. / And that first night, she hadn't been threatening me. She'd been counting me. | pale lifeguard woman in a red jacket with her hand on a tiled wall, searching, green light
+dread hum | She'd been down there for five years, looking in every corner, for a girl who had gone home. / And that first night, she hadn't been threatening me. She'd been counting me. | pale woman in a red hooded raincoat zipped to the chin, hand on a green tiled wall, searching
 silence none P | I took off my shoes. | close up of a pair of worn sneakers standing on wet concrete at the edge of black water, night
 ## The count
-dread heartbeat P | The water was so cold it hurt my teeth. I held on to the ladder and let myself down. / Four feet. Eight feet. My ears were screaming. | metal pool ladder going down into dark green water, bubbles, seen from above
-dread none | She was walking away from me, along the far wall, touching each tile. / Her whistle floated up on its cord, like a little balloon. | lifeguard woman in a red jacket and long trousers walking along a green tiled wall, seen from behind
+dread heartbeat | The water was so cold it hurt my teeth. I held on to the ladder and let myself down. / Four feet. Eight feet. My ears were screaming. | empty metal pool ladder going down into dark green water, nobody there
+dread none | She was walking away from me, along the far wall, touching each tile. / Her whistle floated up on its cord, like a little balloon. | pale woman in a red hooded raincoat zipped to the chin walking along a green tiled wall, seen from behind
 dread none P | I didn't know how to tell her. So I did what you do at a pool. / I put my hand up. | woman in a grey sweatshirt raising one hand high in front of a green tiled wall
-dread heartbeat | She turned around. She looked at me for a long, long time. / And she lifted her arm, and pointed. '{woman~}Thirty.' | pale lifeguard woman in a red jacket turning to the camera, eyes wide, pointing
+dread heartbeat | She turned around. She looked at me for a long, long time. / And she lifted her arm, and pointed. '{woman~}Thirty.' | pale woman in a red hooded raincoat zipped to the chin turning to the camera, eyes wide, pointing
 silence none | I have never seen anyone look so tired, or so glad. | close up of a pale gentle woman's face, soft green light, tears, eyes closing
 quiet none P | She put one arm around me, the way they teach you, and we went up. / I came out on the concrete, coughing. The water behind me was flat. | woman in a soaked grey sweatshirt and jeans sitting on wet concrete at sunrise, coughing
 quiet none P | Her whistle was in my hand. The chair was dry. / I sat there till the sun came up, and I told her she could go home. | close up of a silver whistle on a cord in an open palm, sunrise light
