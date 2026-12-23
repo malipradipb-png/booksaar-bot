@@ -269,5 +269,18 @@
   "state": "private until 2026-12-26T01:00:00Z",
   "up": "2026-12-23T08:07:53+00:00",
   "listed": true
+ },
+ {
+  "title": "Our Crossing Guard Was 6 Feet Tall in 1958. Now She Is 9",
+  "core": "A new crossing guard learns that the 9-foot guard on the far corner of Marsh Road has stood there since 1958, holding back something that walks out of the marsh every morning, and she grows taller every year because it pushes. When she waves, she is asking the near-side guard to take her place; the narrator crosses to save a boy, and the old guard walks home a normal woman while the narrator's sleeves are an inch too short.",
+  "id": "HUGmkNTASi4",
+  "at": "2026-12-26T20:00:00-05:00",
+  "file": "blackfen-09b.txt",
+  "auto": true,
+  "thumb": true,
+  "look": 4,
+  "seo": 4,
+  "state": "scheduled",
+  "up": "2026-12-23T16:59:34+00:00"
  }
 ]
