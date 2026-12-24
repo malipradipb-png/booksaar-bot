@@ -124,3 +124,4 @@ Every morning, only for blackfen, after `horror/check.txt` has run:
 - 24 Dec morning run: blackfen-09 (public 25 Dec) still has a weak doll-like thumbnail. New pictures for 09 and 09b are asked for: choose, save as horror/thumbs/<story>.jpg, and for a film already on YouTube set its `look` to 3
   in horror/data/blackfen.json, then push retry.txt with blackfen; the bot draws and sends the new thumbnail.
 - Openings: 53% leave in the first 30 seconds. The first line must be the impossible thing itself, the second line makes it worse, no weather, no job description before 0:30.
+- 24 Dec 2026 morning: new thumbnails chosen for 09 (snowman: hooded thing with green glowing eyes and jagged grin, sheet #7, cropped) and 09b (crossing guard: sheet #3, cropped, uncanny.py eyes .5 / mouth wide 1.0); `look` 3 set, retry pushed.
