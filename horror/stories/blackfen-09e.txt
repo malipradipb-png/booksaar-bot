@@ -1,0 +1,69 @@
+title: If You're in Your School Photo Twice... DON'T ASK WHICH ONE
+title_en:
+narrator: female
+thumb: DON'T ASK
+look: woman, 28, short black hair, blue denim jacket
+thumb_pic: extreme close up of two identical pale young women side by side in an old school photo, same face, one smiling far too wide, wide eyes, flash
+core: You find your old class photo and you are in it twice. The second you still visits your mother, keeps your friends and lives in your home town. You go back to throw the impostor out, and learn from your teacher that every class photo in that school has one child too many, and that the extra one never has a baby picture. The one without a baby picture is you.
+hook: You open your old yearbook and find your class photo. You're in the third row. You're also in the front row, and that one is smiling.
+## Third row, front row
+uneasy none | You're in your old class photo twice. / Third row, fourth from the left. And front row, on the end. | close up of an old class photo on a table, rows of children in sweaters, one lamp
+uneasy none | It's the same face. The same haircut. The same missing button on the same sweater. / But only one of you is smiling. | old faded photo of a girl in a buttoned green sweater with a stiff wide smile, flash
+quiet hum | You only opened the box because of the letter. Ten years since high school. A reunion in Blackfen. / You haven't been back since you left. | open cardboard box with old school things on a kitchen floor, an envelope beside it
+quiet none | You tell yourself it's a trick. Somebody ran behind the camera and stood there twice. / Kids used to do that. | old box camera on a tripod in an empty school gym, dusty light
+uneasy none | So you get out the next year. And the next. / Twice. Twice. In every photo, she's one row closer to you. | row of old class photos spread out on a wooden floor, lamp light
+uneasy none | In the last photo she's standing right beside you. / Her hand is on your shoulder. You don't remember any hand. | old photo of two identical teenage girls in dark sweaters side by side, one hand on a shoulder
+quiet none | You call your best friend from school. You haven't talked in years. / '{female}It's you!' Dana says. '{female}Twice in one week!' | young woman in a red coat laughing into a telephone, bright kitchen
+uneasy none | 'What do you mean, twice?' you ask. / '{female}We had coffee on Sunday,' she says. '{female}You had that green scarf on.' | close up of a young woman in a red coat holding a telephone, smile fading
+dread none | You live four hundred miles away. / You've never owned a green scarf. | dark city apartment window with rain, a coat on a chair
+dread heartbeat | So you call home. Your mother picks up on the first ring. / '{woman}Did you forget something, honey?' she says. '{woman}You only just left.' | older woman in an apron holding a telephone in a warm kitchen, two plates on the table
+dread none | You can't speak. In the background, a door opens. / And you hear your own voice say, '{female}Who is it, Mom?' | kitchen doorway seen from inside, a dark figure in a green scarf standing in it
+shock static | Your mother says, 'Wrong number.' | telephone receiver hanging by its cord against a kitchen wall
+dread none | You sit on the floor with the photo for a long time. / Then you turn it over. On the back somebody has written one line in pencil. | back of an old photo with faint blurred pencil writing, lamp light
+dread none | 'Twenty-four children. Twenty-five faces. Do not ask which one.' | fingers in a denim sleeve holding the back of an old photo, dim light
+## Four hundred miles
+quiet hum | You drive all night. You practice what you'll say. / You're going to walk in, and you're going to say, get out of my life. | old car on an empty highway at night, headlights in fog
+uneasy none | You stop for gas outside of Blackfen. The man at the counter smiles at you. / '{man}Same as always?' he says, and puts a pack of gum in front of you. | shopkeeper in a plaid shirt behind a gas station counter at night, friendly smile
+uneasy none | You hate that gum. You've always hated it. / You look at the register, and there's a photo of the softball team. She's in it, holding a trophy. | small gas station counter with a faded team photo taped to an old register
+dread none | She didn't just take your place after you left. / She did everything better than you would have. | close up of a golden trophy on a shelf, warped reflection of a face in it
+uneasy none | Your old street. Your old house. You park across the road and turn off the lights. / Your bedroom window is lit. | small old house at night with one lit upstairs window, seen from inside a dark car
+dread none | She's sitting on your bed, brushing her hair. / She does it exactly the way you do. Left side first, then a little pause. | woman in a green scarf brushing short black hair in a lit window at night, seen from outside
+dread heartbeat | Then she stops. She puts the brush down. / She walks to the window, and she looks straight at your car. | woman in a green scarf standing still at a lit window, looking out, face in shadow
+dread none | She doesn't look surprised. She looks sorry for you. / And she turns off the light. | dark upstairs window of an old house, a pale face just visible behind the glass
+uneasy none | You don't sleep. In the morning you go to the school. / There's one person who was there for every photo. | old brick school building in grey morning light, empty steps
+quiet none | Mr. Haskell took the class pictures for thirty-six years. He's in the darkroom, like he never left. / He looks at you, and then he looks behind you. | very old man in a brown vest in a red lit photo darkroom, hanging prints
+dread none | '{old_man}Which one are you?' he says. / Then he puts his hand over his mouth. '{old_man}No. No, don't tell me. I'm not supposed to ask.' | close up of an old man in a brown vest with his hand over his mouth, red light
+dread none | You put the photo on his table. 'Who is she?' you say. / He sits down. He looks very tired. | old class photo lying on a darkroom table in red light, old man's vest behind it
+## Twenty-five faces
+uneasy none | '{old_man}I count them before I press the button,' he says. '{old_man}Every time. Twenty-four.' / '{old_man}And when I develop the picture, there's twenty-five.' | old camera in a school gym facing rows of empty chairs, grey light
+uneasy none | He opens a drawer. Thirty-six years of class photos. / He's drawn a little circle on every one. | open wooden drawer full of old class photos, small red circles on them
+dread none | '{old_man}It's never the same child,' he says. '{old_man}It just wants to be in the picture.' / '{old_man}It picks somebody nobody looks at much. And it learns them.' | rows of children in an old class photo, one blurred pale face in the last row
+dread none | 'So she copied me,' you say. 'And when I left, she stayed.' / He doesn't answer that. He looks at his hands. | close up of an old man's folded hands on a table, red light
+dread none | '{old_man}They're not bad,' he says. '{old_man}They get jobs. They get married. They love people.' / '{old_man}Most of them never find out.' | faded wedding photo pinned to a wall beside a class photo, red light
+uneasy none | It takes you a second. / 'Never find out what?' you say. | young woman in a denim jacket standing in a red lit darkroom, uneasy face
+silence none | He says, '{old_man}Please don't make me look at your picture again.' | old man in a brown vest turning his face away, red light
+dread footsteps | You take the drawer. You run to your car with it. / You spread all the photos out on the seat, and you look for the way to tell. | old photos spread over a car seat, grey daylight
+dread none | And there it is. It's so simple. In thirty-six years of class photos, the circled one has no shadow. / Everybody else has one. Even the flowers. | old class photo close up, long shadows of children on a gym floor, one gap between them
+dread heartbeat | You pick up your own. Third row, fourth from the left. Front row, on the end. / One of you has a shadow. | magnifying glass lying on an old class photo, car seat, low light
+dread none | You don't look. You put it face down. / Because you already know what she'll do. She'll lie. | old photo lying face down on a car dashboard, evening light
+dread none | So you do the thing you came to do. / You walk up to your mother's front door, and you knock. | front porch of an old house at dusk, yellow porch light, closed door
+dread knock | She opens it. The green scarf. Your face. / '{female}I hoped you'd stay away,' she whispers. '{female}I hoped it so much. For you.' | woman with short black hair and a green scarf in an open doorway, sad frightened eyes
+dread none | 'Tell Mom,' you say. 'Tell her what you are.' / She starts to cry. And she takes your hand. | two women with the same short black hair facing each other in a doorway, seen from the side
+## The album
+dread none | She pulls you into the kitchen. Your mother's asleep in her chair. / There's a photo album on the table. It's already open. | older woman in an apron asleep in an armchair, old photo album on a table, one lamp
+uneasy none | A baby in a yellow blanket. First steps. A birthday cake with two candles. / 'That's me,' you say. | old photo album page with a baby in a yellow blanket, warm lamp light
+uneasy none | '{female}What did the cake taste like?' she asks. / You open your mouth. | close up of a woman in a green scarf looking up, lamp light on her face
+dread none | You remember the photo of the cake. You remember it very well. / You don't remember the cake. | old photo of a small birthday cake with two candles, faded colors
+dread none | '{female}What color was the wall in our first bedroom?' / You can only think of the pictures. In the pictures, it's grey. | old black and white photo of an empty child's bedroom, lamp light
+dread heartbeat | '{female}You came in second grade,' she says. '{female}Nobody looked at me either. You were the only one who did.' / '{female}You were my best friend.' | two small girls in buttoned coats holding hands on a school playground, seen from behind, fog
+dread none | 'I left,' you say. 'I'm the one who left. I have a job. I have a life.' / '{female}I know,' she says. '{female}I'm so proud of you.' | woman in a denim jacket crying at a kitchen table, lamp light
+dread none | Why did you never come back in ten years? Why does nobody in your new town have a photo of you? / Why did your mother say wrong number? | dark kitchen window with a single blurred reflection, night
+silence none | She turns on the big lamp. She stands up beside you. / There's one shadow on the wall. | kitchen wall with one long shadow of a standing woman, bright lamp
+quiet none | You wait to feel something terrible. It doesn't come. / Your hand is warm. Your heart is going. You're here. | close up of a hand in a denim sleeve lying on a wooden table, lamp light
+quiet none | Your mother wakes up. She looks at one of you. Then she looks at the other. / She looks for a very long time. | older woman in an apron sitting up in an armchair, eyes wide and wet, warm light
+uneasy none | And she gets up, and she takes out a third plate. / '{woman}I always counted two,' she says. '{woman}Everybody told me I was tired.' | three plates on a wooden kitchen table, steam from a pot, warm lamp
+quiet none | You go to the reunion together. Nobody asks. / Mr. Haskell takes the picture. He counts first. Twenty-four, and you. Twenty-five. | group of grown people in coats lined up in an old school gym, balloons, camera on a tripod
+uneasy none | In the spring he sends you the print. You put it on the wall. / You're both smiling. It's a good picture. | framed group photo on a hallway wall, soft daylight
+dread none | Then you count the faces. / Twenty-six. | close up of a group photo, blurred grey face between two smiling people in the last row
+dread none | Somebody new is standing in the last row. She has your mother's eyes. / And your mother hasn't called since Sunday. | old photo close up of an older woman in an apron with a stiff wide smile, no light in her eyes
+silence none | If you're in your school photo twice, don't ask which one is real. / You wouldn't be asking if it was you. | two identical women with short black hair in an old photo, one with a stiff wide smile

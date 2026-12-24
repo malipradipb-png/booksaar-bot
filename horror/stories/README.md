@@ -136,6 +136,6 @@ Straight copies of a Final Sight film got 1 to 930 views: take the manner, never
 - Title: "If [person or thing you trust] [does one wrong thing]... [COMMAND IN CAPITALS]", up to 62 letters. Thumbnail: 1-2 words of command (CLOSE IT, HIDE NOW) and ONE huge wrong face.
 - 52-58 scenes (12-14 minutes). First line = the wrong thing itself. A rule early, the rule works, then it breaks, then the reason. The last line gives the title a new meaning.
 - Every film needs its own idea, own place and own turn (YouTube refuses money to channels that look made from one template). No child is hurt.
-- Files 09d, 09e, 09f, 09g, 09h (29 Dec to 2 Jan) are in this style; 09d is written, write one or two a day with thumbnail. Ideas not used yet: the school photo that has you in it twice; the dog that will not come
+- Files 09d, 09e, 09f, 09g, 09h (29 Dec to 2 Jan) are in this style; 09d (neighbor) and 09e (school photo) are written; write one a day with thumbnail. Ideas not used yet: the dog that will not come
   in when your father does; the shop that closes with you inside every Tuesday. The older files 10-15 wait until the comparison on 3 Jan (views, clicks, 30-second retention against the films of 24-28 Dec).
 - One film a day is made (DAILY = 1). No Shorts: Pradip said no again on 24 Dec 2026.
