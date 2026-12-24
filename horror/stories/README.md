@@ -114,7 +114,7 @@ Every morning, only for blackfen, after `horror/check.txt` has run:
 ## SEO changes (compare after two days)
 - 23 Dec 2026: blackfen-06 was public 25 hours with 1 view (0 the day before). Title "He Stayed Awake 40 Days. On Day 31, His Shadow Fell Asleep" -> "3 Shadows Sleep in the Clinic Basement. Tonight There Are 4" (seo 0); new thumbnail asked in thumbs/ask.txt.
 
-- 24 Dec 2026: blackfen-07 public 25 hours with 0 views. Title "The 1971 Team Photo Shows 3 Bowlers. Tonight the Score Screen Shows 4" (too long, cut off in search) -> "The 1971 Team Had 3 Bowlers. Tonight Lane 7 Has 4" (seo 0); new thumbnail pictures asked (old one: a pretty girl's face, weak). When horror/thumbs/blackfen-07.jpg is chosen, set its `look` to 3 and push retry.txt.
+- 24 Dec 2026: blackfen-07 public 25 hours with 0 views. Title "The 1971 Team Photo Shows 3 Bowlers. Tonight the Score Screen Shows 4" (too long, cut off in search) -> "The 1971 Team Had 3 Bowlers. Tonight Lane 7 Has 4" (seo 0); new thumbnail pictures asked (old one: a pretty girl's face, weak). Thumbnail chosen the same morning (sheet #2, old man in green bowling shirt, uncanny.py), look 3, retry pushed.
 
 ## Look at the pictures of every new film (rule from 23 Dec 2026)
 - horror/data/preview/blackfen.jpg holds the pictures of the newest film; older ones: `git log -- horror/data/preview/blackfen.jpg`, `git show <commit>:horror/data/preview/blackfen.jpg`. Every morning open the sheet of EVERY film

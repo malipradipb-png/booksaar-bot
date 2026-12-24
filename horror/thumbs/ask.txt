@@ -1,5 +1,2 @@
 # Thumbnail pictures to try. One line per story: <story file without .txt> | picture. Push to main: the workflow
 # "Horror thumbnail pictures" draws 8 pictures for each line on the branch horror-thumbs-<channel>. Save the best one as horror/thumbs/<story>.jpg
-blackfen-14 | photo of a very old night nurse in a white cap and white uniform, deeply wrinkled pale face very close to the camera, wide unblinking eyes, thin closed smile, dark hospital ward behind, flash
-blackfen-15 | photo of a pale woman in a grey coat pressing her face to a dark kitchen window at night, very close to the glass, wide staring eyes, wide closed-lip smile, flash
-blackfen-07 | photo of a pale old man in a faded 1971 bowling shirt standing very close to the camera in a dark bowling alley, wide staring eyes, wide wet grin, flash
