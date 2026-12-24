@@ -100,7 +100,8 @@ Every morning, only for blackfen, after `horror/check.txt` has run:
   09a Our Lifeguard Went Under in 1988. She Is Still on Duty (written)
   09b Our Crossing Guard Was 6 Feet Tall in 1958. Now She Is 9 (written 23 Dec)
   09c This Boy Has Been 9 Years Old for 41 Years (written 23 Dec)
-  then: Our Night Nurse Has No Shadow. She Has Never Lost a Patient / They Built the Bridge With One Man. He Is Still Holding It
+  then: 10-13 (written earlier), 14 The Ward Has 8 Beds. Our Night Nurse Checks 9 (written 24 Dec), 15 I Babysat 2 Kids. The Rules Were Written for 3 (written 24 Dec)
+  later idea: They Built the Bridge With One Man. He Is Still Holding It (needs a count title; "someone still holding it back" is used by 09b and 09c, find another twist)
 - 23 Dec morning run: choose the thumbnail for blackfen-09a (sheet blackfen-09a_sheet.jpg on branch horror-thumbs-blackfen) if horror/thumbs/blackfen-09a.jpg is missing, and write 09b and 09c with thumbnails before the film run at 22:11 IST.
 
 ## 3 films a day, 1 public a day (Pradip, 22 Dec 2026) and the new pictures
@@ -112,6 +113,8 @@ Every morning, only for blackfen, after `horror/check.txt` has run:
 
 ## SEO changes (compare after two days)
 - 23 Dec 2026: blackfen-06 was public 25 hours with 1 view (0 the day before). Title "He Stayed Awake 40 Days. On Day 31, His Shadow Fell Asleep" -> "3 Shadows Sleep in the Clinic Basement. Tonight There Are 4" (seo 0); new thumbnail asked in thumbs/ask.txt.
+
+- 24 Dec 2026: blackfen-07 public 25 hours with 0 views. Title "The 1971 Team Photo Shows 3 Bowlers. Tonight the Score Screen Shows 4" (too long, cut off in search) -> "The 1971 Team Had 3 Bowlers. Tonight Lane 7 Has 4" (seo 0); new thumbnail pictures asked (old one: a pretty girl's face, weak). When horror/thumbs/blackfen-07.jpg is chosen, set its `look` to 3 and push retry.txt.
 
 ## Look at the pictures of every new film (rule from 23 Dec 2026)
 - horror/data/preview/blackfen.jpg holds the pictures of the newest film; older ones: `git log -- horror/data/preview/blackfen.jpg`, `git show <commit>:horror/data/preview/blackfen.jpg`. Every morning open the sheet of EVERY film
