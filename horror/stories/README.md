@@ -128,3 +128,14 @@ Every morning, only for blackfen, after `horror/check.txt` has run:
   in horror/data/blackfen.json, then push retry.txt with blackfen; the bot draws and sends the new thumbnail.
 - Openings: 53% leave in the first 30 seconds. The first line must be the impossible thing itself, the second line makes it worse, no weather, no job description before 0:30.
 - 24 Dec 2026 morning: new thumbnails chosen for 09 (snowman: hooded thing with green glowing eyes and jagged grin, sheet #7, cropped) and 09b (crossing guard: sheet #3, cropped, uncanny.py eyes .5 / mouth wide 1.0); `look` 3 set, retry pushed.
+
+## NEW STYLE for blackfen from 29 Dec 2026 (Pradip said yes on 24 Dec 2026). This goes before all older style rules.
+Looked up on YouTube on 24 Dec: Final Sight (60k subscribers, every long film of the last weeks 81k to 1.1M views, 11-15 minutes, one every 1-3 days), INSTITUTE 19 (33k subscribers, 8-10 minutes, one every 2-3 days).
+Straight copies of a Final Sight film got 1 to 930 views: take the manner, never a title, premise or picture of theirs.
+- The story is told to the viewer: "you", present tense, in a place everybody knows (home, bedroom window, school, pet, neighbor, parents, bus, shop). No depots, canneries or old town records.
+- Title: "If [person or thing you trust] [does one wrong thing]... [COMMAND IN CAPITALS]", up to 62 letters. Thumbnail: 1-2 words of command (CLOSE IT, HIDE NOW) and ONE huge wrong face.
+- 52-58 scenes (12-14 minutes). First line = the wrong thing itself. A rule early, the rule works, then it breaks, then the reason. The last line gives the title a new meaning.
+- Every film needs its own idea, own place and own turn (YouTube refuses money to channels that look made from one template). No child is hurt.
+- Files 09d, 09e, 09f, 09g, 09h (29 Dec to 2 Jan) are in this style; 09d is written, write one or two a day with thumbnail. Ideas not used yet: the school photo that has you in it twice; the dog that will not come
+  in when your father does; the shop that closes with you inside every Tuesday. The older files 10-15 wait until the comparison on 3 Jan (views, clicks, 30-second retention against the films of 24-28 Dec).
+- One film a day is made (DAILY = 1). No Shorts: Pradip said no again on 24 Dec 2026.

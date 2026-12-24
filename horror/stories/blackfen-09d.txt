@@ -1,0 +1,70 @@
+title: If Your Neighbor Waves at You at 3 AM... CLOSE THE CURTAIN
+title_en:
+narrator: female
+thumb: CLOSE IT
+look: young woman, 24, brown hair, grey sweater
+thumb_pic: extreme close up of a pale old woman's face behind a dark window at night, huge fixed smile, wide eyes, one hand raised flat against the glass, camera flash
+core: You move into a cheap rental and the old neighbor waves at your bedroom window every night at 3 AM. You think she is mad, then dangerous, but she is not waving at you: something stands behind you in your room at night, and it only keeps still while somebody waves at it. When she is taken to hospital you have to wave alone, and in the end you move into her house and wave for the next family.
+hook: Your new neighbor stands at her window every night at 3 AM and waves at you. She never blinks, she never stops, and she is not smiling because she is happy.
+## The first wave
+uneasy none | Your neighbor is standing at her window. It is 3 AM, and she is waving at you. / She has been waving for forty minutes. | pale old woman in a buttoned cardigan standing behind a lit window at night, one hand raised, smiling
+uneasy hum | You moved in on Monday. It was the only house in Blackfen you could afford. / Now you know why. | small old wooden rental house beside another old house, grey evening, moving boxes on the porch
+quiet none | On the first night you wake up for no reason. The clock says 3:00. / There's a light on in the house next door. | close up of an old digital alarm clock glowing in a dark bedroom
+uneasy none | Her window looks straight into yours. Twenty feet of grass, two panes of glass. / And she's standing there with her hand up, like she knew you'd wake. | view through a dark bedroom window toward a lit window in the next house, old woman standing in it
+quiet none | You do what anybody would do. You wave back. / Her smile gets bigger. But her eyes don't change at all. | close up of an old woman's face behind glass, wide smile, frightened staring eyes
+uneasy none | In the morning you see her at the mailbox. You say, 'Couldn't sleep either?' / She grabs your wrist so hard it leaves a mark. | old woman in a long wool coat gripping someone's sleeve beside a mailbox, morning fog
+dread none | '{old_woman}Don't you wave,' she says. '{old_woman}You leave that to me.' / '{old_woman}You close that curtain, and you go to sleep.' | close up of an angry frightened old woman in a wool coat, grey morning
+quiet hum | You call the landlord. He laughs a little too fast. / '{man}That's Mrs. Adler,' he says. '{man}She's harmless. She did it to the last people too.' | man in a brown suit holding a telephone in a small office, nervous smile
+uneasy none | 'What happened to the last people?' you ask. / '{man}Nothing happened to them,' he says. '{man}They closed the curtain.' | close up of a nervous man in a brown suit listening to a telephone
+uneasy none | There's just one problem. You look at your bedroom window. / There's no curtain. Only the marks on the wall where one was torn down. | bare bedroom window with torn screw holes above it, grey daylight, empty room
+uneasy none | The second night. 3:00. Your eyes open by themselves. / She's already there. The hand goes left, right, left, right. | old woman in a window at night, her raised hand blurred from waving
+dread heartbeat | You lie still and count. She doesn't get tired. She doesn't blink. / At 4:00 exactly she puts her hand down, and you hear her start to cry. | old woman sitting on a chair beside a window with her face in her hands, lamp light
+uneasy none | You tell yourself she's old. She's lonely. It's sad, that's all. / But there's one thing you can't stop thinking about. | dark bedroom with an unmade bed and a bare window, moonlight on the floor
+dread none | She wasn't looking at your bed. / She was looking at the wall next to it. | empty wall corner beside a bed in a dark bedroom, window light falling across it
+## What the neighbors know
+quiet none | You ask around. In a small town, somebody always wants to talk. / The man at the hardware store sells you a curtain rod. When you say your address, he won't take the money. | shopkeeper in a work apron pushing coins back across a wooden counter, old hardware store
+uneasy none | '{old_man}Put it up tonight,' he says. '{old_man}Thick as you can get.' / '{old_man}And if it's ever open at three, don't you turn around.' | old shopkeeper in a work apron leaning close over a counter, serious eyes
+uneasy hum | You hang the curtain. Dark green, heavy as a rug. / You feel stupid. You feel a lot better. | heavy dark green curtain covering a bedroom window, lamp light
+quiet none | That night you sleep until 3:07. / What wakes you is not the light. It's a sound, behind you, in your room. | dark bedroom, heavy curtain closed, a thin line of light at the edge
+dread knock | Tap. Tap. Tap. Like a fingernail on glass. / But the window is in front of you. | close up of an old mirror on a bedroom wall in the dark, faint light on it
+dread heartbeat | You don't turn around. You remember what the man said. / You count to sixty, over and over, until the birds start. | bird's eye view of someone curled under a thick blanket in a dark bedroom
+uneasy none | In the morning there are marks on the wall beside your bed. / Five little scratches, at the height of your head. | close up of five thin scratches in old bedroom wallpaper, morning light
+uneasy none | You go straight across the grass and knock on her door. / She opens before you knock twice. She looks a hundred years old. | old woman in a buttoned cardigan opening a front door a crack, dark hallway behind
+uneasy none | '{old_woman}You closed it,' she says. '{old_woman}Good girl.' / '{old_woman}But you were awake. It knows when you're awake.' | close up of an old woman's tired eyes in a door crack
+dread none | Her whole living room is notebooks. Forty years of them. / Every page is the same. A date, and then: one hour. One hour. One hour. | living room full of stacked old notebooks, lamp light, dust
+dread none | '{old_woman}It came with the house,' she says. '{old_woman}It doesn't want to hurt anyone.' / '{old_woman}It only wants somebody to look at it.' | old woman in a cardigan sitting in an armchair among stacks of notebooks
+dread none | '{old_woman}While I wave, it watches me,' she says. '{old_woman}When it watches me, it stands still.' / You ask her where it stands. | close up of an old woman's hand resting on a stack of notebooks, lamp light
+shock static | She points at the place right behind you. | old woman in a cardigan pointing straight at the camera, dark room, horrified face
+dread none | '{old_woman}Not here,' she says. '{old_woman}In your room. Every night. Right behind your bed.' / You've been sleeping with your back to it. | dark bedroom corner behind an empty bed, tall shadow on the wallpaper
+## The hour
+uneasy none | You could leave. You think about it all day. / But you gave the landlord everything you had, and it's January, and there's nowhere to go. | person in a long coat sitting on porch steps, seen from behind, snow on the ground
+uneasy none | So you make a deal with her. She waves. You keep the curtain closed. / For eleven nights it works, and you almost forget. | two old wooden houses side by side in snow at night, one window lit
+quiet none | You start bringing her soup. She tells you about her husband, and about the band he played in. / She laughs once. You didn't know she could. | old woman in a cardigan laughing over a bowl of soup at a kitchen table, warm light
+uneasy none | '{old_woman}My hand hurts,' she says one evening, very quietly. / '{old_woman}I'm eighty-one. I've been so scared that nobody would come.' | close up of an old woman's bent fingers holding a teacup, kitchen lamp
+dread none | On the twelfth night there are red lights on your ceiling. / An ambulance. They're carrying her out in the snow. | ambulance with red lights in front of an old house at night, snow falling
+dread none | She pulls the mask off her face and screams at you across the yard. / '{old_woman}Three o'clock! Somebody has to! Three o'clock!' | old woman wrapped in blankets on a stretcher shouting, red light on snow
+dread heartbeat | It's 2:41. / You stand in your bedroom and look at the green curtain. | heavy green curtain in a dark bedroom, seen from across the room
+dread none | You could keep it closed. It worked before. / But it worked because she was waving on the other side. | dark empty window in the house next door at night, snow on the sill
+dread footsteps | 2:58. The floor creaks beside your bed. / It creaks again. Closer to you. It has never moved before. | old wooden floorboards beside a bed in the dark, a long shadow lying over them
+dread none | You run. Out the door, across the snow, into her house. / Up the stairs, into her room, to her window. | footprints in deep snow running from one old house to another, night
+dread none | And for the first time, you see your own bedroom the way she's seen it for forty years. | view from a dark room across snow into a lit bedroom window with a green curtain
+dread none | You forgot to open the curtain. / 2:59. And very slowly, from the inside, somebody opens it for you. | heavy green curtain in a lit window being pulled aside, long thin grey fingers on its edge
+shock static | It is so much taller than the window. | very tall thin grey figure in a long dark coat stooping behind a lit bedroom window, night
+dread heartbeat | It has to bend down to look out. Its face is almost right. / Everything is there, but a little too far apart. | pale stretched face with eyes too far apart behind a window, blank stare
+dread none | You put your hand up. You can't feel your arm. / Left. Right. Left. Right. | hand in a grey sweater sleeve raised against a dark window, frost on the glass
+dread none | It tilts its head, like a dog that hears its name. / And it stands still. | tall thin grey figure in a long dark coat standing still behind a lit window, head tilted
+## Your window
+dread none | One hour is so much longer than you think. / At 3:20 your shoulder burns. At 3:40 you're crying. You don't put it down. | reflection of a crying young woman in a grey sweater in a frosted window, night
+silence none | At 3:52, it lifts its hand. | long thin grey hand raised behind a lit window, night
+dread none | It waves back. Slow, and careful, the way a child copies you. / And you understand what she never wrote down. | tall grey figure behind a window with one long hand raised, curious pale face
+uneasy none | It isn't hungry. It isn't angry. It's been alone in that room for a very long time. / It taps on the wall at night because it wants someone to turn around. | tall grey figure in a long coat sitting on the edge of an empty bed, seen through a window
+quiet none | At 4:00 it closes the curtain by itself. / You sit on her chair and sleep for ten hours. | empty wooden chair beside a window with frost flowers, pale sunrise
+quiet none | Mrs. Adler never comes home. But she calls you from the hospital, every evening. / '{old_woman}Did you?' she asks. 'I did,' you say. And you hear her breathe out. | old woman in a buttoned cardigan in a hospital chair holding a telephone, peaceful smile
+quiet none | In March she leaves you the house. Hers, not yours. There's a note on the chair. / Two words. Thank you. | folded paper note on a wooden chair beside a window, soft light
+uneasy none | You move across the grass. You carry one box. / You leave the green curtain where it is. | person in a long coat carrying a cardboard box across a lawn between two old houses, seen from behind
+uneasy none | You wave for one hour, every night. It waves back now. / Some nights it even smiles. You wish it wouldn't. | pale stretched face with a careful wrong smile behind a dark window
+uneasy hum | Then, in June, there's a moving truck next door. / A young couple. The landlord is showing them the bedroom. He sees you, and he looks at his shoes. | moving truck in front of a small old wooden house, young couple in jackets on the porch, summer evening
+dread none | That night at 3:00 the light goes on in their window. / The woman stands there half asleep. Behind her, it's already bending down. | young woman in a thick robe standing in a lit window at night, tall shadow behind her
+dread none | She sees you. She thinks you're waving at her. / She smiles, and she lifts her hand. | young woman in a thick robe smiling in a lit window, one hand raised
+dread none | And it stops looking at you. / For the first time in forty years, it looks at somebody closer. | tall grey figure in a lit window looking down at a young woman in a thick robe
+silence none | If your neighbor waves at you at 3 AM, close the curtain. / She isn't waving at you. | pale tired woman in a grey sweater behind a dark window, hand raised, eyes full of fear

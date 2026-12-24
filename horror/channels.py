@@ -5,7 +5,7 @@ PRIVATE_ONLY = False
 # How many finished films should be waiting on YouTube. Owner, 22 Dec 2026: make 3 a day, only 1 a day goes public, the rest wait as private with their own date.
 WAITING = 8
 # At most this many new films in 20 hours.
-DAILY = 3
+DAILY = 1  # 24 Dec 2026, owner agreed: one good film a day instead of three
 # Owner, 22 Dec 2026: from now on only Blackfen Tapes gets new films. The other channels are paused, nothing is deleted. Add a key here to restart one.
 ACTIVE = ["blackfen"]
 # No film goes public before this moment.
