@@ -136,6 +136,9 @@ Straight copies of a Final Sight film got 1 to 930 views: take the manner, never
 - Title: "If [person or thing you trust] [does one wrong thing]... [COMMAND IN CAPITALS]", up to 62 letters. Thumbnail: 1-2 words of command (CLOSE IT, HIDE NOW) and ONE huge wrong face.
 - 52-58 scenes (12-14 minutes). First line = the wrong thing itself. A rule early, the rule works, then it breaks, then the reason. The last line gives the title a new meaning.
 - Every film needs its own idea, own place and own turn (YouTube refuses money to channels that look made from one template). No child is hurt.
-- Files 09d, 09e, 09f, 09g, 09h (29 Dec to 2 Jan) are in this style; 09d (neighbor) and 09e (school photo) are written; write one a day with thumbnail. Ideas not used yet: the dog that will not come
-  in when your father does; the shop that closes with you inside every Tuesday. The older files 10-15 wait until the comparison on 3 Jan (views, clicks, 30-second retention against the films of 24-28 Dec).
+- Files 09d, 09e, 09f, 09g, 09h (29 Dec to 2 Jan) are in this style; 09d (neighbor), 09e (school photo) and 09f (dog / father from later, written 25 Dec) are written; write one a day with thumbnail.
+  Ideas not used yet: the shop that closes with you inside every Tuesday. Doubles and impostors (15, 09e) and "someone takes the place / keeps watch" (09b, 09c, 09d, 14) are used up: find other turns. The older files 10-15 wait until the comparison on 3 Jan (views, clicks, 30-second retention against the films of 24-28 Dec).
 - One film a day is made (DAILY = 1). No Shorts: Pradip said no again on 24 Dec 2026.
+
+- 25 Dec 2026 morning: no new view on any blackfen film in 24 hours (240 in all, the same as 24 Dec); snowman film public, 4 films waiting (26-29 Dec). Thumbnail for 09e chosen (sheet #6, uncanny.py eyes .55 / mouth 1.0, face moved right); 09f written, thumbnail pictures asked.
+  Night Bus (08, public 25 hours, 1 view) left alone: its title already counts and its thumbnail was changed on 23 Dec.
