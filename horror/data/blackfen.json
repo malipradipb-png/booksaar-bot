@@ -239,6 +239,20 @@
   }
  },
  {
+  "title": "If Your Neighbor Waves at You at 3 AM... CLOSE THE CURTAIN",
+  "core": "You move into a cheap rental and the old neighbor waves at your bedroom window every night at 3 AM. You think she is mad, then dangerous, but she is not waving at you: something stands behind you in your room at night, and it only keeps still while somebody waves at it. When she is taken to hospital you have to wave alone, and in the end you move into her house and wave for the next family.",
+  "id": "SAlYXJIT2WU",
+  "at": "2026-12-25T20:00:00-05:00",
+  "file": "blackfen-09d.txt",
+  "auto": true,
+  "thumb": true,
+  "look": 4,
+  "seo": 0,
+  "state": "private until 2026-12-29T01:00:00Z",
+  "up": "2026-12-24T22:48:07+00:00",
+  "listed": true
+ },
+ {
   "title": "Our Lifeguard Went Under in 1988. She Is Still on Duty",
   "core": "In 1988 a lifeguard at the Blackfen pool counted thirty swimmers, got twenty-nine out before a storm, and dived for the last one. She never came up, and she still stands on the bottom, counting. The night attendant learns that she herself was the thirtieth: she had climbed the fence without telling anyone. She goes in to be counted, the lifeguard is relieved and leaves, and the drained pool shows what she had really been standing on: the drain, and a count of thirty-one.",
   "id": "F4kazEzwEsI",
@@ -269,20 +283,6 @@
   "listed": true
  },
  {
-  "title": "Our Lifeguard Went Under in 1988. She Is Still on Duty",
-  "core": "In 1988 a lifeguard at the Blackfen pool counted thirty swimmers, got twenty-nine out before a storm, and dived for the last one. She never came up, and she still stands on the bottom, counting. The night attendant learns that she herself was the thirtieth: she had climbed the fence without telling anyone. She goes in to be counted, the lifeguard is relieved and leaves, and the drained pool shows what she had really been standing on: the drain, and a count of thirty-one.",
-  "id": "Cv330oeSwuQ",
-  "at": "2026-12-25T20:00:00-05:00",
-  "file": "blackfen-09a.txt",
-  "auto": true,
-  "thumb": true,
-  "look": 4,
-  "seo": 4,
-  "state": "private until 2026-12-26T01:00:00Z",
-  "up": "2026-12-23T08:07:53+00:00",
-  "listed": true
- },
- {
   "title": "Our Crossing Guard Was 6 Feet Tall in 1958. Now She Is 9",
   "core": "A new crossing guard learns that the 9-foot guard on the far corner of Marsh Road has stood there since 1958, holding back something that walks out of the marsh every morning, and she grows taller every year because it pushes. When she waves, she is asking the near-side guard to take her place; the narrator crosses to save a boy, and the old guard walks home a normal woman while the narrator's sleeves are an inch too short.",
   "id": "HUGmkNTASi4",
@@ -291,7 +291,7 @@
   "auto": true,
   "thumb": true,
   "look": 4,
-  "seo": 4,
+  "seo": 0,
   "state": "private until 2026-12-27T01:00:00Z",
   "up": "2026-12-23T16:59:34+00:00",
   "listed": true
@@ -305,23 +305,23 @@
   "auto": true,
   "thumb": true,
   "look": 4,
-  "seo": 4,
+  "seo": 0,
   "state": "private until 2026-12-28T01:00:00Z",
   "up": "2026-12-23T18:59:42+00:00",
   "listed": true
  },
  {
-  "title": "If Your Neighbor Waves at You at 3 AM... CLOSE THE CURTAIN",
-  "core": "You move into a cheap rental and the old neighbor waves at your bedroom window every night at 3 AM. You think she is mad, then dangerous, but she is not waving at you: something stands behind you in your room at night, and it only keeps still while somebody waves at it. When she is taken to hospital you have to wave alone, and in the end you move into her house and wave for the next family.",
-  "id": "SAlYXJIT2WU",
+  "title": "Our Lifeguard Went Under in 1988. She Is Still on Duty",
+  "core": "In 1988 a lifeguard at the Blackfen pool counted thirty swimmers, got twenty-nine out before a storm, and dived for the last one. She never came up, and she still stands on the bottom, counting. The night attendant learns that she herself was the thirtieth: she had climbed the fence without telling anyone. She goes in to be counted, the lifeguard is relieved and leaves, and the drained pool shows what she had really been standing on: the drain, and a count of thirty-one.",
+  "id": "Cv330oeSwuQ",
   "at": "2026-12-28T20:00:00-05:00",
-  "file": "blackfen-09d.txt",
+  "file": "blackfen-09a.txt",
   "auto": true,
   "thumb": true,
   "look": 4,
-  "seo": 4,
-  "state": "private until 2026-12-29T01:00:00Z",
-  "up": "2026-12-24T22:48:07+00:00",
+  "seo": 0,
+  "state": "private until 2026-12-26T01:00:00Z",
+  "up": "2026-12-23T08:07:53+00:00",
   "listed": true
  }
 ]
