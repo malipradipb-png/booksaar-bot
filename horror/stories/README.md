@@ -140,5 +140,5 @@ Straight copies of a Final Sight film got 1 to 930 views: take the manner, never
   Ideas not used yet: the shop that closes with you inside every Tuesday. Doubles and impostors (15, 09e) and "someone takes the place / keeps watch" (09b, 09c, 09d, 14) are used up: find other turns. The older files 10-15 wait until the comparison on 3 Jan (views, clicks, 30-second retention against the films of 24-28 Dec).
 - One film a day is made (DAILY = 1). No Shorts: Pradip said no again on 24 Dec 2026.
 
-- 25 Dec 2026 morning: no new view on any blackfen film in 24 hours (240 in all, the same as 24 Dec); snowman film public, 4 films waiting (26-29 Dec). Thumbnail for 09e chosen (sheet #6, uncanny.py eyes .55 / mouth 1.0, face moved right); 09f written, thumbnail pictures asked.
+- 25 Dec 2026 morning: no new view on any blackfen film in 24 hours (240 in all, the same as 24 Dec); snowman film public, 4 films waiting (26-29 Dec). Thumbnail for 09e chosen (sheet #6, uncanny.py eyes .55 / mouth 1.0, face moved right); 09f written, thumbnail chosen (sheet #7, old man with pale staring eyes, uncanny.py eyes .5, face moved right).
   Night Bus (08, public 25 hours, 1 view) left alone: its title already counts and its thumbnail was changed on 23 Dec.
