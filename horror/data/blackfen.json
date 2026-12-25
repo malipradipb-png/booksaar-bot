@@ -323,5 +323,18 @@
   "state": "private until 2026-12-29T01:00:00Z",
   "up": "2026-12-23T08:07:53+00:00",
   "listed": true
+ },
+ {
+  "title": "If You're in Your School Photo Twice... DON'T ASK WHICH ONE",
+  "core": "You find your old class photo and you are in it twice. The second you still visits your mother, keeps your friends and lives in your home town. You go back to throw the impostor out, and learn from your teacher that every class photo in that school has one child too many, and that the extra one never has a baby picture. The one without a baby picture is you.",
+  "id": "DSkHyXqK_f4",
+  "at": "2026-12-29T20:00:00-05:00",
+  "file": "blackfen-09e.txt",
+  "auto": true,
+  "thumb": true,
+  "look": 4,
+  "seo": 4,
+  "state": "scheduled",
+  "up": "2026-12-25T23:48:18+00:00"
  }
 ]
