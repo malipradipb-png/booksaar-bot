@@ -343,5 +343,18 @@
   "state": "private until 2026-12-30T01:00:00Z",
   "up": "2026-12-25T23:48:18+00:00",
   "listed": true
+ },
+ {
+  "title": "If Your Dog Won't Come In When Dad Gets Home... LOCK THE DOOR",
+  "core": "Every evening this week your old dog refuses to come inside when Dad gets home, and every evening the man who comes home is your father from further in the future, older each night, while the Dad who leaves in the morning is normal. He has come back to the week you vanish: on Friday you walk into the marsh fog to bring in the dog. The turn is that the dog only stays outside because he comes home; on Friday he does not come in, the dog stays by the fire, and your real father comes home for the first time all week.",
+  "id": "Uptbk9VIPIU",
+  "at": "2026-12-30T20:00:00-05:00",
+  "file": "blackfen-09f.txt",
+  "auto": true,
+  "thumb": true,
+  "look": 4,
+  "seo": 4,
+  "state": "scheduled",
+  "up": "2026-12-26T22:46:23+00:00"
  }
 ]
