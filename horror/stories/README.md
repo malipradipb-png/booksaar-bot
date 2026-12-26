@@ -114,7 +114,7 @@ Every morning, only for blackfen, after `horror/check.txt` has run:
 ## SEO changes (compare after two days)
 - 23 Dec 2026: blackfen-06 was public 25 hours with 1 view (0 the day before). Title "He Stayed Awake 40 Days. On Day 31, His Shadow Fell Asleep" -> "3 Shadows Sleep in the Clinic Basement. Tonight There Are 4" (seo 0); new thumbnail asked in thumbs/ask.txt.
 
-- 26 Dec 2026: blackfen-09 (snowman) public 25 hours with 1 view (0 the day before). Title "Every Snowman in Town Turned to Face One House" -> "140 Snowmen Faced One Old Man's House. He Built Number 141" (seo 0); thumbnail kept (changed 24 Dec). Same morning 09g written (store, 4th register; thumbnail asked).
+- 26 Dec 2026: blackfen-09 (snowman) public 25 hours with 1 view (0 the day before). Title "Every Snowman in Town Turned to Face One House" -> "140 Snowmen Faced One Old Man's House. He Built Number 141" (seo 0); thumbnail kept (changed 24 Dec). Same morning 09g written (store, 4th register) and its thumbnail chosen (sheet #6, man in green parka with staring eyes, uncanny.py, face moved right).
 
 - 24 Dec 2026: blackfen-07 public 25 hours with 0 views. Title "The 1971 Team Photo Shows 3 Bowlers. Tonight the Score Screen Shows 4" (too long, cut off in search) -> "The 1971 Team Had 3 Bowlers. Tonight Lane 7 Has 4" (seo 0); new thumbnail pictures asked (old one: a pretty girl's face, weak). Thumbnail chosen the same morning (sheet #2, old man in green bowling shirt, uncanny.py), look 3, retry pushed.
 
