@@ -363,5 +363,18 @@
   "state": "private until 2026-12-31T01:00:00Z",
   "up": "2026-12-26T22:46:23+00:00",
   "listed": true
+ },
+ {
+  "title": "If Your Store Opens a 4th Register After 9... DON'T LINE UP",
+  "core": "Every Tuesday night after closing, a small grocery store opens a fourth register, and townspeople walk up to it asleep to return the one thing that hurts most; the store takes the person they lost out of their memory with it. You snatch your father's jean jacket off the belt and learn that the third plate he sets is for your sister: you returned her yourself in 2021, which is why you always shop there on Tuesdays. You cancel the return with your own receipt, and get her back with all the grief, but the receipt had a second line you still cannot find.",
+  "id": "JlE4Y7RFgKk",
+  "at": "2026-12-31T20:00:00-05:00",
+  "file": "blackfen-09g.txt",
+  "auto": true,
+  "thumb": true,
+  "look": 4,
+  "seo": 4,
+  "state": "scheduled",
+  "up": "2026-12-27T22:31:14+00:00"
  }
 ]
