@@ -116,6 +116,8 @@ Every morning, only for blackfen, after `horror/check.txt` has run:
 
 - 26 Dec 2026: blackfen-09 (snowman) public 25 hours with 1 view (0 the day before). Title "Every Snowman in Town Turned to Face One House" -> "140 Snowmen Faced One Old Man's House. He Built Number 141" (seo 0); thumbnail kept (changed 24 Dec). Same morning 09g written (store, 4th register) and its thumbnail chosen (sheet #6, man in green parka with staring eyes, uncanny.py, face moved right).
 
+- 27 Dec 2026: blackfen-09d (neighbor) public 26 hours with 0 views (0 the day before). Title "If Your Neighbor Waves at You at 3 AM... CLOSE THE CURTAIN" -> "I Live Alone. Every Night at 3 AM, She Waves at 2 of Us" (seo 0); thumbnail kept (already one huge wrong face). Same morning 09h written (brother speaks as grandpa at nine under the 1961 ice). Note: the whole channel got 0 new views from 26 to 27 Dec (248 both days); retitles of 06, 07 and 09 brought no views so far.
+
 - 24 Dec 2026: blackfen-07 public 25 hours with 0 views. Title "The 1971 Team Photo Shows 3 Bowlers. Tonight the Score Screen Shows 4" (too long, cut off in search) -> "The 1971 Team Had 3 Bowlers. Tonight Lane 7 Has 4" (seo 0); new thumbnail pictures asked (old one: a pretty girl's face, weak). Thumbnail chosen the same morning (sheet #2, old man in green bowling shirt, uncanny.py), look 3, retry pushed.
 
 ## Look at the pictures of every new film (rule from 23 Dec 2026)
