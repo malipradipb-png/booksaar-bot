@@ -1,3 +1,3 @@
 # Thumbnail pictures to try. One line per story: <story file without .txt> | picture. Push to main: the workflow
 # "Horror thumbnail pictures" draws 8 pictures for each line on the branch horror-thumbs-<channel>. Save the best one as horror/thumbs/<story>.jpg
-blackfen-09h | extreme close up of a pale old man's face in a dark kitchen doorway, eyes wide and wet, mouth open calling out, frost on his eyebrows and white stubble, grey cardigan collar, camera flash
+blackfen-09i | extreme close up of a pale woman's face in thick grey smoke in a dark upstairs hallway, eyes wide and staring at the camera, soot on her cheeks, white nightgown collar, camera flash

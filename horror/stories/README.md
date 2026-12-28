@@ -118,6 +118,8 @@ Every morning, only for blackfen, after `horror/check.txt` has run:
 
 - 27 Dec 2026: blackfen-09d (neighbor) public 26 hours with 0 views (0 the day before). Title "If Your Neighbor Waves at You at 3 AM... CLOSE THE CURTAIN" -> "I Live Alone. Every Night at 3 AM, She Waves at 2 of Us" (seo 0); thumbnail kept (already one huge wrong face). Same morning 09h written (brother speaks as grandpa at nine under the 1961 ice). Note: the whole channel got 0 new views from 26 to 27 Dec (248 both days); retitles of 06, 07 and 09 brought no views so far.
 
+- 28 Dec 2026: 2 new views in 24 hours (250 by film). 09b (crossing guard) public 25 hours with 0 views, left alone: its title already counts, its thumbnail was changed on 24 Dec, and the retitles of 06, 07, 09, 09d brought nothing. Same morning 09i written (smoke alarm in the wall; landlord's lie "I'm awake"; the mother searching every bed), thumbnail pictures asked.
+
 - 24 Dec 2026: blackfen-07 public 25 hours with 0 views. Title "The 1971 Team Photo Shows 3 Bowlers. Tonight the Score Screen Shows 4" (too long, cut off in search) -> "The 1971 Team Had 3 Bowlers. Tonight Lane 7 Has 4" (seo 0); new thumbnail pictures asked (old one: a pretty girl's face, weak). Thumbnail chosen the same morning (sheet #2, old man in green bowling shirt, uncanny.py), look 3, retry pushed.
 
 ## Look at the pictures of every new film (rule from 23 Dec 2026)
