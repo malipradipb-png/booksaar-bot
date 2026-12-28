@@ -152,3 +152,10 @@ Straight copies of a Final Sight film got 1 to 930 views: take the manner, never
 ## Book Saar Hindi is on again (Pradip, 28 Dec 2026: two videos a day)
 The workflow "Daily book video" (.github/workflows/video.yml) was switched on again on 28 Dec at Pradip's word: two long book summaries a day, no Shorts. The older line "Book Saar is off, do not switch it on" no longer holds; leave it on.
 Every morning also look at its last two runs (GitHub API, workflow video.yml): if one failed, read the ::error:: annotation and say in the report which book video is missing and why. One line in the report: which books went up yesterday.
+
+## Book Saar: premium look (Pradip, 28 Dec 2026: "video ko premium banao", "thumbnail click bait hona")
+bot/premium.py makes the film and the thumbnail (VIDEO_STYLE: premium in video.yml; "arc" = old look). Length and voice stay as they were.
+Every morning: download preview.jpg and thumb_A.png of the newest two releases and look at them (people dressed, Indian faces, no broken hands or
+bodies, the hook true and spelled right) before the film goes public; if something is wrong, say it in the report and repair the cause.
+Uploads need the "booksaar" permission in horror/data/connect.json: Google cancelled the old one (found 28 Dec, "invalid_grant"). Until Pradip has
+run "Horror connect channel" for Book Saar, films are made but cannot go up; "::error::NOT ON YOUTUBE" in the run shows it. Remind him in the report.

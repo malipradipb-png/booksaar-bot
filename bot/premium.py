@@ -15,7 +15,7 @@ W, H, FPS = 1920, 1080, 24
 GOLD = "#F6C453"
 PIC_SEC, FADE, INTRO, CARD = 18.0, 0.7, 6.5, 3.8
 SAFE = "fully clothed, buttoned shirt or kurta"  # the word "modest" put a headscarf on everybody
-ART = "cinematic film still, photorealistic, warm golden light and deep teal shadows, shallow depth of field, 35mm, highly detailed"
+ART = "cinematic film still, photorealistic, warm golden light, rich natural colours, shallow depth of field, 35mm, highly detailed"
 NEG = ("nude, naked, topless, shirtless, bare chest, swimsuit, underwear, cleavage, painting, illustration, cartoon, anime, "
        "3d render, doll, text, letters, watermark, logo, extra fingers, extra limbs, deformed hands, deformed, blurry, lowres, nsfw, "
        "picture frame, border, collage, duplicate person")
@@ -127,6 +127,8 @@ Return {{"scenes": [{{"pic": "...", "key": "..."}}]}} with exactly {len(part)} i
 
 def picture_prompt(s):
     people = re.search(r"\b(man|woman|men|women|boy|girl|person|people|father|mother|student|worker|farmer|couple|friend|child|children|he|she|teacher|owner)\b", s, re.I)
+    if people and "indian" not in s.lower():
+        s = "Indian " + s
     return (f"{SAFE}, " if people else "") + cut(s, 26) + ", " + ART
 
 
@@ -523,7 +525,7 @@ def thumb(p, art, person, out, work):
 html,body{{margin:0;width:1280px;height:720px;overflow:hidden;background:#07080d}}
 .g{{position:absolute;inset:0;background:radial-gradient(60% 90% at 78% 45%,rgba(255,120,20,.55),rgba(120,20,10,.35) 45%,transparent 75%),linear-gradient(100deg,#05060a 30%,#1c0a08)}}
 .p{{position:absolute;right:-10px;top:0;width:648px;height:720px;background:url('file://{os.path.abspath(person) if person else ""}') 50% 20%/cover;
- -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);filter:contrast(1.08) saturate(1.15) brightness(1.25)}}
+ -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);filter:contrast(1.08) saturate(1.15) brightness(1.1)}}
 .d{{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,6,10,.9) 30%,rgba(5,6,10,.35) 58%,transparent 72%),linear-gradient(0deg,rgba(0,0,0,.6),transparent 30%)}}
 {BOOK_GOLD}
 .bk{{--w:196px;--h:294px;--d:34px;--ry:26deg;left:60px;top:404px}}
