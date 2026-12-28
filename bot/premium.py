@@ -13,8 +13,8 @@ from render import CAP_FONT, FONTS, ts
 
 W, H, FPS = 1920, 1080, 24
 GOLD = "#F6C453"
-PIC_SEC, FADE, INTRO, CARD = 22.0, 0.7, 6.5, 3.8
-SAFE = "fully clothed in modest everyday clothes"
+PIC_SEC, FADE, INTRO, CARD = 18.0, 0.7, 6.5, 3.8
+SAFE = "fully clothed, buttoned shirt or kurta"  # the word "modest" put a headscarf on everybody
 ART = "cinematic film still, photorealistic, warm golden light and deep teal shadows, shallow depth of field, 35mm, highly detailed"
 NEG = ("nude, naked, topless, shirtless, bare chest, swimsuit, underwear, cleavage, painting, illustration, cartoon, anime, "
        "3d render, doll, text, letters, watermark, logo, extra fingers, extra limbs, deformed hands, deformed, blurry, lowres, nsfw, "
@@ -106,9 +106,10 @@ def scene_plan(p, words, total, chaps):
 Below are {len(part)} pieces of the narration (Hindi). For EACH give:
 "pic": one English sentence, 12-20 words, describing ONE realistic movie shot that shows what is being said. Set it in modern India.
  Prefer ONE person in a clear place with a clear feeling, or a strong symbol without people (an empty road at dawn, a candle, a locked door).
- Say age, clothes, place and light. Vary people, places and distance; never the same kind of shot twice in a row.
+ If the piece tells about a man, show a man; a woman, a woman; and show what happens to them. Say age, clothes, place and light. Vary people, places and distance; never the same kind of shot twice in a row.
  Avoid: crowds, close-ups of hands, screens or paper with writing, books, famous people, religion, violence, bedrooms, water scenes.
-"key": for about every third piece the most striking idea in it as 2-5 plain Hindi words (Devanagari), else "".
+"key": for about every third piece a striking phrase of 3-6 words copied WORD FOR WORD from that piece, complete and
+ meaningful on its own like a slogan, else "".
 Return {{"scenes": [{{"pic": "...", "key": "..."}}]}} with exactly {len(part)} items in order.
 
 """ + "\n".join(f"{n}. {x['text'][:420]}" for n, x in enumerate(part, 1)), as_json=True, max_tokens=4500, temperature=0.7)
@@ -118,7 +119,9 @@ Return {{"scenes": [{{"pic": "...", "key": "..."}}]}} with exactly {len(part)} i
         for n, x in enumerate(part):
             g = got[n] if n < len(got) and isinstance(got[n], dict) else {}
             x["pic"] = str(g.get("pic") or "a thoughtful Indian man in a blue shirt stands on a city rooftop at sunrise, seen from behind")
-            x["key"] = re.sub(r"[^\u0900-\u097F ?!-]", "", str(g.get("key") or "")).strip()[:40]
+            key = re.sub(r"[^\u0900-\u097F ]", "", str(g.get("key") or "")).strip()
+            said = re.sub(r"[^\u0900-\u097F ]", "", x["text"])
+            x["key"] = key if 2 <= len(key.split()) <= 7 and key in said and len(key) <= 42 else ""
     return out
 
 
@@ -362,7 +365,7 @@ def grade(path):
     return cv2.LUT(im, (lut[None] * 255).clip(0, 255).astype(np.uint8))
 
 
-def cam(im, u, k):
+def cam_at(im, u, k):
     """Slow camera: six different moves; every second one is a closer shot of the same picture."""
     h, w = im.shape[:2]
     fit = min(w / W, h / H)
@@ -372,6 +375,10 @@ def cam(im, u, k):
     room_x, room_y = (w - W * z) / 2, (h - H * z) / 2
     dx = (u - .5) * [0, 1.1, 0, -1.1][k % 4]
     cx, cy = w / 2 + room_x * dx * .8, h / 2 - (room_y * .35 if close else 0)
+    return z, cx, cy
+
+
+def cam(im, z, cx, cy):
     M = np.float32([[z, 0, cx - z * W / 2], [0, z, cy - z * H / 2]])
     return cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LINEAR | cv2.WARP_INVERSE_MAP, borderMode=cv2.BORDER_REFLECT)
 
@@ -391,6 +398,7 @@ def film(p, audio, words, work, out, total, sc, chaps, art, span=None):
     left = 1 - .55 * np.clip(1 - xx / (W * .75), 0, 1)
     left = cv2.merge([(left * 255).astype(np.uint8)] * 3)
     dust, cache = dust_loop(), {}
+    grain = [np.repeat(np.random.default_rng(n).integers(0, 7, (H, W, 1), np.uint8), 3, 2) for n in range(5)]
     cards = [(c[0], i) for i, c in enumerate(chaps) if i]
 
     def pic(i):
@@ -398,17 +406,23 @@ def film(p, audio, words, work, out, total, sc, chaps, art, span=None):
             for k in [k for k in cache if k < i - 1]:
                 del cache[k]
             g = grade(sc[i]["file"])
-            b = cv2.resize(cv2.GaussianBlur(cv2.resize(g, (W // 8, H // 8), interpolation=cv2.INTER_AREA), (0, 0), 7), (W, H), interpolation=cv2.INTER_CUBIC)
-            cache[i] = g, cv2.convertScaleAbs(b, alpha=.42)
+            b = cv2.resize(cv2.GaussianBlur(cv2.resize(g, (W // 8, H // 8), interpolation=cv2.INTER_AREA).astype(np.float32), (0, 0), 7), (W, H), interpolation=cv2.INTER_CUBIC)
+            b = b * .42 + np.random.default_rng(1).uniform(0, 1, (H, W, 1)).astype(np.float32)   # dither: no blocky dark areas
+            cache[i] = g, b.clip(0, 255).astype(np.uint8)
         return cache[i]
 
     def frame(t):
         j = next((k for k in range(frame.j, len(sh)) if sh[k][1] > t), len(sh) - 1)
         frame.j = j
         a, b, i, k = sh[j]
-        base = lambda q, tt: cam(pic(q[2])[0], (tt - q[0] + FADE) / (q[1] - q[0] + FADE), q[3])
-        fr = base(sh[j], t)
-        if j and t - a < FADE:
+        at = lambda q, tt: cam_at(pic(q[2])[0], (tt - q[0] + FADE) / (q[1] - q[0] + FADE), q[3])
+        base = lambda q, tt: cam(pic(q[2])[0], *at(q, tt))
+        if j and sh[j - 1][2] == i and t - a < 1.4:   # same picture: glide to the closer shot
+            e = ease((t - a) / 1.4)
+            fr = cam(pic(i)[0], *[x * (1 - e) + y * e for x, y in zip(at(sh[j - 1], t), at(sh[j], t))])
+        else:
+            fr = base(sh[j], t)
+        if j and sh[j - 1][2] != i and t - a < FADE:
             fr = cv2.addWeighted(base(sh[j - 1], t), 1 - ease((t - a) / FADE), fr, ease((t - a) / FADE), 0)
         fr = cv2.multiply(fr, vig, scale=1 / 255)
         c = next(((s, n) for s, n in cards if s <= t < s + CARD), None)
@@ -416,7 +430,8 @@ def film(p, audio, words, work, out, total, sc, chaps, art, span=None):
         if dark > 0:
             fr = cv2.addWeighted(fr, 1 - dark, pic(i)[1], dark, 0)
         g = cv2.resize(dust[int(t * FPS) % len(dust)], (W, H), interpolation=cv2.INTER_LINEAR)
-        fr = cv2.add(fr, cv2.merge([cv2.convertScaleAbs(g, alpha=.35), cv2.convertScaleAbs(g, alpha=.72), g]))
+        fr = cv2.add(fr, cv2.merge([cv2.convertScaleAbs(g, alpha=.22), cv2.convertScaleAbs(g, alpha=.45), cv2.convertScaleAbs(g, alpha=.65)]))
+        fr = cv2.add(fr, grain[int(t * FPS) % 5])
         if t < INTRO:
             o = ease((INTRO - t) / .8)
             e = ease(t / 1.1)
@@ -470,22 +485,30 @@ def video(p, audio, words, work, out, total):
 
 
 # ---------------------------------------------------------------- thumbnail
-def face(p, work):
-    who = cut(p.get("thumb_face") or "Indian man, 35, shocked wide eyes, hand on head", 16)
+FEEL = {  # the feeling has to come first and be said twice, or the model draws a passport photo
+    "shock": "shocked amazed {w} gasping, mouth wide open, eyebrows raised high, huge wide open eyes, exaggerated surprised expression",
+    "fear": "terrified {w}, screaming in fear, mouth open, huge wide eyes, sweating, exaggerated scared expression",
+    "anger": "furious angry {w} shouting, mouth open, clenched teeth, frowning, exaggerated angry expression",
+    "sad": "crying heartbroken {w}, tears on the cheeks, sad eyebrows, exaggerated sad expression",
+    "secret": "{w} with a finger on the lips, sly knowing smile, one eyebrow raised, exaggerated secretive expression"}
+
+
+def face(p, work, tries=4):
+    who = cut(p.get("thumb_who") or "Indian man, 32", 7)
+    feel = FEEL.get(str(p.get("thumb_feel")), FEEL["shock"]).format(w=who)
     try:
         cas = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
     except Exception:
         cas = None
     best, seed = None, sum(map(ord, p["book"])) * 7 % 90000
-    for k in range(4):
-        f = draw(f"head and shoulders portrait of one {who}, looking straight at the camera, collared shirt, plain dark background, "
-                 "strong orange rim light, dramatic studio light, sharp eyes, photorealistic, highly detailed", seed + k, os.path.join(work, f"face{k}.jpg"), 576, 640, 7)
+    for k in range(tries):
+        f = draw(f"{feel}, close-up photo, collared shirt, looking at camera, bright face, orange and teal studio light, dark red background, sharp eyes",
+                 seed + k, os.path.join(work, f"face{k}.jpg"), 576, 640, 8)
         if not f:
             continue
-        im = cv2.imread(f)
-        g = cv2.resize(cv2.cvtColor(im, cv2.COLOR_BGR2GRAY), (576, 640))
+        g = cv2.resize(cv2.cvtColor(cv2.imread(f), cv2.COLOR_BGR2GRAY), (576, 640))
         b = cas.detectMultiScale(g, 1.08, 6, minSize=(130, 130)) if cas and not cas.empty() else []
-        score = (1000 if len(b) == 1 else 0) + (b[0][2] if len(b) else 0) - (abs(b[0][0] + b[0][2] / 2 - 288) if len(b) else 0)
+        score = (1000 if len(b) == 1 else 0) + (min(b[0][2], 330) - abs(b[0][0] + b[0][2] / 2 - 288) if len(b) else 0)
         if best is None or score > best[0]:
             best = score, f
     return best and best[1]
@@ -500,7 +523,7 @@ def thumb(p, art, person, out, work):
 html,body{{margin:0;width:1280px;height:720px;overflow:hidden;background:#07080d}}
 .g{{position:absolute;inset:0;background:radial-gradient(60% 90% at 78% 45%,rgba(255,120,20,.55),rgba(120,20,10,.35) 45%,transparent 75%),linear-gradient(100deg,#05060a 30%,#1c0a08)}}
 .p{{position:absolute;right:-10px;top:0;width:648px;height:720px;background:url('file://{os.path.abspath(person) if person else ""}') 50% 20%/cover;
- -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);filter:contrast(1.12) saturate(1.2) brightness(1.08)}}
+ -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);filter:contrast(1.08) saturate(1.15) brightness(1.25)}}
 .d{{position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,6,10,.9) 30%,rgba(5,6,10,.35) 58%,transparent 72%),linear-gradient(0deg,rgba(0,0,0,.6),transparent 30%)}}
 {BOOK_GOLD}
 .bk{{--w:196px;--h:294px;--d:34px;--ry:26deg;left:60px;top:404px}}

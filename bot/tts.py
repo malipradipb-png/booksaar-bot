@@ -1,5 +1,5 @@
 """Hindi male voice (Microsoft Madhur) with word timings, tuned to sound calmer and more natural."""
-import asyncio, os, re, subprocess
+import asyncio, os, re, subprocess, time
 
 VOICE = os.environ.get("VOICE", "hi-IN-MadhurNeural")
 RATE = os.environ.get("VOICE_RATE", "+2%")     # +12% sounded rushed and robotic
@@ -38,7 +38,7 @@ async def _say(text, path):
 def say(text, path):
     text = re.sub(r"[“”„‟«»\"]", "", text).replace("‘", "'").replace("’", "'")  # curly quotes made the TTS return no audio
     last = None
-    for _ in range(4):
+    for wait in (3, 15, 45, 0):   # 28 Dec 2026: the service hiccuped and whole sentences were lost
         try:
             w = asyncio.run(_say(text, path))
             if w and os.path.getsize(path) > 1000:
@@ -46,6 +46,7 @@ def say(text, path):
             last = "no audio"
         except Exception as e:
             last = e
+        time.sleep(wait)
     raise RuntimeError(f"TTS failed: {last}")
 
 

@@ -135,7 +135,7 @@ def run():
     desc = description(p, chaps)
     meta = os.path.join(WORK, name + ".txt")
     open(meta, "w", encoding="utf-8").write(f"TITLE:\n{p['title']}\n\nDESCRIPTION:\n{desc}\n\nTAGS:\n{', '.join(p['tags'])}\n")
-    links = deliver.release(name, f"{p['book']} — {when:%d %b %I:%M %p}", [mp4] + thumbs + [meta], body=p["title"])
+    links = deliver.release(name, f"{p['book']} — {when:%d %b %I:%M %p}", [mp4] + thumbs + [meta] + [x for x in [os.path.join(WORK, "preview.jpg")] if os.path.exists(x)], body=p["title"])
 
     length = mmss(tts.dur(audio))
     deliver.say(f"✅ वीडियो तैयार: {p['book']}\nलंबाई: {length} | शब्द: {words_n}\n"

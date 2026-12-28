@@ -191,6 +191,15 @@ def video(p, audio, words, work, out):
     hi = p["theme"].get("hi", "#3CE36A").lstrip("#")
     fdir = FONTS.replace(":", "\\:")
     style = os.environ.get("VIDEO_STYLE", "arc")
+    if style == "premium":
+        try:
+            import premium
+            mp4, art = premium.video(p, audio, words, work, out, total)
+            p["_thumb_style"] = "premium"
+            return mp4, art
+        except Exception as e:
+            print("::warning::premium video failed, using the old look:", repr(e)[:300], flush=True)
+            style = "arc"
     if style == "arc":
         try:
             import arc
@@ -230,6 +239,13 @@ def video(p, audio, words, work, out):
 
 def thumbnails(p, work, photo_path=None, scene_path=None):
     """A: book left + scene picture behind the words (Arc style). B: words + book + person photo."""
+    if p.get("_thumb_style") == "premium":
+        try:
+            import premium
+            return premium.thumbnails(p, work, scene_path)
+        except Exception as e:
+            print("::warning::premium thumbnail failed, using the old one:", repr(e)[:300], flush=True)
+            p["_thumb_style"] = "arc"
     if p.get("_thumb_style") == "arc":
         try:
             import arc

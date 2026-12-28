@@ -56,13 +56,13 @@ Amazon India bestsellers right now (self-help / business / personal development)
 Recent videos on competing Hindi book-summary channels with their views (high views = hot topic):
 {json.dumps(hits, ensure_ascii=False)}
 
-{"The owner has asked for this book: " + forced if forced else "Choose the single best book for today: a real, well-known non-fiction book (self-help, psychology, money, habits, communication, mindset) that Indian viewers are searching for now. Prefer topics that are getting high views on competing channels, but pick a book that is not already on our list."}
+{"The owner has asked for this book: " + forced if forced else "Choose the single best book for today: a real, well-known non-fiction book (self-help, psychology, money, habits, communication, mindset) that Indian viewers are searching for now. Prefer topics that are getting high views on competing channels, but pick a book that is not already on our list. What works for small Hindi channels now (checked 28 Dec 2026): the power of the mind and subconscious, discipline, focus, overthinking and worry, calm and peace, habits, reading people, money mindset. Avoid cooking, history, biographies, startups and long business books."}
 
 Return JSON with exactly these keys:
 {{
  "book": "English book title", "author": "author name", "book_hi": "book title in Hindi script",
  "angle": "the emotional promise of the video in one Hindi line",
- "title": "YouTube title, under 95 characters: Hindi hook first, then '| <Book> Book Summary in Hindi | <Author>'",
+ "title": "YouTube title, under 95 characters: a Hindi hook of 5-8 everyday words first that speaks to the viewer's own problem and opens a question (like 'चिंता बंद करनी है? बस ये 3 कदम लो'), then '| <Book> Book Summary in Hindi | <Author>'",
  "tags": ["15 to 20 search tags, mixed Hindi and English"],
  "hashtags": ["#BookSummary", "3 more"],
  "cover_tag": "2-4 word Hindi tagline printed on top of the book",
@@ -74,6 +74,9 @@ Return JSON with exactly these keys:
  "thumb_a": ["line 1 (2-3 Hindi words)", "line 2: ONE punchy word or number to put in a yellow box", "line 3 (2-3 Hindi words)"],
  "thumb_b": ["line 1 (2-3 Hindi words)", "line 2: 1-2 words in a red brush stroke", "line 3 (2-3 Hindi words)"],
  "thumb_hook": ["main thumbnail headline, line 1: 1-2 big Hindi words (shown white)", "line 2: 1-2 Hindi words ending with ! (shown yellow), together a strong emotional promise like 'तनाव से' / 'मुक्त जीवन!'"],
+ "thumb_lines": ["the CLICK hook in 3 parts, big on the thumbnail. Part 1 (white): 1-2 Hindi words", "part 2 (huge, yellow): 1-2 Hindi words with ! or ?, the shock or the secret", "part 3 (white on red): 1-3 Hindi words that open a question only the video answers. Examples: 'आपका दिमाग / झूठा है! / ऐसे पकड़ो', 'मेहनत / बेकार है? / असली वजह', '90% लोग / यहीं हारते हैं! / आप नहीं'. It must sting, surprise or warn, use everyday words, and be TRUE: the video has to answer it. No promises of money, cures or fixed results"],
+ "thumb_who": "the person on the thumbnail, 3-6 English words: Indian man or woman, age, one detail, e.g. 'Indian woman, 30, long hair'",
+ "thumb_feel": "the feeling on that face, exactly one of: shock, fear, anger, sad, secret",
  "thumb_points": ["3 very short Hindi benefit points of 2-3 words each, like 'कम सोचो', 'कम तनाव लो', 'ज़्यादा खुश रहो'"],
  "thumb_tag_en": "2-4 word catchy English tagline for the corner, like 'Less Stress More Life'",
  "person_query": "English Pexels search for a real person photo with a strong emotion that fits the hook, e.g. 'shocked indian man'",
@@ -82,7 +85,7 @@ Return JSON with exactly these keys:
     # The AI sometimes repeats a book from the list anyway (The Slight Edge was made twice), so check it in code.
     def key(s):
         return re.sub(r"[^a-z0-9]", "", re.sub(r"^(the|a|an)\s+", "", str(s or "").lower().split(":")[0].split("(")[0].strip()))
-    made = {key(b) for b in done}
+    made = {key(re.sub(r"[\u200b\u2010\u2011]", "", b)) for b in done}
     p = None
     for _ in range(4):
         p = fix(chat(SYSTEM, user, as_json=True, max_tokens=2500, temperature=0.9))
@@ -118,6 +121,8 @@ def fix(p):
     p["theme"] = th
     hook = [str(x).strip() for x in p.get("thumb_hook") or [] if str(x).strip()] if isinstance(p.get("thumb_hook"), list) else []
     p["thumb_hook"] = hook[:2] if len(hook) >= 2 else ["ज़िंदगी बदलने", "वाली किताब!"]
+    ln = [str(x).strip()[:22] for x in p.get("thumb_lines") or [] if str(x).strip()] if isinstance(p.get("thumb_lines"), list) else []
+    p["thumb_lines"] = ln[:3] if len(ln) >= 3 else p["thumb_hook"] + ["जानिए कैसे"]
     pts = [str(x).strip() for x in p.get("thumb_points") or [] if str(x).strip()] if isinstance(p.get("thumb_points"), list) else []
     p["thumb_points"] = pts[:3] if len(pts) >= 3 else ["आसान हिंदी में", "हर बात का सार", "आज से लागू करो"]
     tag = str(p.get("thumb_tag_en") or "").strip()
@@ -162,8 +167,8 @@ Current tags: {json.dumps(p['tags'], ensure_ascii=False)}
 Real YouTube search suggestions people type right now:
 {json.dumps(seen[:40], ensure_ascii=False)}
 
-Improve the title and tags using the most relevant real search phrases. Keep a SHORT strong Hindi hook at the start of the title
-(max 25 characters) so the English book name appears within the first 55 characters (mobile cuts long titles). Keep it under 95
+Improve the title and tags using the most relevant real search phrases. Keep a strong Hindi hook of 5-8 everyday words at the start of the title (max 45 characters): it names the viewer's own problem or a
+surprising truth and makes them curious, never just praise of the book. The English book name comes right after it. Keep it under 95
 characters and keep the book name and 'Book Summary in Hindi' in it. Do not use clickbait that the video does not deliver.
 Return JSON: {{"title": "...", "tags": ["15-25 tags, most searched first, include Hindi-script and English spellings"],
 "hashtags": ["#BookSummary", "#BookSummaryInHindi", "1 tag with the book name"],

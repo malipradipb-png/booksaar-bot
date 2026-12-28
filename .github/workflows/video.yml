@@ -21,7 +21,7 @@ concurrency:
 jobs:
   make:
     runs-on: ubuntu-latest
-    timeout-minutes: 170
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
 
@@ -29,12 +29,18 @@ jobs:
         with:
           python-version: "3.12"
 
+      - uses: actions/cache/restore@v4
+        with:
+          path: ~/.cache/huggingface
+          key: horror-models-3   # the free picture model, saved by the horror films
+
       - name: Install tools
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-noto-core > /dev/null
           pip install -q -r requirements.txt
           python -m playwright install --with-deps chromium > /dev/null
+          bash bot/setup_premium.sh || echo "::warning::no picture model, the old look will be used"
           mkdir -p fonts
           base=https://raw.githubusercontent.com/google/fonts/main/ofl
           curl -sfL -o fonts/Mukta-ExtraBold.ttf $base/mukta/Mukta-ExtraBold.ttf
@@ -54,6 +60,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FORCE_BOOK: ${{ github.event.inputs.book }}
           YT_UPLOAD: ${{ vars.YT_UPLOAD }}
+          VIDEO_STYLE: premium   # owner, 28 Dec 2026. "arc" = the old look: one photo and the book on the left
           SHORTS: "off"   # owner, 28 Dec 2026: two long videos a day. "on" = also 3 Shorts a day
         run: |
           if [ -n "$FORCE_BOOK" ]; then
