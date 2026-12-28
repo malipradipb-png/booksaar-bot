@@ -54,6 +54,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FORCE_BOOK: ${{ github.event.inputs.book }}
           YT_UPLOAD: ${{ vars.YT_UPLOAD }}
+          SHORTS: "off"   # owner, 28 Dec 2026: two long videos a day. "on" = also 3 Shorts a day
         run: |
           if [ -n "$FORCE_BOOK" ]; then
             IFS='|' read -ra BOOKS <<< "$FORCE_BOOK"
