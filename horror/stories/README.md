@@ -148,3 +148,7 @@ Straight copies of a Final Sight film got 1 to 930 views: take the manner, never
 
 - 25 Dec 2026 morning: no new view on any blackfen film in 24 hours (240 in all, the same as 24 Dec); snowman film public, 4 films waiting (26-29 Dec). Thumbnail for 09e chosen (sheet #6, uncanny.py eyes .55 / mouth 1.0, face moved right); 09f written, thumbnail chosen (sheet #7, old man with pale staring eyes, uncanny.py eyes .5, face moved right).
   Night Bus (08, public 25 hours, 1 view) left alone: its title already counts and its thumbnail was changed on 23 Dec.
+
+## Book Saar Hindi is on again (Pradip, 28 Dec 2026: two videos a day)
+The workflow "Daily book video" (.github/workflows/video.yml) was switched on again on 28 Dec at Pradip's word: two long book summaries a day, no Shorts. The older line "Book Saar is off, do not switch it on" no longer holds; leave it on.
+Every morning also look at its last two runs (GitHub API, workflow video.yml): if one failed, read the ::error:: annotation and say in the report which book video is missing and why. One line in the report: which books went up yesterday.
