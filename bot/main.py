@@ -95,6 +95,44 @@ def description(p, chapters):
     return "\n".join(out)
 
 
+SHORTEST, LONGEST = 600, 720  # seconds: the owner wants 10 to 12 minutes
+
+
+def right_length(p, parts, spare):
+    """Speaks the text and measures it. Too long: the last chapter goes. Too short: a spare chapter comes in before the review."""
+    spare, best = list(spare), None
+    for _ in range(4):
+        audio, words, chaps = tts.narrate(parts, os.path.join(WORK, "audio"))
+        sec = tts.dur(audio)
+        print(f"::notice::spoken length {mmss(sec)} with {len(parts) - 3} chapters", flush=True)
+        if SHORTEST <= sec <= LONGEST:
+            break
+        if sec > LONGEST and len(parts) > 6:
+            each = sum(len(t) for _, t in parts)
+            if sec - len(parts[-3][1]) / each * sec < SHORTEST - 20:  # a whole chapter would be too much: only its last sentences go
+                cut = (sec - LONGEST + 15) / sec * each / (len(parts) - 3)
+                parts = [(t, shorter(x, cut) if 0 < i < len(parts) - 2 else x) for i, (t, x) in enumerate(parts)]
+            else:
+                parts = parts[:-3] + parts[-2:]
+        elif sec < SHORTEST and spare:
+            n = len(parts) - 2
+            parts = parts[:-2] + [script.chapter(p, spare.pop(0), n, n, parts[-3][1])] + parts[-2:]
+        else:
+            break
+    else:
+        audio, words, chaps = tts.narrate(parts, os.path.join(WORK, "audio"))
+    return audio, words, chaps, parts
+
+
+def shorter(text, chars):
+    """Takes about `chars` letters off the end, only whole sentences."""
+    s = re.split(r"(?<=[।?!])\s+", text)
+    gone = 0
+    while len(s) > 4 and gone < chars:
+        gone += len(s.pop())
+    return " ".join(s)
+
+
 def run():
     os.makedirs(WORK, exist_ok=True)
     done = json.load(open(DONE, encoding="utf-8"))
@@ -117,12 +155,13 @@ def run():
     json.dump(p, open(os.path.join(WORK, "plan.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     chapters = script.outline(p)
-    parts = script.write(p, chapters)
+    spare = chapters[script.MAIN:]
+    parts = script.write(p, chapters[:script.MAIN])
+    audio, words, chaps, parts = right_length(p, parts, spare)
     full = "\n\n".join(f"[{t}]\n{x}" for t, x in parts)
     open(os.path.join(WORK, "script.txt"), "w", encoding="utf-8").write(full)
     words_n = sum(len(x.split()) for _, x in parts)
 
-    audio, words, chaps = tts.narrate(parts, os.path.join(WORK, "audio"))
     name = f"{now:%Y-%m-%d}-{slug(p['book'])}"
     mp4 = os.path.join(WORK, name + ".mp4")
     p["_chaps"] = chaps
