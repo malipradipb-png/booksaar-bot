@@ -176,5 +176,6 @@ if __name__ == "__main__":
     except Exception:
         err = traceback.format_exc()
         print(err)
+        print("::error::" + err.strip().splitlines()[-1][:400])
         deliver.say("❌ आज का वीडियो नहीं बन पाया। अगली बार अपने आप फिर कोशिश होगी।\n\n" + err[-1500:])
         sys.exit(1)

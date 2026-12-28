@@ -6,7 +6,19 @@ MODELS = ["openai/gpt-oss-120b", "llama-3.3-70b-versatile", "moonshotai/kimi-k2-
 URL = "https://api.groq.com/openai/v1/chat/completions"
 
 
-def chat(system, user, as_json=False, max_tokens=4000, temperature=0.8):
+def chat(*a, **k):
+    """All models refused (14 Dec 2026: two videos lost that way)? Wait and ask again before giving up."""
+    for wait in (60, 180, 420, 0):
+        try:
+            return _chat(*a, **k)
+        except (RuntimeError, requests.RequestException) as e:
+            print(f"::warning::{str(e)[:300]}", flush=True)
+            if not wait:
+                raise
+            time.sleep(wait)
+
+
+def _chat(system, user, as_json=False, max_tokens=4000, temperature=0.8):
     key = os.environ["GROQ_KEY"]
     last = None
     for model in MODELS:
