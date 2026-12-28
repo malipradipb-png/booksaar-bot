@@ -33,4 +33,6 @@ jobs:
       - name: Start the first film
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run horror.yml --ref main -f channel=${{ steps.k.outputs.key }}
+        run: |
+          if [ "${{ steps.k.outputs.key }}" = booksaar ]; then gh workflow run video.yml --ref main
+          else gh workflow run horror.yml --ref main -f channel=${{ steps.k.outputs.key }}; fi

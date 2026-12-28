@@ -17,6 +17,7 @@ def yt_get(tok, path, **params):
 
 
 def main():
+    youtube.use_connected()
     tok = youtube.access_token()
     print("token OK")
     ch = yt_get(tok, "channels", part="snippet,contentDetails", mine="true")["items"][0]

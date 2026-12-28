@@ -24,6 +24,20 @@ def enabled():
     return os.environ.get("YT_UPLOAD", "").lower() in ("on", "1", "yes", "true")
 
 
+def use_connected():
+    """Book Saar only: prefer the permission given through 'Horror connect channel' over the older one in the secrets."""
+    import sys
+    try:
+        sys.path.append(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "horror"))
+        import connect
+        t = connect.load("booksaar")
+        if t:
+            os.environ["YT_REFRESH_TOKEN"] = t
+            print("::add-mask::" + t)
+    except Exception as e:
+        print("::warning::stored permission not readable:", type(e).__name__)
+
+
 def access_token():
     """Preferred: refresh token stored as GitHub secrets (no extra server needed).
     Fallback: the old Cloudflare worker that kept the token (agr-trend)."""

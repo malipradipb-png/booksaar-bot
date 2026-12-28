@@ -44,15 +44,17 @@ def main():
     sn = (c.json().get("items") or [{}])[0].get("snippet", {})
     handle = sn.get("customUrl", "").lstrip("@").lower()
     key = next((k for k, v in CHANNELS.items() if v["handle"].lower() == handle), None)
+    if not key and sn.get("title", "").lower().startswith("book saar"):
+        key = "booksaar"   # 28 Dec 2026: Google had cancelled the permission kept in the secrets
     if not key:
-        sys.exit(f"::error::This permission is for {sn.get('title')!r}, which is not one of the horror channels. Pick the horror channel on Google's page.")
+        sys.exit(f"::error::This permission is for {sn.get('title')!r}, which is not one of our channels. Pick the right channel on Google's page.")
     data = json.load(open(FILE)) if os.path.exists(FILE) else {}
     data[key] = box().encrypt(d["refresh_token"].encode()).decode()
     json.dump(data, open(FILE, "w"), indent=1, sort_keys=True)
     if os.environ.get("GITHUB_OUTPUT"):
         open(os.environ["GITHUB_OUTPUT"], "a").write(f"key={key}\n")
     left = [CHANNELS[k]["name"] for k in CHANNELS if k not in data]
-    print(f"::notice::CONNECTED: {CHANNELS[key]['name']}. Still to connect: {', '.join(left) or 'none, all five are ready'}")
+    print(f"::notice::CONNECTED: {CHANNELS[key]['name'] if key in CHANNELS else 'Book Saar Hindi'}. Still to connect: {', '.join(left) or 'none, all five are ready'}")
 
 
 if __name__ == "__main__":

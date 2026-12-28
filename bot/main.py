@@ -102,6 +102,7 @@ def run():
     now = datetime.datetime.now(IST)
     taken = []
     if youtube.enabled():
+        youtube.use_connected()
         try:
             taken = youtube.scheduled_times()
         except Exception as e:
@@ -158,6 +159,7 @@ def run():
             deliver.say(f"📺 YouTube par upload ho gaya aur {when:%d %b, %I:%M %p} par apne aap public hoga:\nhttps://youtu.be/{vid}")
         except Exception as e:
             vid = None
+            print("::error::NOT ON YOUTUBE:", " ".join(str(e).split())[:300], flush=True)
             deliver.say(f"⚠️ YouTube upload nahi hua ({str(e)[:300]}). Upar ke link se khud upload kar dein.")
         if vid and os.environ.get("SHORTS", "on") != "off":
             try:
