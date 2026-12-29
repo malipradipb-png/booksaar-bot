@@ -159,5 +159,5 @@ Every morning also look at its last two runs (GitHub API, workflow video.yml): i
 bot/premium.py makes the film and the thumbnail (VIDEO_STYLE: premium in video.yml; "arc" = old look). Length and voice stay as they were.
 Every morning: download preview.jpg and thumb_A.png of the newest two releases and look at them (people dressed, Indian faces, no broken hands or
 bodies, the hook true and spelled right) before the film goes public; if something is wrong, say it in the report and repair the cause.
-Uploads need the "booksaar" permission in horror/data/connect.json: Google cancelled the old one (found 28 Dec, "invalid_grant"). Until Pradip has
-run "Horror connect channel" for Book Saar, films are made but cannot go up; "::error::NOT ON YOUTUBE" in the run shows it. Remind him in the report.
+Uploads use the "booksaar" permission in horror/data/connect.json (connected again by Pradip on 29 Dec 2026; the old one in the secrets is dead).
+"::error::NOT ON YOUTUBE" in a "Daily book video" run means it stopped working: run "YouTube catch-up" once after repairing, it uploads what is missing.
