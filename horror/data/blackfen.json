@@ -383,5 +383,18 @@
   "state": "private until 2027-01-01T01:00:00Z",
   "up": "2026-12-27T22:31:14+00:00",
   "listed": true
+ },
+ {
+  "title": "If Your Brother Says Grandpa's Name at 3:10 AM... ANSWER HIM",
+  "core": "At 3:10 every night your eight-year-old brother sits up in your late grandfather's chair and speaks as your grandfather at nine, in January 1961, trapped under the marsh ice; a girl's voice once talked Ray out of that hole, and the girl is you, answering across 65 years. A second voice under the ice learns to speak as you, so you prove yourself by telling the boy his future, which it cannot know; he lives, the fading family photos come back, and grandpa's sealed letter warns that the thing down there learned his voice too.",
+  "id": "uSaSIsWnNxc",
+  "at": "2027-01-01T20:00:00-05:00",
+  "file": "blackfen-09h.txt",
+  "auto": true,
+  "thumb": true,
+  "look": 4,
+  "seo": 4,
+  "state": "scheduled",
+  "up": "2026-12-29T02:05:40+00:00"
  }
 ]
