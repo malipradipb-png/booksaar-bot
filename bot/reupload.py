@@ -17,6 +17,8 @@ def yt_get(tok, path, **params):
 
 
 def main():
+    cid = os.environ.get("YT_CLIENT_ID", "")
+    print("Google client in use:", "Web client 2" if "-57ck" in cid else "Book Saar Bot" if "-2nih" in cid else "another one")
     youtube.use_connected()
     tok = youtube.access_token()
     print("token OK")
