@@ -120,6 +120,8 @@ Every morning, only for blackfen, after `horror/check.txt` has run:
 
 - 28 Dec 2026: 2 new views in 24 hours (250 by film). 09b (crossing guard) public 25 hours with 0 views, left alone: its title already counts, its thumbnail was changed on 24 Dec, and the retitles of 06, 07, 09, 09d brought nothing. Same morning 09i written (smoke alarm in the wall; landlord's lie "I'm awake"; the mother searching every bed) and its thumbnail chosen (sheet #6, pale staring woman, uncanny.py eyes .55 / mouth 1.0, face moved right). All 8 pictures were plain pretty faces without smoke: next time ask for an older, soot-covered face.
 
+- 29 Dec 2026: 3 new channel views in 24 hours (251). 09a (lifeguard) went public on time. 09c (boy, 9 for 41 years) public 25 hours with 0 views, left alone (its title counts already; retitles brought nothing). 09j written (Christmas tree back from the curb with a 41st ornament; mother's wish tag; neighbor's son in a glass ball since 1996) and its thumbnail chosen (sheet #1, the only one with tree lights; uncanny.py eyes .55, face moved right). Again the model drew plain faces without frost or branches.
+
 - 24 Dec 2026: blackfen-07 public 25 hours with 0 views. Title "The 1971 Team Photo Shows 3 Bowlers. Tonight the Score Screen Shows 4" (too long, cut off in search) -> "The 1971 Team Had 3 Bowlers. Tonight Lane 7 Has 4" (seo 0); new thumbnail pictures asked (old one: a pretty girl's face, weak). Thumbnail chosen the same morning (sheet #2, old man in green bowling shirt, uncanny.py), look 3, retry pushed.
 
 ## Look at the pictures of every new film (rule from 23 Dec 2026)
