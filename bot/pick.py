@@ -62,7 +62,7 @@ Return JSON with exactly these keys:
 {{
  "book": "English book title", "author": "author name", "book_hi": "book title in Hindi script",
  "angle": "the emotional promise of the video in one Hindi line",
- "title": "YouTube title, under 95 characters: a Hindi hook of 5-8 everyday words first that speaks to the viewer's own problem and opens a question (like 'चिंता बंद करनी है? बस ये 3 कदम लो'), then '| <Book> Book Summary in Hindi | <Author>'",
+ "title": "YouTube title, under 95 characters: a Hindi hook of 5-8 everyday words first that speaks to the viewer's own problem and opens a question (like 'ज़्यादा सोचते हो? दिमाग यहीं धोखा देता है'). Never use the worn-out '3 कदम' pattern, then '| <Book> Book Summary in Hindi | <Author>'",
  "tags": ["15 to 20 search tags, mixed Hindi and English"],
  "hashtags": ["#BookSummary", "3 more"],
  "cover_tag": "2-4 word Hindi tagline printed on top of the book",

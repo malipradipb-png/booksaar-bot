@@ -497,6 +497,7 @@ def video(p, audio, words, work, out, total):
 
 
 # ---------------------------------------------------------------- thumbnail
+BACK = ["dark red", "deep blue", "dark purple", "dark green", "orange"]
 FEEL = {  # the feeling has to come first and be said twice, or the model draws a passport photo
     "shock": "shocked amazed {w} gasping, mouth wide open, eyebrows raised high, huge wide open eyes, exaggerated surprised expression",
     "fear": "terrified {w}, screaming in fear, mouth open, huge wide eyes, sweating, exaggerated scared expression",
@@ -506,7 +507,16 @@ FEEL = {  # the feeling has to come first and be said twice, or the model draws 
 
 
 def face(p, work, tries=4):
-    who = cut(p.get("thumb_who") or "Indian man, 32", 7)
+    # 29 Dec 2026: two films in a row had the same face; the book decides who is on the picture
+    cast = ["young Indian woman, 26, long black hair", "Indian man, 45, grey moustache, glasses", "Indian college student boy, 20, curly hair",
+            "Indian woman, 38, hair tied back, red bindi", "Indian man, 30, clean shaven, short hair", "Indian woman, 30, short bob hair, glasses",
+            "Indian man, 55, grey beard", "Indian man, 34, long hair, full beard"]
+    try:
+        import json
+        n = len(json.load(open(os.path.join(render.HERE, "..", "data", "done.json"))))
+    except Exception:
+        n = sum(map(ord, p["book"]))
+    who = cast[n % len(cast)]
     feel = FEEL.get(str(p.get("thumb_feel")), FEEL["shock"]).format(w=who)
     try:
         cas = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
@@ -514,7 +524,7 @@ def face(p, work, tries=4):
         cas = None
     best, seed = None, sum(map(ord, p["book"])) * 7 % 90000
     for k in range(tries):
-        f = draw(f"{feel}, close-up photo, collared shirt, looking at camera, bright face, orange and teal studio light, dark red background, sharp eyes",
+        f = draw(f"{feel}, close-up photo, collared shirt, looking at camera, bright face, studio light, {BACK[n % len(BACK)]} background, sharp eyes",
                  seed + k, os.path.join(work, f"face{k}.jpg"), 576, 640, 8)
         if not f:
             continue
