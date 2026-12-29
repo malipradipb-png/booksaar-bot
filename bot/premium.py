@@ -97,8 +97,14 @@ def scene_plan(p, words, total, chaps):
             out.append(dict(a=s, b=e, text=" ".join(w[2] for w in words if s <= w[0] < e)))
         a = m
     from llm import chat
-    for i in range(0, len(out), 16):
-        part = out[i:i + 16]
+    spare = ["an empty Indian street at dawn, soft fog, one glowing lamp", "an Indian man, 30, white shirt, thinks at a wooden desk by a window",
+             "a small green plant in a clay pot on a sunny window sill", "an Indian woman, 35, blue kurta, walks through a park in the morning",
+             "a long straight road through green fields under a dramatic sky", "an elderly Indian man, grey kurta, smiles on a bench at sunset",
+             "a single burning oil lamp on a dark wooden table", "an Indian student, 20, checked shirt, looks out of a bus window in the rain"]
+    todo = [out[i:i + 8] for i in range(0, len(out), 8)]
+    tried = set()
+    while todo:   # 29 Dec 2026: with 16 at once the answer was cut short and 13 pictures looked the same
+        part = todo.pop(0)
         got = []
         try:
             d = chat("You are the picture director of a premium Hindi book-summary film. Reply with JSON only.",
@@ -116,9 +122,13 @@ Return {{"scenes": [{{"pic": "...", "key": "..."}}]}} with exactly {len(part)} i
             got = d.get("scenes") or []
         except Exception as e:
             print("::warning::picture ideas failed:", repr(e)[:200])
+        short = part[len(got):]
+        if short and id(short[0]) not in tried:
+            tried.add(id(short[0]))
+            todo.append(short)
         for n, x in enumerate(part):
             g = got[n] if n < len(got) and isinstance(got[n], dict) else {}
-            x["pic"] = str(g.get("pic") or "a thoughtful Indian man in a blue shirt stands on a city rooftop at sunrise, seen from behind")
+            x["pic"] = str(g.get("pic") or spare[out.index(x) % len(spare)])
             key = re.sub(r"[^\u0900-\u097F ]", "", str(g.get("key") or "")).strip()
             said = re.sub(r"[^\u0900-\u097F ]", "", x["text"])
             x["key"] = key if 2 <= len(key.split()) <= 7 and key in said and len(key) <= 42 else ""

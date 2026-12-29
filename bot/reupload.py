@@ -38,7 +38,7 @@ def main():
         assets = rel["assets"]
         meta = next((a for a in assets if a["name"].endswith(".txt")), None)
         mp4 = next((a for a in assets if a["name"].endswith(".mp4")), None)
-        if not meta or not mp4:
+        if not meta or not mp4 or not any(a["name"] == "preview.jpg" for a in assets):  # only the premium films
             continue
         txt = requests.get(meta["url"], headers={**h, "Accept": "application/octet-stream"}, timeout=60).text
         title = txt.split("TITLE:\n", 1)[1].split("\n", 1)[0].strip()
