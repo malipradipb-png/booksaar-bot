@@ -46,6 +46,8 @@ def main():
     key = next((k for k, v in CHANNELS.items() if v["handle"].lower() == handle), None)
     if not key and sn.get("title", "").lower().startswith("book saar"):
         key = "booksaar"   # 28 Dec 2026: Google had cancelled the permission kept in the secrets
+    if not key and handle == "midwestfrontporch":
+        key = "midwest"    # 30 Dec 2026: the new US channel
     if not key:
         sys.exit(f"::error::This permission is for {sn.get('title')!r}, which is not one of our channels. Pick the right channel on Google's page.")
     data = json.load(open(FILE)) if os.path.exists(FILE) else {}
@@ -54,7 +56,7 @@ def main():
     if os.environ.get("GITHUB_OUTPUT"):
         open(os.environ["GITHUB_OUTPUT"], "a").write(f"key={key}\n")
     left = [CHANNELS[k]["name"] for k in CHANNELS if k not in data]
-    print(f"::notice::CONNECTED: {CHANNELS[key]['name'] if key in CHANNELS else 'Book Saar Hindi'}. Still to connect: {', '.join(left) or 'none, all five are ready'}")
+    print(f"::notice::CONNECTED: {CHANNELS[key]['name'] if key in CHANNELS else sn.get('title')}. Still to connect: {', '.join(left) or 'none, all five are ready'}")
 
 
 if __name__ == "__main__":

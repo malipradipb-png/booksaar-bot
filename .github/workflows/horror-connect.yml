@@ -35,4 +35,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if [ "${{ steps.k.outputs.key }}" = booksaar ]; then gh workflow run yt-fix.yml --ref main
+          elif [ "${{ steps.k.outputs.key }}" = midwest ]; then echo "Midwest Front Porch is ready"
           else gh workflow run horror.yml --ref main -f channel=${{ steps.k.outputs.key }}; fi
