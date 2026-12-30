@@ -18,20 +18,27 @@ def get(u, **k):   # Commons answers 429 when asked too quickly
 
 
 for q in qs:
+    # categories and Wikipedia articles do not use the search service, which is often "too busy" for GitHub's machines
+    base = dict(action="query", format="json", prop="imageinfo", iiprop="url|size|extmetadata", iiurlwidth=330)
+    url = "https://commons.wikimedia.org/w/api.php"
+    if q.startswith("cat:"):
+        base.update(generator="categorymembers", gcmtitle="Category:" + q[4:], gcmtype="file", gcmlimit=40)
+    elif q.startswith("wiki:"):
+        url = "https://en.wikipedia.org/w/api.php"
+        base.update(generator="images", titles=q[5:], gimlimit=40, redirects=1)
+    else:
+        base.update(generator="search", gsrnamespace=6, gsrsearch=q + " filetype:bitmap", gsrlimit=14)
     try:
-      for w in (10, 20, 40, 0):
-        r = get("https://commons.wikimedia.org/w/api.php", params=dict(action="query", format="json", generator="search", gsrnamespace=6,
-                         gsrsearch=q + " filetype:bitmap", gsrlimit=14, prop="imageinfo", iiprop="url|size|extmetadata", iiurlwidth=330)).json()
-        if r.get("query") or not w:
-            break
-        print(q, "again:", str(r)[:200], flush=True); time.sleep(w)
+        r = get(url, params=base).json()
     except Exception as e:
         print(q, e); continue
     n = 0
     for p in sorted(r.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99)):
+        if "imageinfo" not in p:
+            continue
         i = p["imageinfo"][0]
         lic = i["extmetadata"].get("LicenseShortName", {}).get("value", "")
-        if p["title"] in seen or i["width"] < 1000 or not re.match(r"(CC0|CC BY(-SA)? \d|Public domain|No restrictions)", lic) or n >= 8:
+        if p["title"] in seen or i["width"] < 1000 or not re.match(r"(CC0|CC BY(-SA)? \d|Public domain|No restrictions)", lic) or n >= 8 or not re.search(r"\\.(jpe?g|png|tiff?)$", p["title"], re.I):
             continue
         try:
             im = Image.open(io.BytesIO(get(i["thumburl"]).content)).convert("RGB")

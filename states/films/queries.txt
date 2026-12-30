@@ -1,43 +1,54 @@
-cheese curds Wisconsin
-fried cheese curds
-Kroll's Green Bay
-kringle Racine
-O&H Danish Bakery
-frozen custard Milwaukee
-Leon's Frozen Custard
-Kopp's Frozen Custard
-Gilles Frozen Custard
-Milwaukee bakery
-booyah stew
-booyah Green Bay
-kettle stew outdoors church picnic
-Sheboygan bratwurst
-bratwurst grill Wisconsin
-Colby Wisconsin
-Wisconsin State Fair cream puff
-Wisconsin State Fair
-Wisconsin State Fair historical
-margarine oleomargarine advertisement
-butter churn creamery Wisconsin
-Wisconsin state line sign
-Wisconsin welcome sign
-fish boil Door County
-fish boil
-Door County harbor
-Ephraim Wisconsin
-Limburger cheese
-Baumgartner Cheese Monroe
-Monroe Wisconsin courthouse
-steak tartare beef
-raw ground beef onions rye bread
-brandy old fashioned
-old fashioned cocktail Wisconsin
-relish tray
-World's Columbian Exposition 1893
-fish fry Wisconsin
-fried fish coleslaw rye bread
-potato pancakes
-Lake Michigan fishing boat Wisconsin
-Milwaukee skyline Lake Michigan
-Green Bay Wisconsin postcard
-Wisconsin winter snow small town
+wiki:Cheese curd
+wiki:Kringle
+wiki:Frozen custard
+wiki:Booyah (stew)
+wiki:Fish boil
+wiki:Fish fry
+wiki:Limburger cheese
+wiki:Cuisine of Wisconsin
+wiki:Butter burger
+wiki:Supper club
+wiki:Old fashioned (cocktail)
+wiki:Cream puff
+wiki:Wisconsin State Fair
+wiki:Margarine
+wiki:Steak tartare
+wiki:Bratwurst
+wiki:Door County, Wisconsin
+wiki:Ephraim, Wisconsin
+wiki:Monroe, Wisconsin
+wiki:Sheboygan, Wisconsin
+wiki:Green Bay, Wisconsin
+wiki:Milwaukee
+wiki:Colby, Wisconsin
+wiki:Leon's Frozen Custard
+wiki:Kopp's Frozen Custard
+wiki:World's Columbian Exposition
+wiki:Potato pancake
+wiki:Yellow perch
+wiki:Kaiser roll
+wiki:Relish tray
+cat:Cheese curds
+cat:Fried cheese curds
+cat:Frozen custard
+cat:Fish boils
+cat:Fish boil
+cat:Fish fries
+cat:Limburger cheese
+cat:Cream puffs
+cat:Old Fashioned (cocktail)
+cat:Margarine
+cat:Bratwurst in the United States
+cat:Wisconsin State Fair
+cat:2023 Wisconsin State Fair
+cat:Cuisine of Wisconsin
+cat:Food and drink of Wisconsin
+cat:Supper clubs in Wisconsin
+cat:Baumgartner's Cheese Store and Tavern
+cat:Welcome signs of Wisconsin
+cat:Welcome signs in Wisconsin
+cat:Beef tartare
+cat:Steak tartare
+cat:Ham sandwiches
+cat:Bread rolls
+cat:Coleslaw
