@@ -34,7 +34,7 @@ FILM = [
   ("Not a little butter, either. The kind of butter that runs down your wrist and makes you reach for a second napkin.", C+"Butter burger.jpg", ""),
   ("Up in Green Bay, Kroll's was doing it around the same time, and people have been arguing about who did it better ever since.", C+"Greetings from Green Bay, Wisonsin - Large Letter Postcard (8141284672).jpg", ""),
   ("Later, a family from Sauk City put the name on a sign, and now you can get a Culver's ButterBurger in half the country.", C+"Culver's Double Butterburger with Cheddar.jpg", ""),
-  ("But if you ask somebody's dad, he will tell you the bun is supposed to be toasted, the onions are supposed to be stewed, and the butter is not supposed to be a suggestion.", "an old American diner counter with chrome stools and a grill cook in a white paper hat, warm light", ""),
+  ("But if you ask somebody's dad, he will tell you the bun is supposed to be toasted, the onions are supposed to be stewed, and the butter is not supposed to be a suggestion.", C+"Butter burger.jpg", ""),
  ]),
  ("13. Kringle", [
   ("In most of the country, a kringle is something to do with Santa Claus. In Racine, it is breakfast.", C+"Greetings from Racine, Wisconsin - Large Letter Postcard (5273715187).jpg", ""),
@@ -61,7 +61,7 @@ FILM = [
  ]),
  ("10. Booyah", [
   ("In the rest of America, booyah is something you shout. Around Green Bay, it is a stew.", C+"Greetings from Green Bay, Wisconsin, Home of the Green Bay Packers - Large Letter Postcard (7621042280).jpg", ""),
-  ("It is chicken, sometimes beef too, with potatoes, carrots, onions, celery and peas, and it cooks for hours outdoors in a kettle big enough to take a bath in.", "a huge black cast iron kettle of chicken vegetable stew steaming over a wood fire outdoors at a church picnic", ""),
+  ("It is chicken, sometimes beef too, with potatoes, carrots, onions, celery and peas, and it cooks for hours outdoors in a kettle big enough to take a bath in.", C+"Brunyszv.jpg", ""),
   ("You do not really make booyah for a family. You make it for a parish. It shows up at church picnics, at fundraisers, and in parking lots.", "people at long picnic tables on a church lawn in summer, 1970s", ""),
   ("Most people trace it to Belgian settlers who came to northeast Wisconsin in the 1850s. The word probably started out as bouillon, the French word for broth, and one old story says somebody just wrote it down the way it sounded.", C+"Green Bay 1867.jpg", "From “bouillon”?"),
   ("More than one Green Bay family will tell you their grandfather invented it. Do not take sides.", C+"Washington Street, Green Bay, Wisconsin.jpg", ""),
@@ -94,7 +94,7 @@ FILM = [
   ("This is the one that was against the law. In 1895, Wisconsin banned yellow margarine. You could not make it here, and you could not sell it here.", C+"Swift oleomargarine newspaper ad.png", "Banned in 1895"),
   ("This was dairy country, and the state was not going to let a tub of vegetable fat dress up as butter.", C+"Hixon Wisconsin cows.jpg", ""),
   ("So people did what people do. They drove to Illinois. Gas stations just over the line stacked it up, and families loaded the trunk. They called it an oleo run.", "a 1950s family station wagon with an open trunk full of grocery boxes at a roadside gas station", "The oleo run"),
-  ("Folks still tell stories about grandma, a perfectly respectable woman, smuggling margarine across the state line under a blanket.", "a smiling elderly woman driving a 1950s car on a country highway", ""),
+  ("Folks still tell stories about grandma, a perfectly respectable woman, smuggling margarine across the state line under a blanket.", "a 1950s car driving away on an empty country highway between farm fields, seen from behind", ""),
   ("By the 1960s, Wisconsin was the last state still holding out. The ban finally ended in 1967.", C+"The Ladies' home journal (1948) (14786167483).jpg", "Ended in 1967"),
   ("But not all of it went away. There is still a line in the law that says a restaurant cannot give you margarine in place of table butter, unless you ask for it. So if you are eating out in Wisconsin tonight, relax. The law is on your side.", "a small dish of butter pats next to warm bread rolls on a restaurant table", "Still on the books"),
  ]),
@@ -109,7 +109,7 @@ FILM = [
  ("4. The Limburger Sandwich", [
   ("There is a sign in a tavern in Monroe, Wisconsin, that tells you not to eat this one with your nose.", C+"Monroe WI.jpg", ""),
   ("Limburger is a soft little brick of cheese that smells like a locker room. That is not an insult. The bacteria that ripen it are close cousins of the ones that make feet smell.", C+"Cheese limburger edit.jpg", ""),
-  ("A hundred years ago it was the working man's lunch. It was cheap, it was filling, and nobody was going to steal it.", "factory workers in caps eating sandwiches on a bench outside a brick factory, 1930s", ""),
+  ("A hundred years ago it was the working man's lunch. It was cheap, it was filling, and nobody was going to steal it.", "an old metal lunch pail and a sandwich wrapped in brown paper on a worn wooden workbench", ""),
   ("Then tastes changed, and one by one the plants closed. Today there is one factory left in the whole country that makes it, and it is right outside of Monroe.", C+"Chalet Cheese Cooperative Cheese Factory - panoramio.jpg", "The last one in America"),
   ("Down on the square, Baumgartner's has been serving the sandwich since 1931. Limburger, raw onion, and mustard, on rye.", C+"Baumgartner's Cheese Store and Tavern - panoramio.jpg", "Since 1931"),
   ("They bring it to you with a little mint. The mint is not for you. The mint is for everybody else.", C+"Green County Courthouse, Wisconsin.JPG", ""),
@@ -120,7 +120,7 @@ FILM = [
   ("Some people call it tiger meat. It mostly came with the Germans, who have a dish a lot like it back home, made with pork. That is what you are looking at here.", C+"2018-07-28-Mettbrötchen-9869.jpg", "German cousin: Mett"),
   ("Grandpa would go to the butcher he trusted, that same morning, and ask for the leanest round they had, ground fresh. It went out on a tray, and it was gone before the ham was cut.", "a grandfather carrying a tray into a living room with a christmas tree, family gathered, 1970s", ""),
   ("Now, the health department is not joking about this. Raw ground beef can carry salmonella and E. coli, and the state has counted eight outbreaks since 1986. One of them, in 1994, made more than a hundred and fifty people sick.", C+"Beef steak tartare.jpg", "1994: 150+ people sick"),
-  ("A good butcher does not fix that, and neither does the onion. So here is what the state says. Ground beef gets cooked to a hundred and sixty degrees, every time. Put the same onion and salt and pepper on it, and it is a mighty good burger.", "a cooked hamburger patty sizzling in a cast iron pan with onions on a stove", "Cook to 160°F"),
+  ("A good butcher does not fix that, and neither does the onion. So here is what the state says. Ground beef gets cooked to a hundred and sixty degrees, every time. Put the same onion and salt and pepper on it, and it is a mighty good burger.", C+"Culver's Double Butterburger with Cheddar.jpg", "Cook to 160°F"),
   ("You keep the story. You just skip the emergency room.", C+"Wisconsin Dairy Farm in Winter - panoramio.jpg", ""),
  ]),
  ("2. The Brandy Old Fashioned", [
@@ -129,8 +129,8 @@ FILM = [
   ("Korbel, the big brandy maker, is out in California. And the company has said that more than half of its brandy gets sold in one state. You can guess which one.", "a row of brown liquor bottles behind an old wooden tavern bar with warm lamps", "More than half"),
   ("There is a famous story about why. It says that people from Milwaukee tasted Korbel at the World's Fair in Chicago in 1893, and brought the habit home.", C+"Chicago World's Columbian Exposition 1893.jpg", "Chicago, 1893"),
   ("It is a wonderful story. But a writer named Jeanette Hurt went looking for proof, and she could not find it. So the honest answer is, nobody knows for sure. We just know it stuck.", C+"1893 World's Columbian Exposition vista.jpg", ""),
-  ("You drink it at a supper club, out on some county road, under a sign that has been glowing since before you were born.", C+"Village Bar Supper Club - panoramio.jpg", ""),
-  ("You sit at the bar first. You do not rush. Then somebody brings out the relish tray, with celery, radishes, pickles, and a crock of cheese spread, and you remember that you are not in a hurry at all.", C+"Port Supper Club, Pembine, Wisconsin LCCN2017709245.tif", "The relish tray"),
+  ("You drink it at a supper club, out on some county road, under a sign that has been glowing since before you were born.", C+"Port Supper Club, Pembine, Wisconsin LCCN2017709245.tif", ""),
+  ("You sit at the bar first. You do not rush. Then somebody brings out the relish tray, with celery, radishes, pickles, and a crock of cheese spread, and you remember that you are not in a hurry at all.", "celery sticks, radishes and pickles in a cut glass dish on a white tablecloth, warm lamp light", "The relish tray"),
  ]),
  ("1. The Friday Night Fish Fry", [
   ("There was never going to be another number one.", C+"Fried perch.jpg", ""),

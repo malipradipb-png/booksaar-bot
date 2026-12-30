@@ -77,7 +77,7 @@ def commons(name, out):
         r.raise_for_status()
     h = {"User-Agent": "MidwestFrontPorch/1.0 (https://github.com/malipradipb-png/booksaar-bot)"}
     r = get("https://commons.wikimedia.org/w/api.php", params=dict(action="query", format="json", titles="File:" + name,
-                     prop="imageinfo", iiprop="url|extmetadata", iiurlwidth=2560)).json()
+                     prop="imageinfo", iiprop="url|extmetadata|user", iiurlwidth=2560)).json()
     i = next(iter(r["query"]["pages"].values()))["imageinfo"][0]
     m = lambda k: html.unescape(re.sub(r"<[^>]+>", "", i["extmetadata"].get(k, {}).get("value", ""))).strip()
     lic = m("LicenseShortName")
@@ -104,6 +104,13 @@ def commons(name, out):
         im = bg
     cv2.imwrite(out, im, [cv2.IMWRITE_JPEG_QUALITY, 93])
     who = re.sub(r"\s+", " ", re.sub(r"^(Photo by|User:|c[.] ?1\d+:?)", "", m("Artist"))).strip()[:48] or "unknown"
+    for p in (r"original uploader was (.+?) at ", r"^(?:Photo )?made by (.+?) and uploaded", r"^(.+?) from [A-Z]", r"^(.+?) at English"):
+        g = re.search(p, m("Artist"))
+        if g:
+            who = g.group(1).strip()[:48]
+            break
+    if not who or who == "unknown" or "copyright holder" in who:
+        who = i.get("user", "unknown")
     pd = not lic.startswith("CC BY")
     CREDIT_OF[os.path.abspath(out)] = "Photo: Wikimedia Commons" if pd else f"Photo: {who} / {lic}"
     if not pd and f"{who} ({lic})" not in CREDITS:
