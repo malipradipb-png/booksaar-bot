@@ -1,0 +1,4 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+MODEL Mungert/Veena-GGUF Veena-q4_k_m.gguf
+DONE A-Agastya 201 s for 24 s of speech
+DONE B-Vinaya 205 s for 24 s of speech
