@@ -31,7 +31,7 @@ def silent(parts, work):
 
 def describe(f, chaps):
     st = lambda t: f"{int(t) // 60}:{int(t) % 60:02d}"
-    ch = "\n".join(f"{st(t)} {re.sub(r'^([0-9]+)[.] ', r'#\1 ', n)}" for t, n in chaps)
+    ch = "\n".join(st(t) + " " + re.sub(r"^([0-9]+)[.] ", r"#\1 ", n) for t, n in chaps)
     tail = ("\n\nSources we checked:\n" + "\n".join("- " + s for s in f.SOURCES) + "\n\nSome scenes are illustrations made with AI, and the narration is a computer voice. ")
     d = f"{f.INTRO_TEXT}\n\nWhich one do you miss the most, and what town are you from? Tell us in the comments.\n\n{ch}{tail}"
     d += "Photos of real places and food come from Wikimedia Commons, cropped or resized; each photographer is named on screen. With thanks to: " + ", ".join(look.CREDITS) + ". Other photos are in the public domain."
