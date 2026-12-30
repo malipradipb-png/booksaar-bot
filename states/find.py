@@ -38,7 +38,7 @@ for q in qs:
             continue
         i = p["imageinfo"][0]
         lic = i["extmetadata"].get("LicenseShortName", {}).get("value", "")
-        if p["title"] in seen or i["width"] < 1000 or not re.match(r"(CC0|CC BY(-SA)? \d|Public domain|No restrictions)", lic) or n >= 8 or not re.search(r"\\.(jpe?g|png|tiff?)$", p["title"], re.I):
+        if p["title"] in seen or i["width"] < 1000 or not re.match(r"(CC0|CC BY(-SA)? \d|Public domain|No restrictions)", lic) or n >= 8 or not re.search(r"\.(jpe?g|png|tiff?)$", p["title"], re.I):
             continue
         try:
             im = Image.open(io.BytesIO(get(i["thumburl"]).content)).convert("RGB")

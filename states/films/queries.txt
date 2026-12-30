@@ -1,54 +1,25 @@
 wiki:Cheese curd
 wiki:Kringle
-wiki:Frozen custard
 wiki:Booyah (stew)
-wiki:Fish boil
 wiki:Fish fry
-wiki:Limburger cheese
 wiki:Cuisine of Wisconsin
 wiki:Butter burger
-wiki:Supper club
 wiki:Old fashioned (cocktail)
 wiki:Cream puff
-wiki:Wisconsin State Fair
 wiki:Margarine
-wiki:Steak tartare
 wiki:Bratwurst
-wiki:Door County, Wisconsin
-wiki:Ephraim, Wisconsin
 wiki:Monroe, Wisconsin
-wiki:Sheboygan, Wisconsin
 wiki:Green Bay, Wisconsin
-wiki:Milwaukee
-wiki:Colby, Wisconsin
-wiki:Leon's Frozen Custard
-wiki:Kopp's Frozen Custard
-wiki:World's Columbian Exposition
-wiki:Potato pancake
-wiki:Yellow perch
 wiki:Kaiser roll
-wiki:Relish tray
+wiki:Supper club
 cat:Cheese curds
 cat:Fried cheese curds
-cat:Frozen custard
-cat:Fish boils
-cat:Fish boil
 cat:Fish fries
-cat:Limburger cheese
-cat:Cream puffs
+cat:Fried fish
 cat:Old Fashioned (cocktail)
-cat:Margarine
 cat:Bratwurst in the United States
-cat:Wisconsin State Fair
-cat:2023 Wisconsin State Fair
 cat:Cuisine of Wisconsin
-cat:Food and drink of Wisconsin
-cat:Supper clubs in Wisconsin
-cat:Baumgartner's Cheese Store and Tavern
-cat:Welcome signs of Wisconsin
-cat:Welcome signs in Wisconsin
 cat:Beef tartare
-cat:Steak tartare
 cat:Ham sandwiches
-cat:Bread rolls
-cat:Coleslaw
+cat:Stews
+cat:Frozen custard
