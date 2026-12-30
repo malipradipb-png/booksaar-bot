@@ -62,16 +62,24 @@ CREDITS = []
 def commons(name, out):
     """A real photo from Wikimedia Commons (free licences only); its credit line goes into the video description.
     30 Dec 2026: the picture model draws regional food wrong and people from the state notice at once, so real food = real photo."""
-    import requests
+    import requests, time
+
+    def get(u, **k):
+        for w in (5, 15, 30, 60, 0):
+            r = requests.get(u, headers=h, timeout=90, **k)
+            if r.ok:
+                return r
+            time.sleep(w)
+        r.raise_for_status()
     h = {"User-Agent": "MidwestFrontPorch/1.0 (https://github.com/malipradipb-png/booksaar-bot)"}
-    r = requests.get("https://commons.wikimedia.org/w/api.php", headers=h, timeout=40, params=dict(action="query", format="json", titles="File:" + name,
+    r = get("https://commons.wikimedia.org/w/api.php", params=dict(action="query", format="json", titles="File:" + name,
                      prop="imageinfo", iiprop="url|extmetadata", iiurlwidth=2560)).json()
     i = next(iter(r["query"]["pages"].values()))["imageinfo"][0]
     m = lambda k: html.unescape(re.sub(r"<[^>]+>", "", i["extmetadata"].get(k, {}).get("value", ""))).strip()
     lic = m("LicenseShortName")
     if not re.match(r"(CC0|CC BY(-SA)? \d|Public domain|No restrictions)", lic):
         raise RuntimeError(f"licence not free: {name} {lic}")
-    open(out, "wb").write(requests.get(i.get("thumburl") or i["url"], headers=h, timeout=90).content)
+    open(out, "wb").write(get(i.get("thumburl") or i["url"]).content)
     CREDITS.append(f"{re.sub(r'[.][a-zA-Z]+$', '', name)} by {re.sub(chr(10), ' ', m('Artist'))[:60] or 'unknown'}, {lic}, Wikimedia Commons")
     return out
 
