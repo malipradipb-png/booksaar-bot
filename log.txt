@@ -1,0 +1,45 @@
+[aac @ 0x556a3ac24f80] Input contains (near) NaN/+-Inf
+[aost#0:0/aac @ 0x556a3ac24980] [enc:aac @ 0x556a3ac24f00] Error submitting audio frame to the encoder
+[aost#0:0/aac @ 0x556a3ac24980] [enc:aac @ 0x556a3ac24f00] Error encoding a frame: Invalid argument
+[aost#0:0/aac @ 0x556a3ac24980] Task finished with error code: -22 (Invalid argument)
+[aost#0:0/aac @ 0x556a3ac24980] Terminating thread with return code -22 (Invalid argument)
+[aac @ 0x55b298055f80] Input contains (near) NaN/+-Inf
+[aost#0:0/aac @ 0x55b298055980] [enc:aac @ 0x55b298055f00] Error submitting audio frame to the encoder
+[aost#0:0/aac @ 0x55b298055980] [enc:aac @ 0x55b298055f00] Error encoding a frame: Invalid argument
+[aost#0:0/aac @ 0x55b298055980] Task finished with error code: -22 (Invalid argument)
+[aost#0:0/aac @ 0x55b298055980] Terminating thread with return code -22 (Invalid argument)
+TTS piece failed, retrying by sentence: TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: ज़रा सोचिए। TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: महीने की पहली तारीख को सैलरी आती है, और बीस तारीख तक जेब खाली हो जाती है। TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: आखिर पैसा जाता कहाँ है? TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: सच यह है कि हम चीज़ें अपनी ज़रूरत के लिए कम, और दूसरों को दिखाने के लिए ज़्यादा  TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: आज की किताब यही सिखाती है। TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: अमीर दिखना और अमीर होना, दो बिल्कुल अलग बातें हैं। TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: जो इंसान यह फ़र्क समझ गया, उसकी आधी चिंता उसी दिन खत्म हो जाती है। TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+4-Remy ok 0
+TTS piece failed, retrying by sentence: TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: ज़रा सोचिए। TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: महीने की पहली तारीख को सैलरी आती है, और बीस तारीख तक जेब खाली हो जाती है। TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: आखिर पैसा जाता कहाँ है? TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: सच यह है कि हम चीज़ें अपनी ज़रूरत के लिए कम, और दूसरों को दिखाने के लिए ज़्यादा  TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: आज की किताब यही सिखाती है। TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: अमीर दिखना और अमीर होना, दो बिल्कुल अलग बातें हैं। TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: जो इंसान यह फ़र्क समझ गया, उसकी आधी चिंता उसी दिन खत्म हो जाती है। TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+5-Florian ok 0
+6-William ok 75
+TTS piece failed, retrying by sentence: TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: ज़रा सोचिए। TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: महीने की पहली तारीख को सैलरी आती है, और बीस तारीख तक जेब खाली हो जाती है। TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: आखिर पैसा जाता कहाँ है? TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: सच यह है कि हम चीज़ें अपनी ज़रूरत के लिए कम, और दूसरों को दिखाने के लिए ज़्यादा  TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: आज की किताब यही सिखाती है। TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md[aac @ 0x564d31c06f80] Input contains (near) NaN/+-Inf
+[aost#0:0/aac @ 0x564d31c06980] [enc:aac @ 0x564d31c06f00] Error submitting audio frame to the encoder
+[aost#0:0/aac @ 0x564d31c06980] [enc:aac @ 0x564d31c06f00] Error encoding a frame: Invalid argument
+[aost#0:0/aac @ 0x564d31c06980] Task finished with error code: -22 (Invalid argument)
+[aost#0:0/aac @ 0x564d31c06980] Terminating thread with return code -22 (Invalid argument)
+
+skipped sentence: अमीर दिखना और अमीर होना, दो बिल्कुल अलग बातें हैं। TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+skipped sentence: जो इंसान यह फ़र्क समझ गया, उसकी आधी चिंता उसी दिन खत्म हो जाती है। TTS failed: The service finished the request without sending any audio. The voice may not be able to speak this text (for example, characters it can't pronounce) or may be unavailable. See https://github.com/rany2/edge-tts/blob/master/TROUBLESHOOTING.md
+7-Giuseppe ok 0
+8-Ava-female ok 75
+9-Swara-female ok 75
