@@ -461,6 +461,8 @@ def film(p, audio, words, work, out, total, sc, chaps, art, span=None):
                     fr = cv2.addWeighted(fr, 1 - o, cv2.multiply(fr, left, scale=1 / 255), o, 0)
                     put(fr, L[f"key{i}"], o, dx=-46 * (1 - ease((t - ka) / .8)))
             put(fr, L["brand"], ease((t - INTRO) / .6))
+            if f"cr{i}" in L:      # photographer's name (Midwest channel)
+                put(fr, L[f"cr{i}"], .85)
         cv2.rectangle(fr, (0, H - 7), (int(W * t / total), H), (83, 196, 246), -1)
         return fr
     frame.j = 0

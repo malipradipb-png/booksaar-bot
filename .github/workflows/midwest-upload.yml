@@ -1,0 +1,25 @@
+name: Midwest upload
+
+on:
+  push:
+    branches: [main]
+    paths: ["states/upload.txt"]   # one line: film name, publish time in UTC
+
+permissions:
+  contents: read
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+        run: |
+          pip install -q requests cryptography
+          read F WHEN < states/upload.txt
+          mkdir /tmp/m && gh release download "midwest-$F" -D /tmp/m
+          python3 states/upload.py /tmp/m "$WHEN"

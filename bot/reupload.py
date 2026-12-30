@@ -37,6 +37,8 @@ def main():
     for rel in rels:  # newest first
         if datetime.datetime.fromisoformat(rel["created_at"].replace("Z", "+00:00")) < cutoff:
             continue
+        if rel["tag_name"].startswith("midwest"):   # films of the other channel
+            continue
         assets = rel["assets"]
         meta = next((a for a in assets if a["name"].endswith(".txt")), None)
         mp4 = next((a for a in assets if a["name"].endswith(".mp4")), None)

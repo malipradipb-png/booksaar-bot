@@ -1,0 +1,46 @@
+name: Midwest film
+
+on:
+  push:
+    branches: [main]
+    paths: ["states/make.txt"]   # nothing is uploaded to YouTube
+
+permissions:
+  contents: write
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/cache/restore@v4
+        with:
+          path: ~/.cache/huggingface
+          key: horror-models-3
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-core > /dev/null
+          pip install -q -r requirements.txt
+          python -m playwright install --with-deps chromium > /dev/null
+          bash bot/setup_premium.sh
+          mkdir -p fonts
+          base=https://raw.githubusercontent.com/google/fonts/main/ofl
+          curl -sfL -o fonts/Mukta-ExtraBold.ttf $base/mukta/Mukta-ExtraBold.ttf
+          curl -sfL -o fonts/Baloo2-ExtraBold.ttf "$base/baloo2/Baloo2%5Bwght%5D.ttf"
+          curl -sfL -o fonts/AlfaSlabOne-Regular.ttf $base/alfaslabone/AlfaSlabOne-Regular.ttf
+          curl -sfL -o fonts/Archivo.ttf "$base/archivo/Archivo%5Bwdth%2Cwght%5D.ttf"
+          curl -sfL -o fonts/DMSerifDisplay-Regular.ttf $base/dmserifdisplay/DMSerifDisplay-Regular.ttf
+      - name: Make the film
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          F=$(head -1 states/make.txt | tr -cd 'a-z0-9_')
+          python states/make.py $F /tmp/m
+          cd /tmp/m
+          gh release delete midwest-$F -y --cleanup-tag -R $GITHUB_REPOSITORY || true
+          gh release create midwest-$F film.mp4 thumb.png preview.jpg stills.jpg meta.json -R $GITHUB_REPOSITORY -t "Midwest film: $F" -n "Look at preview.jpg and stills.jpg before uploading (states/upload.txt)." --latest=false

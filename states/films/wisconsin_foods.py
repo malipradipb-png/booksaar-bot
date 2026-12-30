@@ -1,0 +1,151 @@
+"""Film 1: Wisconsin foods. Every fact below was checked on 30 Dec 2026; sources in SOURCES (they also go into the description)."""
+STATE = "Wisconsin"
+TITLE = "15 Foods That Are Normal in Wisconsin But Nowhere Else"
+TOP, BOTTOM = "15 foods that are normal in", "but nowhere else"
+THUMB = dict(lines=["NORMAL IN", "15 foods nobody else gets"], stamp="RAW<br>BEEF?!", stamp_px=50, pic="c:Rindstatar Turbine Zürich.jpg")
+TAGS = ["Wisconsin", "Wisconsin food", "Wisconsin foods", "growing up in Wisconsin", "Midwest food", "cheese curds", "butter burger", "kringle", "booyah",
+        "fish boil", "Friday fish fry", "brandy old fashioned", "cannibal sandwich", "supper club", "Milwaukee", "Green Bay", "Sheboygan", "Door County", "Midwest nostalgia"]
+INTRO_TEXT = ("If you grew up in Wisconsin, none of this is strange to you. If you did not, at least three of these are going to sound made up. Fifteen foods, "
+              "where they came from, and the stories people still tell about them.")
+SOURCES = ["Wisconsin Cheese (Dairy Farmers of Wisconsin): why curds squeak", "WUWM Milwaukee: fish fry, hot ham and rolls, brandy old fashioned", "Milwaukee Magazine: frozen custard",
+           "Atlas Obscura: the Brandy Belt; booyah", "Wisconsin State Fair and Radio Milwaukee: cream puffs", "JSTOR Daily and Wisconsin Watch: the margarine law",
+           "Clark County (WI) History: Colby cheese", "culture magazine: The Last Limburger", "NPR and Wisconsin 101 (UW-Madison): fish boils", "Wisconsin Department of Health Services: raw beef warning",
+           "Travel Wisconsin: supper clubs and fish fry"]
+C = "c:"
+FILM = [
+ ("Intro", [
+  ("If you grew up in Wisconsin, you never thought any of this was strange.", "a family eating supper around a wooden kitchen table, grandmother serving food, cozy farmhouse kitchen", ""),
+  ("Then you moved away, asked for it at a restaurant, and the whole table stared at you.", C+"Downtown Racine - 6th Street.jpg", ""),
+  ("Today we are counting down fifteen foods that are perfectly normal in Wisconsin. One of them starts with a man throwing kerosene on a fire.", C+"2005 Wisconsin Door County fish boil.jpg", ""),
+  ("One was against the law for more than seventy years.", C+"Swift's Premium Oleomargarine (20107649).jpg", ""),
+  ("And number three is so risky that the state puts out a warning about it every single December. People eat it anyway.", C+"Beef steak tartare.jpg", ""),
+  ("Pull up a chair. Let's start with an easy one.", C+"Dunnum Family's Top of the Town dairy farm near Westby in Vernon County, Wisconsin.jpg", ""),
+ ]),
+ ("15. Squeaky Cheese Curds", [
+  ("Everybody has had a fried cheese curd by now. That is not what we are talking about.", C+"Cheese Curds (53149018637).jpg", ""),
+  ("We are talking about the plain ones, in a plastic bag, sitting on the counter by the register at a gas station. You bite down, and they squeak.", C+"Cheese curds 2.jpg", "They squeak"),
+  ("Out-of-state people think something is wrong with them. Nothing is wrong. That sound is the whole point.", C+"A cheese curds stand at the the Brainerd Jaycees Ice Fishing Extravaganza.jpg", ""),
+  ("Fresh curd is full of a springy milk protein called casein, and when it rubs against your teeth, it squeaks. As the cheese gets older, that protein breaks down, and the squeak goes quiet.", C+"Cheese; a short treatise on the manufacture of various kinds of domestic and foreign cheese, Cheddar, Dutch, Swiss, Italian, French, Limburger, Neufchatel, cream, cottage cheese, etc (1918) (20415886020).jpg", ""),
+  ("So the squeak is really a clock. The best curds are eaten the day they are made. After a few days, you just have small pieces of cheese.", C+"Cheese Factory Heritage Hill State Historic Park.jpg", "Best on day one"),
+  ("There is one trick. A few seconds in the microwave, and no more than that, can wake the squeak back up. If your curds have never squeaked, you have not had Wisconsin curds. You have had leftovers.", C+"Cheese Curds (3891624126).jpg", ""),
+ ]),
+ ("14. The Butter Burger", [
+  ("In 1936, a man everybody called Solly opened a little coffee shop in Milwaukee, and he put real butter on a hamburger.", C+"Greetings from Milwaukee, Wisconsin - Large Letter Postcard (14231599730).jpg", "Since 1936"),
+  ("Not a little butter, either. The kind of butter that runs down your wrist and makes you reach for a second napkin.", C+"Butter burger.jpg", ""),
+  ("Up in Green Bay, Kroll's was doing it around the same time, and people have been arguing about who did it better ever since.", C+"Greetings from Green Bay, Wisonsin - Large Letter Postcard (8141284672).jpg", ""),
+  ("Later, a family from Sauk City put the name on a sign, and now you can get a Culver's ButterBurger in half the country.", C+"Culver's Double Butterburger with Cheddar.jpg", ""),
+  ("But if you ask somebody's dad, he will tell you the bun is supposed to be toasted, the onions are supposed to be stewed, and the butter is not supposed to be a suggestion.", "an old American diner counter with chrome stools and a grill cook in a white paper hat, warm light", ""),
+ ]),
+ ("13. Kringle", [
+  ("In most of the country, a kringle is something to do with Santa Claus. In Racine, it is breakfast.", C+"Greetings from Racine, Wisconsin - Large Letter Postcard (5273715187).jpg", ""),
+  ("Danish bakers brought it over in the late 1800s. It is a big flat ring of pastry, so wide it barely fits in the box, filled with almond or pecan or cherry, with icing on the top.", C+"20201106 151249Almondkringle.jpg", ""),
+  ("There are around thirty six layers of dough and butter in there, and the traditional way of making it can take three days.", C+"Milwaukee Public Museum April 2023 103 (Streets of Old Milwaukee--bakery).jpg", "36 layers"),
+  ("In 2013, Wisconsin made it the official state pastry. It had to beat the cream puff to get there, and some folks have still not forgiven that.", C+"Milwaukee Public Museum April 2023 104 (Streets of Old Milwaukee--bakery).jpg", "State pastry, 2013"),
+  ("If you have ever mailed one to a cousin in Arizona at Christmas, you already know what a kringle is really for. It is how Wisconsin says, we miss you, come home.", "a wrapped christmas parcel with string on a kitchen table next to a window with snow outside", ""),
+ ]),
+ ("12. Frozen Custard", [
+  ("Do not call it ice cream. Not in Milwaukee.", C+"Leon's Frozen Custard (14223310517).jpg", ""),
+  ("There is an actual rule about this. To be sold as frozen custard in the United States, it has to have at least one point four percent egg yolk in it. That is what makes it so thick and so smooth.", C+"Kopp's Frozen Custard machines.jpg", "1.4% egg yolk"),
+  ("Now, here is the family tree. In 1938, a man named Paul Gilles opened a custard stand on the west side. His night manager was a fellow named Leon.", C+"Leon's Frozen Custard (50270729051).jpg", ""),
+  ("In 1942, Leon opened his own place, and the neon is still lit. Then Leon helped teach the business to a woman named Elsa Kopp, who had come over from Germany as a teenager. She opened Kopp's in 1950.", C+"Johnl1479 Leons Frozen Custard Milwaukee Wisconsin.jpg", "Gilles, Leon's, Kopp's"),
+  ("So the three great rivals of Milwaukee custard all learned it from each other.", C+"Leon's Frozen Custard, Milwaukee, WI (28506928330).jpg", ""),
+  ("And that is why people here plan their evening around something called the flavor of the day. They do not ask, where should we go. They ask, what's the flavor.", C+"Leon's Frozen Custard menu.jpg", ""),
+ ]),
+ ("11. Hot Ham and Rolls", [
+  ("This one confuses everybody. It is Sunday morning in Milwaukee, church just let out, and there is a line out the door of the bakery.", C+"Basilica of St. Josaphat, 601 West Lincoln Avenue, Milwaukee, Milwaukee County, WI HABS WIS,40-MILWA,28-1.tif", ""),
+  ("They are not there for donuts. They are there for a pound of hot sliced ham, and with it, half a dozen fresh rolls. For a long time, the rolls came free.", C+"Milwaukee April 2025 13 (National Bakery and Deli).jpg", "Six free rolls"),
+  ("Some families say it is a German thing. Some say it is Polish. One explanation makes a lot of sense. Catholics used to fast from midnight until they took communion on Sunday,", C+"Basilica of St. Josaphat, 601 West Lincoln Avenue, Milwaukee, Milwaukee County, WI HABS WIS,40-MILWA,28-8.tif", ""),
+  ("so by the time Mass was over, the whole family was starving, and nobody wanted to go home and cook.", "a family in their sunday best walking down church steps in the 1960s, sunny morning", ""),
+  ("The ham goes on the roll. The roll goes in your hand. And half of it is gone before the car gets home.", C+"1 Year Anniversary at Valley Bar + Bottle - Sarah Stierch 04.jpg", ""),
+  ("A lot of grocery stores around Milwaukee still do it every weekend. Try asking for that in Dallas.", C+"Milwaukee Skyline Looking Southeast Towards Lake Michigan From Northwest by Isaac Rowlett.jpg", ""),
+ ]),
+ ("10. Booyah", [
+  ("In the rest of America, booyah is something you shout. Around Green Bay, it is a stew.", C+"Greetings from Green Bay, Wisconsin, Home of the Green Bay Packers - Large Letter Postcard (7621042280).jpg", ""),
+  ("It is chicken, sometimes beef too, with potatoes, carrots, onions, celery and peas, and it cooks for hours outdoors in a kettle big enough to take a bath in.", "a huge black cast iron kettle of chicken vegetable stew steaming over a wood fire outdoors at a church picnic", ""),
+  ("You do not really make booyah for a family. You make it for a parish. It shows up at church picnics, at fundraisers, and in parking lots.", "people at long picnic tables on a church lawn in summer, 1970s", ""),
+  ("Most people trace it to Belgian settlers who came to northeast Wisconsin in the 1850s. The word probably started out as bouillon, the French word for broth, and one old story says somebody just wrote it down the way it sounded.", C+"Green Bay 1867.jpg", "From “bouillon”?"),
+  ("More than one Green Bay family will tell you their grandfather invented it. Do not take sides.", C+"Washington Street, Green Bay, Wisconsin.jpg", ""),
+  ("And here is the best part. Booyah is the food, and booyah is also the party. You eat booyah at the booyah. To be fair, folks in parts of Minnesota and Upper Michigan know it too.", C+"Downtown Green Bay CityDeck along the Fox River.jpg", ""),
+ ]),
+ ("9. The Double Brat", [
+  ("If somebody in Sheboygan hands you a bratwurst in a hot dog bun, you are being tested.", C+"Downtown Sheboygan Falls.jpg", ""),
+  ("The real thing goes on a hard roll. It is round, a little crusty on the outside, soft in the middle, and it was made at a bakery down the street this morning.", C+"Kaisersemmel-.jpg", "Hard roll. Always."),
+  ("And it does not hold one brat. It holds two, side by side. That is a double. Brown mustard, raw onion, maybe a pickle.", C+"Drei im Weggla.jpg", "Make it a double"),
+  ("Germans settled here in the 1850s, and nearly every neighborhood had its own butcher with its own recipe. In 1953, for the city's hundredth birthday, they held a Brat Day, and it turned into a yearly festival.", C+"Downtown Sheboygan Park.jpg", "Brat Day, 1953"),
+  ("One more thing. In Sheboygan you do not grill brats, and you do not have a cookout. You fry out. There is no frying pan involved, it is done over charcoal, and it is still called a brat fry. Nobody will explain this to you.", "bratwurst sausages cooking on a charcoal grill with smoke in a backyard, man in an apron", ""),
+ ]),
+ ("8. Colby Cheese", [
+  ("You have eaten this one. You may not know that it is a real place.", C+"Colby Cheese.jpg", ""),
+  ("Colby is a small town in the middle of Wisconsin, and it has a water tower that tells you exactly why you should care.", C+"Colby Home of Colby Cheese Tower 2 - panoramio.jpg", ""),
+  ("In 1885, a cheesemaker's son named Joseph Steinwand was working in his father's little factory outside of town. He was still a teenager, or barely past it.", C+"Colby Cheese Original Factory Colby Wisconsin.jpg", "1885"),
+  ("He was making cheddar, and he decided to rinse the curd with cold water. That one step made a cheese that was milder, softer, and easier to love.", C+"Manufacture of cheese of the cheddar type from pasteurized milk (1913) (14779482522).jpg", ""),
+  ("It went into lunch boxes all over America, usually with nobody knowing where the name came from.", "a metal lunch box with a cheese sandwich and an apple on a school desk", ""),
+  ("People in Colby have asked the state, more than once, to make it the official cheese of Wisconsin. So far, the state has not done it. Which tells you how many cheeses are in the running.", C+"2009-0620-Colby-sign.jpg", ""),
+ ]),
+ ("7. The State Fair Cream Puff", [
+  ("Every August, grown adults in West Allis stand in a long line, in the heat, for a dessert that is bigger than their face.", C+"2022 Wisconsin State Fair 71 (Original Cream Puff Pavilion).jpg", ""),
+  ("The cream puff showed up at the Wisconsin State Fair in 1924. The governor wanted something that would show off the state's dairy, and a baker's puff full of real whipped cream did the job.", C+"2022 Wisconsin State Fair 73 (Original Cream Puff Pavilion).jpg", "Since 1924"),
+  ("It was supposed to be one product out of dozens. It ate the rest of them alive.", C+"2022 Wisconsin State Fair 18 (Second Street and Wonderfair Wheel).jpg", ""),
+  ("These days they sell somewhere around three to four hundred thousand of them in eleven days. That works out to about one every couple of seconds.", C+"2025 Wisconsin State Fair 44 (Cream Puff production inside Dairy Building).jpg", "11 days"),
+  ("You cannot eat one politely. There is no right side to start from. You are going to get cream on your nose, a stranger is going to tell you about it,", C+"2025 Wisconsin State Fair 47 (Chocolate Cream Puff).jpg", ""),
+  ("and then you are going to buy a six pack to take home, and it will not make it home.", C+"Wisconsin State Fair.jpg", ""),
+ ]),
+ ("6. Real Butter, By Law", [
+  ("This is the one that was against the law. In 1895, Wisconsin banned yellow margarine. You could not make it here, and you could not sell it here.", C+"Swift oleomargarine newspaper ad.png", "Banned in 1895"),
+  ("This was dairy country, and the state was not going to let a tub of vegetable fat dress up as butter.", C+"Hixon Wisconsin cows.jpg", ""),
+  ("So people did what people do. They drove to Illinois. Gas stations just over the line stacked it up, and families loaded the trunk. They called it an oleo run.", "a 1950s family station wagon with an open trunk full of grocery boxes at a roadside gas station", "The oleo run"),
+  ("Folks still tell stories about grandma, a perfectly respectable woman, smuggling margarine across the state line under a blanket.", "a smiling elderly woman driving a 1950s car on a country highway", ""),
+  ("By the 1960s, Wisconsin was the last state still holding out. The ban finally ended in 1967.", C+"The Ladies' home journal (1948) (14786167483).jpg", "Ended in 1967"),
+  ("But not all of it went away. There is still a line in the law that says a restaurant cannot give you margarine in place of table butter, unless you ask for it. So if you are eating out in Wisconsin tonight, relax. The law is on your side.", "a small dish of butter pats next to warm bread rolls on a restaurant table", "Still on the books"),
+ ]),
+ ("5. The Fish Boil", [
+  ("Up in Door County, dinner comes with a fireball.", C+"Door County Fish Boil.jpg", ""),
+  ("It starts quietly. There is a big kettle over a wood fire, and in go the red potatoes, the onions, a lot of salt, and thick pieces of whitefish from Lake Michigan.", C+"Ephraim skyline.jpg", ""),
+  ("As it cooks, the oil from the fish rises up to the top. Then the boil master tells everybody to step back, and he throws kerosene on the fire.", C+"2005 Wisconsin Door County fish boil.jpg", "Stand back"),
+  ("The flames jump higher than his head, the pot boils over, and all of that oil goes over the side and into the fire. What is left in the kettle is clean and ready to eat.", C+"Door County Fish Boil.jpg", ""),
+  ("Most people credit the Scandinavian settlers, who needed a cheap way to feed crews of fishermen and lumberjacks. Restaurants picked it up in the early 1960s, and the big fire is mostly a show for the visitors.", C+"Ephraim Firehouse Marina, Water Street, Ephraim, WI - 54221737489.jpg", ""),
+  ("It is a good show. You get your fish with melted butter all over it, and cherry pie after, because the cherries grow right there too. And please, leave the kerosene to the professionals.", C+"DoorCountyWI FishBoilPlatter.jpg", ""),
+ ]),
+ ("4. The Limburger Sandwich", [
+  ("There is a sign in a tavern in Monroe, Wisconsin, that tells you not to eat this one with your nose.", C+"Monroe WI.jpg", ""),
+  ("Limburger is a soft little brick of cheese that smells like a locker room. That is not an insult. The bacteria that ripen it are close cousins of the ones that make feet smell.", C+"Cheese limburger edit.jpg", ""),
+  ("A hundred years ago it was the working man's lunch. It was cheap, it was filling, and nobody was going to steal it.", "factory workers in caps eating sandwiches on a bench outside a brick factory, 1930s", ""),
+  ("Then tastes changed, and one by one the plants closed. Today there is one factory left in the whole country that makes it, and it is right outside of Monroe.", C+"Chalet Cheese Cooperative Cheese Factory - panoramio.jpg", "The last one in America"),
+  ("Down on the square, Baumgartner's has been serving the sandwich since 1931. Limburger, raw onion, and mustard, on rye.", C+"Baumgartner's Cheese Store and Tavern - panoramio.jpg", "Since 1931"),
+  ("They bring it to you with a little mint. The mint is not for you. The mint is for everybody else.", C+"Green County Courthouse, Wisconsin.JPG", ""),
+ ]),
+ ("3. The Cannibal Sandwich", [
+  ("Here it is. The one that gets a warning from the state every December.", "a butcher shop counter in the 1970s at Christmas, butcher in a white apron", ""),
+  ("Raw ground beef, on rye bread, with raw onion, salt and pepper. Around Milwaukee, for a lot of families, that is Christmas.", C+"Rindstatar Turbine Zürich.jpg", "Raw. Beef."),
+  ("Some people call it tiger meat. It mostly came with the Germans, who have a dish a lot like it back home, made with pork. That is what you are looking at here.", C+"2018-07-28-Mettbrötchen-9869.jpg", "German cousin: Mett"),
+  ("Grandpa would go to the butcher he trusted, that same morning, and ask for the leanest round they had, ground fresh. It went out on a tray, and it was gone before the ham was cut.", "a grandfather carrying a tray into a living room with a christmas tree, family gathered, 1970s", ""),
+  ("Now, the health department is not joking about this. Raw ground beef can carry salmonella and E. coli, and the state has counted eight outbreaks since 1986. One of them, in 1994, made more than a hundred and fifty people sick.", C+"Beef steak tartare.jpg", "1994: 150+ people sick"),
+  ("A good butcher does not fix that, and neither does the onion. So here is what the state says. Ground beef gets cooked to a hundred and sixty degrees, every time. Put the same onion and salt and pepper on it, and it is a mighty good burger.", "a cooked hamburger patty sizzling in a cast iron pan with onions on a stove", "Cook to 160°F"),
+  ("You keep the story. You just skip the emergency room.", C+"Wisconsin Dairy Farm in Winter - panoramio.jpg", ""),
+ ]),
+ ("2. The Brandy Old Fashioned", [
+  ("Order an old fashioned anywhere else in America, and you get whiskey. Order one in Wisconsin, and the only question is, sweet or sour.", C+"Old Fashioned.jpg", "Sweet or sour?"),
+  ("It is made with brandy. The bartender mashes up an orange slice, a cherry, sugar and bitters, pours in the brandy, and tops it off with soda. Sweet means lemon lime. Sour means the grapefruit kind. A purist will tell you it is wrong. That purist is not from here.", C+"15-09-26-RalfR-WLC-0140.jpg", ""),
+  ("Korbel, the big brandy maker, is out in California. And the company has said that more than half of its brandy gets sold in one state. You can guess which one.", "a row of brown liquor bottles behind an old wooden tavern bar with warm lamps", "More than half"),
+  ("There is a famous story about why. It says that people from Milwaukee tasted Korbel at the World's Fair in Chicago in 1893, and brought the habit home.", C+"Chicago World's Columbian Exposition 1893.jpg", "Chicago, 1893"),
+  ("It is a wonderful story. But a writer named Jeanette Hurt went looking for proof, and she could not find it. So the honest answer is, nobody knows for sure. We just know it stuck.", C+"1893 World's Columbian Exposition vista.jpg", ""),
+  ("You drink it at a supper club, out on some county road, under a sign that has been glowing since before you were born.", C+"Village Bar Supper Club - panoramio.jpg", ""),
+  ("You sit at the bar first. You do not rush. Then somebody brings out the relish tray, with celery, radishes, pickles, and a crock of cheese spread, and you remember that you are not in a hurry at all.", C+"Port Supper Club, Pembine, Wisconsin LCCN2017709245.tif", "The relish tray"),
+ ]),
+ ("1. The Friday Night Fish Fry", [
+  ("There was never going to be another number one.", C+"Fried perch.jpg", ""),
+  ("On a Friday night in Wisconsin, you do not ask what's for supper. You ask, where are we going for fish.", C+"Milwaukee June 2025 062 (The Tracks Tavern & Grill).jpg", ""),
+  ("Other places do it for Lent. Wisconsin does it all year. In January, in a snowstorm, with an hour wait, and nobody leaves the line.", "a neighborhood tavern at night in heavy snow, glowing windows, parked cars covered in snow", "Every Friday. All year."),
+  ("It started with faith. The German and Polish Catholics who settled here did not eat meat on Fridays, and Lake Michigan was full of perch.", C+"Milwaukee Lighthouse viewed from Lake Michigan in September 2006 Milwaukee River (237440221).jpg", ""),
+  ("Then came Prohibition. All of a sudden, thousands of taverns could not sell beer. So they did something smart. They fried up fish, put it on the bar for next to nothing, and gave people a reason to keep coming in.", C+"El Coterie (?) Tavern, Racine, Wisconsin LCCN2017703456.tif", "1920"),
+  ("When the beer came back, the fish stayed. And now the plate is practically a law of its own. Perch, or cod, or walleye. Coleslaw. A slice of rye bread.", C+"A fish fry in the southern United States in Brasstown, North Carolina 01.jpg", ""),
+  ("And if the place is any good at all, potato pancakes, with applesauce.", C+"Potato pancakes.jpg", "Potato pancakes"),
+  ("But it was never only about the fish. It was the one night of the week when everybody was in the same room. Your teacher was two tables over. Your dad's boss was at the bar. Your grandparents had the booth by the window, and they had already ordered for you.", "a crowded wood-paneled supper club dining room full of families at tables, warm lamps, 1970s", ""),
+  ("That is what you miss when you move away. You can fry a piece of fish anywhere. You cannot fry a Friday.", "an elderly couple sitting together in a restaurant booth by a window, smiling, 1970s", ""),
+ ]),
+ ("What Did We Miss?", [
+  ("So that is fifteen. And right now, somebody is already typing that we forgot cheese soup made with beer, or blue moon ice cream, or their grandmother's recipe. Good. Tell us in the comments.", C+"Dairy Farm in Dane County, Wisconsin - panoramio (8).jpg", ""),
+  ("Tell us what town you are from, too, and which one of these you would drive two hours for tonight.", C+"Colby, Wisconsin.jpg", ""),
+  ("We are going all the way around the Midwest, one state at a time. If yours is coming up, you will want to be on the porch when it does. Thanks for sitting with us.", "an old wooden front porch with two rocking chairs at sunset, farm fields in the distance", ""),
+ ]),
+]

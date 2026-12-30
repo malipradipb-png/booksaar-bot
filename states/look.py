@@ -52,11 +52,15 @@ def overlays(p, sc, chaps, art, work):
         if s.get("key"):
             jobs.append((f'<div class="q">{e(s["key"])}</div>', base + f".q{{position:absolute;left:100px;top:150px;font:400 84px/1.1 Slab;color:{INK};background:{MUST};padding:20px 38px 24px;border-radius:12px;"
                          "transform:rotate(-2deg);transform-origin:0 0;box-shadow:0 14px 34px rgba(0,0,0,.55)}", f(f"key{i}")))
+    for i, s in enumerate(sc):
+        c = CREDIT_OF.get(os.path.abspath(s["file"]))
+        if c:
+            jobs.append((f'<div class="r">{e(c)}</div>', base + f".r{{position:absolute;right:44px;top:40px;font:600 23px/1.2 Sans;color:{CREAM};text-shadow:0 1px 5px #000,0 0 3px #000}}", f(f"cr{i}")))
     premium.shots(jobs, work)
     return {os.path.basename(o)[:-4]: premium.layer(o) for _, _, o in jobs}
 
 
-CREDITS = []
+CREDITS, CREDIT_OF = [], {}
 
 
 def commons(name, out):
@@ -79,8 +83,32 @@ def commons(name, out):
     lic = m("LicenseShortName")
     if not re.match(r"(CC0|CC BY(-SA)? \d|Public domain|No restrictions)", lic):
         raise RuntimeError(f"licence not free: {name} {lic}")
-    open(out, "wb").write(get(i.get("thumburl") or i["url"]).content)
-    CREDITS.append(f"{re.sub(r'[.][a-zA-Z]+$', '', name)} by {re.sub(chr(10), ' ', m('Artist'))[:60] or 'unknown'}, {lic}, Wikimedia Commons")
+    import cv2
+    import numpy as np
+    im = cv2.imdecode(np.frombuffer(get(i.get("thumburl") or i["url"]).content, np.uint8), cv2.IMREAD_COLOR)
+    hsv = cv2.cvtColor(im, cv2.COLOR_BGR2HSV).astype(np.float32)
+    if hsv[..., 1].mean() > 135:          # some old uploads are painfully colourful
+        hsv[..., 1] *= .62
+        im = cv2.cvtColor(hsv.clip(0, 255).astype(np.uint8), cv2.COLOR_HSV2BGR)
+    h0, w0 = im.shape[:2]
+    if w0 / h0 < 1.3:                      # upright photo: whole photo on a soft blurred copy of itself
+        bg = cv2.resize(im, (1920, int(1920 * h0 / w0)))
+        y = (bg.shape[0] - 1080) // 2
+        bg = cv2.GaussianBlur(cv2.resize(bg[y:y + 1080], (240, 135)), (0, 0), 6)
+        bg = (cv2.resize(bg, (1920, 1080), interpolation=cv2.INTER_CUBIC) * .55).astype(np.uint8)
+        k = 1000 / h0
+        fg = cv2.resize(im, (int(w0 * k), 1000), interpolation=cv2.INTER_AREA)
+        x = (1920 - fg.shape[1]) // 2
+        bg[34:1046, x - 6:x + fg.shape[1] + 6] = (214, 241, 255)
+        bg[40:1040, x:x + fg.shape[1]] = fg
+        im = bg
+    cv2.imwrite(out, im, [cv2.IMWRITE_JPEG_QUALITY, 93])
+    who = re.sub(r"\s+", " ", re.sub(r"^(Photo by|User:|c[.] ?1\d+:?)", "", m("Artist"))).strip()[:48] or "unknown"
+    pd = not lic.startswith("CC BY")
+    CREDIT_OF[os.path.abspath(out)] = "Photo: Wikimedia Commons" if pd else f"Photo: {who} / {lic}"
+    if not pd and f"{who} ({lic})" not in CREDITS:
+        CREDITS.append(f"{who} ({lic})")
+    print("photo", name[:70], "|", who, "|", lic, flush=True)
     return out
 
 
@@ -94,6 +122,18 @@ def draw(prompt, seed, out, *a, **k):
 
 
 premium.draw = draw
+
+
+def align(words, tokens):
+    """Source position of every spoken word (the voice service leaves out punctuation)."""
+    key, j, out = lambda t: re.sub(r"[^a-z0-9]", "", t.lower()), 0, []
+    for _, _, w in words:
+        for k in range(j, min(j + 8, len(tokens))):
+            if key(tokens[k]) == key(w):
+                j = k + 1
+                break
+        out.append(max(0, j - 1))
+    return out
 
 
 def mark(words, parts):
