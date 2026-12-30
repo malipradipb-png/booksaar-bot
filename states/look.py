@@ -56,7 +56,69 @@ def overlays(p, sc, chaps, art, work):
     return {os.path.basename(o)[:-4]: premium.layer(o) for _, _, o in jobs}
 
 
+CREDITS = []
+
+
+def commons(name, out):
+    """A real photo from Wikimedia Commons (free licences only); its credit line goes into the video description.
+    30 Dec 2026: the picture model draws regional food wrong and people from the state notice at once, so real food = real photo."""
+    import requests
+    h = {"User-Agent": "MidwestFrontPorch/1.0 (https://github.com/malipradipb-png/booksaar-bot)"}
+    r = requests.get("https://commons.wikimedia.org/w/api.php", headers=h, timeout=40, params=dict(action="query", format="json", titles="File:" + name,
+                     prop="imageinfo", iiprop="url|extmetadata", iiurlwidth=2560)).json()
+    i = next(iter(r["query"]["pages"].values()))["imageinfo"][0]
+    m = lambda k: html.unescape(re.sub(r"<[^>]+>", "", i["extmetadata"].get(k, {}).get("value", ""))).strip()
+    lic = m("LicenseShortName")
+    if not re.match(r"(CC0|CC BY(-SA)? \d|Public domain|No restrictions)", lic):
+        raise RuntimeError(f"licence not free: {name} {lic}")
+    open(out, "wb").write(requests.get(i.get("thumburl") or i["url"], headers=h, timeout=90).content)
+    CREDITS.append(f"{re.sub(r'[.][a-zA-Z]+$', '', name)} by {re.sub(chr(10), ' ', m('Artist'))[:60] or 'unknown'}, {lic}, Wikimedia Commons")
+    return out
+
+
+_draw = premium.draw
+
+
+def draw(prompt, seed, out, *a, **k):
+    if prompt.startswith("commons:") and not os.environ.get("FAKE_PICS"):
+        return commons(prompt[8:], out)
+    return _draw(prompt, seed, out, *a, **k)
+
+
+premium.draw = draw
+
+
+def mark(words, parts):
+    """The voice service gives words without commas and full stops; put them back so the captions break where the sentence does."""
+    src = re.findall(r"\S+", " ".join(x for _, x in parts))
+    key, j, out = lambda t: re.sub(r"[^a-z0-9]", "", t.lower()), 0, []
+    for a, b, w in words:
+        for k in range(j, min(j + 6, len(src))):
+            if key(src[k]) == key(w):
+                w, j = src[k], k + 1
+                break
+        out.append((a, b, w))
+    return out
+
+
+def groups(words, limit=6, chars=32):
+    out, cur = [], []
+    for w in words:
+        cur.append(w)
+        if re.search(r"[.?!]$", w[2]) or (w[2].endswith(",") and len(cur) > 2) or len(cur) >= limit or len(" ".join(x[2] for x in cur)) >= chars:
+            out.append(cur)
+            cur = []
+    if cur:
+        out.append(cur)
+    return out
+
+
+premium.groups = groups
+
+
 def picture_prompt(s):
+    if s.startswith("commons:"):
+        return s
     people = re.search(r"\b(man|woman|men|women|boy|girl|people|father|mother|family|grandmother|grandfather|cook|baker|waitress|farmer|couple|children|butcher)\b", s, re.I)
     return ("American, fully clothed, 1970s sweaters and shirts, " if people else "") + premium.cut(s, 30) + ", 1970s color photograph, warm nostalgic light, natural film colors, sharp focus, highly detailed"
 
@@ -66,13 +128,13 @@ def thumb(p, pic, out, work):
     n = len(p["state"])
     page = f"""<!doctype html><html><head><meta charset="utf-8"><style>{FONT}
 html,body{{margin:0;width:1280px;height:720px;overflow:hidden;background:{INK}}}
-.p{{position:absolute;right:0;top:0;width:800px;height:720px;background:url('file://{os.path.abspath(pic)}') 50% 50%/cover;filter:saturate(1.25) contrast(1.05) brightness(1.08)}}
-.l{{position:absolute;inset:0;background:linear-gradient(100deg,{RED} 43%,transparent 43.2%)}}
-.k{{position:absolute;inset:0;background:linear-gradient(100deg,transparent 43%,{CREAM} 43.1%,{CREAM} 44.3%,transparent 44.4%)}}
-.m{{position:absolute;left:24px;top:22px;width:330px;height:330px}}
-.a{{position:absolute;left:44px;bottom:206px;font:400 92px/1 Slab;color:{CREAM};text-shadow:0 5px 0 rgba(0,0,0,.45)}}
-.b{{position:absolute;left:44px;bottom:112px;font:400 {min(104, int(1010 / n))}px/1 Slab;color:{MUST};text-shadow:0 5px 0 rgba(0,0,0,.5)}}
-.c{{position:absolute;left:44px;bottom:36px;font:900 50px/1 Sans;color:#fff}}
+  .p{{position:absolute;right:0;top:0;width:640px;height:720px;background:url('file://{os.path.abspath(pic)}') 50% 50%/cover;filter:saturate(1.25) contrast(1.05) brightness(1.08)}}
+.l{{position:absolute;inset:0;background:linear-gradient(100deg,{RED} 57%,transparent 57.2%)}}
+.k{{position:absolute;inset:0;background:linear-gradient(100deg,transparent 57%,{CREAM} 57.1%,{CREAM} 58.3%,transparent 58.4%)}}
+.m{{position:absolute;left:190px;top:16px;width:330px;height:330px}}
+.a{{position:absolute;left:44px;bottom:206px;font:400 84px/1 Slab;color:{CREAM};text-shadow:0 5px 0 rgba(0,0,0,.45)}}
+.b{{position:absolute;left:44px;bottom:112px;font:400 {min(98, int(870 / n))}px/1 Slab;color:{MUST};text-shadow:0 5px 0 rgba(0,0,0,.5)}}
+.c{{position:absolute;left:44px;bottom:36px;font:900 44px/1 Sans;color:#fff}}
 .s{{position:absolute;right:34px;top:34px;width:230px;height:230px;border-radius:50%;background:{MUST};color:{INK};border:9px solid {CREAM};display:flex;align-items:center;justify-content:center;text-align:center;font:400 {p.get('stamp_px', 52)}px/1.02 Slab;transform:rotate(9deg);box-shadow:0 12px 26px rgba(0,0,0,.5)}}
 </style></head><body><div class="p"></div><div class="l"></div><div class="k"></div><div class="m">{badge(p["state"], 310, CREAM, INK)}</div>
 <div class="a">{e(p["thumb"][0])}</div><div class="b">{e(p["state"].upper())}</div><div class="c">{e(p["thumb"][1])}</div><div class="s">{p["thumb"][2]}</div></body></html>"""

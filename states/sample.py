@@ -11,16 +11,16 @@ import look, premium, tts
 P = {"book": "Wisconsin foods", "author": "", "state": "Wisconsin", "top": "15 foods that are normal in", "bottom": "but nowhere else",
      "thumb": ["NORMAL IN", "15 foods nobody else gets", "RAW<br>BEEF?!"], "stamp_px": 50}
 PARTS = [("Intro", "If you grew up in Wisconsin, you never thought any of this was strange. Then you moved away, asked for it at a restaurant, and the whole table stared at you.",
-          [("a family eating supper around a wooden kitchen table, grandmother serving food, cozy farmhouse kitchen", ""), ("a small Wisconsin town main street in winter at dusk, warm shop windows, snow", "")]),
+          [("a family eating supper around a wooden kitchen table, grandmother serving food, cozy farmhouse kitchen", ""), ("commons:Downtown Racine - 6th Street.jpg", "")]),
          ("15. The Butter Burger", "In nineteen thirty six, a man everyone called Solly opened a little coffee shop in Milwaukee, and he put real creamery butter on a hamburger. Not a little butter. "
           "The kind that runs down your wrist. Kroll's, up in Green Bay, started doing it around the same time. Ninety years later, people still line up for it.",
-          [("close-up of a juicy hamburger on a plate with melting butter dripping down the bun, diner counter", "Since 1936"), ("an old American diner counter with red stools, a cook in a white apron at the grill", "")]),
+          [("close-up of a plain hamburger with grilled onions in a soft bun, a thick pat of melting butter on top, white diner plate, no cheese", "Since 1936"), ("commons:Greetings from Milwaukee, Wisconsin - Large Letter Postcard (14231599730).jpg", "")]),
          ("14. Kringle", "Danish bakers brought it to Racine in the late eighteen hundreds. About thirty six layers of dough and butter, and it can take three days to make one. "
           "In twenty thirteen it became the official state pastry. It beat the cream puff, and some folks still have not forgiven that.",
-          [("a large oval ring shaped flaky Danish pastry with white icing and pecans on a bakery tray", "36 layers"), ("a baker in a white apron rolling out dough on a floured table in an old bakery", "")]),
-         ("13. The Cannibal Sandwich", "Raw ground beef, raw onion, rye bread, salt and pepper. At Christmas. Every December the state health department begs people not to eat it, and they mean it, "
+          [("commons:20201106 151249Almondkringle.jpg", "36 layers"), ("a baker in a white apron rolling out dough on a floured table in an old bakery", "")]),
+         ("13. The Cannibal Sandwich", "Raw ground beef, raw onion, rye bread, salt and pepper. At Christmas. Its German cousin, called Mett, looks just like this. Every December the state health department begs people not to eat it, and they mean it, "
           "because it has made people sick. And every December, somebody's uncle brings the tray anyway.",
-          [("open faced rye bread slices topped with ground beef and sliced white onions on a silver party tray", "Please cook yours"), ("a butcher shop counter in the 1970s at Christmas, butcher in a white apron", "")])]
+          [("commons:2018-07-28-Mettbrötchen-9869.jpg", "Please cook yours"), ("a butcher shop counter in the 1970s at Christmas, butcher in a white apron", "")])]
 
 
 def pieces(text, limit=700):
@@ -43,6 +43,7 @@ def main(work, fake):
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono", "-t", str(t), audio], check=True)
     else:
         audio, words, chaps = tts.narrate(parts, os.path.join(work, "audio"))
+        words = look.mark(words, parts)
     total = tts.dur(audio)
     ends = [c[0] for c in chaps[1:]] + [total]
     sc = []
@@ -54,6 +55,7 @@ def main(work, fake):
     out = os.path.join(work, "sample.mp4")
     premium.film(P, audio, words, work, out, total, sc, chaps, sc[0]["file"])
     look.thumb(P, sc[6]["file"], os.path.join(work, "thumb.png"), work)
+    open(os.path.join(work, "credits.txt"), "w").write("\n".join(look.CREDITS))
     ts = [2.5, 9, chaps[1][0] + 1.8, chaps[1][0] + 6.5, chaps[1][0] + 15, chaps[2][0] + 1.8, chaps[2][0] + 6.5, chaps[3][0] + 1.8, total - 4]
     for i, x in enumerate(ts):
         subprocess.run(["ffmpeg", "-y", "-v", "error", "-ss", f"{x:.2f}", "-i", out, "-frames:v", "1", "-vf", "scale=960:-1", f"{work}/st{i}.jpg"], check=True)
