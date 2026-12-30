@@ -1,0 +1,4 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+MODEL mradermacher/svara-tts-v1-GGUF svara-tts-v1.Q4_K_M.gguf
+DONE C-Hindi-Male 225 s for 31 s of speech
+DONE D-Hindi-Female 243 s for 34 s of speech
