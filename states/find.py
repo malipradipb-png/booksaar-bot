@@ -19,8 +19,12 @@ def get(u, **k):   # Commons answers 429 when asked too quickly
 
 for q in qs:
     try:
+      for w in (10, 20, 40, 0):
         r = get("https://commons.wikimedia.org/w/api.php", params=dict(action="query", format="json", generator="search", gsrnamespace=6,
                          gsrsearch=q + " filetype:bitmap", gsrlimit=14, prop="imageinfo", iiprop="url|size|extmetadata", iiurlwidth=330)).json()
+        if r.get("query") or not w:
+            break
+        print(q, "again:", str(r)[:200], flush=True); time.sleep(w)
     except Exception as e:
         print(q, e); continue
     n = 0
