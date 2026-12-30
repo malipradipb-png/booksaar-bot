@@ -508,16 +508,18 @@ FEEL = {  # the feeling has to come first and be said twice, or the model draws 
 
 def face(p, work, tries=4):
     # 29 Dec 2026: two films in a row had the same face; the book decides who is on the picture
-    cast = ["young Indian woman, 26, long black hair", "Indian man, 45, grey moustache, glasses", "Indian college student boy, 20, curly hair",
-            "Indian woman, 38, hair tied back, red bindi", "Indian man, 30, clean shaven, short hair", "Indian woman, 30, short bob hair, glasses",
-            "Indian man, 55, grey beard", "Indian man, 34, long hair, full beard"]
+    # 30 Dec 2026: beards and moustaches hid the open mouth and every face looked calm, so clean-shaven only
+    cast = ["young Indian woman, 26, long black hair", "clean shaven Indian man, 40, short hair, glasses", "clean shaven Indian boy, 19, curly hair",
+            "Indian woman, 38, hair tied back, red bindi", "clean shaven Indian man, 28, short hair", "Indian woman, 30, short bob hair, glasses",
+            "clean shaven Indian man, 55, grey hair", "Indian woman, 22, ponytail"]
     try:
         import json
         n = len(json.load(open(os.path.join(render.HERE, "..", "data", "done.json"))))
     except Exception:
         n = sum(map(ord, p["book"]))
     who = cast[n % len(cast)]
-    feel = FEEL.get(str(p.get("thumb_feel")), FEEL["shock"]).format(w=who)
+    feel = str(p.get("thumb_feel"))
+    feel = FEEL[feel if feel in ("anger", "sad") else "fear"].format(w=who)   # the "fear" words gave the strongest face in the tests
     try:
         cas = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
     except Exception:

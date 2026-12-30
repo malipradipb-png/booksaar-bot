@@ -163,3 +163,6 @@ Every morning: download preview.jpg and thumb_A.png of the newest two releases a
 bodies, the hook true and spelled right) before the film goes public; if something is wrong, say it in the report and repair the cause.
 Uploads use the "booksaar" permission in horror/data/connect.json (connected again by Pradip on 29 Dec 2026; the old one in the secrets is dead).
 "::error::NOT ON YOUTUBE" in a "Daily book video" run means it stopped working: run "YouTube catch-up" once after repairing, it uploads what is missing.
+Book Saar numbers, 30 Dec 2026 13:40 IST (Studio, channel UCsgki05HJmyw7txmzV6bqog; switch at youtube.com/channel_switcher and back to Blackfen after):
+28 days: 683 views on films, 485 on Shorts, 14,300 impressions, 1.5% click rate, 3:39 watched. New look: The Art of Spending Money 331 impressions,
+2.1%, 8 views, 7:08 watched in its first day; Four Thousand Weeks 61 impressions, 2 views. Full comparison of old and new look promised for 12 January.
