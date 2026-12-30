@@ -1,0 +1,38 @@
+name: Book Saar voice sample 2
+
+on:
+  push:
+    branches: [main]
+    paths: ["bot/voice_try2.py"]   # nothing is uploaded to YouTube
+
+permissions:
+  contents: write
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {kind: edge, need: "edge-tts"}
+          - {kind: kokoro, need: "kokoro soundfile edge-tts"}
+          - {kind: chatter, need: "chatterbox-tts soundfile edge-tts setuptools<81"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng > /dev/null
+          for p in ${{ matrix.need }}; do set -- "$@" "$p"; done
+          [ ${{ matrix.kind }} = edge ] || pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "$@"
+          mkdir -p /tmp/v && python bot/voice_try2.py ${{ matrix.kind }} /tmp/v 2>&1 | tee /tmp/v/log.txt | tail -30
+          ls /tmp/v/*.mp3
+          git config user.name "booksaar-bot"
+          git config user.email "booksaar-bot@users.noreply.github.com"
+          git checkout -q --orphan voice-${{ matrix.kind }}
+          git rm -rqf . && cp /tmp/v/* . && git add *.mp3 log.txt && git commit -qm "Voice samples"
+          git push -qf origin voice-${{ matrix.kind }}
