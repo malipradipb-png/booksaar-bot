@@ -77,3 +77,4 @@ else:
     m = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
     t = time.time(); torch.manual_seed(7)
     save("F-Chatterbox", [m.generate(s, language_id="hi", exaggeration=.6, cfg_weight=.4).squeeze().numpy() for s in S], m.sr, t)
+# torch 2.7.1: newer ones dropped torch.jit.script
