@@ -1,0 +1,24 @@
+name: Midwest photo search
+
+on:
+  push:
+    branches: [main]
+    paths: ["states/films/queries.txt"]
+
+permissions:
+  contents: write
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q requests pillow
+          python3 states/find.py states/films/queries.txt /tmp/f
+          git config user.name "booksaar-bot"
+          git config user.email "booksaar-bot@users.noreply.github.com"
+          git checkout -q --orphan midwest-find
+          git rm -rqf . && cp /tmp/f/* . && git add *.jpg list.txt && git commit -qm "Photo search"
+          git push -qf origin midwest-find

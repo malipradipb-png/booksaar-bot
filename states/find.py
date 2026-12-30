@@ -1,0 +1,38 @@
+"""Looks for real, freely licensed photos on Wikimedia Commons and makes numbered contact sheets. python states/find.py QUERIES.txt OUT"""
+import html, io, json, os, re, sys, time
+import requests
+from PIL import Image, ImageDraw
+H = {"User-Agent": "MidwestFrontPorch/1.0 (https://github.com/malipradipb-png/booksaar-bot)"}
+qs, out = [x.strip() for x in open(sys.argv[1]) if x.strip()], sys.argv[2]
+os.makedirs(out, exist_ok=True)
+res, seen = [], set()
+for q in qs:
+    try:
+        r = requests.get("https://commons.wikimedia.org/w/api.php", headers=H, timeout=40, params=dict(action="query", format="json", generator="search", gsrnamespace=6,
+                         gsrsearch=q + " filetype:bitmap", gsrlimit=14, prop="imageinfo", iiprop="url|size|extmetadata", iiurlwidth=330)).json()
+    except Exception as e:
+        print(q, e); continue
+    n = 0
+    for p in sorted(r.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99)):
+        i = p["imageinfo"][0]
+        lic = i["extmetadata"].get("LicenseShortName", {}).get("value", "")
+        if p["title"] in seen or i["width"] < 1000 or not re.match(r"(CC0|CC BY(-SA)? \d|Public domain|No restrictions)", lic) or n >= 8:
+            continue
+        try:
+            im = Image.open(io.BytesIO(requests.get(i["thumburl"], headers=H, timeout=40).content)).convert("RGB")
+        except Exception:
+            continue
+        seen.add(p["title"]); n += 1
+        im.thumbnail((310, 210))
+        d = html.unescape(re.sub(r"<[^>]+>", "", i["extmetadata"].get("ImageDescription", {}).get("value", ""))).strip()[:140]
+        res.append(dict(n=len(res), q=q, file=p["title"][5:], w=i["width"], h=i["height"], lic=lic, d=" ".join(d.split()), im=im))
+        time.sleep(.3)
+    print(q, n)
+for s in range(0, len(res), 40):
+    sheet = Image.new("RGB", (8 * 320, 5 * 235), "white")
+    dr = ImageDraw.Draw(sheet)
+    for k, x in enumerate(res[s:s + 40]):
+        a, b = k % 8 * 320, k // 8 * 235
+        sheet.paste(x["im"], (a + 5, b + 20)); dr.text((a + 6, b + 4), f'{x["n"]}  {x["q"][:42]}', fill="black")
+    sheet.save(f"{out}/sheet{s // 40}.jpg", quality=80)
+open(f"{out}/list.txt", "w").write("\n".join(f'{x["n"]} | {x["file"]} | {x["w"]}x{x["h"]} | {x["lic"]} | {x["d"]}' for x in res))
