@@ -1,5 +1,5 @@
 """Pick today's book from market signals and plan the whole video package."""
-import json, re, requests
+import datetime, json, re, requests
 from llm import chat
 
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36",
@@ -82,6 +82,13 @@ Return JSON with exactly these keys:
  "person_query": "English Pexels search for a real person photo with a strong emotion that fits the hook, e.g. 'shocked indian man'",
  "why": "one Hindi line: why this book will do well today"
 }}"""
+    # 31 Dec 2026, Pradip agreed: the money film did best (25 views, others 0-4), so the 5 PM film is a money book until 10 January.
+    # The 7 AM film stays open to all topics, so that the two can be compared in the 12 January report.
+    now = datetime.datetime.now(datetime.timezone.utc)
+    if not forced and now.date() <= datetime.date(2027, 1, 10) and (now.hour >= 17 or now.hour < 4):
+        user += ("\n\nTODAY'S TOPIC IS FIXED: money for ordinary people (saving, spending, debt, salary, simple investing, money mindset, getting out of money stress). "
+                 "Pick a real, well-known book on personal money, not a company or startup book. The hook must speak to a salaried Indian's own money problem. Never promise riches or fixed returns.")
+        print("topic: money")
     # The AI sometimes repeats a book from the list anyway (The Slight Edge was made twice), so check it in code.
     def key(s):
         return re.sub(r"[^a-z0-9]", "", re.sub(r"^(the|a|an)\s+", "", str(s or "").lower().split(":")[0].split("(")[0].strip()))

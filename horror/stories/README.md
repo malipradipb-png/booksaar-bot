@@ -168,3 +168,4 @@ Uploads use the "booksaar" permission in horror/data/connect.json (connected aga
 Book Saar numbers, 30 Dec 2026 13:40 IST (Studio, channel UCsgki05HJmyw7txmzV6bqog; switch at youtube.com/channel_switcher and back to Blackfen after):
 28 days: 683 views on films, 485 on Shorts, 14,300 impressions, 1.5% click rate, 3:39 watched. New look: The Art of Spending Money 331 impressions,
 2.1%, 8 views, 7:08 watched in its first day; Four Thousand Weeks 61 impressions, 2 views. Full comparison of old and new look promised for 12 January.
+- 31 Dec 2026 (evening): Pradip said ok to more money books on Book Saar: the 5 PM film is a money book until 10 January (bot/pick.py). Compare 5 PM (money) with 7 AM (other topics) in the 12 January report. Blackfen: films are scheduled up to 4 January, his decision on 3 January is still open.
