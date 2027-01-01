@@ -126,6 +126,8 @@ Every morning, only for blackfen, after `horror/check.txt` has run:
 
 - 31 Dec 2026: 2 new views in 24 hours (254 by film, channel 252, 1 subscriber). 09f (dog) went public on time. 09e (school photo) public 25 hours with 1 view, left alone (retitles brought nothing). 09l written (grandma's piano plays an 89th key through a wire into the marsh; each answer costs the house one sound; the voice it lent at birth is taken back) and its thumbnail chosen (sheet #6, the greyest staring face; again no reeds or wet hair in any picture; uncanny.py eyes .55 / mouth 1.0, face moved right).
 
+- 1 Jan 2027: 2 new views in 24 hours (256 by film, channel 255, 1 subscriber). 09g (store) went public on time. 09f (dog) public 25 hours with 0 views, left alone (retitles brought nothing). 09m written (sleepwalking mother counts to 100 at 3 AM; a second voice says 101; she never called her sister in from hide and seek in 1979; the 101 was June warning them; the mother, awake, calls her in; now June is it).
+
 - 24 Dec 2026: blackfen-07 public 25 hours with 0 views. Title "The 1971 Team Photo Shows 3 Bowlers. Tonight the Score Screen Shows 4" (too long, cut off in search) -> "The 1971 Team Had 3 Bowlers. Tonight Lane 7 Has 4" (seo 0); new thumbnail pictures asked (old one: a pretty girl's face, weak). Thumbnail chosen the same morning (sheet #2, old man in green bowling shirt, uncanny.py), look 3, retry pushed.
 
 ## Look at the pictures of every new film (rule from 23 Dec 2026)
