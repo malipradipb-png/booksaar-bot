@@ -1,8 +1,10 @@
 """Groq chat helper with model fallback (each Groq model has its own free daily limit)."""
 import json, os, re, time, requests
 
-MODELS = ["openai/gpt-oss-120b", "llama-3.3-70b-versatile", "moonshotai/kimi-k2-instruct", "openai/gpt-oss-20b",
-          "qwen/qwen3-32b", "meta-llama/llama-4-scout-17b-16e-instruct"]  # unknown ones are skipped. The small 8b model is left out: its Hindi is too weak
+# 2 Jan 2027: Groq gives each model 100 requests a day (one comes back every 14 minutes) and only these three are left.
+# So 10 films a day fit only if no request is wasted. Hindi the viewer hears or reads: GOOD first. Picture ideas and search words: SIDE first.
+GOOD = ["openai/gpt-oss-120b", "openai/gpt-oss-20b"]
+SIDE = ["qwen/qwen3.8-27b", "openai/gpt-oss-20b", "openai/gpt-oss-120b"]
 URL = "https://api.groq.com/openai/v1/chat/completions"
 
 
@@ -18,14 +20,16 @@ def chat(*a, **k):
             time.sleep(wait)
 
 
-def _chat(system, user, as_json=False, max_tokens=4000, temperature=0.8):
+def _chat(system, user, as_json=False, max_tokens=4000, temperature=0.8, side=False):
     key = os.environ["GROQ_KEY"]
     last = None
-    for model in MODELS:
-        strict = as_json
-        for attempt in range(3):
+    for model in (SIDE if side else GOOD):
+        strict, effort = as_json, True
+        for attempt in range(4):
             body = {"model": model, "temperature": temperature, "max_tokens": max_tokens,
                     "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+            if effort:   # long thinking ate the answer: 23 of 43 requests per film were lost that way
+                body["reasoning_effort"] = "none" if "qwen" in model else "low"
             if strict:
                 body["response_format"] = {"type": "json_object"}
             r = requests.post(URL, json=body, headers={"Authorization": f"Bearer {key}"}, timeout=180)
@@ -39,6 +43,9 @@ def _chat(system, user, as_json=False, max_tokens=4000, temperature=0.8):
             if r.status_code >= 500:
                 last = f"{model}: {r.status_code}"
                 time.sleep(5)
+                continue
+            if r.status_code == 400 and "reasoning" in r.text and effort:
+                effort = False
                 continue
             if r.status_code == 400 and "json_validate_failed" in r.text and strict:
                 # Groq's strict JSON mode rejected the answer: ask again without it and read the JSON from the text.
@@ -64,3 +71,18 @@ def _chat(system, user, as_json=False, max_tokens=4000, temperature=0.8):
                         pass
                 last = f"{model}: bad JSON"
     raise RuntimeError("Groq failed: " + str(last))
+
+
+def left():
+    """Requests still free today on the GOOD models."""
+    n = 0
+    for m in GOOD:
+        try:
+            r = requests.post(URL, headers={"Authorization": f"Bearer {os.environ['GROQ_KEY']}"}, timeout=60,
+                              json={"model": m, "max_tokens": 20, "messages": [{"role": "user", "content": "ok"}]})
+            k = int(r.headers.get("x-ratelimit-remaining-requests") or 0) if r.status_code == 200 else 0
+            print("requests left", m, k, flush=True)
+            n += k
+        except (requests.RequestException, ValueError) as e:
+            print("limit not readable", type(e).__name__)
+    return n

@@ -112,7 +112,7 @@ Write the 3 short lines on the thumbnail. Read together they must make sense to 
 Line 1 (white): 1-3 words, max 14 letters. Line 2 (huge, yellow): 1-2 words, max 13 letters, ends with ? or !. Line 3 (on red): 2-3 words, max 16 letters, makes him want the answer.
 Good: ["सैलरी आई", "कहाँ गई?", "असली वजह"], ["आपका दिमाग", "झूठा है!", "ऐसे पकड़ो"], ["फ़ोन छोड़ा", "तो क्या हुआ?", "30 दिन बाद"].
 Bad: promises of money or results ("सैलरी दोगुना!"), empty lines ("क्या आप तैयार?", "जानिए कैसे", "समाधान?"), bookish words.
-Everyday Hindi in Devanagari. Return {{"options": [[line1, line2, line3], five options, best first]}}""", as_json=True, max_tokens=700, temperature=0.8)
+Everyday Hindi in Devanagari. Return {{"options": [[line1, line2, line3], five options, best first]}}""", as_json=True, max_tokens=2500, temperature=0.8)
             for l in o.get("options") or []:
                 l = [str(x).strip() for x in l] if isinstance(l, list) else []
                 if good(l):
@@ -208,7 +208,7 @@ Return JSON: {{"title": "...", "tags": ["15-25 tags, most searched first, includ
 "author_line": "one Hindi sentence about who the author is",
 "en_title": "English YouTube title under 95 characters with the book name and 'Book Summary in Hindi'",
 "en_desc": "2-3 sentence English description of what the viewer learns"}}""",
-               as_json=True, max_tokens=2000, temperature=0.4)
+               as_json=True, max_tokens=3000, temperature=0.4)
     t = str(out.get("title") or "").strip()
     if 20 <= len(t) <= 100:
         p["title"] = t

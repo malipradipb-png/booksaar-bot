@@ -87,7 +87,17 @@ def main():
         youtube.use_connected()
         taken = youtube.scheduled_times()
     forced = [b.strip() for b in os.environ.get("FORCE_BOOK", "").split("|") if b.strip()]
-    slots = free_slots(now, taken, len(forced) or SIZE)
+    size = SIZE
+    if not forced:   # a film needs about 14 good text requests; never start films that would fail or get weak Hindi
+        import llm
+        size = min(SIZE, max(0, llm.left() - 6) // 15)
+        print("films in this batch:", size)
+        if not size:
+            print("::warning::the free text service is used up, no films in this batch")
+            with open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a") as f:
+                f.write("films=[]\n")
+            return
+    slots = free_slots(now, taken, len(forced) or size)
     picked = list(zip([t for t, _ in slots], forced)) if forced else list(books(slots, json.load(open(DONE, encoding="utf-8"))))
     if not picked:
         raise SystemExit("no book found")

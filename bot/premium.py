@@ -118,7 +118,7 @@ Below are {len(part)} pieces of the narration (Hindi). For EACH give:
  meaningful on its own like a slogan, else "".
 Return {{"scenes": [{{"pic": "...", "key": "..."}}]}} with exactly {len(part)} items in order.
 
-""" + "\n".join(f"{n}. {x['text'][:420]}" for n, x in enumerate(part, 1)), as_json=True, max_tokens=4500, temperature=0.7)
+""" + "\n".join(f"{n}. {x['text'][:420]}" for n, x in enumerate(part, 1)), as_json=True, max_tokens=4500, temperature=0.7, side=True)
             got = d.get("scenes") or []
         except Exception as e:
             print("::warning::picture ideas failed:", repr(e)[:200])
