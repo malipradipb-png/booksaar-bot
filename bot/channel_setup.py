@@ -1,5 +1,5 @@
 """One-time channel work for Book Saar (2 Jan 2027, Pradip said yes): banner, watermark, keywords, trailer, topic playlists. Safe to run again."""
-import json, os, sys, requests
+import json, os, sys, time, requests
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import youtube
 A, U = "https://www.googleapis.com/youtube/v3/", "https://www.googleapis.com/upload/youtube/v3/"
@@ -61,6 +61,10 @@ def watermark():
 
 def playlists():
     n = {}
+    for name, (about, _) in youtube.TOPICS.items():      # a new playlist is only found after a while
+        youtube.playlist_id(h, name, about)
+        time.sleep(5)
+    time.sleep(45)
     for name, (about, _) in youtube.TOPICS.items():
         mine = sorted((x for x in long if youtube.topic(x[1]) == name), key=lambda x: -x[2])      # most watched first
         seen, pid = set(), youtube.playlist_id(h, name, about)
@@ -68,13 +72,22 @@ def playlists():
         pos = len(have)
         for v, t, _ in mine[:25]:
             if v not in have:
-                youtube.put(h, pid, v, pos); pos += 1
+                for w in (3, 10, 0):
+                    try:
+                        youtube.put(h, pid, v, pos)
+                        pos += 1
+                        break
+                    except requests.HTTPError as e:      # 409: YouTube is still busy with the last one
+                        if e.response.status_code not in (404, 409, 500, 503) or not w:
+                            raise
+                        time.sleep(w)
         n[name] = pos
         for v, t, c in mine[:25]:
             print("   ", c, t[:90])
     return json.dumps(n, ensure_ascii=False)
 
 
-step("banner, keywords, trailer", branding)
-step("watermark", watermark)
+if "all" in sys.argv:
+    step("banner, keywords, trailer", branding)
+    step("watermark", watermark)
 step("playlists", playlists)
