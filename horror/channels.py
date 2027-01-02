@@ -7,7 +7,8 @@ WAITING = 8
 # At most this many new films in 20 hours.
 DAILY = 1  # 24 Dec 2026, owner agreed: one good film a day instead of three
 # Owner, 22 Dec 2026: from now on only Blackfen Tapes gets new films. The other channels are paused, nothing is deleted. Add a key here to restart one.
-ACTIVE = ["blackfen"]
+# Owner, 2 Jan 2027: Blackfen Tapes is stopped too. Nothing is deleted; films already scheduled (to 5 January, New York) go public by themselves.
+ACTIVE = []
 # No film goes public before this moment.
 START = "2026-12-16T12:00:00+05:30"
 

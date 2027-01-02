@@ -1,8 +1,7 @@
 name: Horror channels (check)
 
 on:
-  schedule:
-    - cron: "33 1 * * *"    # 07:03 IST, after all five evening slots and before the morning report
+  # stopped 2 Jan 2027 (owner): schedule - cron: "33 1 * * *"    # 07:03 IST, after all five evening slots and before the morning report
   push:
     branches: [main]
     paths: ["horror/check.txt"]
