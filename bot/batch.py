@@ -6,6 +6,7 @@ import datetime, glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import requests
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+HOOKS = os.path.join(ROOT, "data", "hooks.json")   # titles and thumbnail words already used
 DONE = os.path.join(ROOT, "data", "done.json")
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 SIZE = 5
@@ -53,7 +54,7 @@ def real(book, author):
 def books(slots, done):
     from llm import chat
     made, chosen = {key(b) for b in done}, []
-    bad = []
+    bad, problems = [], [h["title"] for h in json.load(open(HOOKS, encoding="utf-8"))[-30:]]
     for t, topic in slots:
         got = None
         for _ in range(4):
@@ -62,13 +63,15 @@ def books(slots, done):
 Topic: {topic}.
 Name 6 REAL, published, well-known non-fiction books on this topic that Indian viewers search for, best first. Only books you are sure exist, and whose ideas you know well.
 No cooking, history, biography, religion, medical treatment or get-rich-quick trading books.
-Return {{"books": [{{"book": "exact English title", "author": "author name"}}]}}""", as_json=True, max_tokens=1200, temperature=0.7)
+For each book also give "problem": the viewer's everyday problem this book answers, one short simple Hindi line. It must be clearly different from all of these: {json.dumps(problems, ensure_ascii=False)}
+Return {{"books": [{{"book": "exact English title", "author": "author name", "problem": "..."}}]}}""", as_json=True, max_tokens=2500, temperature=0.7)
             for b in o.get("books") or []:
                 name, author = str(b.get("book") or "").strip(), str(b.get("author") or "").strip()
                 if not name or not author or not key(name) or key(name) in made:
                     continue
                 if real(name, author):
-                    got = name
+                    got = name, str(b.get("problem") or "")
+                    problems.append(got[1])
                     made.add(key(name)); chosen.append(name)
                     break
                 print("not found in the library, skipped:", name, file=sys.stderr)
@@ -98,10 +101,10 @@ def main():
                 f.write("films=[]\n")
             return
     slots = free_slots(now, taken, len(forced) or size)
-    picked = list(zip([t for t, _ in slots], forced)) if forced else list(books(slots, json.load(open(DONE, encoding="utf-8"))))
+    picked = list(zip([t for t, _ in slots], [(b, "") for b in forced])) if forced else list(books(slots, json.load(open(DONE, encoding="utf-8"))))
     if not picked:
         raise SystemExit("no book found")
-    m = [{"n": i, "book": b, "at": t.isoformat()} for i, (t, b) in enumerate(picked)]
+    m = [{"n": i, "book": b[0], "problem": b[1], "at": t.isoformat()} for i, (t, b) in enumerate(picked)]
     for x in m:
         print(x["at"], x["book"])
     with open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a", encoding="utf-8") as f:
@@ -109,12 +112,16 @@ def main():
 
 
 def remember(files):
+    hooks = json.load(open(HOOKS, encoding="utf-8"))
     done = json.load(open(DONE, encoding="utf-8"))
     for p in files:
-        b = open(p, encoding="utf-8").read().strip()
+        b, title, thumb = (open(p, encoding="utf-8").read().strip().split("\n") + ["", ""])[:3]
+        if title:
+            hooks.append({"title": title.split("|")[0].strip(), "thumb": thumb})
         if b and b not in done:
             done.append(b)
     json.dump(done, open(DONE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(hooks[-60:], open(HOOKS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
 if __name__ == "__main__":

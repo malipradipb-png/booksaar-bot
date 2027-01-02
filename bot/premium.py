@@ -519,6 +519,8 @@ def face(p, work, tries=4):
         n = len(json.load(open(os.path.join(render.HERE, "..", "data", "done.json"))))
     except Exception:
         n = sum(map(ord, p["book"]))
+    n += int(os.environ.get("WAIT") or 0)   # films of one batch run side by side: each gets its own person (2 Jan 2027: three times the same girl)
+    n = p.get("face_n", n)
     who = cast[n % len(cast)]
     feel = str(p.get("thumb_feel"))
     feel = FEEL[feel if feel in ("anger", "sad") else "fear"].format(w=who)   # the "fear" words gave the strongest face in the tests

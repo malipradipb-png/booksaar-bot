@@ -1,5 +1,5 @@
 """Pick today's book from market signals and plan the whole video package."""
-import datetime, json, re, requests
+import json, os, re, requests
 from llm import chat
 
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126 Safari/537.36",
@@ -56,7 +56,7 @@ Amazon India bestsellers right now (self-help / business / personal development)
 Recent videos on competing Hindi book-summary channels with their views (high views = hot topic):
 {json.dumps(hits, ensure_ascii=False)}
 
-{"The owner has asked for this book: " + forced if forced else "Choose the single best book for today: a real, well-known non-fiction book (self-help, psychology, money, habits, communication, mindset) that Indian viewers are searching for now. Prefer topics that are getting high views on competing channels, but pick a book that is not already on our list. What works for small Hindi channels now (checked 28 Dec 2026): the power of the mind and subconscious, discipline, focus, overthinking and worry, calm and peace, habits, reading people, money mindset. Avoid cooking, history, biographies, startups and long business books."}
+{"Make this book: " + forced + (". The title and the hook speak to this problem of the viewer: " + os.environ["PROBLEM"] if os.environ.get("PROBLEM") else "") if forced else "Choose the single best book for today: a real, well-known non-fiction book (self-help, psychology, money, habits, communication, mindset) that Indian viewers are searching for now. Prefer topics that are getting high views on competing channels, but pick a book that is not already on our list. What works for small Hindi channels now (checked 28 Dec 2026): the power of the mind and subconscious, discipline, focus, overthinking and worry, calm and peace, habits, reading people, money mindset. Avoid cooking, history, biographies, startups and long business books."}
 
 Return JSON with exactly these keys:
 {{
@@ -102,9 +102,14 @@ BAD_HOOK = re.compile("दोगुन|दुगुन|डबल|करोड़
 
 def hook(p):
     """The three thumbnail lines, asked for on their own and checked."""
+    try:
+        used = [h["thumb"] for h in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "hooks.json"), encoding="utf-8"))]
+    except Exception:
+        used = []
+    seen = {x.split(" / ")[1] for x in used if x.count(" / ") == 2} | {"कहाँ गई?", "कहां गई?", "झूठा है!", "तो क्या हुआ?"}   # also the examples below
     def good(l):
         return (len(l) == 3 and all(re.search("[ऀ-ॿ]", x) for x in l) and len(l[0]) <= 16 and len(l[1]) <= 15 and len(l[2]) <= 18
-                and l[1][-1] in "?!" and not BAD_HOOK.search(" ".join(l)))
+                and l[1] not in seen and l[1][-1] in "?!" and not BAD_HOOK.search(" ".join(l)))
     for _ in range(3):
         try:
             o = chat("You write thumbnail text for a Hindi YouTube channel about books. Reply with JSON only.", f"""Book: {p['book']} by {p['author']}. Video title: {p['title']}. Promise: {p.get('angle')}
@@ -112,6 +117,7 @@ Write the 3 short lines on the thumbnail. Read together they must make sense to 
 Line 1 (white): 1-3 words, max 14 letters. Line 2 (huge, yellow): 1-2 words, max 13 letters, ends with ? or !. Line 3 (on red): 2-3 words, max 16 letters, makes him want the answer.
 Good: ["सैलरी आई", "कहाँ गई?", "असली वजह"], ["आपका दिमाग", "झूठा है!", "ऐसे पकड़ो"], ["फ़ोन छोड़ा", "तो क्या हुआ?", "30 दिन बाद"].
 Bad: promises of money or results ("सैलरी दोगुना!"), empty lines ("क्या आप तैयार?", "जानिए कैसे", "समाधान?"), bookish words.
+Never use the good examples themselves, and nothing like these already used ones: {json.dumps(used[-25:], ensure_ascii=False)}
 Everyday Hindi in Devanagari. Return {{"options": [[line1, line2, line3], five options, best first]}}""", as_json=True, max_tokens=2500, temperature=0.8)
             for l in o.get("options") or []:
                 l = [str(x).strip() for x in l] if isinstance(l, list) else []
@@ -198,7 +204,7 @@ Current tags: {json.dumps(p['tags'], ensure_ascii=False)}
 Real YouTube search suggestions people type right now:
 {json.dumps(seen[:40], ensure_ascii=False)}
 
-Improve the title and tags using the most relevant real search phrases. Keep a strong Hindi hook of 5-8 everyday words at the start of the title (max 45 characters): it names the viewer's own problem or a
+Keep the same viewer problem in the title as now. Improve the title and tags using the most relevant real search phrases. Keep a strong Hindi hook of 5-8 everyday words at the start of the title (max 45 characters): it names the viewer's own problem or a
 surprising truth and makes them curious, never just praise of the book. The English book name comes right after it. Keep it under 95
 characters and keep the book name and 'Book Summary in Hindi' in it. Do not use clickbait that the video does not deliver.
 Return JSON: {{"title": "...", "tags": ["15-25 tags, most searched first, include Hindi-script and English spellings"],

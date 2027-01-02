@@ -174,7 +174,7 @@ def run():
 
     done.append(p["book"])
     json.dump(done, open(DONE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    open(os.path.join(WORK, "made.txt"), "w", encoding="utf-8").write((forced or p["book"]) + "\n")
+    open(os.path.join(WORK, "made.txt"), "w", encoding="utf-8").write(f"{forced or p['book']}\n{p['title']}\n{' / '.join(p['thumb_lines'])}\n")
 
 
 if __name__ == "__main__":

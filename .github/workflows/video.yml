@@ -88,6 +88,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           FORCE_BOOK: ${{ matrix.film.book }}
           POST_AT: ${{ matrix.film.at }}
+          PROBLEM: ${{ matrix.film.problem }}
           WAIT: ${{ matrix.film.n }}
           YT_UPLOAD: ${{ vars.YT_UPLOAD }}
           VIDEO_STYLE: premium   # owner, 28 Dec 2026. "arc" = the old look: one photo and the book on the left
@@ -120,6 +121,6 @@ jobs:
           python3 bot/batch.py done "made/**/made.txt"
           git config user.name "booksaar-bot"
           git config user.email "booksaar-bot@users.noreply.github.com"
-          git add data/done.json
-          git commit -m "Made: $(cat made/*/made.txt | tr '\n' ' ' | cut -c1-200)" || exit 0
+          git add data/done.json data/hooks.json
+          git commit -m "Made: $(head -qn1 made/*/made.txt | tr '\n' ' ' | cut -c1-200)" || exit 0
           git pull --rebase -q && git push -q
