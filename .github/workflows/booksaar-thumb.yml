@@ -1,0 +1,20 @@
+name: Book Saar thumbnail
+on:
+  push:
+    branches: [main]
+    paths: ["data/thumbs/map.json"]
+permissions:
+  contents: read
+jobs:
+  set:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+        run: |
+          pip install -q requests cryptography
+          python3 bot/set_thumb.py

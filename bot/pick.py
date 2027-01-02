@@ -97,9 +97,40 @@ Return JSON with exactly these keys:
     for _ in range(4):
         p = fix(chat(SYSTEM, user, as_json=True, max_tokens=2500, temperature=0.9))
         if forced or key(p.get("book")) not in made:
-            return p
+            return hook(p)
         print("picked a book already made, asking again:", p.get("book"))
         user += f"\n\nIMPORTANT: \"{p.get('book')}\" is ALREADY on the channel. Pick a different book."
+    return p
+
+
+# 2 Jan 2027: a thumbnail said "salary doubled!" (the book never says so), others used empty stock lines. Such words never pass again.
+BAD_HOOK = re.compile("दोगुन|दुगुन|डबल|करोड़|लाख|अमीर बन|गारंटी|पक्का|तैयार|जानिए|समाधान|वाली किताब|ज़िंदगी बदल|जिंदगी बदल")
+
+
+def hook(p):
+    """The three thumbnail lines, asked for on their own and checked."""
+    def good(l):
+        return (len(l) == 3 and all(re.search("[ऀ-ॿ]", x) for x in l) and len(l[0]) <= 16 and len(l[1]) <= 15 and len(l[2]) <= 18
+                and l[1][-1] in "?!" and not BAD_HOOK.search(" ".join(l)))
+    for _ in range(3):
+        try:
+            o = chat("You write thumbnail text for a Hindi YouTube channel about books. Reply with JSON only.", f"""Book: {p['book']} by {p['author']}. Video title: {p['title']}. Promise: {p.get('angle')}
+Write the 3 short lines on the thumbnail. Read together they must make sense to an ordinary person at once and name HIS problem or a surprising TRUE point of this book.
+Line 1 (white): 1-3 words, max 14 letters. Line 2 (huge, yellow): 1-2 words, max 13 letters, ends with ? or !. Line 3 (on red): 2-3 words, max 16 letters, makes him want the answer.
+Good: ["सैलरी आई", "कहाँ गई?", "असली वजह"], ["आपका दिमाग", "झूठा है!", "ऐसे पकड़ो"], ["फ़ोन छोड़ा", "तो क्या हुआ?", "30 दिन बाद"].
+Bad: promises of money or results ("सैलरी दोगुना!"), empty lines ("क्या आप तैयार?", "जानिए कैसे", "समाधान?"), bookish words.
+Everyday Hindi in Devanagari. Return {{"options": [[line1, line2, line3], five options, best first]}}""", as_json=True, max_tokens=700, temperature=0.8)
+            for l in o.get("options") or []:
+                l = [str(x).strip() for x in l] if isinstance(l, list) else []
+                if good(l):
+                    p["thumb_lines"] = l
+                    print("thumbnail:", l)
+                    return p
+        except Exception as e:
+            print("hook failed", str(e)[:120])
+    if BAD_HOOK.search(" ".join(p["thumb_lines"])):   # last way out: the Hindi question from the title
+        w = re.sub("[^ऀ-ॿ ?!]", " ", re.split("[?|]", p["title"])[0]).split()
+        p["thumb_lines"] = [" ".join(w[:2]), " ".join(w[2:5]) + "?", "असली वजह"] if len(w) >= 4 else ["यही गलती", "आप भी?", "असली वजह"]
     return p
 
 
