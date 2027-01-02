@@ -2,7 +2,7 @@
 import json, os, re, time, requests
 
 MODELS = ["openai/gpt-oss-120b", "llama-3.3-70b-versatile", "moonshotai/kimi-k2-instruct", "openai/gpt-oss-20b",
-          "qwen/qwen3-32b", "meta-llama/llama-4-scout-17b-16e-instruct", "llama-3.1-8b-instant"]  # unknown ones are skipped
+          "qwen/qwen3-32b", "meta-llama/llama-4-scout-17b-16e-instruct"]  # unknown ones are skipped. The small 8b model is left out: its Hindi is too weak
 URL = "https://api.groq.com/openai/v1/chat/completions"
 
 
@@ -50,6 +50,7 @@ def _chat(system, user, as_json=False, max_tokens=4000, temperature=0.8):
                 break
             text = r.json()["choices"][0]["message"]["content"] or ""
             text = re.sub(r"<think>.*?</think>", "", text, flags=re.S).strip()
+            print("text by", model, flush=True)
             if not as_json:
                 return text
             try:

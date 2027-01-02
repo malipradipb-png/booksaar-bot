@@ -2,8 +2,8 @@ name: Daily book video
 
 on:
   schedule:
-    - cron: "13 20 * * *"   # 01:43 IST (off the busy :00/:30 marks, GitHub delays or drops those)  -> ready for the morning post (7 AM weekdays, 10/11 AM weekends)
-    - cron: "47 4 * * *"    # 10:17 IST  -> ready for the evening post (5 PM weekdays, 6 PM Sat, 4 PM Sun)
+    - cron: "13 20 * * *"   # first batch of 5, asked for 01:43 IST; GitHub starts it about 5 hours late (off the busy :00/:30 marks, GitHub delays or drops those)
+    - cron: "47 4 * * *"    # second batch of 5, asked for 10:17 IST, starts about 18:40 IST
   workflow_dispatch:
     inputs:
       book:
@@ -19,9 +19,36 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  make:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 60
+    outputs:
+      films: ${{ steps.plan.outputs.films }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Choose the times and books
+        id: plan
+        env:
+          GROQ_KEY: ${{ secrets.GROQ_KEY }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_UPLOAD: ${{ vars.YT_UPLOAD }}
+          FORCE_BOOK: ${{ github.event.inputs.book }}
+        run: python bot/batch.py
+
+  make:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        film: ${{ fromJSON(needs.plan.outputs.films) }}
     steps:
       - uses: actions/checkout@v4
 
@@ -58,25 +85,40 @@ jobs:
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
           PEXELS_KEY: ${{ secrets.PEXELS_KEY }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          FORCE_BOOK: ${{ github.event.inputs.book }}
+          FORCE_BOOK: ${{ matrix.film.book }}
+          POST_AT: ${{ matrix.film.at }}
+          WAIT: ${{ matrix.film.n }}
           YT_UPLOAD: ${{ vars.YT_UPLOAD }}
           VIDEO_STYLE: premium   # owner, 28 Dec 2026. "arc" = the old look: one photo and the book on the left
-          SHORTS: "off"   # owner, 28 Dec 2026: two long videos a day. "on" = also 3 Shorts a day
+          SHORTS: "off"   # owner, 28 Dec 2026: long videos only. "on" = also 3 Shorts a day
         run: |
-          if [ -n "$FORCE_BOOK" ]; then
-            IFS='|' read -ra BOOKS <<< "$FORCE_BOOK"
-            for b in "${BOOKS[@]}"; do
-              FORCE_BOOK="$(echo "$b" | xargs)" python bot/main.py || echo "failed: $b"
-            done
-          else
-            python bot/main.py
-          fi
+          sleep $((WAIT * 600))   # one after another: the free text service allows only so much per minute
+          python bot/main.py
 
-      - name: Remember the book
-        if: success()
+      - uses: actions/upload-artifact@v4
+        with:
+          name: made-${{ matrix.film.n }}
+          path: work/made.txt
+          retention-days: 3
+
+  remember:
+    needs: make
+    if: always() && needs.make.result != 'skipped'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: made-*
+          path: made
+      - name: Remember the books
         run: |
+          pip install -q requests
+          python3 bot/batch.py done "made/**/made.txt"
           git config user.name "booksaar-bot"
           git config user.email "booksaar-bot@users.noreply.github.com"
           git add data/done.json
-          git commit -m "Made: $(python -c 'import json;print(json.load(open("data/done.json"))[-1])')" || exit 0
+          git commit -m "Made: $(cat made/*/made.txt | tr '\n' ' ' | cut -c1-200)" || exit 0
           git pull --rebase -q && git push -q

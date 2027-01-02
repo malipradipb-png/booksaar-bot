@@ -160,7 +160,7 @@ Straight copies of a Final Sight film got 1 to 930 views: take the manner, never
   Night Bus (08, public 25 hours, 1 view) left alone: its title already counts and its thumbnail was changed on 23 Dec.
 
 ## Book Saar Hindi is on again (Pradip, 28 Dec 2026: two videos a day)
-The workflow "Daily book video" (.github/workflows/video.yml) was switched on again on 28 Dec at Pradip's word: two long book summaries a day, no Shorts. The older line "Book Saar is off, do not switch it on" no longer holds; leave it on.
+The workflow "Daily book video" (.github/workflows/video.yml) was switched on again on 28 Dec at Pradip's word: long book summaries, no Shorts. **Since 2 Jan 2027 at his word: 10 a day** (two batches of 5; bot/batch.py picks the times, topics and books and checks that each book exists). The older line "Book Saar is off, do not switch it on" no longer holds; leave it on.
 Every morning also look at its last two runs (GitHub API, workflow video.yml): if one failed, read the ::error:: annotation and say in the report which book video is missing and why. One line in the report: which books went up yesterday.
 
 ## Book Saar: premium look (Pradip, 28 Dec 2026: "video ko premium banao", "thumbnail click bait hona")

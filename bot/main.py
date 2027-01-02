@@ -1,4 +1,4 @@
-"""One run = one finished video. Called twice a day by GitHub Actions."""
+"""One run = one finished video. GitHub Actions makes 10 a day: bot/batch.py gives each its book and time (POST_AT)."""
 import datetime, json, os, re, sys, traceback
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -62,8 +62,12 @@ def post_shorts(p, mp4, words, chaps, total, vid):
 
 
 def next_slot(now, taken=()):
-    """First free posting slot at least 30 minutes from now. Slots already used by a scheduled
+    """The slot given by bot/batch.py (POST_AT) if it is still ahead; otherwise the first free posting slot at least 30 minutes from now. Slots already used by a scheduled
     YouTube video are skipped, so two videos never go public at the same time."""
+    if os.environ.get("POST_AT"):
+        t = datetime.datetime.fromisoformat(os.environ["POST_AT"])
+        if t > now + datetime.timedelta(minutes=20):
+            return t
     busy = {x.astimezone(IST).strftime("%Y-%m-%d %H:%M") for x in taken}
     for add in range(21):
         day = now + datetime.timedelta(days=add)
@@ -170,6 +174,7 @@ def run():
 
     done.append(p["book"])
     json.dump(done, open(DONE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    open(os.path.join(WORK, "made.txt"), "w", encoding="utf-8").write((forced or p["book"]) + "\n")
 
 
 if __name__ == "__main__":
