@@ -102,32 +102,56 @@ def upload(mp4, title, description, tags, publish_at, thumb=None, en=(None, None
             print("thumbnail failed", e)
     if playlist:
         try:
-            add_to_playlist(h, vid)
+            add_to_playlist(h, vid, title)
         except Exception as e:
             print("playlist failed", e)
     return vid
 
 
 PLAYLIST = "Book Summary in Hindi | सभी किताबों का सार"
+# 2 Jan 2027, asked for by Pradip: one playlist per topic as well, so that viewers go on to the next book they care about.
+TOPICS = {
+    "पैसा, बचत और निवेश | Money Books Summary in Hindi": ("हर महीने सैलरी कहाँ जाती है, बचत कैसे हो, निवेश कैसे शुरू करें: पैसे पर लिखी किताबों का सार आसान हिंदी में। यह केवल शिक्षा के लिए है, निवेश की सलाह नहीं।", """
+        money|rich dad|richest man|science of getting rich|think and grow rich|millionaire|intelligent investor|snowball|die with zero|trading in the zone|cashflow|wealth|invest|financial|salary|debt|सैलरी|बचत"""),
+    "आदतें, अनुशासन और फोकस | Habits & Discipline Books in Hindi": ("आलस, टालना, फ़ोन की लत और बिखरा हुआ ध्यान: आदत, अनुशासन और फोकस की किताबों का सार आसान हिंदी में।", """
+        habit|discipline|no excuses|5 am club|deep work|miracle morning|one thing|5 second rule|compound effect|slight edge|12 week year|essentialism|digital minimalism|full engagement|grit|can't hurt me|80/20|four thousand weeks|mastery|magic of tidying|focus|10x rule|art of learning"""),
+    "चिंता, सोच और मन की शांति | Mind & Peace Books in Hindi": ("ज़्यादा सोचना, चिंता और डर से राहत: मन की शक्ति और शांति पर लिखी किताबों का सार आसान हिंदी में।", """
+        subconscious|power of now|stop worrying|untethered|think like a monk|monk who sold|book of joy|art of happiness|happiness project|mindfulness|ikigai|four agreements|search for meaning|intention|the secret|let them|as a man thinketh|courage to be disliked|positive thinking|obstacle is the way|subtle art|spiritual laws|think again|alchemist|worry|anxiety|overthinking|calm"""),
+}
 
 
-def add_to_playlist(h, vid):
-    """Keep every video in one public playlist: viewers binge more, which helps search and suggestions."""
-    api = "https://www.googleapis.com/youtube/v3/"
-    r = requests.get(api + "playlists", params={"part": "snippet", "mine": "true", "maxResults": 50}, headers=h, timeout=60)
+def topic(title):
+    t = title.lower().replace("’", "'")
+    for name, (_, words) in TOPICS.items():
+        if any(re.search(r"(?<![a-z0-9])" + re.escape(w.strip()), t) for w in words.split("|")):
+            return name
+    return None
+
+
+def _post(h, path, part, body):
+    r = requests.post("https://www.googleapis.com/youtube/v3/" + path, params={"part": part}, headers={**h, "Content-Type": "application/json"}, data=json.dumps(body), timeout=60)
     r.raise_for_status()
-    pid = next((x["id"] for x in r.json().get("items", []) if x["snippet"]["title"] == PLAYLIST), None)
-    if not pid:
-        r = requests.post(api + "playlists", params={"part": "snippet,status"}, headers={**h, "Content-Type": "application/json"},
-                          data=json.dumps({"snippet": {"title": PLAYLIST, "defaultLanguage": "hi",
-                                                       "description": "हर दिन एक नई किताब का सार आसान हिंदी में। Book summaries in Hindi."},
-                                           "status": {"privacyStatus": "public"}}), timeout=60)
-        r.raise_for_status()
-        pid = r.json()["id"]
-    r = requests.post(api + "playlistItems", params={"part": "snippet"}, headers={**h, "Content-Type": "application/json"},
-                      data=json.dumps({"snippet": {"playlistId": pid, "position": 0,
-                                                   "resourceId": {"kind": "youtube#video", "videoId": vid}}}), timeout=60)
+    return r.json()
+
+
+def playlist_id(h, name, about):
+    r = requests.get("https://www.googleapis.com/youtube/v3/playlists", params={"part": "snippet", "mine": "true", "maxResults": 50}, headers=h, timeout=60)
     r.raise_for_status()
+    return (next((x["id"] for x in r.json().get("items", []) if x["snippet"]["title"] == name), None)
+            or _post(h, "playlists", "snippet,status", {"snippet": {"title": name, "defaultLanguage": "hi", "description": about}, "status": {"privacyStatus": "public"}})["id"])
+
+
+def put(h, pid, vid, pos=0):
+    _post(h, "playlistItems", "snippet", {"snippet": {"playlistId": pid, "position": pos, "resourceId": {"kind": "youtube#video", "videoId": vid}}})
+
+
+def add_to_playlist(h, vid, title=""):
+    """Every video goes into the playlist of all books and into the one of its topic: viewers go on watching."""
+    put(h, playlist_id(h, PLAYLIST, "हर दिन एक नई किताब का सार आसान हिंदी में। Book summaries in Hindi."), vid)
+    t = topic(title)
+    if t:
+        put(h, playlist_id(h, t, TOPICS[t][0]), vid)
+        print("playlist:", t)
 
 
 def scheduled_times():
