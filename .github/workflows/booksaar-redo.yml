@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ["data/thumbs/redo.json"]
 permissions:
-  contents: read
+  contents: write
 jobs:
   redo:
     runs-on: ubuntu-latest
@@ -47,3 +47,16 @@ jobs:
         with:
           name: thumb-${{ matrix.n }}
           path: work/thumb_A.png
+
+  show:   # the pictures on a branch, so that somebody can look at them
+    needs: redo
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: shown
+      - run: |
+          git config user.name "booksaar-bot" && git config user.email "booksaar-bot@users.noreply.github.com"
+          git checkout -q --orphan thumbs-shown && git rm -rqf --cached . && git add -f shown && git commit -qm "thumbnails" && git push -qf origin thumbs-shown
